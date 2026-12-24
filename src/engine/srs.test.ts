@@ -287,3 +287,31 @@ test('con 2 días de desfase sigue siendo el mismo día, y con 3 la memoria se d
   expect(dueItems({ a: m }, three, 1)).toEqual(['a']);
   expect(recallProbability(m, three)).toBe(recallProbability(m, m.due));
 });
+
+// Doce vencidos de antes de corregir la fecha: por vencimiento van por delante de cualquier cosa de hoy.
+const BACKLOG = Object.fromEntries(
+  Array.from({ length: REVIEW_SIZE }, (_, i) => [`v${i}`, mk(`v${i}`, 1, '2026-12-10')]),
+);
+
+test('con atraso acumulado, lo fechado en el futuro entra igual, y al responderlo vuelve a la cola normal', () => {
+  const memory = { ...BACKLOG, a: answeredAhead() };
+  expect(dueItems(memory, FIXED, REVIEW_SIZE)[0]).toBe('a');
+  const a = good(memory.a, FIXED);
+  // ya con fechas buenas, cuando vuelve a vencer espera detrás de lo más antiguo
+  expect(dueItems({ ...BACKLOG, a }, a.due, REVIEW_SIZE)).not.toContain('a');
+  expect(dueItems({ ...BACKLOG, a }, a.due, REVIEW_SIZE + 1).at(-1)).toBe('a');
+});
+test('lo fechado en el futuro va después del cupo de fallados y, entre sí, en el orden de siempre', () => {
+  const wrong = (itemId: string, stability: number): ItemMemory => ({
+    ...mk(itemId, stability, '2027-12-31'),
+    last: AHEAD,
+  });
+  const memory = {
+    old: mk('old', 1, '2026-12-10'),
+    x: wrong('x', 9),
+    y: wrong('y', 3),
+    w: wrong('w', 3),
+    f: { ...mk('f', 1, D0), failed: true },
+  };
+  expect(dueItems(memory, FIXED, 5)).toEqual(['f', 'w', 'y', 'x', 'old']);
+});

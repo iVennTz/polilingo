@@ -91,18 +91,28 @@ export function applyResult(
   };
 }
 
-/** Los que vencen hoy o antes: primero los fallados más recientes, con cupo, y después lo que venció antes. */
+/**
+ * Los que vencen hoy o antes: primero los fallados más recientes, con cupo; después lo fechado con un reloj mal puesto,
+ * y al final lo que venció antes.
+ */
 export function dueItems(memory: Record<string, ItemMemory>, today: string, limit: number): string[] {
-  const due = Object.values(memory)
-    .map((mem) => seenFrom(mem, today))
-    .filter((mem) => mem.due <= today);
+  const stored = Object.values(memory);
+  // Visto desde hoy, lo fechado en el futuro vence siempre hoy: en la cola por antigüedad no llegaría nunca.
+  const wrong = new Set(stored.filter((mem) => isFromWrongClock(mem.last, today)).map((mem) => mem.itemId));
+  const due = stored.map((mem) => seenFrom(mem, today)).filter((mem) => mem.due <= today);
   const failed = due
     .filter((mem) => mem.failed)
     .toSorted((a, b) => b.last.localeCompare(a.last) || a.itemId.localeCompare(b.itemId))
     .slice(0, REVIEW_FAILED_SLOTS);
   const rest = due
     .filter((mem) => !failed.includes(mem))
-    .toSorted((a, b) => a.due.localeCompare(b.due) || a.stability - b.stability || a.itemId.localeCompare(b.itemId));
+    .toSorted(
+      (a, b) =>
+        Number(wrong.has(b.itemId)) - Number(wrong.has(a.itemId)) ||
+        a.due.localeCompare(b.due) ||
+        a.stability - b.stability ||
+        a.itemId.localeCompare(b.itemId),
+    );
   return [...failed, ...rest].slice(0, limit).map((mem) => mem.itemId);
 }
 
