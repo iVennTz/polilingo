@@ -5,6 +5,11 @@ import type { Graded } from '../components/FeedbackSheet';
 import { CheckBar } from './CheckBar';
 import type { ExerciseProps } from './ExerciseView';
 
+/** El campo donde ella escribe, sin que el teclado le cambie lo escrito. La prueba de voz usa el mismo. */
+export function AnswerInput(props: React.ComponentProps<'input'>) {
+  return <input type="text" className="answer" autoCapitalize="off" autoCorrect="off" spellCheck={false} {...props} />;
+}
+
 /** El campo donde se escribe la respuesta y su corrección: lo comparten escribir y escuchar y escribir. */
 export function TextAnswer({
   exercise,
@@ -27,14 +32,9 @@ export function TextAnswer({
 
   return (
     <>
-      <input
-        type="text"
-        className="answer"
+      <AnswerInput
         {...label}
         lang={answerLang}
-        autoCapitalize="off"
-        autoCorrect="off"
-        spellCheck={false}
         readOnly={graded !== null}
         value={text}
         onChange={(event) => setText(event.target.value)}

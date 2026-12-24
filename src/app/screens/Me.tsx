@@ -6,15 +6,13 @@ import { now, today } from '../clock';
 import { BackupReminder } from '../components/BackupReminder';
 import { Button } from '../components/Button';
 import { ConfirmDialog } from '../components/ConfirmDialog';
+import { GoalChoices, lessonsText } from '../components/GoalChoices';
 import { Notice } from '../components/Notice';
 import { useApp } from '../store';
 import { daysText } from './LessonResult';
 
-const GOALS = [1, 2, 3] as const;
-
 /** Las lecciones hechas: lo que dice cuánto avance hay. */
 const lessonsDone = ({ progress }: AppState) => Object.keys(progress.lessons).length;
-const lessonsText = (count: number) => (count === 1 ? '1 lección' : `${count} lecciones`);
 
 const IMPORT_ERRORS: Record<Extract<ImportResult, { ok: false }>['reason'], string> = {
   corrupt: 'Este archivo está dañado.',
@@ -65,15 +63,7 @@ export function Me() {
       <p>{`Mejor racha: ${daysText(streak.best)}`}</p>
 
       <h2>Meta diaria</h2>
-      <ul className="choices">
-        {GOALS.map((goal) => (
-          <li key={goal}>
-            <Button aria-pressed={settings.dailyGoal === goal} onClick={() => change({ dailyGoal: goal })}>
-              {lessonsText(goal)}
-            </Button>
-          </li>
-        ))}
-      </ul>
+      <GoalChoices />
 
       <Switch label="Ejercicios de escuchar" checked={settings.listen} onChange={(listen) => change({ listen })} />
       <Switch label="Ejercicios de hablar" checked={settings.speak} onChange={(speak) => change({ speak })} />

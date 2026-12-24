@@ -1,0 +1,16 @@
+{
+  "welcomeListen": "Buongiorno, Poli",
+  "welcomeSpeak": "Buongiorno",
+  "voiceTest": [
+    "Buongiorno, come sta?",
+    "Vorrei un caffè, per favore.",
+    "Quanto costa questo?",
+    "Dov'è la fermata dell'autobus?",
+    "Mi chiamo Poli, piacere.",
+    "Ho due figli e tre fratelli.",
+    "Posso pagare con la carta?",
+    "Ho bisogno di una farmacia.",
+    "A che ora apre il mercato?",
+    "Grazie mille, arrivederci."
+  ]
+}
