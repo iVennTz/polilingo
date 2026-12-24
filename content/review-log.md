@@ -71,3 +71,19 @@ Se buscó el mismo hueco en las demás frases de las dos unidades, en italiano y
 - Español: `u01-p07`, `u01-p09`, `u01-p10`, `u01-p13`, `u01-p15`, `u01-p16`, `u01-p18`, `u01-p21`, `u01-p22`, `u01-p23`, `u01-p24`, `u02-p10`, `u02-p13`, `u02-p15`, `u02-p16` y `u02-p25`.
 
 No se agregó el pronombre entre el verbo y su complemento en italiano («Ha Lei figli?», «Parla Lei spagnolo?»), que suena anticuado, ni en las fórmulas («scusi», «nos vemos»), donde no se usa.
+
+## Ronda 2: respuestas válidas que salían malas
+
+Una prueba de uso encontró respuestas bien escritas que la app daba por malas. Se agregaron, y se completaron las combinaciones del mismo tipo en las dos unidades:
+
+- Italiano: «un poco» por «un po'» (`u01-p21`) y las grafías separadas «Buon giorno», «Buona sera» y «Buona notte» (`u01-p02`, `u01-p03`, `u01-p05`, `u01-p13`).
+- «Ud.» en toda respuesta que usa «usted»: `u01-p08`, `u01-p09`, `u01-p15`, `u01-p18`, `u01-p20`, `u01-p23`, `u01-p24` y `u02-p16`.
+- «Chau» junto a «chao» (`u01-p01`, `u01-p04`) y «acá» junto a «aquí» (`u02-p12`).
+- «Un placer» junto a «mucho gusto» (`u01-p16`).
+- «Disculpe», «perdone», «perdón», «discúlpeme» y «perdóneme», en los dos órdenes: `u01-p12`, `u01-p15` y `u01-p22`.
+- «Pequeño», «chico» y «chiquito», con «niño», «bebé» y «guagua» (`u02-p19`); «abuelo» y «abuelito», «abuela» y «abuelita» (`u02-p11`, `u02-p12`).
+- Órdenes y combinaciones que faltaban en español: `u01-p02`, `u01-p04`, `u01-p05`, `u01-p13`, `u01-p23`, `u02-p04` y `u02-p22`.
+
+No se agregaron faltas de ortografía, como «porfavor» o «un pò».
+
+`u02-w13` («nipote») mostraba «Palabra femenina», pero sirve para los dos géneros, como dice la nota `u02-n1`. El esquema solo admite un género y lo exige en todo sustantivo, así que la palabra queda sin género y con el tipo `expr`. El tipo no se muestra: solo decide qué alternativas salen primero.

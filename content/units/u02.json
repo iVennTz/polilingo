@@ -90,8 +90,7 @@
       "id": "u02-w13",
       "it": "nipote",
       "es": "sobrina, nieta",
-      "pos": "noun",
-      "gender": "f"
+      "pos": "expr"
     },
     {
       "id": "u02-w14",
@@ -315,7 +314,11 @@
         "¡Qué familia más linda!",
         "¡Qué familia tan linda!",
         "¡Qué familia más bonita!",
-        "¡Qué familia tan bonita!"
+        "¡Qué familia tan bonita!",
+        "¡Qué familia más bella!",
+        "¡Qué familia tan bella!",
+        "¡Qué familia más hermosa!",
+        "¡Qué familia tan hermosa!"
       ],
       "wordIds": ["u02-w07", "u02-w08"],
       "register": "neutral"
@@ -394,7 +397,7 @@
       "it": "La nonna è molto affettuosa.",
       "es": "La abuela es muy cariñosa.",
       "acceptsIt": [],
-      "acceptsEs": ["La abuela es muy afectuosa.", "La abuelita es muy cariñosa."],
+      "acceptsEs": ["La abuela es muy afectuosa.", "La abuelita es muy cariñosa.", "La abuelita es muy afectuosa."],
       "wordIds": ["u01-w14", "u01-w29", "u02-w15", "u02-w16"],
       "register": "neutral"
     },
@@ -409,7 +412,22 @@
         "¡Aquí tiene una foto del abuelo!",
         "¡Aquí va una foto del abuelo!",
         "¡Esta es una foto del abuelo!",
-        "¡Aquí tienes una foto del abuelito!"
+        "¡Aquí tienes una foto del abuelito!",
+        "¡Aquí está una foto del abuelito!",
+        "¡Aquí hay una foto del abuelito!",
+        "¡Aquí tiene una foto del abuelito!",
+        "¡Aquí va una foto del abuelito!",
+        "¡Esta es una foto del abuelito!",
+        "¡Acá tienes una foto del abuelo!",
+        "¡Acá está una foto del abuelo!",
+        "¡Acá hay una foto del abuelo!",
+        "¡Acá tiene una foto del abuelo!",
+        "¡Acá va una foto del abuelo!",
+        "¡Acá tienes una foto del abuelito!",
+        "¡Acá está una foto del abuelito!",
+        "¡Acá hay una foto del abuelito!",
+        "¡Acá tiene una foto del abuelito!",
+        "¡Acá va una foto del abuelito!"
       ],
       "wordIds": ["u02-w17", "u02-w18", "u02-w19"],
       "register": "neutral"
@@ -481,7 +499,13 @@
         "Señora, ¿tiene hijos?",
         "Señora, ¿tiene usted hijos?",
         "¿Tiene hijos usted, señora?",
-        "Señora, ¿tiene hijos usted?"
+        "Señora, ¿tiene hijos usted?",
+        "¿Ud. tiene hijos, señora?",
+        "¿Tiene Ud. hijos, señora?",
+        "Señora, ¿Ud. tiene hijos?",
+        "Señora, ¿tiene Ud. hijos?",
+        "¿Tiene hijos Ud., señora?",
+        "Señora, ¿tiene hijos Ud.?"
       ],
       "wordIds": ["u01-w03", "u01-w16", "u02-w02", "u02-w25"],
       "register": "lei",
@@ -528,7 +552,10 @@
         "El niño es muy chiquito.",
         "El bebé es muy pequeño.",
         "La guagua es muy chica.",
-        "La guagua es muy pequeña."
+        "La guagua es muy pequeña.",
+        "El bebé es muy chico.",
+        "El bebé es muy chiquito.",
+        "La guagua es muy chiquita."
       ],
       "wordIds": ["u01-w14", "u01-w29", "u02-w27", "u02-w28"],
       "register": "neutral"
@@ -557,7 +584,7 @@
       "it": "Un abbraccio, a presto!",
       "es": "¡Un abrazo, hasta pronto!",
       "acceptsIt": ["A presto, un abbraccio!"],
-      "acceptsEs": ["¡Hasta pronto, un abrazo!", "¡Un abrazo, nos vemos pronto!"],
+      "acceptsEs": ["¡Hasta pronto, un abrazo!", "¡Un abrazo, nos vemos pronto!", "¡Nos vemos pronto, un abrazo!"],
       "wordIds": ["u01-w11", "u02-w35"],
       "register": "neutral"
     },
