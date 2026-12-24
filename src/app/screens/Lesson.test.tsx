@@ -239,3 +239,55 @@ test('una lección que no existe o está bloqueada lleva a Aprender sin empezar 
     await screen.unmount(); // la segunda vuelta parte con la pantalla limpia
   }
 });
+
+// Propias. El historial: ninguna salida deja una entrada que vuelva a empezar una lección.
+
+// Entradas de relleno: así los "atrás" de la prueba no se salen de su propio historial.
+const padHistory = () => {
+  for (let i = 0; i < 3; i++) history.pushState(null, '', '#/');
+};
+/** El gesto "atrás", y el rato que tarda en montarse lo que haya detrás. */
+const back = async () => {
+  const moved = new Promise((resolve) => window.addEventListener('popstate', resolve, { once: true }));
+  history.back();
+  await moved;
+  await new Promise((resolve) => setTimeout(resolve, 100));
+};
+
+test('salir de una lección no deja en el historial una entrada que la vuelva a empezar', async () => {
+  padHistory();
+  const done = onboarded(playFirstLesson()); // 'u01-l1' hecha
+  const s: AppState = { ...done, settings: { ...done.settings, listen: false, speak: false } };
+  const { screen, state } = await renderApp({ state: s });
+  const leave = async () => {
+    await screen.getByRole('button', { name: 'Salir', exact: true }).click();
+    await screen.getByRole('button', { name: 'Sí, salir' }).click();
+    await expect.element(screen.getByRole('button', { name: 'Continuar' })).toBeVisible();
+  };
+  await screen.getByRole('button', { name: 'u01titulo, lección 1, hecha' }).click();
+  await screen.getByRole('button', { name: 'Entendido' }).click();
+  await leave();
+  await screen.getByRole('button', { name: 'u01titulo, lección 2' }).click();
+  await leave();
+  const saved = state().activeSession!;
+  expect(saved.lessonId).toBe('u01-l2');
+  for (let i = 0; i < 3; i++) await back();
+  expect(state().activeSession).toEqual(saved); // la de 'u01-l1' no la reemplazó
+  expect(parseRoute(location.hash)).toEqual({ name: 'learn' });
+});
+
+test('después de salir, volver y terminar, "atrás" no empieza de nuevo la lección hecha', async () => {
+  padHistory();
+  const { screen, state } = await renderApp({ state: withQueue([choose(1)]) });
+  await screen.getByRole('button', { name: 'Continuar' }).click();
+  await screen.getByRole('button', { name: 'Salir', exact: true }).click();
+  await screen.getByRole('button', { name: 'Sí, salir' }).click();
+  await screen.getByRole('button', { name: 'Continuar' }).click();
+  await screen.getByRole('button', { name: 'hola' }).click();
+  await screen.getByRole('button', { name: 'Comprobar' }).click();
+  await screen.getByRole('button', { name: 'Continuar' }).click();
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'result' });
+  for (let i = 0; i < 2; i++) await back();
+  expect(state().activeSession).toBeNull(); // una nueva, además, borraría el resultado
+  expect(state().lastResult).not.toBeNull();
+});

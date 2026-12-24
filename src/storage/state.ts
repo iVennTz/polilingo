@@ -130,6 +130,8 @@ const session = z.object({
   firstTry: z.record(z.string(), outcome),
   phase: z.enum(['main', 'retry', 'done']),
   startedAt: z.number(),
+  // Opcional y sin subir la versión: una sesión sin ella se lee igual y vence solo por la hora corregida.
+  startedAtPhone: z.number().optional(),
 });
 
 const stamp = { seq: z.number(), day };

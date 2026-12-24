@@ -76,9 +76,10 @@ export function SessionPlayer() {
 
   function leave() {
     setLeaving(false);
-    // El repaso se descarta y la regla de salida lleva a Aprender. La lección queda guardada.
+    // El repaso se descarta y la regla de salida lleva a Aprender. La lección queda guardada, y su entrada del historial
+    // se reemplaza: volver "atrás" a ella empezaría la lección de nuevo, encima de la que esté a medias.
     if (review) dispatch({ type: 'sessionAbandoned' });
-    else navigate({ name: 'learn' });
+    else navigate({ name: 'learn' }, { replace: true });
   }
 
   return (

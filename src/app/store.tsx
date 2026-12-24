@@ -3,7 +3,7 @@ import { createContext, use, useEffect, useState, useSyncExternalStore } from 'r
 import type { Content } from '../content/schema';
 import type { Store } from '../storage/db';
 import { initialState, type AppState } from '../storage/state';
-import { afterSync, now, syncClock, today } from './clock';
+import { afterSync, now, phoneNow, syncClock, today } from './clock';
 import { reduce, type Action } from './reducer';
 
 /** Lo que cambia mientras la app está abierta. Cada cambio deja un objeto nuevo. */
@@ -43,6 +43,9 @@ function createApp(store: Store, content: Content, initial: AppState) {
   };
   const listeners = new Set<() => void>();
   let dispatched = 0;
+  let writeFailed = false; // el último guardado falló: lo guardado quedó atrás
+  let unread = false; // la última relectura falló: no se sabe qué hay guardado
+  let unsaved = false; // se jugó sin poder guardar: manda lo que está en la memoria
 
   function set(patch: Partial<Snapshot>) {
     snapshot = { ...snapshot, ...patch };
@@ -51,31 +54,50 @@ function createApp(store: Store, content: Content, initial: AppState) {
 
   function dispatch(action: Action) {
     dispatched += 1;
-    const state = reduce(snapshot.state, action, content);
+    // Junto a la hora corregida va la del teléfono: sin ella, corregir la fecha vencería una lección a medias.
+    const timed = 'now' in action ? { phoneNow: phoneNow(), ...action } : action;
+    const state = reduce(snapshot.state, timed, content);
     if (state === snapshot.state) return;
     set({ state });
     if (store.hadNewerState) return;
-    // Cada guardado lleva el estado completo: uno que sale bien cubre los que fallaron antes.
+    // Sin saber qué hay guardado no se escribe encima, y se avisa que no se está guardando.
+    if (!unread) save(state);
+    else {
+      unsaved ||= action.type !== 'appOpened';
+      set({ saveFailed: true });
+    }
+  }
+
+  // Cada guardado lleva el estado completo: uno que sale bien cubre los que fallaron antes.
+  function save(state: AppState) {
+    unsaved = false; // va la memoria entera
     void store.save(state).then(
-      () => set({ saveFailed: false }),
-      () => set({ saveFailed: true }),
+      () => written(false),
+      () => written(true),
     );
+  }
+
+  function written(failed: boolean) {
+    writeFailed = failed;
+    set({ saveFailed: failed });
   }
 
   /** Toma lo que haya guardado, por si otra ventana avanzó. */
   async function reread() {
     // Con un guardado fallido, lo guardado quedó atrás y pisaría lo ganado.
-    if (snapshot.saveFailed) return;
+    if (writeFailed) return;
     const before = dispatched;
     let saved: AppState | null;
     try {
       saved = await store.load();
     } catch {
+      unread = true;
       return;
     }
+    unread = false;
     set({ hadNewerState: store.hadNewerState, setAside: store.setAside });
-    // Si algo pasó mientras se leía, lo leído ya es viejo.
-    if (saved && dispatched === before && !snapshot.saveFailed) set({ state: saved });
+    // Si algo pasó mientras se leía, lo leído ya es viejo. Lo jugado sin poder guardar tampoco se cambia por ello.
+    if (saved && dispatched === before && !writeFailed && !unsaved) set({ state: saved });
   }
 
   /** La app volvió a la vista: relee lo guardado y revisa el día. */

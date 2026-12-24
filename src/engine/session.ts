@@ -11,6 +11,7 @@ export interface SessionState {
   firstTry: Record<string, Outcome>; // por identificador de ejercicio
   phase: 'main' | 'retry' | 'done';
   startedAt: number;
+  startedAtPhone?: number; // la hora del teléfono sin corregir; falta en las sesiones guardadas antes
 }
 export interface Summary {
   total: number;

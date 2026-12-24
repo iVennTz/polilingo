@@ -12,6 +12,11 @@ export function now(): number {
   return Date.now() + offset;
 }
 
+/** La del teléfono, sin corregir. */
+export function phoneNow(): number {
+  return Date.now();
+}
+
 export function today(): string {
   return dayKey(new Date(now()));
 }

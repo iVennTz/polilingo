@@ -10,9 +10,9 @@ import { streakFromDays, streakMilestone } from '../engine/streak';
 import type { AppState, Settings } from '../storage/state';
 
 export type Action =
-  | { type: 'appOpened'; today: string; now: number }
-  | { type: 'lessonStarted'; lessonId: string; seed: number; now: number }
-  | { type: 'reviewStarted'; seed: number; now: number; today: string }
+  | { type: 'appOpened'; today: string; now: number; phoneNow?: number }
+  | { type: 'lessonStarted'; lessonId: string; seed: number; now: number; phoneNow?: number }
+  | { type: 'reviewStarted'; seed: number; now: number; today: string; phoneNow?: number }
   | { type: 'answered'; exerciseId: string; outcome: Outcome }
   | { type: 'sessionFinished'; today: string }
   | { type: 'sessionAbandoned' }
@@ -35,7 +35,7 @@ export function reduce(state: AppState, action: Action, content: Content): AppSt
   switch (action.type) {
     case 'appOpened': {
       const session = state.activeSession;
-      const expired = session !== null && action.now - session.startedAt > SESSION_MAX_MS;
+      const expired = session !== null && isExpired(session, action.now, action.phoneNow);
       const streak = streakFromDays(Object.keys(state.activity), action.today);
       return { ...state, streak, activeSession: expired ? null : session };
     }
@@ -48,7 +48,7 @@ export function reduce(state: AppState, action: Action, content: Content): AppSt
       const { unit, lesson } = found;
       const voice = voiceFor(state.settings, action.now);
       const exercises = buildLesson(lesson, { unit, pool: unit.words, rng: makeRng(action.seed), ...voice });
-      return withSession(state, startSession(lesson.id, action.seed, exercises, action.now));
+      return withSession(state, startSession(lesson.id, action.seed, exercises, action.now), action.phoneNow);
     }
     case 'reviewStarted': {
       // Lo que ya no está en el contenido no cuenta ni ocupa cupo.
@@ -57,7 +57,7 @@ export function reduce(state: AppState, action: Action, content: Content): AppSt
       const due = dueItems(memory, action.today, REVIEW_SIZE);
       if (due.length < REVIEW_MIN) return state;
       const exercises = buildReview(due, content.units, makeRng(action.seed), voiceFor(state.settings, action.now));
-      return withSession(state, startSession(REVIEW_ID, action.seed, exercises, action.now));
+      return withSession(state, startSession(REVIEW_ID, action.seed, exercises, action.now), action.phoneNow);
     }
     case 'answered': {
       if (!state.activeSession) return state;
@@ -89,8 +89,19 @@ function voiceFor(settings: Settings, now: number): { listen: boolean; speak: bo
   return { listen: settings.listen && !paused, speak: settings.speak && !paused };
 }
 
+/**
+ * Una sesión a medias vence cuando pasó más de un día según la hora corregida y también según el reloj del teléfono:
+ * así una fecha mal puesta, o corregirla, no la hace perder. Sin la hora del teléfono vale solo la corregida.
+ */
+function isExpired(session: SessionState, now: number, phoneNow: number | undefined): boolean {
+  if (now - session.startedAt <= SESSION_MAX_MS) return false;
+  if (session.startedAtPhone === undefined || phoneNow === undefined) return true;
+  return phoneNow - session.startedAtPhone > SESSION_MAX_MS;
+}
+
 /** La sesión nueva reemplaza a la que hubiera y deja atrás el resultado anterior. */
-function withSession(state: AppState, activeSession: SessionState): AppState {
+function withSession(state: AppState, session: SessionState, phoneNow: number | undefined): AppState {
+  const activeSession = phoneNow === undefined ? session : { ...session, startedAtPhone: phoneNow };
   return { ...state, activeSession, lastResult: null };
 }
 

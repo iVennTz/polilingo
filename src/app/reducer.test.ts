@@ -244,3 +244,28 @@ test('el hito no se repite aunque la copia de la racha venga de una fecha mal pu
   s = reduce(play(s, 'correct'), { type: 'sessionFinished', today: '2026-12-21' }, content);
   expect(s.events.filter((e) => e.type === 'streakMilestone')).toHaveLength(1);
 });
+
+// Propias. Una lección a medias vence solo si pasó más de un día según la hora corregida y según el teléfono.
+const HOUR = 3_600_000;
+const DAY = 24 * HOUR;
+// Empieza con la hora corregida en `now` y el reloj del teléfono en `phoneNow`.
+const startAt = (now: number, phoneNow: number) =>
+  reduce(initialState(), { type: 'lessonStarted', lessonId: 'u01-l1', seed: 1, now, phoneNow }, content);
+const openAt = (s: AppState, now: number, phoneNow: number) =>
+  reduce(s, { type: 'appOpened', today: '2026-12-22', now, phoneNow }, content).activeSession;
+
+test('corregir una fecha mala no descarta la lección: según el teléfono no pasó un día', () => {
+  expect(openAt(startAt(0, 0), 10 * DAY, 5000)).not.toBeNull();
+});
+test('arreglar el reloj del teléfono no descarta la lección: según la hora corregida no pasó un día', () => {
+  // Empezada con el teléfono diez días atrasado y la hora ya corregida; una hora después el reloj está arreglado.
+  expect(openAt(startAt(10 * DAY, 0), 10 * DAY + HOUR, 10 * DAY + HOUR)).not.toBeNull();
+});
+test('con 25 horas de verdad, la lección a medias se descarta', () => {
+  expect(openAt(startAt(0, 0), 25 * HOUR, 25 * HOUR)).toBeNull();
+});
+test('una sesión guardada sin la hora del teléfono vence como antes', () => {
+  const old = reduce(initialState(), { type: 'lessonStarted', lessonId: 'u01-l1', seed: 1, now: 0 }, content);
+  expect(openAt(old, 25 * HOUR, 5000)).toBeNull();
+  expect(openAt(old, 23 * HOUR, 30 * DAY)).not.toBeNull();
+});
