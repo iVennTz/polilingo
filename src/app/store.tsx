@@ -14,7 +14,11 @@ interface Snapshot {
   hadCorruptState: boolean;
   hadNewerState: boolean;
   setAside: AppState | null;
+  unread: boolean; // la última relectura falló: no se sabe qué hay guardado
 }
+
+/** El almacén con el que arranca la app. `readFailed`: no se pudo leer al arrancar, así que no escribe. */
+type OpenedStore = Store & { readFailed?: boolean };
 
 const refuseToSave = () => Promise.reject(new Error('Lo guardado no se pudo leer: no se escribe encima'));
 
@@ -22,16 +26,16 @@ const refuseToSave = () => Promise.reject(new Error('Lo guardado no se pudo leer
  * El estado de partida. Si leer lo guardado falla, la app parte de cero con un almacén que no escribe: guardar encima
  * de lo que no se pudo leer lo perdería.
  */
-export async function startFrom(store: Store): Promise<{ store: Store; initial: AppState }> {
+export async function startFrom(store: Store): Promise<{ store: OpenedStore; initial: AppState }> {
   try {
     return { store, initial: (await store.load()) ?? initialState() };
   } catch {
-    return { store: { ...store, save: refuseToSave }, initial: initialState() };
+    return { store: { ...store, save: refuseToSave, readFailed: true }, initial: initialState() };
   }
 }
 
 // Vive fuera de React: así cada acción parte del estado que dejó la anterior y se guarda una sola vez.
-function createApp(store: Store, content: Content, initial: AppState) {
+function createApp(store: OpenedStore, content: Content, initial: AppState) {
   let snapshot: Snapshot = {
     state: initial,
     saveFailed: false,
@@ -40,11 +44,11 @@ function createApp(store: Store, content: Content, initial: AppState) {
     hadCorruptState: store.hadCorruptState,
     hadNewerState: store.hadNewerState,
     setAside: store.setAside,
+    unread: false,
   };
   const listeners = new Set<() => void>();
   let dispatched = 0;
   let writeFailed = false; // el último guardado falló: lo guardado quedó atrás
-  let unread = false; // la última relectura falló: no se sabe qué hay guardado
   let unsaved = false; // se jugó sin poder guardar: manda lo que está en la memoria
 
   function set(patch: Partial<Snapshot>) {
@@ -67,7 +71,7 @@ function createApp(store: Store, content: Content, initial: AppState) {
     set({ state });
     if (store.hadNewerState) return;
     // Sin saber qué hay guardado no se escribe encima, y se avisa que no se está guardando.
-    if (!unread) save(state);
+    if (!snapshot.unread) save(state);
     else {
       unsaved ||= action.type !== 'appOpened';
       set({ saveFailed: true });
@@ -92,17 +96,16 @@ function createApp(store: Store, content: Content, initial: AppState) {
   async function reread() {
     // Con un guardado fallido, lo guardado quedó atrás y pisaría lo ganado: no hay para qué releer. Salvo que además
     // haya fallado la relectura: hasta que una salga bien no se escribe. Lo leído entonces tampoco se toma (abajo).
-    if (writeFailed && !unread) return;
+    if (writeFailed && !snapshot.unread) return;
     const before = dispatched;
     let saved: AppState | null;
     try {
       saved = await store.load();
     } catch {
-      unread = true;
+      set({ unread: true });
       return;
     }
-    unread = false;
-    set({ hadNewerState: store.hadNewerState, setAside: store.setAside });
+    set({ unread: false, hadNewerState: store.hadNewerState, setAside: store.setAside });
     // Si algo pasó mientras se leía, lo leído ya es viejo. Lo jugado sin poder guardar tampoco se cambia por ello.
     if (saved && dispatched === before && !writeFailed && !unsaved) set({ state: saved });
   }
@@ -116,6 +119,7 @@ function createApp(store: Store, content: Content, initial: AppState) {
 
   return {
     content,
+    readFailed: store.readFailed === true,
     dispatch,
     resume,
     /** Al arrancar no hace falta releer: el estado se acaba de cargar. */
@@ -144,7 +148,12 @@ function useController() {
   return app;
 }
 
-export function AppProvider(props: { store: Store; content: Content; initial: AppState; children: React.ReactNode }) {
+export function AppProvider(props: {
+  store: OpenedStore;
+  content: Content;
+  initial: AppState;
+  children: React.ReactNode;
+}) {
   const [app] = useState(() => createApp(props.store, props.content, props.initial));
 
   useEffect(() => {
@@ -176,11 +185,13 @@ export function useToday(): string {
 }
 
 export function useApp(): Snapshot & {
+  unreadable: boolean; // lo guardado no se pudo leer o es de una versión más nueva: aquí no se puede escribir
   content: Content;
   dispatch: (a: Action) => void;
   adoptSetAside: () => Promise<void>; // recupera el avance apartado, si lo hay
 } {
   const app = useController();
   const snapshot = useSyncExternalStore(app.subscribe, app.getSnapshot);
-  return { ...snapshot, content: app.content, dispatch: app.dispatch, adoptSetAside: app.adoptSetAside };
+  const unreadable = app.readFailed || snapshot.unread || snapshot.hadNewerState;
+  return { ...snapshot, unreadable, content: app.content, dispatch: app.dispatch, adoptSetAside: app.adoptSetAside };
 }

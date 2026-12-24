@@ -7,11 +7,12 @@ import { current, startSession } from '../../engine/session';
 import type { ItemMemory } from '../../engine/srs';
 import { BACKUP_MIME, backupFileName, exportBackup, importBackup } from '../../storage/backup';
 import { memoryStore, type Store } from '../../storage/db';
-import type { AppState } from '../../storage/state';
+import { initialState, type AppState } from '../../storage/state';
 import { play, playFirstLesson, testContent } from '../../test/helpers';
-import { onboarded, renderApp } from '../../test/render';
+import { fakeStore, onboarded, renderApp } from '../../test/render';
 import { reduce, REVIEW_ID } from '../reducer';
 import { parseRoute, type Route } from '../router';
+import { startFrom } from '../store';
 
 const today = dayKey(new Date());
 const ME: Route = { name: 'me' };
@@ -438,4 +439,97 @@ test('terminado un repaso, ni "Seguir" ni "atrás" dejan una entrada que empiece
     expect(parseRoute(location.hash)).toEqual({ name: 'learn' });
   }
   expect(state().activeSession).toBeNull();
+});
+
+// Ronda 1: sin un avance legible no se guarda ni se recupera respaldo.
+
+const NOT_SAVED = 'No se pudo guardar tu avance en este teléfono';
+const UNREADABLE = 'No se pudo leer tu avance. Si tienes un respaldo, recupéralo en Yo.';
+const CONFIRM = 'Esto reemplaza tu avance actual.';
+type Screen = Awaited<ReturnType<typeof renderApp>>['screen'];
+const button = (screen: Screen, name: string) => screen.getByRole('button', { name, exact: true });
+const SAVE_AND_RECOVER = ['Guardar respaldo', 'Recuperar respaldo'];
+const ALL_THREE = [...SAVE_AND_RECOVER, 'Recuperarlo'];
+const expectButtons = async (screen: Screen, how: 'toBeEnabled' | 'toBeDisabled', names = ALL_THREE) => {
+  for (const name of names) await expect.element(button(screen, name))[how]();
+};
+const comeBack = () => document.dispatchEvent(new Event('visibilitychange'));
+const settle = () => new Promise((resolve) => setTimeout(resolve, 50));
+
+test('con un avance de una versión más nueva no se guarda ni se recupera, hasta que una lectura salga bien', async () => {
+  const share = vi.fn(async (_data: ShareData) => {});
+  stubShare(share);
+  const createObjectURL = vi.spyOn(URL, 'createObjectURL');
+  const store = fakeStore({
+    hadNewerState: true,
+    setAside: done(),
+    load: async () => {
+      store.hadNewerState = false; // como el almacén real: lo anota al leer
+      return null;
+    },
+  });
+  const { screen, state } = await renderApp({ store, route: ME });
+  await expectButtons(screen, 'toBeDisabled');
+  await expect.element(screen.getByText('Actualiza Polilingo para ver tu avance.')).toBeVisible();
+  // Forzado, sin esperar a que se habilite: uno deshabilitado no hace nada.
+  await button(screen, 'Guardar respaldo').click({ force: true });
+  await settle();
+  expect(share).not.toHaveBeenCalled();
+  expect(createObjectURL).not.toHaveBeenCalled();
+  expect(state().lastBackupDay).toBeNull();
+  comeBack();
+  await expectButtons(screen, 'toBeEnabled');
+});
+test('si leer falló al arrancar, no se guarda ni se recupera en una sesión que no puede escribir', async () => {
+  const { store, initial } = await startFrom(fakeStore({ load: () => Promise.reject(new Error('ilegible')) }));
+  const { screen } = await renderApp({ store, state: onboarded(initial), route: ME });
+  await expectButtons(screen, 'toBeDisabled', SAVE_AND_RECOVER);
+  await screen.getByRole('button', { name: '2 lecciones' }).click();
+  await expect.element(screen.getByText(NOT_SAVED)).toBeVisible();
+  comeBack(); // con un guardado fallido no relee: vuelven al abrir la app de nuevo
+  await settle();
+  await expectButtons(screen, 'toBeDisabled', SAVE_AND_RECOVER);
+});
+test('si releer falla, no se guarda ni se recupera hasta que una lectura salga bien', async () => {
+  let broken = true;
+  const store = fakeStore({
+    setAside: done(),
+    load: async () => {
+      if (broken) throw new Error('ilegible');
+      return null;
+    },
+  });
+  const { screen } = await renderApp({ store, state: done(), route: ME });
+  await expectButtons(screen, 'toBeEnabled');
+  await userEvent.upload(screen.getByTestId('backup-file'), backupFile(exportBackup(playFirstLesson(), new Date())));
+  await expect.element(screen.getByText(CONFIRM)).toBeVisible();
+  comeBack();
+  await expect.element(screen.getByText(CONFIRM)).not.toBeInTheDocument(); // el diálogo abierto ya no puede cumplir
+  await expectButtons(screen, 'toBeDisabled');
+  await expect.element(screen.getByText(NOT_SAVED)).toBeVisible();
+  broken = false;
+  comeBack();
+  await expectButtons(screen, 'toBeEnabled');
+  await expect.element(screen.getByText(CONFIRM)).not.toBeInTheDocument(); // y no reaparece solo
+});
+test('con un avance dañado no se guarda un respaldo vacío, y recuperar sigue abierto como dice el aviso', async () => {
+  const load = vi.fn(async () => onboarded(initialState())); // lo que quedó guardado después de apartar lo dañado
+  const { screen } = await renderApp({ store: fakeStore({ hadCorruptState: true, load }), route: ME });
+  await expect.element(screen.getByText(UNREADABLE)).toBeVisible();
+  await expect.element(button(screen, 'Guardar respaldo')).toBeDisabled();
+  await expect.element(button(screen, 'Recuperar respaldo')).toBeEnabled();
+  comeBack(); // releer ese estado vacío no le devuelve nada que respaldar
+  await expect.poll(() => load.mock.calls.length).toBe(1);
+  await settle();
+  await expect.element(button(screen, 'Guardar respaldo')).toBeDisabled();
+  await userEvent.upload(screen.getByTestId('backup-file'), backupFile(exportBackup(done(), new Date())));
+  await screen.getByRole('button', { name: 'Reemplazar' }).click();
+  await expect.element(button(screen, 'Guardar respaldo')).toBeEnabled();
+});
+test('que falle el guardado no quita el respaldo, que es la salida', async () => {
+  const store = fakeStore({ save: () => Promise.reject(new Error('sin espacio')) });
+  const { screen } = await renderApp({ store, state: done(), route: ME });
+  await screen.getByRole('button', { name: '2 lecciones' }).click();
+  await expect.element(screen.getByText(NOT_SAVED)).toBeVisible();
+  await expectButtons(screen, 'toBeEnabled', SAVE_AND_RECOVER);
 });

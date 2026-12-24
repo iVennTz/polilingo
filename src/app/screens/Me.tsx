@@ -19,12 +19,17 @@ const IMPORT_ERRORS: Record<Extract<ImportResult, { ok: false }>['reason'], stri
 };
 
 export function Me() {
-  const { state, persistent, setAside, dispatch, adoptSetAside } = useApp();
+  const { state, persistent, setAside, hadCorruptState, unreadable, dispatch, adoptSetAside } = useApp();
   const { settings, streak } = state;
   const [error, setError] = useState('');
   // Lo que reemplazaría el avance si ella lo confirma: un respaldo leído o el avance apartado.
   const [replacement, setReplacement] = useState<AppState | 'setAside' | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
+  // Tras un avance dañado se parte de cero: no hay nada que respaldar hasta que vuelva a haber avance. Recuperar sigue
+  // abierto, que es lo que pide el aviso de ese caso.
+  const nothingToBackUp = hadCorruptState && Object.keys(state.progress.lessons).length === 0;
+  // Un diálogo que quedó abierto ya no podría guardar lo que reemplace: se cierra.
+  if (unreadable && replacement) setReplacement(null);
 
   const change = (patch: Partial<Settings>) => dispatch({ type: 'settingsChanged', patch });
 
@@ -70,8 +75,12 @@ export function Me() {
       <BackupReminder />
       {!persistent && <Notice>Este teléfono puede borrar tu avance. Guarda un respaldo.</Notice>}
       <div className="actions">
-        <Button onClick={() => void saveBackup()}>Guardar respaldo</Button>
-        <Button onClick={() => fileInput.current!.click()}>Recuperar respaldo</Button>
+        <Button disabled={unreadable || nothingToBackUp} onClick={() => void saveBackup()}>
+          Guardar respaldo
+        </Button>
+        <Button disabled={unreadable} onClick={() => fileInput.current!.click()}>
+          Recuperar respaldo
+        </Button>
       </div>
       <input
         ref={fileInput}
@@ -90,7 +99,9 @@ export function Me() {
       {setAside && (
         <>
           <p>Hay un avance anterior guardado</p>
-          <Button onClick={() => setReplacement('setAside')}>Recuperarlo</Button>
+          <Button disabled={unreadable} onClick={() => setReplacement('setAside')}>
+            Recuperarlo
+          </Button>
         </>
       )}
 
