@@ -4,7 +4,7 @@ import { buildLexicon } from '../../engine/check';
 import { skillOf, type Exercise } from '../../engine/exercises';
 import { current, type Outcome, type SessionState } from '../../engine/session';
 import { sttSupported } from '../../speech/stt';
-import { ttsReady } from '../../speech/tts';
+import { ttsReady, voiceStatus } from '../../speech/tts';
 import type { Settings } from '../../storage/state';
 import { now, today } from '../clock';
 import { ExerciseView, type ExerciseProps } from '../exercises/ExerciseView';
@@ -74,7 +74,7 @@ export function SessionPlayer() {
     es: buildLexicon(content.units, 'es'),
   }));
 
-  const { notices, dismiss } = useVoiceNotices();
+  const { notices, dismiss, settings } = useVoiceNotices();
 
   const finished = session?.phase === 'done';
   useEffect(() => {
@@ -93,7 +93,7 @@ export function SessionPlayer() {
   const answeredInSpanish = exercise.kind === 'write' && exercise.direction === 'it-es';
   const review = session.lessonId === REVIEW_ID;
   // El aviso del micrófono sale con el ejercicio siguiente. Si no va a haber otro, sale en la hoja del que lo negó.
-  const micNotice = anyShownWithoutMic(pending(session).slice(1), state.settings) ? undefined : NO_MIC;
+  const micNotice = anyShownWithoutMic(pending(session).slice(1), settings) ? undefined : NO_MIC;
 
   function done(exerciseId: string, outcome: Outcome) {
     dismiss(); // ella ya respondió: el aviso que hubiera se quita
@@ -120,7 +120,7 @@ export function SessionPlayer() {
       ))}
       <Turn
         key={`${exercise.id}:${presented}`}
-        settings={state.settings}
+        settings={settings}
         exercise={exercise}
         lexicon={answeredInSpanish ? lexicons.es : lexicons.it}
         note={note}
@@ -147,13 +147,18 @@ export function SessionPlayer() {
 /**
  * Al entrar mira una vez qué se puede usar: lo que falta se apaga en los ajustes, con su aviso. Cada aviso queda a la
  * vista hasta que ella responde un ejercicio, y como queda apagado no vuelve a salir.
+ *
+ * Si la lista de voces todavía no llega, no se sabe si falta la italiana: lo de escuchar se omite solo en esta vez, sin
+ * tocar el ajuste. `settings` son los que valen aquí.
  */
-function useVoiceNotices(): { notices: string[]; dismiss: () => void } {
+function useVoiceNotices(): { notices: string[]; dismiss: () => void; settings: Settings } {
   const { state, dispatch } = useApp();
   const { listen, speak } = state.settings;
   const [atEntry] = useState({ listen, speak });
   const [noStt] = useState(() => speak && !sttSupported());
   const [notices, setNotices] = useState(noStt ? [NO_STT] : []);
+  const [noVoiceList, setNoVoiceList] = useState(false);
+  const settings = noVoiceList ? { ...state.settings, listen: false } : state.settings;
 
   useEffect(() => {
     if (noStt) dispatch({ type: 'settingsChanged', patch: { speak: false } });
@@ -165,6 +170,9 @@ function useVoiceNotices(): { notices: string[]; dismiss: () => void } {
       if (!atEntry.listen || (await ttsReady())) return;
       // Si ya salió de la pantalla se deja como está: el aviso se daría sin que nadie lo vea.
       if (!here) return;
+      const voice = voiceStatus();
+      if (voice === 'unknown') setNoVoiceList(true);
+      if (voice !== 'missing') return;
       dispatch({ type: 'settingsChanged', patch: { listen: false } });
       setNotices((shown) => [...shown, NO_VOICE]);
     }
@@ -180,12 +188,12 @@ function useVoiceNotices(): { notices: string[]; dismiss: () => void } {
     setSpeakBefore(speak);
     // Si ya no se va a mostrar ningún ejercicio, el aviso salió en la hoja del que lo negó: aquí sería repetirlo.
     const { activeSession } = state;
-    if (!speak && !noStt && activeSession && anyShownWithoutMic(pending(activeSession), state.settings)) {
+    if (!speak && !noStt && activeSession && anyShownWithoutMic(pending(activeSession), settings)) {
       setNotices((shown) => [...shown, NO_MIC]);
     }
   }
 
-  return { notices, dismiss: () => setNotices([]) };
+  return { notices, dismiss: () => setNotices([]), settings };
 }
 
 /**

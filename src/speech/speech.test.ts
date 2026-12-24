@@ -1,6 +1,6 @@
 import { afterEach, expect, test, vi } from 'vitest';
 import { listenOnce, listenReason, sttSupported } from './stt';
-import { listVoices, pickItalianVoice, speak, ttsReady, type VoiceInfo } from './tts';
+import { listVoices, pickItalianVoice, speak, ttsReady, voiceStatus, type VoiceInfo } from './tts';
 
 const v = (lang: string, localService = false): VoiceInfo => ({ lang, name: lang, localService });
 test('prefiere it-IT', () => {
@@ -231,4 +231,14 @@ test('si start() o el constructor lanzan, es aborted y no queda ningún temporiz
     await expect(listenOnce()).resolves.toEqual({ ok: false, reason: 'aborted' });
     expect(vi.getTimerCount()).toBe(0);
   }
+});
+test('la voz italiana falta solo si la lista llegó; vacía, todavía no se sabe', () => {
+  expect(voiceStatus()).toBe('unknown'); // sin síntesis de voz
+  const synth = new FakeSynth([]);
+  vi.stubGlobal('speechSynthesis', synth);
+  expect(voiceStatus()).toBe('unknown');
+  synth.voices = [v('es-ES')];
+  expect(voiceStatus()).toBe('missing');
+  synth.voices = [v('es-ES'), v('it-IT')];
+  expect(voiceStatus()).toBe('ready');
 });

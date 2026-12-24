@@ -51,6 +51,16 @@ export async function ttsReady(): Promise<boolean> {
   return pickItalianVoice(await listVoices()) >= 0;
 }
 
+/**
+ * Lo que se sabe ahora mismo de la voz italiana. `unknown`: la lista de voces no ha llegado, y puede tardar más que el
+ * plazo de `listVoices`; no es que falte.
+ */
+export function voiceStatus(): 'ready' | 'missing' | 'unknown' {
+  const voices = synthesis()?.getVoices() ?? [];
+  if (voices.length === 0) return 'unknown';
+  return pickItalianVoice(voices) >= 0 ? 'ready' : 'missing';
+}
+
 /** Se resuelve cuando el texto termina de sonar, se corta o falla. Sin voz italiana, no habla. */
 export async function speak(text: string, opts: { slow?: boolean } = {}): Promise<void> {
   const synth = synthesis();

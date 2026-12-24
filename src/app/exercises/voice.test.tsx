@@ -4,7 +4,7 @@ import { beforeEach, expect, test, vi } from 'vitest';
 import type { Exercise } from '../../engine/exercises';
 import { SPEAK_ATTEMPTS } from '../../engine/spoken';
 import { listenOnce, sttSupported } from '../../speech/stt';
-import { speak, ttsReady } from '../../speech/tts';
+import { speak, ttsReady, voiceStatus } from '../../speech/tts';
 import type { AppState, Settings } from '../../storage/state';
 import { testContent } from '../../test/helpers';
 import { renderApp, withQueue } from '../../test/render';
@@ -14,6 +14,7 @@ vi.mock('../../speech/tts', async (importOriginal) => ({
   ...(await importOriginal<typeof import('../../speech/tts')>()),
   speak: vi.fn(),
   ttsReady: vi.fn(),
+  voiceStatus: vi.fn(),
 }));
 vi.mock('../../speech/stt', () => ({ listenOnce: vi.fn(), sttSupported: vi.fn() }));
 
@@ -60,6 +61,7 @@ beforeEach(() => {
   vi.clearAllMocks();
   vi.mocked(speak).mockResolvedValue(undefined);
   vi.mocked(ttsReady).mockResolvedValue(true);
+  vi.mocked(voiceStatus).mockReturnValue('missing'); // vale cuando ttsReady dice que no
   vi.mocked(sttSupported).mockReturnValue(true);
 });
 
@@ -154,6 +156,22 @@ test('sin voz italiana, el aviso aparece una sola vez en la lección y lo de esc
   await screen.getByRole('button', { name: 'Continuar' }).click();
   await expect.element(screen.getByText('3 de 3')).toBeVisible();
   await expect.element(screen.getByText(NO_VOICE)).not.toBeInTheDocument(); // no se repite en cada ejercicio
+});
+test('con la lista de voces sin llegar, lo de escuchar se omite en esa lección sin tocar los ajustes', async () => {
+  vi.mocked(ttsReady).mockResolvedValue(false);
+  vi.mocked(voiceStatus).mockReturnValue('unknown');
+  const lesson = withQueue([listenChoose(1), choose(2), listenWrite(3)]);
+  const { screen, state } = await renderApp({ state: lesson, route: LESSON_2 });
+  await expect.element(screen.getByText('2 de 3')).toBeVisible();
+  expect(firstTry(state)).toEqual({ 'u01-l2#1': 'skipped' });
+  expect(state().settings.listen).toBe(true);
+  await expect.element(screen.getByText(NO_VOICE)).not.toBeInTheDocument();
+  await screen.unmount();
+
+  // En la siguiente vuelve a mirar, y con la voz ya cargada se escucha.
+  vi.mocked(ttsReady).mockResolvedValue(true);
+  const next = await renderApp({ state: lesson, route: LESSON_2 });
+  await expect.element(next.screen.getByRole('button', { name: 'Más lento' })).toBeVisible();
 });
 test('sin reconocimiento de voz, el aviso habla de hablar y no de la voz italiana', async () => {
   vi.mocked(sttSupported).mockReturnValue(false);
