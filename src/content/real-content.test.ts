@@ -9,7 +9,10 @@ test('el contenido real cumple todas las reglas', () => {
   expect(validateCourse(course, units, { complete: false })).toEqual([]);
   for (const unit of units) {
     expect(new Set(unit.dialogue.questions.map((q) => q.answer)).size).toBeGreaterThanOrEqual(2); // la correcta cambia de lugar
-    expect(unit.words.filter((w) => w.pos === 'noun' && !w.gender).map((w) => w.id)).toEqual([]); // todo sustantivo dice su género
+    // Todo sustantivo dice su género, salvo «nipote» (u02-w13): vale para los dos y el esquema solo admite uno. Con uno
+    // puesto, la app diría «Palabra femenina» o «Palabra masculina», y ninguna de las dos es toda la verdad.
+    const noGender = unit.words.filter((w) => w.pos === 'noun' && !w.gender && w.id !== 'u02-w13');
+    expect(noGender.map((w) => w.id)).toEqual([]);
   }
 });
 test('las dos primeras unidades son las piloto', () => {

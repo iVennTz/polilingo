@@ -86,4 +86,4 @@ Una prueba de uso encontró respuestas bien escritas que la app daba por malas. 
 
 No se agregaron faltas de ortografía, como «porfavor» o «un pò».
 
-`u02-w13` («nipote») mostraba «Palabra femenina», pero sirve para los dos géneros, como dice la nota `u02-n1`. El esquema solo admite un género y lo exige en todo sustantivo, así que la palabra queda sin género y con el tipo `expr`. El tipo no se muestra: solo decide qué alternativas salen primero.
+`u02-w13` («nipote») mostraba «Palabra femenina», pero sirve para los dos géneros, como dice la nota `u02-n1`. El esquema admite un solo género y no obliga a ponerlo; quien lo exige en todo sustantivo es la prueba del contenido real. La palabra queda como sustantivo, sin género, y esa prueba la exceptúa. Así sus alternativas siguen siendo otros sustantivos.

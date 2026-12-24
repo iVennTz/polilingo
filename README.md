@@ -45,7 +45,8 @@ que permite cambiar de versión sin reiniciar. Es solo para pruebas locales.
      lección.
 3. Agregar `uNN` a `unitIds` de su etapa en `content/course.json`. El archivo de la unidad se carga solo.
 4. Correr `npm test`. `src/content/real-content.test.ts` pide además:
-   - que todo sustantivo tenga género;
+   - que todo sustantivo tenga género. Si vale para los dos, como «nipote» (`u02-w13`), va sin `gender` y su
+     identificador se exceptúa en esa prueba;
    - que la respuesta correcta de las preguntas del diálogo no esté siempre en el mismo lugar;
    - que cada nota la ilustren al menos tres frases;
    - que cada lección de contenido tenga al menos dos palabras que aparezcan tal cual, sueltas, en alguna de sus frases
