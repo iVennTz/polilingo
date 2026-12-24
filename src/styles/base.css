@@ -43,3 +43,79 @@ a[href] {
   align-items: center;
   justify-content: center;
 }
+
+/* Un enlace dentro de un párrafo sigue el texto: con la regla de arriba partiría la línea. */
+p a[href] {
+  display: inline;
+}
+
+#root {
+  max-width: var(--width-screen);
+  margin: 0 auto;
+  padding: var(--space);
+}
+
+/* La barra queda fija abajo: la pantalla deja su alto libre. */
+.screen {
+  padding-bottom: calc(var(--tap) + var(--space) * 2);
+}
+
+.button {
+  padding: var(--space);
+  border: var(--border) solid var(--color-muted);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.button-primary {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.button:disabled {
+  opacity: 0.5;
+}
+
+.notice {
+  padding: var(--space);
+  border: var(--border) solid var(--color-warn);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.unit {
+  margin-bottom: var(--space);
+  padding: var(--space);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.tab-bar {
+  position: fixed;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: space-around;
+  border-top: var(--border) solid var(--color-muted);
+  background: var(--color-surface);
+}
+
+.tab-bar a {
+  flex: 1;
+  color: var(--color-text);
+}
+
+.tab-bar a[aria-current='page'] {
+  color: var(--color-primary);
+  font-weight: bold;
+}

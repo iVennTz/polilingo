@@ -1,0 +1,149 @@
+// El estado de la app para React y su guardado.
+import { createContext, use, useEffect, useState, useSyncExternalStore } from 'react';
+import type { Content } from '../content/schema';
+import type { Store } from '../storage/db';
+import { initialState, type AppState } from '../storage/state';
+import { afterSync, now, syncClock, today } from './clock';
+import { reduce, type Action } from './reducer';
+
+/** Lo que cambia mientras la app está abierta. Cada cambio deja un objeto nuevo. */
+interface Snapshot {
+  state: AppState;
+  saveFailed: boolean;
+  persistent: boolean;
+  hadCorruptState: boolean;
+  hadNewerState: boolean;
+  setAside: AppState | null;
+}
+
+const refuseToSave = () => Promise.reject(new Error('Lo guardado no se pudo leer: no se escribe encima'));
+
+/**
+ * El estado de partida. Si leer lo guardado falla, la app parte de cero con un almacén que no escribe: guardar encima
+ * de lo que no se pudo leer lo perdería.
+ */
+export async function startFrom(store: Store): Promise<{ store: Store; initial: AppState }> {
+  try {
+    return { store, initial: (await store.load()) ?? initialState() };
+  } catch {
+    return { store: { ...store, save: refuseToSave }, initial: initialState() };
+  }
+}
+
+// Vive fuera de React: así cada acción parte del estado que dejó la anterior y se guarda una sola vez.
+function createApp(store: Store, content: Content, initial: AppState) {
+  let snapshot: Snapshot = {
+    state: initial,
+    saveFailed: false,
+    persistent: store.persistent,
+    // Se lee al arrancar: la siguiente relectura lo deja en falso.
+    hadCorruptState: store.hadCorruptState,
+    hadNewerState: store.hadNewerState,
+    setAside: store.setAside,
+  };
+  const listeners = new Set<() => void>();
+  let dispatched = 0;
+
+  function set(patch: Partial<Snapshot>) {
+    snapshot = { ...snapshot, ...patch };
+    for (const listener of listeners) listener();
+  }
+
+  function dispatch(action: Action) {
+    dispatched += 1;
+    const state = reduce(snapshot.state, action, content);
+    if (state === snapshot.state) return;
+    set({ state });
+    if (store.hadNewerState) return;
+    // Cada guardado lleva el estado completo: uno que sale bien cubre los que fallaron antes.
+    void store.save(state).then(
+      () => set({ saveFailed: false }),
+      () => set({ saveFailed: true }),
+    );
+  }
+
+  /** Toma lo que haya guardado, por si otra ventana avanzó. */
+  async function reread() {
+    // Con un guardado fallido, lo guardado quedó atrás y pisaría lo ganado.
+    if (snapshot.saveFailed) return;
+    const before = dispatched;
+    let saved: AppState | null;
+    try {
+      saved = await store.load();
+    } catch {
+      return;
+    }
+    set({ hadNewerState: store.hadNewerState, setAside: store.setAside });
+    // Si algo pasó mientras se leía, lo leído ya es viejo.
+    if (saved && dispatched === before && !snapshot.saveFailed) set({ state: saved });
+  }
+
+  /** La app volvió a la vista: relee lo guardado y revisa el día. */
+  async function resume() {
+    const synced = syncClock();
+    await reread();
+    await afterSync(synced, () => dispatch({ type: 'appOpened', today: today(), now: now() }));
+  }
+
+  return {
+    content,
+    dispatch,
+    resume,
+    /** Al arrancar no hace falta releer: el estado se acaba de cargar. */
+    start: () => afterSync(syncClock(), () => dispatch({ type: 'appOpened', today: today(), now: now() })),
+    adoptSetAside: async () => {
+      const state = await store.adoptSetAside();
+      if (!state) return;
+      dispatch({ type: 'imported', state });
+      set({ setAside: null });
+    },
+    getSnapshot: () => snapshot,
+    subscribe: (listener: () => void) => {
+      listeners.add(listener);
+      return () => {
+        listeners.delete(listener);
+      };
+    },
+  };
+}
+
+const AppContext = createContext<ReturnType<typeof createApp> | null>(null);
+
+function useController() {
+  const app = use(AppContext);
+  if (!app) throw new Error('Falta AppProvider');
+  return app;
+}
+
+export function AppProvider(props: { store: Store; content: Content; initial: AppState; children: React.ReactNode }) {
+  const [app] = useState(() => createApp(props.store, props.content, props.initial));
+
+  useEffect(() => {
+    const onVisibility = () => {
+      if (document.visibilityState === 'visible') void app.resume();
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => document.removeEventListener('visibilitychange', onVisibility);
+  }, [app]);
+
+  return <AppContext value={app}>{props.children}</AppContext>;
+}
+
+/** La revisión del día al arrancar. La monta `main.tsx`, no las pruebas de pantalla. */
+export function OpenOnStart() {
+  const app = useController();
+  useEffect(() => {
+    void app.start();
+  }, [app]);
+  return null;
+}
+
+export function useApp(): Snapshot & {
+  content: Content;
+  dispatch: (a: Action) => void;
+  adoptSetAside: () => Promise<void>; // recupera el avance apartado, si lo hay
+} {
+  const app = useController();
+  const snapshot = useSyncExternalStore(app.subscribe, app.getSnapshot);
+  return { ...snapshot, content: app.content, dispatch: app.dispatch, adoptSetAside: app.adoptSetAside };
+}

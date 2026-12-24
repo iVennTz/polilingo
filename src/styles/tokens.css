@@ -11,6 +11,9 @@
   --color-bad: #b3261e;
   --radius: 12px;
   --tap: 48px;
+  --space: 0.75rem;
+  --border: 1px;
+  --width-screen: 34rem;
   /* En rem para que siga el tamaño de letra del navegador: 17 px con el tamaño por defecto. */
   --font-base: 1.0625rem;
   --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
