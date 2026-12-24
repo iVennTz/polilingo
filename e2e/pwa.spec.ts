@@ -52,3 +52,20 @@ test('la hora se le pide al servidor, no a lo guardado', async ({ page, context 
   expect(await page.evaluate(() => fetch('/polilingo/').then((r) => r.status))).toBe(200);
   expect(await askTime()).toBe('sin red');
 });
+test('la página de la prueba 3D abre con el service worker activo y no recibe la app', async ({ page }) => {
+  await page.goto('/polilingo/');
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+  await page.goto('/polilingo/pruebas/3d.html');
+  await expect(page.getByTestId('fps')).toBeVisible();
+  await expect(page.locator('#root')).toHaveCount(0); // no es el index.html de la app
+});
+test('la lista de instalación no trae la página de la prueba 3D ni Three.js', async ({ page }) => {
+  const res = await page.goto('/polilingo/sw.js');
+  // las direcciones de la lista que la compilación inyecta en sw.js. No se busca en todo el archivo: la excepción de las navegaciones nombra `pruebas/`
+  const urls = [...(await res!.text()).matchAll(/["']?url["']?\s*:\s*["']([^"']+)["']/g)].map((m) => m[1]);
+  expect(urls.some((u) => u.endsWith('index.html'))).toBe(true); // la lista se leyó
+  for (const url of urls) expect(url).not.toMatch(/pruebas\/|prueba3d|three/);
+});

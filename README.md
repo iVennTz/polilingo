@@ -59,6 +59,9 @@ Van antes del `#`, por ejemplo `/polilingo/?debug=1&seed=1#/leccion/u01-l1`.
 
 `#/prueba-voz` es la página que prueba las voces, el reconocimiento y el teclado del teléfono.
 
+`pruebas/3d.html` (bajo `/polilingo/`) es la página suelta que mide el 3D en el teléfono. No es una ruta de la app, no
+queda guardada para usarse sin internet y se retira con la Etapa 4.
+
 ## Publicación
 
 Regla del 2026-12-23: el push que publica lo ejecuta el agente, por delegación de Pablo, y **cada publicación necesita
@@ -73,7 +76,7 @@ despublica, antes de cada push se revisa todo el historial: sin apellidos, sin m
 
 | Etapa | Qué entrega                                                                                                                     |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------- |
-| 1     | Falta la página de prueba de 3D y la primera publicación                                                                        |
+| 1     | Falta la primera publicación                                                                                                    |
 | 0     | Pruebas de riesgo: la voz y el 3D en el teléfono, y el plano desde un video                                                     |
 | 1b    | Voz grabada y "escucha y repite" cuando no hay reconocimiento                                                                   |
 | 2     | Dirección creativa: el estilo definitivo y el personaje                                                                         |
@@ -89,7 +92,7 @@ y repite la prueba de actualización partiendo de `e2e/fixtures/state-vN.json`.
 ## Versiones instaladas
 
 React 19.3.1, Vite 8.4.4, TypeScript 7.0.2, Zod 4.6.7, idb 8.0.4, ts-fsrs 6.0.1, vite-plugin-pwa 2.0.0, Workbox 7.4.1,
-Vitest 5.1.2, Playwright 1.66.0, Oxlint 1.98.0 y Oxfmt 0.83.0.
+Vitest 5.1.2, Playwright 1.66.0, Oxlint 1.98.0, Oxfmt 0.83.0 y Three.js 0.187.0 (con `@types/three` 0.187.0).
 
 ## Decisiones
 
@@ -121,3 +124,17 @@ Lo que se eligió en cada tarea y por qué. Las tareas siguientes suman lo suyo.
   no las rompe.
 - **La barra de avance se encoge** (`width: 0` en `base.css`): con su ancho propio, desde letra al 150 % empujaba la
   lección fuera de la pantalla.
+
+### Tarea 1.17b: página de la prueba 3D
+
+- **Three.js 0.187.0.** La 0.188.0 se publicó el 2026-12-21 y al instalar no cumplía los 7 días.
+- **Fuera de la instalación por nombre.** La página es la segunda entrada de la compilación (`prueba3d`) y Three.js va
+  en su trozo (`three`): `globIgnores` deja fuera los dos y `pruebas/**`, y el service worker no responde las
+  navegaciones de `pruebas/` con la app.
+- **Aviso de tamaño en 600 kB.** El trozo de Three.js pasa los 500 kB del aviso por defecto y solo lo pide quien lo
+  usa.
+- **Qué se mide.** El promedio es cuadros sobre tiempo en los últimos 5 segundos; el mínimo, el del cuadro que más
+  tardó. Se dibujan siempre los 30 objetos enteros, para que las caras sean las que dice el botón.
+- **Al recuperar el contexto gráfico,** `WebGLRenderer` rehace su estado y pierde lo puesto con `setClearColor`: el
+  fondo va en `scene.background`. Vale también para la Casa (Etapa 4). Al cambiar de escena después de una pérdida,
+  Chrome avisa en consola que se intentó borrar objetos del contexto anterior; no afecta lo que se dibuja.

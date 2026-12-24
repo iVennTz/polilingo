@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- Prueba C (riesgo del 3D en el teléfono): página suelta, fuera de la app y del service worker. La retira la tarea 4.4. -->
+<html lang="es" translate="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prueba 3D - Polilingo</title>
+    <style>
+      main {
+        max-width: var(--width-screen);
+        margin: 0 auto;
+        padding: var(--space);
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 50vh;
+        border-radius: var(--radius);
+      }
+      pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        user-select: all;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Prueba 3D</h1>
+      <p data-testid="fps">Cuadros por segundo: midiendo…</p>
+      <canvas></canvas>
+      <div class="actions" role="group" aria-label="Cantidad de caras">
+        <button type="button" class="button" data-faces="100000" aria-pressed="true">100.000</button>
+        <button type="button" class="button" data-faces="60000" aria-pressed="false">60.000</button>
+        <button type="button" class="button" data-faces="30000" aria-pressed="false">30.000</button>
+      </div>
+      <div class="actions">
+        <button type="button" class="button" id="batched" aria-pressed="false">BatchedMesh</button>
+        <button type="button" class="button" id="lose">Perder contexto</button>
+        <button type="button" class="button button-primary" id="copy">Copiar resultado</button>
+      </div>
+      <p id="status" role="status"></p>
+      <pre id="report"></pre>
+    </main>
+    <script type="module" src="/src/pruebas/3d.ts"></script>
+  </body>
+</html>

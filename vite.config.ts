@@ -2,6 +2,7 @@ import babel from '@rolldown/plugin-babel';
 import react, { reactCompilerPreset } from '@vitejs/plugin-react';
 import { playwright } from '@vitest/browser-playwright';
 import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { VitePWA } from 'vite-plugin-pwa';
 import { defineConfig } from 'vitest/config';
 // La ruta se resuelve junto a este archivo, no desde la carpeta en que se ejecute el comando.
@@ -29,7 +30,8 @@ export default defineConfig({
         rollupFormat: 'iife',
         // Todo lo estático queda guardado en la instalación, salvo lo que guardará la propia página.
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2}'],
-        globIgnores: ['audio/**', 'models/**', 'pruebas/**'],
+        // Las dos últimas son el script de la prueba 3D y Three.js, que solo ella usa (la retira la tarea 4.4).
+        globIgnores: ['audio/**', 'models/**', 'pruebas/**', '**/prueba3d-*', '**/three-*'],
       },
       manifest: {
         name: 'Polilingo',
@@ -49,6 +51,19 @@ export default defineConfig({
       },
     }),
   ],
+  build: {
+    // Three.js minificado pasa los 500 kB del aviso por defecto. Va en su propio trozo y solo lo pide quien lo usa.
+    chunkSizeWarningLimit: 600,
+    rolldownOptions: {
+      // La app y, aparte, la página suelta de la prueba 3D. `index` conserva el nombre que ya tenía lo de la app.
+      input: {
+        index: resolve(import.meta.dirname, 'index.html'),
+        prueba3d: resolve(import.meta.dirname, 'pruebas/3d.html'),
+      },
+      // Three.js en un trozo con nombre propio, para dejarlo fuera de la instalación.
+      output: { codeSplitting: { groups: [{ name: 'three', test: /node_modules[\\/]three[\\/]/ }] } },
+    },
+  },
   define: {
     __APP_VERSION__: JSON.stringify(process.env.APP_VERSION || pkg.version),
   },

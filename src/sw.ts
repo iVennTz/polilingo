@@ -9,9 +9,9 @@ declare const self: ServiceWorkerGlobalScope;
 precacheAndRoute(self.__WB_MANIFEST);
 cleanupOutdatedCaches();
 
-// Cualquier navegación recibe la app. Las rutas de Workbox atienden solo GET: el HEAD con que `syncClock` lee la hora
-// del servidor sale siempre a la red.
-registerRoute(new NavigationRoute(createHandlerBoundToURL('index.html')));
+// Cualquier navegación recibe la app, salvo las de `pruebas/`, que son páginas sueltas y salen a la red. Las rutas de
+// Workbox atienden solo GET: el HEAD con que `syncClock` lee la hora del servidor sale siempre a la red.
+registerRoute(new NavigationRoute(createHandlerBoundToURL('index.html'), { denylist: [/^\/polilingo\/pruebas\//] }));
 
 // La versión nueva toma el mando solo cuando la página se lo pide.
 self.addEventListener('message', (event) => {
