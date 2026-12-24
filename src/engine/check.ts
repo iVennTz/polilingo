@@ -84,13 +84,18 @@ function singleChange(written: string[], expected: string[]) {
 }
 
 /**
- * Una letra de más o de menos en un par de consonantes iguales: `nono` por `nonno`, `cassa` por `casa`. `cq` es la q
- * doble del italiano, así que también `aqua` por `acqua`.
+ * Consonante doble de más o de menos. `cq` es la q doble del italiano (`aqua` por `acqua`), y las palabras se miran
+ * de las dos maneras: como se escriben, y con `cq` como `qq`. Convertirlas sin más desharía la `cc` de `accqua`.
  */
 function isDoubleSlip(got: string, want: string): boolean {
-  const [shorter, longer] = [got, want]
-    .map((word) => word.replaceAll('cq', 'qq'))
-    .toSorted((a, b) => a.length - b.length);
+  return isPairSlip(got, want) || isPairSlip(doubledQ(got), doubledQ(want));
+}
+
+const doubledQ = (word: string) => word.replaceAll('cq', 'qq');
+
+/** Una letra de más o de menos en un par de consonantes iguales: `nono` por `nonno`, `cassa` por `casa`. */
+function isPairSlip(got: string, want: string): boolean {
+  const [longer, shorter] = got.length > want.length ? [got, want] : [want, got];
   for (let i = 1; i < longer.length; i += 1) {
     const paired = longer[i] === longer[i - 1] && /(?![aeiou])\p{L}/u.test(longer[i]);
     if (paired && longer.slice(0, i) + longer.slice(i + 1) === shorter) return true;

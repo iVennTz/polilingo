@@ -141,6 +141,19 @@ test('cq es consonante doble: quitarla o ponerla de más es mal', () => {
     expect(it(input, [accept])).toEqual({ result: 'wrong', expected: accept, issue: 'double' });
   }
 });
+test('cq: una c de más delante sigue siendo consonante doble', () => {
+  for (const [input, accept] of [
+    ['accqua', 'acqua'],
+    ['accquistare', 'acquistare'],
+    ['naccque', 'nacque'],
+    ['piaccque', 'piacque'],
+    ['accquazzone', 'acquazzone'],
+    ["l'accqua", "l'acqua"],
+    ['accqua minerale', 'acqua minerale'],
+  ]) {
+    expect(it(input, [accept])).toEqual({ result: 'wrong', expected: accept, issue: 'double' });
+  }
+});
 test('en italiano, el apóstrofo puesto en vez de la tilde es una tilde faltante', () => {
   for (const mark of ["'", '’', '‘', '‛', 'ʼ', '′', '´', '`']) {
     expect(it(`perche${mark}`, ['perché'])).toEqual({ result: 'almost', expected: 'perché', issue: 'accent' });
