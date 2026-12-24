@@ -32,6 +32,8 @@ export function Order({ exercise, note, gender, onDone }: ExerciseProps<Extract<
           .map((at) => card(at, () => setPlaced([...placed, at])))}
       </ul>
       <CheckBar
+        exercise={exercise}
+        userAnswer={built}
         graded={graded}
         ready={placed.length > 0}
         note={note}
@@ -42,7 +44,7 @@ export function Order({ exercise, note, gender, onDone }: ExerciseProps<Extract<
             expected: <span lang="it">{solution.join(' ')}</span>,
           })
         }
-        onContinue={(result) => onDone(result, built)}
+        onDone={onDone}
       />
     </>
   );

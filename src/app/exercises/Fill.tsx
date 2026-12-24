@@ -23,6 +23,8 @@ export function Fill({ exercise, note, gender, onDone }: ExerciseProps<Extract<E
       <p>{es}</p>
       <Options options={options} picked={picked} locked={graded !== null} lang="it" onPick={setPicked} />
       <CheckBar
+        exercise={exercise}
+        userAnswer={picked === null ? '' : options[picked]}
         graded={graded}
         ready={picked !== null}
         note={note}
@@ -33,7 +35,7 @@ export function Fill({ exercise, note, gender, onDone }: ExerciseProps<Extract<E
             expected: <span lang="it">{answer}</span>,
           })
         }
-        onContinue={(result) => onDone(result, options[picked!])}
+        onDone={onDone}
       />
     </>
   );

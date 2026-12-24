@@ -32,30 +32,68 @@ export function Options({
   );
 }
 
-export function Choose({ exercise, note, gender, onDone }: ExerciseProps<Extract<Exercise, { kind: 'choose' }>>) {
+/** Elegir una alternativa y comprobarla: lo comparten elegir, escuchar y elegir, y el diálogo. */
+export function ChoiceAnswer({
+  exercise,
+  options,
+  answer,
+  lang,
+  note,
+  gender,
+  onCheck,
+  onDone,
+  children,
+}: Pick<ExerciseProps, 'exercise' | 'note' | 'gender' | 'onDone'> & {
+  options: string[];
+  answer: number;
+  lang?: 'it';
+  onCheck?: () => void;
+  children?: React.ReactNode;
+}) {
   const [picked, setPicked] = useState<number | null>(null);
   const [graded, setGraded] = useState<Graded | null>(null);
+
+  return (
+    <>
+      <Options options={options} picked={picked} locked={graded !== null} lang={lang} onPick={setPicked} />
+      <CheckBar
+        exercise={exercise}
+        userAnswer={picked === null ? '' : options[picked]}
+        graded={graded}
+        ready={picked !== null}
+        note={note}
+        gender={gender}
+        onCheck={() => {
+          setGraded({
+            result: picked === answer ? 'correct' : 'wrong',
+            expected: <span lang={lang}>{options[answer]}</span>,
+          });
+          onCheck?.();
+        }}
+        onDone={onDone}
+      >
+        {children}
+      </CheckBar>
+    </>
+  );
+}
+
+export function Choose({ exercise, note, gender, onDone }: ExerciseProps<Extract<Exercise, { kind: 'choose' }>>) {
   const { direction, prompt, options, answer } = exercise;
-  const optionsLang = direction === 'es-it' ? 'it' : undefined;
 
   return (
     <>
       <p className="prompt" lang={direction === 'it-es' ? 'it' : undefined}>
         {prompt}
       </p>
-      <Options options={options} picked={picked} locked={graded !== null} lang={optionsLang} onPick={setPicked} />
-      <CheckBar
-        graded={graded}
-        ready={picked !== null}
+      <ChoiceAnswer
+        exercise={exercise}
+        options={options}
+        answer={answer}
+        lang={direction === 'es-it' ? 'it' : undefined}
         note={note}
         gender={gender}
-        onCheck={() =>
-          setGraded({
-            result: picked === answer ? 'correct' : 'wrong',
-            expected: <span lang={optionsLang}>{options[answer]}</span>,
-          })
-        }
-        onContinue={(result) => onDone(result, options[picked!])}
+        onDone={onDone}
       />
     </>
   );

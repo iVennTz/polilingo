@@ -9,10 +9,18 @@ import { fakeStore, onboarded, renderApp, withQueue } from '../../test/render';
 import { reduce } from '../reducer';
 import { parseRoute, type Route } from '../router';
 
+// Sin voz ni micrófono reales: el reproductor los consulta al entrar.
+vi.mock('../../speech/tts', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('../../speech/tts')>()),
+  speak: vi.fn(async () => {}),
+  ttsReady: vi.fn(async () => true),
+}));
+vi.mock('../../speech/stt', () => ({ listenOnce: vi.fn(), sttSupported: vi.fn(() => true) }));
+
 const note = testContent.units[0].notes[0]; // 'u01-n1', la nota de la lección 'u01-l1'
 const LESSON_1: Route = { name: 'lesson', lessonId: 'u01-l1' };
 const LESSON_2: Route = { name: 'lesson', lessonId: 'u01-l2' };
-// Sin escuchar ni hablar: sus ejercicios llegan en la tarea 1.13
+// Sin escuchar ni hablar: la lección trae solo ejercicios de leer y escribir
 const quiet = (): AppState => {
   const s = onboarded(initialState());
   return { ...s, settings: { ...s.settings, listen: false, speak: false } };

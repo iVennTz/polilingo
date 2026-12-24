@@ -3,9 +3,13 @@ import type { GrammarNote } from '../../content/schema';
 import type { Exercise } from '../../engine/exercises';
 import type { Outcome } from '../../engine/session';
 import { Choose } from './Choose';
+import { DialogueQuestion } from './DialogueQuestion';
 import { Fill } from './Fill';
+import { ListenChoose } from './ListenChoose';
+import { ListenWrite } from './ListenWrite';
 import { Match } from './Match';
 import { Order } from './Order';
+import { Speak } from './Speak';
 import { Write } from './Write';
 
 export interface ExerciseProps<E extends Exercise = Exercise> {
@@ -16,15 +20,8 @@ export interface ExerciseProps<E extends Exercise = Exercise> {
   onDone: (outcome: Outcome, userAnswer: string) => void;
 }
 
-// Escuchar, hablar y diálogo llegan en la tarea 1.13.
-const WITH_VIEW = new Set<Exercise['kind']>(['choose', 'match', 'order', 'fill', 'write']);
-
-export function hasView(exercise: Exercise): boolean {
-  return WITH_VIEW.has(exercise.kind);
-}
-
-/** La línea que dice qué hacer. Los de escuchar, hablar y diálogo no son de aquí todavía. */
-function instructionFor(exercise: Exercise): string | null {
+/** La línea que dice qué hacer. */
+function instructionFor(exercise: Exercise): string {
   switch (exercise.kind) {
     case 'choose':
       return exercise.direction === 'it-es' ? '¿Qué significa?' : 'Elige cómo se dice en italiano';
@@ -36,16 +33,24 @@ function instructionFor(exercise: Exercise): string | null {
       return 'Completa la frase';
     case 'write':
       return exercise.direction === 'es-it' ? 'Escribe en italiano' : 'Escribe en español';
+    case 'listenChoose':
+      return 'Escucha y elige qué significa';
+    case 'listenWrite':
+      return 'Escucha y escribe en italiano';
+    case 'speak':
+      return 'Di la frase en voz alta';
+    case 'dialogue':
+      return 'Lee el diálogo y responde';
     default:
-      return null;
+      // Si aparece un tipo sin su caso, falla el chequeo de tipos.
+      return exercise satisfies never;
   }
 }
 
 export function ExerciseView(props: ExerciseProps) {
-  const instruction = instructionFor(props.exercise);
   return (
     <>
-      {instruction && <p className="instruction">{instruction}</p>}
+      <p className="instruction">{instructionFor(props.exercise)}</p>
       <ByKind {...props} />
     </>
   );
@@ -64,7 +69,15 @@ function ByKind(props: ExerciseProps) {
       return <Fill {...props} exercise={exercise} />;
     case 'write':
       return <Write {...props} exercise={exercise} />;
+    case 'listenChoose':
+      return <ListenChoose {...props} exercise={exercise} />;
+    case 'listenWrite':
+      return <ListenWrite {...props} exercise={exercise} />;
+    case 'speak':
+      return <Speak {...props} exercise={exercise} />;
+    case 'dialogue':
+      return <DialogueQuestion {...props} exercise={exercise} />;
     default:
-      return null;
+      return exercise satisfies never;
   }
 }

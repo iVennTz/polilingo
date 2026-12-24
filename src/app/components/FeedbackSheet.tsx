@@ -1,12 +1,14 @@
 import { useState } from 'react';
 import type { GrammarNote } from '../../content/schema';
 import type { Verdict } from '../../engine/check';
+import type { Exercise } from '../../engine/exercises';
 import { Button } from './Button';
 import { NoteCard } from './NoteCard';
+import { ReportButton } from './ReportButton';
 
 /** Una respuesta ya corregida, lista para mostrar. */
 export interface Graded {
-  result: Verdict['result'];
+  result: Verdict['result'] | 'skipped'; // 'skipped': se sigue sin que cuente como error
   issue?: Verdict['issue'];
   expected: React.ReactNode; // lo que había que responder, con su idioma marcado
 }
@@ -15,6 +17,7 @@ const GENDER = { f: 'Palabra femenina.', m: 'Palabra masculina.' } as const;
 
 function message({ result, issue, expected }: Graded): React.ReactNode {
   if (result === 'correct') return 'Bien';
+  if (result === 'skipped') return 'Sigamos. Esto no cuenta como error.';
   if (result === 'almost') {
     return issue === 'accent' ? <>Bien. Ojo con la tilde: {expected}</> : <>Bien. Se escribe: {expected}</>;
   }
@@ -27,11 +30,15 @@ function message({ result, issue, expected }: Graded): React.ReactNode {
 
 export function FeedbackSheet({
   graded,
+  exercise,
+  userAnswer,
   note,
   gender,
   onContinue,
 }: {
   graded: Graded;
+  exercise: Exercise;
+  userAnswer: string;
   note?: GrammarNote;
   gender?: 'm' | 'f';
   onContinue: () => void;
@@ -48,6 +55,7 @@ export function FeedbackSheet({
       <Button primary onClick={onContinue}>
         Continuar
       </Button>
+      <ReportButton exercise={exercise} userAnswer={userAnswer} />
     </section>
   );
 }

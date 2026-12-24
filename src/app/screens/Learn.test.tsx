@@ -1,5 +1,5 @@
 // Con renderApp, onboarded y fakeStore de 'src/test/render'; ninguna necesita la pantalla de la lección.
-import { expect, test } from 'vitest';
+import { expect, test, vi } from 'vitest';
 import type { Content } from '../../content/schema';
 import { addDays, dayKey } from '../../engine/calendar';
 import { nextLesson } from '../../engine/progress';
@@ -8,6 +8,14 @@ import { playFirstLesson, testContent } from '../../test/helpers';
 import { fakeStore, onboarded, renderApp } from '../../test/render';
 import { reduce } from '../reducer';
 import { parseRoute } from '../router';
+
+// Sin voz ni micrófono reales: el reproductor los consulta al entrar.
+vi.mock('../../speech/tts', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('../../speech/tts')>()),
+  speak: vi.fn(async () => {}),
+  ttsReady: vi.fn(async () => true),
+}));
+vi.mock('../../speech/stt', () => ({ listenOnce: vi.fn(), sttSupported: vi.fn(() => true) }));
 
 test('al volver a primer plano relee el estado y revisa la racha', async () => {
   const saved = onboarded(playFirstLesson()); // lo guardado: una lección hecha el 2026-12-21, como si la hubiera terminado otra ventana

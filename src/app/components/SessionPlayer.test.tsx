@@ -1,13 +1,21 @@
 // Lo del reproductor que las pruebas de la lección no tocan.
-import { expect, test } from 'vitest';
+import { expect, test, vi } from 'vitest';
 import { render } from 'vitest-browser-react';
 import type { Exercise } from '../../engine/exercises';
 import { startSession } from '../../engine/session';
 import type { AppState } from '../../storage/state';
 import { testContent } from '../../test/helpers';
-import { fakeStore, renderApp, withQueue } from '../../test/render';
+import { fakeStore, withQueue } from '../../test/render';
 import { AppProvider } from '../store';
 import { SessionPlayer, sessionSeed } from './SessionPlayer';
+
+// Sin voz ni micrófono reales: el reproductor los consulta al entrar.
+vi.mock('../../speech/tts', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('../../speech/tts')>()),
+  speak: vi.fn(async () => {}),
+  ttsReady: vi.fn(async () => true),
+}));
+vi.mock('../../speech/stt', () => ({ listenOnce: vi.fn(), sttSupported: vi.fn(() => true) }));
 
 const choose: Exercise = {
   kind: 'choose',
@@ -18,24 +26,6 @@ const choose: Exercise = {
   options: ['hola', 'pan', 'casa', 'sol'],
   answer: 0,
 };
-
-// Provisional: la tarea 1.13 le da componente a estos tipos y reemplaza esta regla.
-test('un ejercicio que todavía no tiene componente se omite solo', async () => {
-  const listen: Exercise = {
-    kind: 'listenChoose',
-    id: 'u01-l2#1',
-    itemId: 'u01-w12',
-    audioText: 'ciao',
-    options: ['hola', 'pan', 'casa', 'sol'],
-    answer: 0,
-  };
-  const { screen, state } = await renderApp({
-    state: withQueue([listen, choose]),
-    route: { name: 'lesson', lessonId: 'u01-l2' },
-  });
-  await expect.element(screen.getByText('2 de 2')).toBeVisible();
-  expect(state().activeSession!.firstTry).toEqual({ 'u01-l2#1': 'skipped' });
-});
 
 test('salir de un repaso avisa que no se guarda, y al confirmar lo abandona', async () => {
   const base = withQueue([choose]);

@@ -149,6 +149,40 @@ p a[href] {
   margin-top: var(--space);
 }
 
+.audio {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space);
+  margin-bottom: var(--space);
+}
+
+/* Cada uno en su línea, separados de lo que hace avanzar. */
+.pause-voice {
+  display: block;
+  margin-top: var(--space);
+}
+
+.report {
+  margin-top: var(--space);
+}
+
+.dialogue {
+  padding: 0;
+  list-style: none;
+}
+
+.dialogue li {
+  margin-bottom: var(--space);
+}
+
+.dialogue p {
+  margin: 0;
+}
+
+.speaker {
+  color: var(--color-muted);
+}
+
 .match {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -184,6 +218,10 @@ p a[href] {
 
 .feedback-wrong {
   border-color: var(--color-bad);
+}
+
+.feedback-skipped {
+  border-color: var(--color-muted);
 }
 
 .feedback .button {

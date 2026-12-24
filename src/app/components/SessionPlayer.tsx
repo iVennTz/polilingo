@@ -1,14 +1,25 @@
 // Juega la sesión activa. Lo usan la lección y el repaso.
 import { useEffect, useId, useRef, useState } from 'react';
 import { buildLexicon } from '../../engine/check';
+import { skillOf } from '../../engine/exercises';
 import { current, type Outcome } from '../../engine/session';
-import { today } from '../clock';
-import { ExerciseView, hasView } from '../exercises/ExerciseView';
-import { REVIEW_ID } from '../reducer';
+import { sttSupported } from '../../speech/stt';
+import { ttsReady } from '../../speech/tts';
+import type { Settings } from '../../storage/state';
+import { now, today } from '../clock';
+import { ExerciseView, type ExerciseProps } from '../exercises/ExerciseView';
+import { isVoicePaused, REVIEW_ID } from '../reducer';
 import { useRoute } from '../router';
 import { useApp } from '../store';
 import { Button } from './Button';
+import { Notice } from './Notice';
 import { ProgressBar } from './ProgressBar';
+
+const NO_VOICE =
+  'Este teléfono no tiene voz italiana instalada. Las lecciones siguen sin ejercicios de escuchar. Puedes instalarla en los ajustes de voz del teléfono y activarlos de nuevo en Yo.';
+const NO_STT = 'Este navegador no reconoce la voz. Las lecciones siguen sin ejercicios de hablar.';
+const NO_MIC =
+  'Sin permiso de micrófono. Las lecciones siguen sin ejercicios de hablar. Puedes activarlos de nuevo en Yo.';
 
 /** La semilla de una sesión nueva: la de `?seed=N`, que fija el azar, o la hora. */
 export function sessionSeed(search = location.search): number {
@@ -46,11 +57,7 @@ export function SessionPlayer() {
     es: buildLexicon(content.units, 'es'),
   }));
 
-  // Provisional hasta la tarea 1.13: lo que todavía no tiene componente se omite.
-  const skipped = exercise && !hasView(exercise) ? exercise.id : null;
-  useEffect(() => {
-    if (skipped !== null) dispatch({ type: 'answered', exerciseId: skipped, outcome: 'skipped' });
-  }, [skipped, dispatch]);
+  const { notices, dismiss } = useVoiceNotices();
 
   const finished = session?.phase === 'done';
   useEffect(() => {
@@ -70,6 +77,7 @@ export function SessionPlayer() {
   const review = session.lessonId === REVIEW_ID;
 
   function done(exerciseId: string, outcome: Outcome) {
+    dismiss(); // ella ya respondió: el aviso que hubiera se quita
     setPresented(presented + 1);
     dispatch({ type: 'answered', exerciseId, outcome });
   }
@@ -88,8 +96,12 @@ export function SessionPlayer() {
         <Button onClick={() => setLeaving(true)}>Salir</Button>
         <ProgressBar current={Math.min(Object.keys(session.firstTry).length + 1, total)} total={total} />
       </div>
-      <ExerciseView
+      {notices.map((notice) => (
+        <Notice key={notice}>{notice}</Notice>
+      ))}
+      <Turn
         key={`${exercise.id}:${presented}`}
+        settings={state.settings}
         exercise={exercise}
         lexicon={answeredInSpanish ? lexicons.es : lexicons.it}
         note={note}
@@ -109,6 +121,66 @@ export function SessionPlayer() {
       )}
     </>
   );
+}
+
+/**
+ * Al entrar mira una vez qué se puede usar: lo que falta se apaga en los ajustes, con su aviso. Cada aviso queda a la
+ * vista hasta que ella responde un ejercicio, y como queda apagado no vuelve a salir.
+ */
+function useVoiceNotices(): { notices: string[]; dismiss: () => void } {
+  const { state, dispatch } = useApp();
+  const { listen, speak } = state.settings;
+  const [atEntry] = useState({ listen, speak });
+  const [noStt] = useState(() => speak && !sttSupported());
+  const [notices, setNotices] = useState(noStt ? [NO_STT] : []);
+
+  useEffect(() => {
+    if (noStt) dispatch({ type: 'settingsChanged', patch: { speak: false } });
+  }, [noStt, dispatch]);
+
+  useEffect(() => {
+    let here = true;
+    async function check() {
+      if (!atEntry.listen || (await ttsReady())) return;
+      // Si ya salió de la pantalla se deja como está: el aviso se daría sin que nadie lo vea.
+      if (!here) return;
+      dispatch({ type: 'settingsChanged', patch: { listen: false } });
+      setNotices((shown) => [...shown, NO_VOICE]);
+    }
+    void check();
+    return () => {
+      here = false;
+    };
+  }, [atEntry, dispatch]);
+
+  // Hablar que se apaga a mitad de la sesión, habiendo reconocimiento, es el micrófono que se negó.
+  const [speakBefore, setSpeakBefore] = useState(speak);
+  if (speakBefore !== speak) {
+    setSpeakBefore(speak);
+    if (!speak && !noStt) setNotices((shown) => [...shown, NO_MIC]);
+  }
+
+  return { notices, dismiss: () => setNotices([]) };
+}
+
+/**
+ * Una presentación de un ejercicio. Si pide una habilidad que en este momento no se puede usar, no se muestra y se
+ * omite sola.
+ */
+function Turn({ settings, ...props }: ExerciseProps & { settings: Settings }) {
+  const { dispatch } = useApp();
+  // La pausa se mira al presentar el ejercicio: que pase la hora no vuelve a dibujar nada.
+  const [paused] = useState(() => isVoicePaused(settings, now()));
+  const skill = skillOf(props.exercise);
+  const unusable =
+    (skill === 'listen' && (paused || !settings.listen)) || (skill === 'speak' && (paused || !settings.speak));
+  const { id } = props.exercise;
+
+  useEffect(() => {
+    if (unusable) dispatch({ type: 'answered', exerciseId: id, outcome: 'skipped' });
+  }, [unusable, id, dispatch]);
+
+  return unusable ? null : <ExerciseView {...props} />;
 }
 
 /** Un diálogo de la app, no el del navegador. El gesto "atrás" de Android sobre él lo cierra. */

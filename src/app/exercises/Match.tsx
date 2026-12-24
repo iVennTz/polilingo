@@ -18,6 +18,10 @@ export function Match({ exercise, note, gender, onDone }: ExerciseProps<Extract<
   const { pairs } = exercise;
   // La columna española va en orden alfabético: ni queda enfrentada ni cambia de lugar entre dibujos.
   const columns = { it: pairs, es: pairs.toSorted((a, b) => a.es.localeCompare(b.es, 'es')) };
+  const answer = formed
+    .map((itemId) => pairs.find((pair) => pair.itemId === itemId)!)
+    .map((pair) => `${pair.it} = ${pair.es}`)
+    .join('; ');
 
   function tap(side: Side, itemId: string) {
     if (selected === null || selected.side === side) {
@@ -53,6 +57,8 @@ export function Match({ exercise, note, gender, onDone }: ExerciseProps<Extract<
         {column('es')}
       </div>
       <CheckBar
+        exercise={exercise}
+        userAnswer={answer}
         graded={graded}
         ready={formed.length === pairs.length}
         note={note}
@@ -68,10 +74,7 @@ export function Match({ exercise, note, gender, onDone }: ExerciseProps<Extract<
             )),
           })
         }
-        onContinue={(result) => {
-          const answer = formed.map((itemId) => pairs.find((pair) => pair.itemId === itemId)!);
-          onDone(result, answer.map((pair) => `${pair.it} = ${pair.es}`).join('; '));
-        }}
+        onDone={onDone}
       />
     </>
   );
