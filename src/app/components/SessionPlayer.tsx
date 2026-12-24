@@ -1,5 +1,5 @@
 // Juega la sesión activa. Lo usan la lección y el repaso.
-import { useEffect, useId, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { buildLexicon } from '../../engine/check';
 import { skillOf, type Exercise } from '../../engine/exercises';
 import { current, type Outcome, type SessionState } from '../../engine/session';
@@ -12,6 +12,7 @@ import { isVoicePaused, REVIEW_ID } from '../reducer';
 import { useRoute } from '../router';
 import { useApp } from '../store';
 import { Button } from './Button';
+import { ConfirmDialog } from './ConfirmDialog';
 import { Notice } from './Notice';
 import { ProgressBar } from './ProgressBar';
 
@@ -128,12 +129,13 @@ export function SessionPlayer() {
         onDone={(outcome) => done(exercise.id, outcome)}
       />
       {leaving && (
-        <ConfirmExit
+        <ConfirmDialog
           question={
             review
               ? '¿Salir del repaso? Lo que respondiste no se guarda.'
               : '¿Salir de la lección? Queda guardada por un día, o hasta que empieces otra.'
           }
+          confirmLabel="Sí, salir"
           onConfirm={leave}
           onCancel={() => setLeaving(false)}
         />
@@ -202,32 +204,4 @@ function Turn({ settings, ...props }: ExerciseProps & { settings: Settings }) {
   }, [unusable, id, dispatch]);
 
   return unusable ? null : <ExerciseView {...props} />;
-}
-
-/** Un diálogo de la app, no el del navegador. El gesto "atrás" de Android sobre él lo cierra. */
-function ConfirmExit({
-  question,
-  onConfirm,
-  onCancel,
-}: {
-  question: string;
-  onConfirm: () => void;
-  onCancel: () => void;
-}) {
-  const dialog = useRef<HTMLDialogElement>(null);
-  const questionId = useId();
-
-  useEffect(() => {
-    const element = dialog.current!;
-    element.showModal();
-    return () => element.close();
-  }, []);
-
-  return (
-    <dialog ref={dialog} aria-labelledby={questionId} onCancel={onCancel}>
-      <p id={questionId}>{question}</p>
-      <Button onClick={onConfirm}>Sí, salir</Button>
-      <Button onClick={onCancel}>Cancelar</Button>
-    </dialog>
-  );
 }

@@ -1,12 +1,15 @@
 // El mapa del curso.
 import type { Unit } from '../../content/schema';
 import { lessonStatus, nextLesson } from '../../engine/progress';
+import { BackupReminder } from '../components/BackupReminder';
 import { Button } from '../components/Button';
+import { canReview, hasSavedLesson } from '../reducer';
 import { useRoute } from '../router';
-import { useApp } from '../store';
+import { useApp, useToday } from '../store';
 
 export function Learn() {
   const { state, content } = useApp();
+  const day = useToday();
   const [, navigate] = useRoute();
   const open = (lessonId: string) => navigate({ name: 'lesson', lessonId });
 
@@ -14,16 +17,21 @@ export function Learn() {
   const saved = state.activeSession?.lessonId;
   const inCourse = content.units.some((unit) => unit.lessons.some((lesson) => lesson.id === saved));
   const next = saved && inCourse ? saved : nextLesson(content.course, content.units, state.progress);
+  const reviewReady = !hasSavedLesson(state) && canReview(state.memory, content, day);
 
   return (
     <main className="screen">
-      {next ? (
-        <Button primary onClick={() => open(next)}>
-          Continuar
-        </Button>
-      ) : (
-        <p>Terminaste todas las lecciones que hay por ahora.</p>
-      )}
+      <BackupReminder />
+      <div className="actions">
+        {next ? (
+          <Button primary onClick={() => open(next)}>
+            Continuar
+          </Button>
+        ) : (
+          <p>Terminaste todas las lecciones que hay por ahora.</p>
+        )}
+        {reviewReady && <Button onClick={() => navigate({ name: 'review' })}>Repaso del día</Button>}
+      </div>
       {content.course.stages.map((stage) => {
         const units = stage.unitIds.flatMap((id) => content.units.find((unit) => unit.id === id) ?? []);
         if (units.length === 0) return null;

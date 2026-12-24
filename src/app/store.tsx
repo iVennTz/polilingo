@@ -53,6 +53,12 @@ function createApp(store: Store, content: Content, initial: AppState) {
   }
 
   function dispatch(action: Action) {
+    apply(action);
+    // La racha de un avance recuperado es la del día en que se guardó: se vuelve a calcular hoy.
+    if (action.type === 'imported') apply({ type: 'appOpened', today: today(), now: now() });
+  }
+
+  function apply(action: Action) {
     dispatched += 1;
     // Junto a la hora corregida va la del teléfono: sin ella, corregir la fecha vencería una lección a medias.
     const timed = 'now' in action ? { phoneNow: phoneNow(), ...action } : action;
@@ -159,6 +165,14 @@ export function OpenOnStart() {
     void app.start();
   }, [app]);
   return null;
+}
+
+/**
+ * El día de hoy para lo que se dibuja. Una llamada suelta a `today()` la memoriza el React Compiler; esto se vuelve a
+ * leer con cada cambio del estado, que es lo que pasa al volver a la app otro día.
+ */
+export function useToday(): string {
+  return useSyncExternalStore(useController().subscribe, today);
 }
 
 export function useApp(): Snapshot & {

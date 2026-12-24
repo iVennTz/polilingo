@@ -1,0 +1,441 @@
+// Con renderApp y onboarded de 'src/test/render'; userEvent es el de Vitest Browser Mode.
+import { afterEach, expect, onTestFinished, test, vi } from 'vitest';
+import { userEvent } from 'vitest/browser';
+import { addDays, dayKey } from '../../engine/calendar';
+import type { Exercise } from '../../engine/exercises';
+import { current, startSession } from '../../engine/session';
+import type { ItemMemory } from '../../engine/srs';
+import { BACKUP_MIME, backupFileName, exportBackup, importBackup } from '../../storage/backup';
+import { memoryStore, type Store } from '../../storage/db';
+import type { AppState } from '../../storage/state';
+import { play, playFirstLesson, testContent } from '../../test/helpers';
+import { onboarded, renderApp } from '../../test/render';
+import { reduce, REVIEW_ID } from '../reducer';
+import { parseRoute, type Route } from '../router';
+
+const today = dayKey(new Date());
+const ME: Route = { name: 'me' };
+const REMINDER = 'Guarda un respaldo de tu avance.';
+const done = (): AppState => onboarded(playFirstLesson()); // una lección hecha el 2026-12-21, sin respaldo
+
+// Memoria con ítems que vencen hoy. Sin escuchar ni hablar, para que el repaso traiga solo leer y escribir
+const due = (itemId: string): ItemMemory => ({
+  itemId,
+  due: today,
+  last: addDays(today, -1),
+  stability: 2,
+  stabilityFast: 2,
+  difficulty: 5,
+  reps: 1,
+  lapses: 0,
+  failed: false,
+});
+const withDue = (ids: string[]): AppState => {
+  const s = done();
+  return {
+    ...s,
+    settings: { ...s.settings, listen: false, speak: false },
+    memory: Object.fromEntries(ids.map((id) => [id, due(id)])),
+  };
+};
+// Un repaso ya terminado hoy, con todo acertado, sobre esos vencidos
+const reviewed = (ids: string[]): AppState => {
+  const s = reduce(withDue(ids), { type: 'reviewStarted', seed: 1, now: 0, today }, testContent);
+  return reduce(play(s, 'correct'), { type: 'sessionFinished', today }, testContent);
+};
+// Un repaso de cuatro a medio camino: el primer ejercicio ya está respondido
+const REVIEW: Route = { name: 'review' };
+const midReview = (): AppState => {
+  const s = reduce(
+    withDue(['u01-w01', 'u01-w02', 'u01-p01', 'u01-p02']),
+    { type: 'reviewStarted', seed: 1, now: Date.now(), today },
+    testContent,
+  );
+  return reduce(s, { type: 'answered', exerciseId: current(s.activeSession!)!.id, outcome: 'correct' }, testContent);
+};
+const backedUp = (daysAgo: number): AppState => ({ ...done(), lastBackupDay: addDays(today, -daysAgo) });
+const backupFile = (text: string) => new File([text], backupFileName('2026-12-21'), { type: BACKUP_MIME });
+// Simula la hoja de compartir del teléfono
+const stubShare = (share: (data: ShareData) => Promise<void>) => {
+  Object.defineProperty(navigator, 'canShare', { configurable: true, value: () => true });
+  Object.defineProperty(navigator, 'share', { configurable: true, value: share });
+};
+afterEach(() => {
+  delete (navigator as { canShare?: unknown }).canShare;
+  delete (navigator as { share?: unknown }).share;
+  vi.restoreAllMocks();
+});
+// Recuperar despacha además `appOpened` (recuadro de la 1.9), que recalcula la racha con el día de hoy. Las dos pruebas
+// del encargo que comparan el estado entero con lo recuperado corren en el día de su lección, donde eso no la cambia.
+const setDay = (date: Date) => {
+  vi.setSystemTime(date);
+  onTestFinished(() => void vi.useRealTimers());
+};
+const onLessonDay = () => setDay(new Date(2026, 11, 21, 12));
+
+test('el resultado muestra aciertos, lo ganado, la racha y la meta cumplida', async () => {
+  const { screen } = await renderApp({ state: done(), route: { name: 'result' } });
+  await expect.element(screen.getByText('Lección terminada')).toBeVisible();
+  for (const text of ['15 de 15', '10 puntos', '12 movimientos', 'Racha: 1 día', 'Meta de hoy cumplida'])
+    await expect.element(screen.getByText(text, { exact: true })).toBeVisible();
+});
+test('tras repetir una lección, el resultado muestra lo ganado en la repetición y no el total de la billetera', async () => {
+  let s = playFirstLesson();
+  s = reduce(s, { type: 'lessonStarted', lessonId: 'u01-l1', seed: 2, now: 0 }, testContent);
+  s = reduce(play(s, 'correct'), { type: 'sessionFinished', today: '2026-12-21' }, testContent);
+  expect(s.wallet).toMatchObject({ points: 15, moves: 17 }); // el total de la billetera, que no es lo que se muestra
+  const { screen } = await renderApp({ state: onboarded(s), route: { name: 'result' } });
+  await expect.element(screen.getByText('5 puntos', { exact: true })).toBeVisible();
+  await expect.element(screen.getByText('5 movimientos', { exact: true })).toBeVisible();
+  await expect.element(screen.getByText('15 puntos')).not.toBeInTheDocument();
+  await expect.element(screen.getByText('17 movimientos')).not.toBeInTheDocument();
+});
+test('sin un resultado guardado, la ruta de resultado lleva a Aprender', async () => {
+  const { screen } = await renderApp({ route: { name: 'result' } }); // el estado por defecto trae lastResult: null
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
+  await expect.element(screen.getByText('Lección terminada')).not.toBeInTheDocument();
+});
+test('el repaso no aparece con menos de cuatro vencidos', async () => {
+  const { screen } = await renderApp({ state: withDue(['u01-w01', 'u01-w02', 'u01-p01']) });
+  await expect.element(screen.getByText('Continuar')).toBeVisible(); // Aprender ya está a la vista
+  await expect.element(screen.getByText('Repaso del día')).not.toBeInTheDocument();
+});
+test('el repaso aparece con cuatro vencidos y arma su sesión', async () => {
+  const { screen, state } = await renderApp({ state: withDue(['u01-w01', 'u01-w02', 'u01-p01', 'u01-p02']) });
+  await screen.getByText('Repaso del día').click();
+  await expect.poll(() => state().activeSession?.lessonId).toBe('review');
+  expect(state().activeSession!.queue).toHaveLength(4);
+});
+test('con una lección guardada a medias, Aprender no ofrece el repaso', async () => {
+  const s = reduce(
+    withDue(['u01-w01', 'u01-w02', 'u01-p01', 'u01-p02']),
+    { type: 'lessonStarted', lessonId: 'u01-l2', seed: 1, now: Date.now() },
+    testContent,
+  );
+  const { screen } = await renderApp({ state: s });
+  await expect.element(screen.getByText('Continuar')).toBeVisible();
+  await expect.element(screen.getByText('Repaso del día')).not.toBeInTheDocument();
+});
+test('al terminar un repaso el título es "Repaso terminado", y sin vencidos no se ofrece otro', async () => {
+  const { screen } = await renderApp({
+    state: reviewed(['u01-w01', 'u01-w02', 'u01-p01', 'u01-p02']),
+    route: { name: 'result' },
+  });
+  await expect.element(screen.getByText('Repaso terminado')).toBeVisible();
+  await expect.element(screen.getByText('Lección terminada')).not.toBeInTheDocument();
+  await expect.element(screen.getByText('Otro repaso')).not.toBeInTheDocument();
+});
+test('si tras un repaso quedan cuatro vencidos, el resultado ofrece "Otro repaso" y arma la sesión siguiente', async () => {
+  const ids = Array.from({ length: 16 }, (_, i) => `u01-w${String(i + 1).padStart(2, '0')}`); // 16 vencidos: el repaso toma 12 y quedan 4
+  const { screen, state } = await renderApp({ state: reviewed(ids), route: { name: 'result' } });
+  await expect.element(screen.getByText('Repaso terminado')).toBeVisible();
+  await screen.getByText('Otro repaso').click();
+  await expect.poll(() => state().activeSession?.lessonId).toBe('review');
+  expect(state().activeSession!.queue).toHaveLength(4);
+});
+test('recargar a mitad de un repaso lo retoma en el mismo ejercicio', async () => {
+  const s = midReview();
+  const { screen, state } = await renderApp({ state: s, route: REVIEW });
+  await expect.element(screen.getByText('2 de 4')).toBeVisible();
+  expect(state().activeSession).toEqual(s.activeSession); // no armó otro repaso
+});
+test('confirmar "Salir" en un repaso lo abandona y vuelve a Aprender', async () => {
+  const s = midReview();
+  const { screen, state } = await renderApp({ state: s, route: REVIEW });
+  await screen.getByRole('button', { name: 'Salir', exact: true }).click();
+  await expect.element(screen.getByText('¿Salir del repaso? Lo que respondiste no se guarda.')).toBeVisible();
+  await screen.getByRole('button', { name: 'Sí, salir' }).click();
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
+  await expect.poll(() => state().activeSession).toBeNull();
+  expect(state().wallet).toEqual(s.wallet);
+  expect(state().memory).toEqual(s.memory);
+});
+test('cambiar la meta diaria la guarda', async () => {
+  const store = memoryStore();
+  const { screen, state } = await renderApp({ store, route: ME });
+  await screen.getByText('2 lecciones').click();
+  await expect.poll(() => state().settings.dailyGoal).toBe(2);
+  await expect.poll(async () => (await store.load())?.settings.dailyGoal).toBe(2);
+});
+test('un respaldo dañado no cambia el avance', async () => {
+  const text = exportBackup(playFirstLesson(), new Date()).replace('"points":10', '"points":9999');
+  const { screen, state } = await renderApp({ route: ME });
+  const before = state();
+  await userEvent.upload(screen.getByTestId('backup-file'), backupFile(text));
+  await expect.element(screen.getByText('Este archivo está dañado.')).toBeVisible();
+  expect(state()).toEqual(before);
+});
+test('recuperar un respaldo válido reemplaza el avance tras confirmar', async () => {
+  onLessonDay();
+  const saved = done();
+  const { screen, state } = await renderApp({ route: ME });
+  await userEvent.upload(screen.getByTestId('backup-file'), backupFile(exportBackup(saved, new Date())));
+  await expect.element(screen.getByText('Esto reemplaza tu avance actual.')).toBeVisible();
+  expect(state().progress.lessons).toEqual({}); // todavía no cambia nada
+  await screen.getByRole('button', { name: 'Reemplazar' }).click();
+  await expect.poll(() => state()).toEqual({ ...saved, lastResult: null });
+});
+test('recordatorio de respaldo a los 14 días', async () => {
+  const { screen } = await renderApp({ state: backedUp(14), route: ME });
+  await expect.element(screen.getByText(REMINDER)).toBeVisible();
+});
+test('a los 13 días todavía no hay recordatorio', async () => {
+  const { screen } = await renderApp({ state: backedUp(13), route: ME });
+  await expect.element(screen.getByRole('button', { name: 'Guardar respaldo' })).toBeVisible();
+  await expect.element(screen.getByText(REMINDER)).not.toBeInTheDocument();
+});
+test('sin ningún respaldo, el recordatorio llega con cinco lecciones hechas y también se ve en Aprender', async () => {
+  const s = done();
+  const lessons = Object.fromEntries(
+    ['u01-l1', 'u01-l2', 'u01-l3', 'u01-l4', 'u01-l5'].map((id) => [id, { day: '2026-12-21', perfect: true }]),
+  );
+  const { screen } = await renderApp({ state: { ...s, progress: { ...s.progress, lessons } } });
+  await expect.element(screen.getByText(REMINDER)).toBeVisible();
+});
+test('guardar respaldo comparte un archivo de texto', async () => {
+  const share = vi.fn(async (_data: ShareData) => {});
+  stubShare(share);
+  const { screen, state } = await renderApp({ state: done(), route: ME });
+  await screen.getByRole('button', { name: 'Guardar respaldo' }).click();
+  await expect.poll(() => state().lastBackupDay).toBe(today);
+  expect(share).toHaveBeenCalledTimes(1);
+  const file = share.mock.calls[0][0].files![0];
+  expect(file.name).toBe(`polilingo-respaldo-${today}.txt`);
+  expect(file.type).toBe('text/plain');
+  expect(importBackup(await file.text())).toMatchObject({ ok: true });
+});
+test('cerrar la hoja de compartir no cuenta como respaldo', async () => {
+  const share = vi.fn(async (_data: ShareData) => {
+    throw new DOMException('cerrada', 'AbortError');
+  });
+  stubShare(share);
+  const createObjectURL = vi.spyOn(URL, 'createObjectURL');
+  const { screen, state } = await renderApp({ state: done(), route: ME });
+  await screen.getByRole('button', { name: 'Guardar respaldo' }).click();
+  await expect.poll(() => share.mock.calls.length).toBe(1);
+  await new Promise((resolve) => setTimeout(resolve, 50)); // deja que la pantalla termine de reaccionar al rechazo
+  expect(state().lastBackupDay).toBeNull();
+  expect(createObjectURL).not.toHaveBeenCalled(); // no hubo descarga
+});
+test('Yo muestra la versión de la app en un elemento propio', async () => {
+  const { screen } = await renderApp({ route: ME });
+  await expect.element(screen.getByText(`Versión ${__APP_VERSION__}`, { exact: true })).toBeVisible();
+});
+test('si el teléfono puede borrar el avance, Yo lo avisa', async () => {
+  const { screen } = await renderApp({ store: memoryStore(), route: ME }); // su persistent es falso
+  await expect.element(screen.getByText('Este teléfono puede borrar tu avance. Guarda un respaldo.')).toBeVisible();
+});
+test('con un avance anterior apartado, Yo ofrece recuperarlo y lo adopta tras confirmar', async () => {
+  onLessonDay();
+  const older = done(); // lo apartado: una lección hecha
+  const store: Store = {
+    load: async () => null,
+    save: async () => {},
+    persistent: true,
+    hadCorruptState: false,
+    hadNewerState: false,
+    setAside: older,
+    adoptSetAside: async () => older,
+  };
+  const { screen, state } = await renderApp({ store, route: ME });
+  await expect.element(screen.getByText('Hay un avance anterior guardado')).toBeVisible();
+  await screen.getByRole('button', { name: 'Recuperarlo' }).click();
+  await expect.element(screen.getByText('Esto reemplaza tu avance actual.')).toBeVisible();
+  expect(state().progress.lessons).toEqual({}); // todavía no cambia nada
+  await screen.getByRole('button', { name: 'Reemplazar' }).click();
+  await expect.poll(() => state()).toEqual({ ...older, lastResult: null });
+  await expect.element(screen.getByText('Hay un avance anterior guardado')).not.toBeInTheDocument();
+});
+
+// Propias. Los recuadros del encargo.
+
+test('un respaldo fechado más de dos días adelante se trata como vencido', async () => {
+  const { screen } = await renderApp({ state: backedUp(-3), route: ME });
+  await expect.element(screen.getByText(REMINDER)).toBeVisible();
+});
+test('un respaldo fechado hasta dos días adelante puede ser un viaje: no hay recordatorio', async () => {
+  const { screen } = await renderApp({ state: backedUp(-2), route: ME });
+  await expect.element(screen.getByRole('button', { name: 'Guardar respaldo' })).toBeVisible();
+  await expect.element(screen.getByText(REMINDER)).not.toBeInTheDocument();
+});
+test('recuperar un respaldo o lo apartado vuelve a calcular la racha', async () => {
+  setDay(new Date(2027, 2, 1, 12)); // meses después de la única lección: la racha de 1 ya se perdió
+  const saved = done();
+  expect(saved.streak.current).toBe(1);
+  const fromFile = async () => {
+    const { screen, state } = await renderApp({ route: ME });
+    await userEvent.upload(screen.getByTestId('backup-file'), backupFile(exportBackup(saved, new Date())));
+    return { screen, state };
+  };
+  const fromSetAside = async () => {
+    const store: Store = { ...memoryStore(), setAside: saved, adoptSetAside: async () => saved };
+    const { screen, state } = await renderApp({ store, route: ME });
+    await screen.getByRole('button', { name: 'Recuperarlo' }).click();
+    return { screen, state };
+  };
+  for (const recover of [fromFile, fromSetAside]) {
+    const { screen, state } = await recover();
+    await screen.getByRole('button', { name: 'Reemplazar' }).click();
+    await expect.poll(() => Object.keys(state().progress.lessons)).toEqual(['u01-l1']);
+    await expect.poll(() => state().streak).toMatchObject({ current: 0, best: 1 });
+    await expect.element(screen.getByText('Racha: 0 días', { exact: true })).toBeVisible();
+    await screen.unmount();
+  }
+});
+
+// Propias. La app vuelve a la vista otro día, con la pantalla abierta.
+
+// Sin conexión manda la fecha del teléfono, que es la que la prueba adelanta.
+const comeBackTomorrow = () => {
+  vi.spyOn(navigator, 'onLine', 'get').mockReturnValue(false);
+  setDay(new Date(`${addDays(today, 1)}T12:00:00`));
+  document.dispatchEvent(new Event('visibilitychange'));
+};
+
+test('al volver otro día, Aprender pone al día el recordatorio y el repaso', async () => {
+  const s = withDue(['u01-w01', 'u01-w02', 'u01-p01', 'u01-p02']);
+  const tomorrow = Object.fromEntries(Object.values(s.memory).map((m) => [m.itemId, { ...m, due: addDays(today, 1) }]));
+  const { screen } = await renderApp({ state: { ...s, memory: tomorrow, lastBackupDay: addDays(today, -13) } });
+  await expect.element(screen.getByText('Continuar')).toBeVisible();
+  await expect.element(screen.getByText(REMINDER)).not.toBeInTheDocument();
+  await expect.element(screen.getByText('Repaso del día')).not.toBeInTheDocument();
+  comeBackTomorrow();
+  await expect.element(screen.getByText(REMINDER)).toBeVisible();
+  await expect.element(screen.getByText('Repaso del día')).toBeVisible();
+});
+test('al volver otro día, el resultado de un repaso ofrece lo que venció', async () => {
+  const s = reviewed(['u01-w01', 'u01-w02', 'u01-p01', 'u01-p02']);
+  const ids = ['u01-w03', 'u01-w04', 'u01-w05', 'u01-w06'];
+  const memory = { ...s.memory, ...Object.fromEntries(ids.map((id) => [id, { ...due(id), due: addDays(today, 1) }])) };
+  const { screen } = await renderApp({ state: { ...s, memory }, route: { name: 'result' } });
+  await expect.element(screen.getByText('Repaso terminado')).toBeVisible();
+  await expect.element(screen.getByText('Otro repaso')).not.toBeInTheDocument();
+  comeBackTomorrow();
+  await expect.element(screen.getByText('Otro repaso')).toBeVisible();
+});
+
+// Propias. Lo que dice el encargo y sus pruebas no tocan.
+
+test('Yo muestra la racha actual y la mejor', async () => {
+  const s = done();
+  const { screen } = await renderApp({ state: { ...s, streak: { ...s.streak, current: 2, best: 9 } }, route: ME });
+  await expect.element(screen.getByText('Racha: 2 días', { exact: true })).toBeVisible();
+  await expect.element(screen.getByText('Mejor racha: 9 días', { exact: true })).toBeVisible();
+});
+test('los interruptores de escuchar y de hablar apagan y vuelven a encender, y se guarda', async () => {
+  const store = memoryStore();
+  const { screen, state } = await renderApp({ store, route: ME });
+  for (const [label, key] of [
+    ['Ejercicios de escuchar', 'listen'],
+    ['Ejercicios de hablar', 'speak'],
+  ] as const) {
+    const control = screen.getByRole('switch', { name: label });
+    await expect.element(control).toBeChecked();
+    await control.click();
+    await expect.element(control).not.toBeChecked();
+    await expect.poll(async () => (await store.load())?.settings[key]).toBe(false);
+    await control.click();
+    await expect.element(control).toBeChecked();
+    expect(state().settings[key]).toBe(true);
+  }
+});
+test('un archivo ajeno o de una versión más nueva dice por qué y no cambia nada', async () => {
+  const newer = exportBackup(done(), new Date()).replace('"schemaVersion":1', '"schemaVersion":2');
+  const { screen, state } = await renderApp({ route: ME });
+  const before = state();
+  for (const [text, message] of [
+    ['una lista de compras', 'Este archivo está dañado.'],
+    ['{"app":"otra"}', 'Este archivo no es de Polilingo.'],
+    [newer, 'Este respaldo es de una versión más nueva. Actualiza la app primero.'],
+  ]) {
+    await userEvent.upload(screen.getByTestId('backup-file'), backupFile(text));
+    await expect.element(screen.getByText(message, { exact: true })).toBeVisible();
+    await expect.element(screen.getByText('Esto reemplaza tu avance actual.')).not.toBeInTheDocument();
+  }
+  expect(state()).toEqual(before);
+});
+test('"Cancelar" deja el avance como estaba', async () => {
+  const { screen, state } = await renderApp({ route: ME });
+  const before = state();
+  await userEvent.upload(screen.getByTestId('backup-file'), backupFile(exportBackup(done(), new Date())));
+  await screen.getByRole('button', { name: 'Cancelar' }).click();
+  await expect.element(screen.getByText('Esto reemplaza tu avance actual.')).not.toBeInTheDocument();
+  expect(state()).toEqual(before);
+});
+test('sin poder compartir el archivo, o si compartir falla, el respaldo se descarga', async () => {
+  const failing = vi.fn(async (_data: ShareData) => {
+    throw new DOMException('no se pudo', 'NotAllowedError');
+  });
+  const unused = vi.fn(async (_data: ShareData) => {});
+  const downloads: { name: string; url: string }[] = [];
+  vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(function (this: HTMLAnchorElement) {
+    downloads.push({ name: this.download, url: this.href });
+  });
+  for (const [share, canShare] of [
+    [unused, false],
+    [failing, true],
+  ] as const) {
+    stubShare(share);
+    Object.defineProperty(navigator, 'canShare', { configurable: true, value: () => canShare });
+    const { screen, state } = await renderApp({ state: done(), route: ME });
+    await screen.getByRole('button', { name: 'Guardar respaldo' }).click();
+    await expect.poll(() => state().lastBackupDay).toBe(today);
+    await screen.unmount();
+  }
+  expect(unused).not.toHaveBeenCalled();
+  expect(failing).toHaveBeenCalledTimes(1);
+  expect(downloads.map(({ name }) => name)).toEqual([backupFileName(today), backupFileName(today)]);
+  expect(downloads.every(({ url }) => url.startsWith('blob:'))).toBe(true);
+});
+test('lo que ya no está en el contenido no cuenta para ofrecer el repaso', async () => {
+  const { screen } = await renderApp({ state: withDue(['u01-w01', 'u01-w02', 'u01-p01', 'u09-w01']) });
+  await expect.element(screen.getByText('Continuar')).toBeVisible();
+  await expect.element(screen.getByText('Repaso del día')).not.toBeInTheDocument();
+});
+test('entrar al repaso sin vencidos o con una lección guardada lleva a Aprender sin tocar nada', async () => {
+  const ids = ['u01-w01', 'u01-w02', 'u01-p01', 'u01-p02'];
+  const savedLesson = reduce(
+    withDue(ids),
+    { type: 'lessonStarted', lessonId: 'u01-l2', seed: 1, now: Date.now() },
+    testContent,
+  );
+  for (const s of [withDue(ids.slice(1)), savedLesson]) {
+    const { screen, state } = await renderApp({ state: s, route: REVIEW });
+    await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
+    expect(state()).toEqual(s);
+    await screen.unmount();
+  }
+});
+test('terminado un repaso, ni "Seguir" ni "atrás" dejan una entrada que empiece otro', async () => {
+  for (let i = 0; i < 3; i++) history.pushState(null, '', '#/'); // para que los "atrás" no salgan del historial propio
+  // Siete vencidos y un repaso de un ejercicio: al terminarlo quedan de sobra para que una entrada vieja arme otro.
+  const choose: Exercise = {
+    kind: 'choose',
+    id: 'review#1',
+    itemId: 'u01-w01',
+    direction: 'it-es',
+    prompt: 'ciao',
+    options: ['hola', 'pan', 'casa', 'sol'],
+    answer: 0,
+  };
+  const s = withDue(['u01-w01', 'u01-w02', 'u01-w03', 'u01-w04', 'u01-w05', 'u01-w06', 'u01-w07']);
+  const { screen, state } = await renderApp({
+    state: { ...s, activeSession: startSession(REVIEW_ID, 1, [choose], Date.now()) },
+  });
+  await screen.getByRole('button', { name: 'Repaso del día' }).click();
+  await screen.getByRole('button', { name: 'hola' }).click();
+  await screen.getByRole('button', { name: 'Comprobar' }).click();
+  await screen.getByRole('button', { name: 'Continuar' }).click();
+  await expect.element(screen.getByRole('button', { name: 'Otro repaso' })).toBeVisible();
+  await screen.getByRole('button', { name: 'Seguir' }).click();
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
+  // Con las salidas reemplazando la entrada, ni el resultado ni el repaso quedan atrás.
+  for (let i = 0; i < 2; i++) {
+    const moved = new Promise((resolve) => window.addEventListener('popstate', resolve, { once: true }));
+    history.back();
+    await moved;
+    await new Promise((resolve) => setTimeout(resolve, 100));
+    expect(parseRoute(location.hash)).toEqual({ name: 'learn' });
+  }
+  expect(state().activeSession).toBeNull();
+});

@@ -31,6 +31,23 @@ export function isVoicePaused(settings: Settings, now: number): boolean {
   return left > 0 && left <= VOICE_PAUSE_MS;
 }
 
+/** Una lección a medias. El repaso guardado no cuenta. */
+export function hasSavedLesson({ activeSession }: AppState): boolean {
+  return activeSession !== null && activeSession.lessonId !== REVIEW_ID;
+}
+
+/** Si hay vencidos suficientes para un repaso: la misma cuenta con la que se arma. */
+export function canReview(memory: AppState['memory'], content: Content, today: string): boolean {
+  return reviewItems(memory, content, today).length >= REVIEW_MIN;
+}
+
+/** Los vencidos que caben en un repaso. Lo que ya no está en el contenido no cuenta ni ocupa cupo. */
+function reviewItems(memory: AppState['memory'], content: Content, today: string): string[] {
+  const known = new Set(content.units.flatMap((unit) => [...unit.words, ...unit.phrases]).map((item) => item.id));
+  const inContent = Object.fromEntries(Object.entries(memory).filter(([itemId]) => known.has(itemId)));
+  return dueItems(inContent, today, REVIEW_SIZE);
+}
+
 export function reduce(state: AppState, action: Action, content: Content): AppState {
   switch (action.type) {
     case 'appOpened': {
@@ -51,11 +68,8 @@ export function reduce(state: AppState, action: Action, content: Content): AppSt
       return withSession(state, startSession(lesson.id, action.seed, exercises, action.now), action.phoneNow);
     }
     case 'reviewStarted': {
-      // Lo que ya no está en el contenido no cuenta ni ocupa cupo.
-      const known = new Set(content.units.flatMap((unit) => [...unit.words, ...unit.phrases]).map((item) => item.id));
-      const memory = Object.fromEntries(Object.entries(state.memory).filter(([itemId]) => known.has(itemId)));
-      const due = dueItems(memory, action.today, REVIEW_SIZE);
-      if (due.length < REVIEW_MIN) return state;
+      if (!canReview(state.memory, content, action.today)) return state;
+      const due = reviewItems(state.memory, content, action.today);
       const exercises = buildReview(due, content.units, makeRng(action.seed), voiceFor(state.settings, action.now));
       return withSession(state, startSession(REVIEW_ID, action.seed, exercises, action.now), action.phoneNow);
     }
