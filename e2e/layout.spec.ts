@@ -6,8 +6,8 @@ const HOME = '/polilingo/?debug=1&seed=1';
 const ME = `${HOME}#/yo`;
 const LESSON = `${HOME}#/leccion/u01-l1`;
 
-const fits = async (page: Page, width: number) =>
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+const fits = async (page: Page, width: number, where?: string) =>
+  expect(await page.evaluate(() => document.documentElement.scrollWidth), where).toBeLessThanOrEqual(width);
 // Hay una nota o un ejercicio a la vista
 const lessonShown = (page: Page) => expect(page.getByRole('button', { name: /^(Entendido|Comprobar)$/ })).toBeVisible();
 
@@ -30,18 +30,37 @@ for (const width of [360, 412]) {
     await fits(page, width); // Resultado
   });
 }
-// Con la letra grande del teléfono la barra de avance no puede empujar la pantalla.
-test('con la letra al 200 % una lección no se sale a lo ancho', async ({ page }) => {
-  await page.setViewportSize({ width: 360, height: 800 });
-  await page.goto(HOME);
-  await finishWelcome(page);
-  await page.goto(LESSON);
-  await lessonShown(page);
-  await page.evaluate(() => {
-    document.documentElement.style.fontSize = '200%';
+// Con la letra grande del teléfono nada puede empujar la pantalla. Se recorren enteras dos lecciones, la primera y una
+// con nota, midiendo la nota, cada ejercicio y el resultado.
+for (const width of [360, 412]) {
+  test(`con la letra al 200 % las lecciones no se salen a lo ancho a ${width} px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto(HOME);
+    await finishWelcome(page);
+    const understood = page.getByRole('button', { name: 'Entendido' });
+    let notes = 0;
+    for (const lessonId of ['u01-l1', 'u01-l2']) {
+      await page.goto(`${HOME}#/leccion/${lessonId}`);
+      await lessonShown(page);
+      await page.evaluate(() => {
+        document.documentElement.style.fontSize = '200%';
+      });
+      while (await understood.isVisible()) {
+        await fits(page, width, `${lessonId}, nota`);
+        notes++;
+        await understood.click();
+        await lessonShown(page);
+      }
+      for (let i = 1; i <= 15; i++) {
+        await fits(page, width, `${lessonId}, ejercicio ${i}`);
+        await answerCurrent(page, 'right');
+      }
+      await expect(page.getByText('Lección terminada')).toBeVisible();
+      await fits(page, width, `${lessonId}, resultado`);
+    }
+    expect(notes).toBeGreaterThan(0); // que la nota se haya medido de verdad
   });
-  await fits(page, 360);
-});
+}
 test('controles de al menos 48 px y letra de al menos 17 px', async ({ page }) => {
   test.setTimeout(90_000); // mide cada pantalla con tres tamaños de letra
   const bodyFont = () => page.evaluate(() => parseFloat(getComputedStyle(document.body).fontSize));

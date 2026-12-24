@@ -2,13 +2,54 @@
 // (e2e/serve.mjs), que cambia de una carpeta a la otra; no usa el de `npm run preview`.
 import { expect, test, type APIRequestContext, type Page } from '@playwright/test';
 import { execSync, spawn, type ChildProcess } from 'node:child_process';
+import { addDays, dayKey } from '../src/engine/calendar';
+import { initialState, type AppState } from '../src/storage/state';
 import { seedState } from './helpers';
 
 const PORT = 4174;
 const ORIGIN = `http://localhost:${PORT}`;
+
+/** Un estado con avance que se pueda perder: dos lecciones hechas, puntos y racha de dos días (ayer y anteayer). */
+function startedState(): AppState {
+  const base = initialState();
+  const yesterday = addDays(dayKey(new Date()), -1);
+  const dayBefore = addDays(yesterday, -1);
+  const played = { lessons: 1, reviews: 0, goalRewarded: true };
+  return {
+    ...base,
+    settings: { ...base.settings, onboarded: true },
+    progress: {
+      ...base.progress,
+      lessons: { 'u01-l1': { day: dayBefore, perfect: true }, 'u01-l2': { day: yesterday, perfect: false } },
+    },
+    memory: {
+      'u01-w01': {
+        itemId: 'u01-w01',
+        due: yesterday,
+        last: dayBefore,
+        stability: 1,
+        stabilityFast: 1,
+        difficulty: 5,
+        reps: 1,
+        lapses: 0,
+        failed: false,
+      },
+    },
+    wallet: { ...base.wallet, points: 20, moves: 23 },
+    activity: { [dayBefore]: played, [yesterday]: played },
+  };
+}
 // El estado guardado de partida. Cada Etapa que sube su versión pone aquí `e2e/fixtures/state-vN.json` de la anterior.
-// En la Etapa 1 no hay versión anterior: parte de la bienvenida.
-const START: unknown = undefined;
+// En la Etapa 1 no hay versión anterior: es un estado de la versión actual.
+const START = startedState();
+// Lo que no se puede perder. La racha la calcula la app al abrirse, a partir de los días jugados.
+const AVANCE = {
+  progress: { lessons: START.progress.lessons },
+  memory: START.memory,
+  wallet: { points: 20, moves: 23 },
+  activity: START.activity,
+  streak: { current: 2 },
+};
 let server: ChildProcess;
 
 test.beforeAll(async () => {
@@ -57,7 +98,7 @@ async function publishVersionB(page: Page, request: APIRequestContext) {
 }
 
 test('actualizar a una versión nueva no pierde el avance', async ({ page, request }) => {
-  if (START !== undefined) await seedState(page, START, ORIGIN);
+  await seedState(page, START, ORIGIN);
   await page.goto(`${ORIGIN}/polilingo/?debug=1`);
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
@@ -66,8 +107,11 @@ test('actualizar a una versión nueva no pierde el avance', async ({ page, reque
   await page.evaluate(() => window.__polilingo!.finishOnboarding());
   await page.goto(`${ORIGIN}/polilingo/?debug=1#/yo`);
   await expect(page.getByText('Versión a', { exact: true })).toBeVisible();
+  // La app recalcula la racha al abrirse, un instante después de mostrarse.
+  await expect.poll(() => page.evaluate(() => window.__polilingo!.state().streak.current)).toBe(2);
   const before = await page.evaluate(() => window.__polilingo!.state());
   expect(before.settings.onboarded).toBe(true);
+  expect(before).toMatchObject(AVANCE);
 
   await request.post(`${ORIGIN}/__swap`, { data: { dir: 'dist-b' } });
   await page.reload();
@@ -75,7 +119,9 @@ test('actualizar a una versión nueva no pierde el avance', async ({ page, reque
   await expect(page.getByText('Versión a', { exact: true })).toBeVisible(); // no se actualizó sola
   await page.getByRole('button', { name: 'Actualizar' }).click();
   await expect(page.getByText('Versión b', { exact: true })).toBeVisible({ timeout: 15_000 });
-  expect(await page.evaluate(() => window.__polilingo!.state())).toEqual(before);
+  const after = await page.evaluate(() => window.__polilingo!.state());
+  expect(after).toMatchObject(AVANCE);
+  expect(after).toEqual(before);
 });
 
 // En la primera visita la página se abrió sin service worker, y el plugin no avisa del cambio de control.

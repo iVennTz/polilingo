@@ -203,7 +203,8 @@ p a[href] {
 
 .match {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  /* Con `1fr` una columna no baja del ancho de su palabra más larga, y con letra grande se sale de la pantalla. */
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space);
 }
 
@@ -214,6 +215,11 @@ p a[href] {
 
 .match .button {
   width: 100%;
+  /* El relleno de los lados no crece con la letra: con dos columnas, se comería el espacio de las palabras. */
+  padding-inline: min(var(--space), 8px);
+  /* La palabra que no cabe se corta: con guion si el teléfono sabe separar su idioma y, si no, donde alcance. */
+  hyphens: auto;
+  overflow-wrap: anywhere;
 }
 
 .order-answer {
