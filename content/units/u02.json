@@ -1,0 +1,786 @@
+{
+  "id": "u02",
+  "stage": 1,
+  "order": 2,
+  "titleEs": "La familia",
+  "titleIt": "La famiglia",
+  "situationEs": "Muestras una foto de tu familia y cuentas quién es quién.",
+  "words": [
+    {
+      "id": "u02-w01",
+      "it": "mio",
+      "es": "mi, mío",
+      "pos": "adj",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-w02",
+      "it": "figlio",
+      "es": "hijo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u02-w03",
+      "it": "mia",
+      "es": "mi, mía",
+      "pos": "adj",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-w04",
+      "it": "sorella",
+      "es": "hermana",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u02-w05",
+      "it": "questa",
+      "es": "esta",
+      "pos": "other"
+    },
+    {
+      "id": "u02-w06",
+      "it": "mamma",
+      "es": "mamá",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u02-w07",
+      "it": "bello",
+      "es": "lindo",
+      "pos": "adj"
+    },
+    {
+      "id": "u02-w08",
+      "it": "famiglia",
+      "es": "familia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u02-w09",
+      "it": "chi",
+      "es": "quién",
+      "pos": "other"
+    },
+    {
+      "id": "u02-w10",
+      "it": "regalo",
+      "es": "regalo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u02-w11",
+      "it": "anche",
+      "es": "también",
+      "pos": "adv"
+    },
+    {
+      "id": "u02-w12",
+      "it": "fratello",
+      "es": "hermano",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u02-w13",
+      "it": "nipote",
+      "es": "sobrina, nieta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u02-w14",
+      "it": "zia",
+      "es": "tía",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u02-w15",
+      "it": "nonna",
+      "es": "abuela",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u02-w16",
+      "it": "affettuoso",
+      "es": "cariñoso",
+      "pos": "adj"
+    },
+    {
+      "id": "u02-w17",
+      "it": "ecco",
+      "es": "aquí tienes, aquí está",
+      "pos": "adv"
+    },
+    {
+      "id": "u02-w18",
+      "it": "foto",
+      "es": "foto",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u02-w19",
+      "it": "nonno",
+      "es": "abuelo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u02-w20",
+      "it": "ti voglio bene",
+      "es": "te quiero",
+      "pos": "expr"
+    },
+    {
+      "id": "u02-w21",
+      "it": "ho",
+      "es": "tengo",
+      "pos": "verb",
+      "noteId": "u02-n2"
+    },
+    {
+      "id": "u02-w22",
+      "it": "hai",
+      "es": "tienes",
+      "pos": "verb",
+      "noteId": "u02-n2"
+    },
+    {
+      "id": "u02-w23",
+      "it": "cane",
+      "es": "perro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u02-w24",
+      "it": "gatto",
+      "es": "gato",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u02-w25",
+      "it": "ha",
+      "es": "tiene",
+      "pos": "verb",
+      "noteId": "u02-n2"
+    },
+    {
+      "id": "u02-w26",
+      "it": "grande",
+      "es": "grande",
+      "pos": "adj"
+    },
+    {
+      "id": "u02-w27",
+      "it": "bambino",
+      "es": "niño",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u02-w28",
+      "it": "piccolo",
+      "es": "pequeño",
+      "pos": "adj"
+    },
+    {
+      "id": "u02-w29",
+      "it": "tuo",
+      "es": "tu, tuyo",
+      "pos": "adj",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-w30",
+      "it": "figlia",
+      "es": "hija",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u02-w31",
+      "it": "simpatico",
+      "es": "simpático",
+      "pos": "adj"
+    },
+    {
+      "id": "u02-w32",
+      "it": "siamo",
+      "es": "somos, estamos",
+      "pos": "verb"
+    },
+    {
+      "id": "u02-w33",
+      "it": "tutti",
+      "es": "todos",
+      "pos": "other"
+    },
+    {
+      "id": "u02-w34",
+      "it": "insieme",
+      "es": "juntos",
+      "pos": "adv"
+    },
+    {
+      "id": "u02-w35",
+      "it": "abbraccio",
+      "es": "abrazo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u02-w36",
+      "it": "genitori",
+      "es": "papás, padres",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u02-w37",
+      "it": "cugino",
+      "es": "primo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u02-w38",
+      "it": "sempre",
+      "es": "siempre",
+      "pos": "adv"
+    },
+    {
+      "id": "u02-w39",
+      "it": "felice",
+      "es": "feliz",
+      "pos": "adj"
+    },
+    {
+      "id": "u02-w40",
+      "it": "amica",
+      "es": "amiga",
+      "pos": "noun",
+      "gender": "f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u02-p01",
+      "it": "Mio figlio si chiama Pablo.",
+      "es": "Mi hijo se llama Pablo.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w25", "u02-w01", "u02-w02"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p02",
+      "it": "Pamela è mia sorella.",
+      "es": "Pamela es mi hermana.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u02-w03", "u02-w04"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p03",
+      "it": "Questa è Lina, la mia mamma.",
+      "es": "Esta es Lina, mi mamá.",
+      "acceptsIt": ["Questa è Lina, mia mamma."],
+      "acceptsEs": ["Esta es Lina, mi madre.", "Ella es Lina, mi mamá.", "Ella es Lina, mi madre."],
+      "wordIds": ["u01-w29", "u02-w03", "u02-w05", "u02-w06"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p04",
+      "it": "Che bella famiglia!",
+      "es": "¡Qué linda familia!",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "¡Qué bonita familia!",
+        "¡Qué bella familia!",
+        "¡Qué hermosa familia!",
+        "¡Qué familia más linda!",
+        "¡Qué familia tan linda!",
+        "¡Qué familia más bonita!",
+        "¡Qué familia tan bonita!"
+      ],
+      "wordIds": ["u02-w07", "u02-w08"],
+      "register": "neutral"
+    },
+    {
+      "id": "u02-p05",
+      "it": "E Gabriel, chi è?",
+      "es": "¿Y Gabriel quién es?",
+      "acceptsIt": ["E chi è Gabriel?"],
+      "acceptsEs": ["¿Y quién es Gabriel?"],
+      "wordIds": ["u01-w29", "u02-w09"],
+      "register": "neutral"
+    },
+    {
+      "id": "u02-p06",
+      "it": "È un regalo di Pablo!",
+      "es": "¡Es un regalo de Pablo!",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u02-w10"],
+      "register": "neutral"
+    },
+    {
+      "id": "u02-p07",
+      "it": "Anche Claudio è mio figlio.",
+      "es": "Claudio también es mi hijo.",
+      "acceptsIt": [],
+      "acceptsEs": ["También Claudio es mi hijo.", "Claudio es mi hijo también."],
+      "wordIds": ["u01-w29", "u02-w01", "u02-w02", "u02-w11"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p08",
+      "it": "Juan Gabriel è mio fratello.",
+      "es": "Juan Gabriel es mi hermano.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u02-w01", "u02-w12"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p09",
+      "it": "Claudia è mia nipote.",
+      "es": "Claudia es mi sobrina.",
+      "acceptsIt": [],
+      "acceptsEs": ["Claudia es mi nieta."],
+      "wordIds": ["u01-w29", "u02-w03", "u02-w13"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p10",
+      "it": "Zia Ximena, come stai?",
+      "es": "Tía Ximena, ¿cómo estás?",
+      "acceptsIt": ["Come stai, zia Ximena?", "Zia Ximena, tu come stai?"],
+      "acceptsEs": ["¿Cómo estás, tía Ximena?", "Tía Ximena, ¿cómo estás tú?", "Tía Ximena, ¿tú cómo estás?"],
+      "wordIds": ["u01-w12", "u02-w14"],
+      "register": "tu"
+    },
+    {
+      "id": "u02-p11",
+      "it": "La nonna è molto affettuosa.",
+      "es": "La abuela es muy cariñosa.",
+      "acceptsIt": [],
+      "acceptsEs": ["La abuela es muy afectuosa.", "La abuelita es muy cariñosa."],
+      "wordIds": ["u01-w14", "u01-w29", "u02-w15", "u02-w16"],
+      "register": "neutral"
+    },
+    {
+      "id": "u02-p12",
+      "it": "Ecco una foto del nonno!",
+      "es": "¡Aquí tienes una foto del abuelo!",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "¡Aquí está una foto del abuelo!",
+        "¡Aquí hay una foto del abuelo!",
+        "¡Aquí tiene una foto del abuelo!",
+        "¡Aquí va una foto del abuelo!",
+        "¡Esta es una foto del abuelo!",
+        "¡Aquí tienes una foto del abuelito!"
+      ],
+      "wordIds": ["u02-w17", "u02-w18", "u02-w19"],
+      "register": "neutral"
+    },
+    {
+      "id": "u02-p13",
+      "it": "Ti voglio bene, mamma!",
+      "es": "¡Te quiero, mamá!",
+      "acceptsIt": ["Mamma, ti voglio bene!"],
+      "acceptsEs": ["¡Mamá, te quiero!", "¡Te quiero mucho, mamá!", "¡Mamá, te quiero mucho!"],
+      "wordIds": ["u01-w15", "u02-w06", "u02-w20"],
+      "register": "tu"
+    },
+    {
+      "id": "u02-p14",
+      "it": "Ho un fratello e una sorella.",
+      "es": "Tengo un hermano y una hermana.",
+      "acceptsIt": ["Io ho un fratello e una sorella."],
+      "acceptsEs": ["Yo tengo un hermano y una hermana."],
+      "wordIds": ["u02-w04", "u02-w12", "u02-w21"],
+      "register": "neutral",
+      "noteId": "u02-n2"
+    },
+    {
+      "id": "u02-p15",
+      "it": "Hai un cane o un gatto?",
+      "es": "¿Tienes un perro o un gato?",
+      "acceptsIt": ["Tu hai un cane o un gatto?"],
+      "acceptsEs": [
+        "¿Tú tienes un perro o un gato?",
+        "¿Tienes tú un perro o un gato?",
+        "¿Tienes perro o gato?",
+        "¿Tú tienes perro o gato?"
+      ],
+      "wordIds": ["u02-w22", "u02-w23", "u02-w24"],
+      "register": "tu",
+      "noteId": "u02-n2"
+    },
+    {
+      "id": "u02-p16",
+      "it": "Lei ha figli, signora?",
+      "es": "¿Usted tiene hijos, señora?",
+      "acceptsIt": [
+        "Ha figli, signora?",
+        "Signora, Lei ha figli?",
+        "Signora, ha figli?",
+        "Lei ha dei figli, signora?",
+        "Ha dei figli, signora?",
+        "Signora, ha dei figli?",
+        "Signora, Lei ha dei figli?"
+      ],
+      "acceptsEs": [
+        "¿Tiene hijos, señora?",
+        "¿Tiene usted hijos, señora?",
+        "Señora, ¿usted tiene hijos?",
+        "Señora, ¿tiene hijos?",
+        "Señora, ¿tiene usted hijos?"
+      ],
+      "wordIds": ["u01-w03", "u01-w16", "u02-w02", "u02-w25"],
+      "register": "lei",
+      "noteId": "u02-n2"
+    },
+    {
+      "id": "u02-p17",
+      "it": "Claudia e Gabriel sono i miei nipoti.",
+      "es": "Claudia y Gabriel son mis sobrinos.",
+      "acceptsIt": [
+        "Gabriel e Claudia sono i miei nipoti.",
+        "I miei nipoti sono Claudia e Gabriel.",
+        "Claudia e Gabriel sono miei nipoti.",
+        "Gabriel e Claudia sono miei nipoti."
+      ],
+      "acceptsEs": [
+        "Gabriel y Claudia son mis sobrinos.",
+        "Mis sobrinos son Claudia y Gabriel.",
+        "Claudia y Gabriel son mis nietos.",
+        "Gabriel y Claudia son mis nietos.",
+        "Mis nietos son Claudia y Gabriel."
+      ],
+      "wordIds": ["u01-w27", "u02-w01", "u02-w13"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p18",
+      "it": "La mia famiglia è grande.",
+      "es": "Mi familia es grande.",
+      "acceptsIt": ["È grande la mia famiglia."],
+      "acceptsEs": ["Es grande mi familia."],
+      "wordIds": ["u01-w29", "u02-w03", "u02-w08", "u02-w26"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p19",
+      "it": "Il bambino è molto piccolo.",
+      "es": "El niño es muy pequeño.",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "El niño es muy chico.",
+        "El niño es muy chiquito.",
+        "El bebé es muy pequeño.",
+        "La guagua es muy chica.",
+        "La guagua es muy pequeña."
+      ],
+      "wordIds": ["u01-w14", "u01-w29", "u02-w27", "u02-w28"],
+      "register": "neutral"
+    },
+    {
+      "id": "u02-p20",
+      "it": "Tua figlia è simpatica!",
+      "es": "¡Tu hija es simpática!",
+      "acceptsIt": ["È simpatica tua figlia!"],
+      "acceptsEs": ["¡Es simpática tu hija!"],
+      "wordIds": ["u01-w29", "u02-w29", "u02-w30", "u02-w31"],
+      "register": "tu",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p21",
+      "it": "Siamo tutti insieme!",
+      "es": "¡Estamos todos juntos!",
+      "acceptsIt": ["Noi siamo tutti insieme!"],
+      "acceptsEs": ["¡Nosotros estamos todos juntos!", "¡Todos estamos juntos!"],
+      "wordIds": ["u02-w32", "u02-w33", "u02-w34"],
+      "register": "neutral"
+    },
+    {
+      "id": "u02-p22",
+      "it": "Un abbraccio, a presto!",
+      "es": "¡Un abrazo, hasta pronto!",
+      "acceptsIt": ["A presto, un abbraccio!"],
+      "acceptsEs": ["¡Hasta pronto, un abrazo!", "¡Un abrazo, nos vemos pronto!"],
+      "wordIds": ["u01-w11", "u02-w35"],
+      "register": "neutral"
+    },
+    {
+      "id": "u02-p23",
+      "it": "I tuoi genitori sono molto simpatici!",
+      "es": "¡Tus papás son muy simpáticos!",
+      "acceptsIt": ["Sono molto simpatici i tuoi genitori!"],
+      "acceptsEs": [
+        "¡Tus padres son muy simpáticos!",
+        "¡Son muy simpáticos tus papás!",
+        "¡Son muy simpáticos tus padres!"
+      ],
+      "wordIds": ["u01-w14", "u01-w27", "u02-w29", "u02-w31", "u02-w36"],
+      "register": "tu",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p24",
+      "it": "Mio cugino è sempre gentile.",
+      "es": "Mi primo siempre es amable.",
+      "acceptsIt": [],
+      "acceptsEs": ["Mi primo es siempre amable.", "Mi primo siempre es gentil.", "Mi primo es siempre gentil."],
+      "wordIds": ["u01-w29", "u01-w30", "u02-w01", "u02-w37", "u02-w38"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p25",
+      "it": "Sono felice con la mia famiglia.",
+      "es": "Soy feliz con mi familia.",
+      "acceptsIt": ["Io sono felice con la mia famiglia.", "Con la mia famiglia sono felice."],
+      "acceptsEs": [
+        "Yo soy feliz con mi familia.",
+        "Estoy feliz con mi familia.",
+        "Yo estoy feliz con mi familia.",
+        "Con mi familia soy feliz.",
+        "Con mi familia estoy feliz."
+      ],
+      "wordIds": ["u01-w27", "u02-w03", "u02-w08", "u02-w39"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    },
+    {
+      "id": "u02-p26",
+      "it": "La mia amica si chiama Marta.",
+      "es": "Mi amiga se llama Marta.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w25", "u02-w03", "u02-w40"],
+      "register": "neutral",
+      "noteId": "u02-n1"
+    }
+  ],
+  "dialogue": {
+    "id": "u02-d",
+    "titleEs": "Una foto de familia",
+    "lines": [
+      {
+        "speaker": "Marta",
+        "it": "Che bella foto! È la tua famiglia?",
+        "es": "¡Qué linda foto! ¿Es tu familia?"
+      },
+      {
+        "speaker": "Poli",
+        "it": "Sì, siamo tutti insieme! Questa è mia mamma, Lina.",
+        "es": "Sí, ¡estamos todos juntos! Esta es mi mamá, Lina."
+      },
+      {
+        "speaker": "Marta",
+        "it": "E lui chi è?",
+        "es": "¿Y él quién es?"
+      },
+      {
+        "speaker": "Poli",
+        "it": "È Juan Gabriel, mio fratello. E loro sono Pamela e Ximena, le mie sorelle.",
+        "es": "Es Juan Gabriel, mi hermano. Y ellas son Pamela y Ximena, mis hermanas."
+      },
+      {
+        "speaker": "Marta",
+        "it": "Hai figli, Poli?",
+        "es": "¿Tienes hijos, Poli?"
+      },
+      {
+        "speaker": "Poli",
+        "it": "Sì, Pablo e Claudio. Eccoli!",
+        "es": "Sí, Pablo y Claudio. ¡Aquí están!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Come sono simpatici! E loro chi sono?",
+        "es": "¡Qué simpáticos son! ¿Y ellos quiénes son?"
+      },
+      {
+        "speaker": "Poli",
+        "it": "Claudia e Gabriel, i miei nipoti.",
+        "es": "Claudia y Gabriel, mis sobrinos."
+      },
+      {
+        "speaker": "Marta",
+        "it": "Hai una famiglia bellissima!",
+        "es": "¡Tienes una familia hermosa!"
+      },
+      {
+        "speaker": "Poli",
+        "it": "Grazie! Voglio molto bene a tutti.",
+        "es": "¡Gracias! Los quiero mucho a todos."
+      }
+    ],
+    "questions": [
+      {
+        "id": "u02-q1",
+        "promptEs": "¿Qué están mirando Marta y Poli?",
+        "options": ["Una foto", "Un cuadro", "Una carta"],
+        "answer": 0
+      },
+      {
+        "id": "u02-q2",
+        "promptEs": "¿A quién presenta Poli primero?",
+        "options": ["A su hermano", "A sus hijos", "A su mamá"],
+        "answer": 2
+      },
+      {
+        "id": "u02-q3",
+        "promptEs": "¿Cuál de estas cosas le pregunta Marta a Poli?",
+        "options": ["De dónde es", "Si tiene hijos", "Si tiene un perro"],
+        "answer": 1
+      },
+      {
+        "id": "u02-q4",
+        "promptEs": "¿Qué dice Marta de la familia de Poli?",
+        "options": ["Que es muy grande", "Que es hermosa", "Que es pequeña"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u02-n1",
+      "titleEs": "Mi hijo, mi familia: mio y mia",
+      "bodyEs": "En general, mio y mia llevan artículo: il mio regalo, la mia famiglia. Con un solo pariente normalmente se quita: mio figlio, mia sorella. Con mamma y papà valen las dos formas: mia mamma o la mia mamma. Con varios parientes el artículo vuelve, y el plural es miei y mie: i miei nipoti, le mie sorelle. Con «tu» es igual: tuo, tua, i tuoi. Nipote es sobrina, sobrino, nieta o nieto: lo aclara la conversación.",
+      "examples": [
+        {
+          "it": "Mio fratello è molto gentile.",
+          "es": "Mi hermano es muy amable."
+        },
+        {
+          "it": "Mia zia si chiama Anna.",
+          "es": "Mi tía se llama Anna."
+        },
+        {
+          "it": "Le mie sorelle sono simpatiche.",
+          "es": "Mis hermanas son simpáticas."
+        }
+      ]
+    },
+    {
+      "id": "u02-n2",
+      "titleEs": "Tengo, tienes, tiene: ho, hai, ha",
+      "bodyEs": "Ho es «tengo», hai es «tienes» y ha es «tiene», también cuando hablas de usted. La h no suena, pero hay que escribirla: sin ella son otras palabras. Por ejemplo, o es «o» y a es «a».",
+      "examples": [
+        {
+          "it": "Ho una sorella.",
+          "es": "Tengo una hermana."
+        },
+        {
+          "it": "Hai figli?",
+          "es": "¿Tienes hijos?"
+        },
+        {
+          "it": "Marta ha un gatto.",
+          "es": "Marta tiene un gato."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u02-l1",
+      "kind": "content",
+      "wordIds": [
+        "u02-w01",
+        "u02-w02",
+        "u02-w03",
+        "u02-w04",
+        "u02-w20",
+        "u02-w06",
+        "u02-w07",
+        "u02-w08",
+        "u02-w09",
+        "u02-w10"
+      ],
+      "phraseIds": ["u02-p01", "u02-p02", "u02-p13", "u02-p04", "u02-p05", "u02-p06"],
+      "noteIds": ["u02-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u02-l2",
+      "kind": "content",
+      "wordIds": [
+        "u02-w05",
+        "u02-w11",
+        "u02-w12",
+        "u02-w13",
+        "u02-w14",
+        "u02-w15",
+        "u02-w16",
+        "u02-w17",
+        "u02-w18",
+        "u02-w19"
+      ],
+      "phraseIds": ["u02-p03", "u02-p07", "u02-p08", "u02-p09", "u02-p10", "u02-p11", "u02-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u02-l3",
+      "kind": "content",
+      "wordIds": [
+        "u02-w21",
+        "u02-w22",
+        "u02-w23",
+        "u02-w24",
+        "u02-w25",
+        "u02-w26",
+        "u02-w27",
+        "u02-w28",
+        "u02-w29",
+        "u02-w30",
+        "u02-w31"
+      ],
+      "phraseIds": ["u02-p14", "u02-p15", "u02-p16", "u02-p17", "u02-p18", "u02-p19", "u02-p20"],
+      "noteIds": ["u02-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u02-l4",
+      "kind": "content",
+      "wordIds": ["u02-w32", "u02-w33", "u02-w34", "u02-w35", "u02-w36", "u02-w37", "u02-w38", "u02-w39", "u02-w40"],
+      "phraseIds": ["u02-p21", "u02-p22", "u02-p23", "u02-p24", "u02-p25", "u02-p26"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u02-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ]
+}

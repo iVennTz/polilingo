@@ -1,0 +1,770 @@
+{
+  "id": "u01",
+  "stage": 1,
+  "order": 1,
+  "titleEs": "Saludos y presentarse",
+  "titleIt": "Saluti e presentazioni",
+  "situationEs": "Conoces a alguien: saludas, dices tu nombre y preguntas el suyo.",
+  "words": [
+    {
+      "id": "u01-w01",
+      "it": "ciao",
+      "es": "hola, chao",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w02",
+      "it": "buongiorno",
+      "es": "buenos días",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w03",
+      "it": "signora",
+      "es": "señora",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u01-w04",
+      "it": "buonasera",
+      "es": "buenas tardes o noches (al saludar)",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w05",
+      "it": "signore",
+      "es": "señor",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u01-w06",
+      "it": "grazie",
+      "es": "gracias",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w07",
+      "it": "arrivederci",
+      "es": "hasta luego",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w08",
+      "it": "buonanotte",
+      "es": "buenas noches (al irse a dormir)",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w09",
+      "it": "a domani",
+      "es": "hasta mañana",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w10",
+      "it": "prego",
+      "es": "de nada",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w11",
+      "it": "a presto",
+      "es": "hasta pronto",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w12",
+      "it": "come stai?",
+      "es": "¿cómo estás?",
+      "pos": "expr",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-w13",
+      "it": "come sta?",
+      "es": "¿cómo está usted?",
+      "pos": "expr",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-w14",
+      "it": "molto",
+      "es": "muy, mucho",
+      "pos": "adv"
+    },
+    {
+      "id": "u01-w15",
+      "it": "bene",
+      "es": "bien",
+      "pos": "adv"
+    },
+    {
+      "id": "u01-w16",
+      "it": "Lei",
+      "es": "usted",
+      "pos": "other",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-w17",
+      "it": "sto",
+      "es": "estoy",
+      "pos": "verb"
+    },
+    {
+      "id": "u01-w18",
+      "it": "così così",
+      "es": "más o menos",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w19",
+      "it": "tu",
+      "es": "tú",
+      "pos": "other",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-w20",
+      "it": "sì",
+      "es": "sí",
+      "pos": "adv"
+    },
+    {
+      "id": "u01-w21",
+      "it": "per favore",
+      "es": "por favor",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w22",
+      "it": "scusi",
+      "es": "disculpe",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w23",
+      "it": "mi chiamo",
+      "es": "me llamo",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w24",
+      "it": "ti chiami",
+      "es": "te llamas",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w25",
+      "it": "si chiama",
+      "es": "se llama",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w26",
+      "it": "piacere",
+      "es": "mucho gusto",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w27",
+      "it": "sono",
+      "es": "soy, son",
+      "pos": "verb",
+      "noteId": "u01-n2"
+    },
+    {
+      "id": "u01-w28",
+      "it": "sei",
+      "es": "eres",
+      "pos": "verb",
+      "noteId": "u01-n2"
+    },
+    {
+      "id": "u01-w29",
+      "it": "è",
+      "es": "es",
+      "pos": "verb",
+      "noteId": "u01-n2"
+    },
+    {
+      "id": "u01-w30",
+      "it": "gentile",
+      "es": "amable",
+      "pos": "adj"
+    },
+    {
+      "id": "u01-w31",
+      "it": "di dove",
+      "es": "de dónde",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w32",
+      "it": "cileno",
+      "es": "chileno",
+      "pos": "adj"
+    },
+    {
+      "id": "u01-w33",
+      "it": "parlo",
+      "es": "hablo",
+      "pos": "verb"
+    },
+    {
+      "id": "u01-w34",
+      "it": "un po'",
+      "es": "un poco",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w35",
+      "it": "italiano",
+      "es": "italiano (idioma)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u01-w36",
+      "it": "non",
+      "es": "no (antes de un verbo)",
+      "pos": "adv"
+    },
+    {
+      "id": "u01-w37",
+      "it": "capisco",
+      "es": "entiendo",
+      "pos": "verb"
+    },
+    {
+      "id": "u01-w38",
+      "it": "può ripetere?",
+      "es": "¿puede repetir?",
+      "pos": "expr"
+    },
+    {
+      "id": "u01-w39",
+      "it": "spagnolo",
+      "es": "español (idioma)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u01-w40",
+      "it": "benvenuto",
+      "es": "bienvenido",
+      "pos": "adj"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u01-p01",
+      "it": "Ciao, Poli!",
+      "es": "¡Hola, Poli!",
+      "acceptsIt": [],
+      "acceptsEs": ["¡Chao, Poli!", "¡Adiós, Poli!"],
+      "wordIds": ["u01-w01"],
+      "register": "tu"
+    },
+    {
+      "id": "u01-p02",
+      "it": "Buongiorno, signora!",
+      "es": "¡Buenos días, señora!",
+      "acceptsIt": ["Signora, buongiorno!"],
+      "acceptsEs": ["¡Buen día, señora!", "¡Señora, buenos días!"],
+      "wordIds": ["u01-w02", "u01-w03"],
+      "register": "lei"
+    },
+    {
+      "id": "u01-p03",
+      "it": "Buonasera, signore!",
+      "es": "¡Buenas tardes, señor!",
+      "acceptsIt": ["Signore, buonasera!"],
+      "acceptsEs": ["¡Buenas noches, señor!", "¡Señor, buenas tardes!", "¡Señor, buenas noches!"],
+      "wordIds": ["u01-w04", "u01-w05"],
+      "register": "lei"
+    },
+    {
+      "id": "u01-p04",
+      "it": "Grazie e arrivederci!",
+      "es": "¡Gracias y hasta luego!",
+      "acceptsIt": ["Arrivederci e grazie!"],
+      "acceptsEs": [
+        "¡Gracias y adiós!",
+        "¡Gracias y hasta la vista!",
+        "¡Hasta luego y gracias!",
+        "¡Gracias y chao!",
+        "¡Gracias y nos vemos!"
+      ],
+      "wordIds": ["u01-w06", "u01-w07"],
+      "register": "neutral"
+    },
+    {
+      "id": "u01-p05",
+      "it": "Buonanotte, a domani!",
+      "es": "¡Buenas noches, hasta mañana!",
+      "acceptsIt": ["A domani, buonanotte!"],
+      "acceptsEs": ["¡Hasta mañana, buenas noches!", "¡Buenas noches, nos vemos mañana!"],
+      "wordIds": ["u01-w08", "u01-w09"],
+      "register": "neutral"
+    },
+    {
+      "id": "u01-p06",
+      "it": "Prego, a presto!",
+      "es": "¡De nada, hasta pronto!",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "¡Por nada, hasta pronto!",
+        "¡No hay de qué, hasta pronto!",
+        "¡De nada, nos vemos pronto!",
+        "¡Por nada, nos vemos pronto!",
+        "¡No hay de qué, nos vemos pronto!"
+      ],
+      "wordIds": ["u01-w10", "u01-w11"],
+      "register": "neutral"
+    },
+    {
+      "id": "u01-p07",
+      "it": "Ciao, Pablo, come stai?",
+      "es": "Hola, Pablo, ¿cómo estás?",
+      "acceptsIt": ["Ciao, Pablo, tu come stai?", "Ciao, come stai, Pablo?", "Ciao, Pablo, come stai tu?"],
+      "acceptsEs": ["Hola, Pablo, ¿cómo estás tú?", "Hola, Pablo, ¿tú cómo estás?", "Hola, ¿cómo estás, Pablo?"],
+      "wordIds": ["u01-w01", "u01-w12"],
+      "register": "tu",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-p08",
+      "it": "Signora, come sta?",
+      "es": "Señora, ¿cómo está?",
+      "acceptsIt": [
+        "Come sta, signora?",
+        "Signora, Lei come sta?",
+        "Lei come sta, signora?",
+        "Signora, come sta Lei?",
+        "Come sta Lei, signora?"
+      ],
+      "acceptsEs": [
+        "Señora, ¿cómo está usted?",
+        "Señora, ¿usted cómo está?",
+        "¿Cómo está, señora?",
+        "¿Cómo está usted, señora?",
+        "¿Usted cómo está, señora?"
+      ],
+      "wordIds": ["u01-w03", "u01-w13"],
+      "register": "lei",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-p09",
+      "it": "Molto bene, grazie, e Lei?",
+      "es": "Muy bien, gracias, ¿y usted?",
+      "acceptsIt": ["Grazie, molto bene, e Lei?", "Sto molto bene, grazie, e Lei?"],
+      "acceptsEs": ["Gracias, muy bien, ¿y usted?", "Estoy muy bien, gracias, ¿y usted?"],
+      "wordIds": ["u01-w06", "u01-w14", "u01-w15", "u01-w16"],
+      "register": "lei",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-p10",
+      "it": "Sto così così, e tu?",
+      "es": "Estoy más o menos, ¿y tú?",
+      "acceptsIt": ["Io sto così così, e tu?", "Così così, e tu?"],
+      "acceptsEs": ["Yo estoy más o menos, ¿y tú?", "Más o menos, ¿y tú?", "Estoy así así, ¿y tú?"],
+      "wordIds": ["u01-w17", "u01-w18", "u01-w19"],
+      "register": "tu",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-p11",
+      "it": "Sì, per favore.",
+      "es": "Sí, por favor.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w20", "u01-w21"],
+      "register": "neutral"
+    },
+    {
+      "id": "u01-p12",
+      "it": "Scusi, signore!",
+      "es": "¡Disculpe, señor!",
+      "acceptsIt": ["Signore, scusi!", "Mi scusi, signore!", "Signore, mi scusi!"],
+      "acceptsEs": [
+        "¡Señor, disculpe!",
+        "¡Perdone, señor!",
+        "¡Perdón, señor!",
+        "¡Discúlpeme, señor!",
+        "¡Señor, perdone!",
+        "¡Señor, perdón!",
+        "¡Perdóneme, señor!"
+      ],
+      "wordIds": ["u01-w05", "u01-w22"],
+      "register": "lei"
+    },
+    {
+      "id": "u01-p13",
+      "it": "Buongiorno, mi chiamo Poli.",
+      "es": "Buenos días, me llamo Poli.",
+      "acceptsIt": ["Buongiorno, io mi chiamo Poli."],
+      "acceptsEs": ["Buenos días, yo me llamo Poli.", "Buen día, me llamo Poli.", "Buenos días, mi nombre es Poli."],
+      "wordIds": ["u01-w02", "u01-w23"],
+      "register": "neutral"
+    },
+    {
+      "id": "u01-p14",
+      "it": "Ciao, come ti chiami?",
+      "es": "Hola, ¿cómo te llamas?",
+      "acceptsIt": ["Ciao, tu come ti chiami?", "Ciao, come ti chiami tu?"],
+      "acceptsEs": ["Hola, ¿cómo te llamas tú?", "Hola, ¿tú cómo te llamas?", "Hola, ¿cuál es tu nombre?"],
+      "wordIds": ["u01-w01", "u01-w24"],
+      "register": "tu",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-p15",
+      "it": "Scusi, come si chiama?",
+      "es": "Disculpe, ¿cómo se llama?",
+      "acceptsIt": [
+        "Scusi, Lei come si chiama?",
+        "Scusi, come si chiama Lei?",
+        "Mi scusi, come si chiama?",
+        "Mi scusi, Lei come si chiama?"
+      ],
+      "acceptsEs": [
+        "Disculpe, ¿cómo se llama usted?",
+        "Disculpe, ¿usted cómo se llama?",
+        "Perdone, ¿cómo se llama?",
+        "Perdone, ¿cómo se llama usted?",
+        "Perdón, ¿cómo se llama?",
+        "Perdón, ¿cómo se llama usted?",
+        "Disculpe, ¿cuál es su nombre?"
+      ],
+      "wordIds": ["u01-w22", "u01-w25"],
+      "register": "lei",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-p16",
+      "it": "Piacere, sono Pablo.",
+      "es": "Mucho gusto, soy Pablo.",
+      "acceptsIt": ["Piacere, io sono Pablo.", "Sono Pablo, piacere.", "Io sono Pablo, piacere."],
+      "acceptsEs": [
+        "Mucho gusto, yo soy Pablo.",
+        "Un gusto, soy Pablo.",
+        "Encantado, soy Pablo.",
+        "Soy Pablo, mucho gusto.",
+        "Yo soy Pablo, mucho gusto.",
+        "Soy Pablo, un gusto.",
+        "Soy Pablo, encantado."
+      ],
+      "wordIds": ["u01-w26", "u01-w27"],
+      "register": "neutral",
+      "noteId": "u01-n2"
+    },
+    {
+      "id": "u01-p17",
+      "it": "Tu sei Marco?",
+      "es": "¿Tú eres Marco?",
+      "acceptsIt": ["Sei Marco?", "Sei tu Marco?"],
+      "acceptsEs": ["¿Eres Marco?", "¿Eres tú Marco?"],
+      "wordIds": ["u01-w19", "u01-w28"],
+      "register": "tu",
+      "noteId": "u01-n2"
+    },
+    {
+      "id": "u01-p18",
+      "it": "Lei è molto gentile!",
+      "es": "¡Usted es muy amable!",
+      "acceptsIt": ["È molto gentile!", "È molto gentile, Lei!"],
+      "acceptsEs": [
+        "¡Es muy amable!",
+        "¡Es usted muy amable!",
+        "¡Usted es muy gentil!",
+        "¡Es muy gentil!",
+        "¡Es usted muy gentil!"
+      ],
+      "wordIds": ["u01-w14", "u01-w16", "u01-w29", "u01-w30"],
+      "register": "lei",
+      "noteId": "u01-n2"
+    },
+    {
+      "id": "u01-p19",
+      "it": "Di dove sei?",
+      "es": "¿De dónde eres?",
+      "acceptsIt": ["Tu di dove sei?", "Di dove sei tu?"],
+      "acceptsEs": ["¿Tú de dónde eres?", "¿De dónde eres tú?"],
+      "wordIds": ["u01-w28", "u01-w31"],
+      "register": "tu",
+      "noteId": "u01-n2"
+    },
+    {
+      "id": "u01-p20",
+      "it": "Sono cilena, e Lei?",
+      "es": "Soy chilena, ¿y usted?",
+      "acceptsIt": ["Io sono cilena, e Lei?"],
+      "acceptsEs": ["Yo soy chilena, ¿y usted?"],
+      "wordIds": ["u01-w16", "u01-w27", "u01-w32"],
+      "register": "lei",
+      "noteId": "u01-n2"
+    },
+    {
+      "id": "u01-p21",
+      "it": "Parlo un po' di italiano.",
+      "es": "Hablo un poco de italiano.",
+      "acceptsIt": ["Io parlo un po' di italiano.", "Parlo un po' d'italiano.", "Io parlo un po' d'italiano."],
+      "acceptsEs": ["Yo hablo un poco de italiano.", "Hablo algo de italiano.", "Hablo un poquito de italiano."],
+      "wordIds": ["u01-w33", "u01-w34", "u01-w35"],
+      "register": "neutral"
+    },
+    {
+      "id": "u01-p22",
+      "it": "Non capisco, scusi.",
+      "es": "No entiendo, disculpe.",
+      "acceptsIt": [
+        "Io non capisco, scusi.",
+        "Scusi, non capisco.",
+        "Scusi, io non capisco.",
+        "Non capisco, mi scusi.",
+        "Mi scusi, non capisco."
+      ],
+      "acceptsEs": [
+        "Yo no entiendo, disculpe.",
+        "Disculpe, no entiendo.",
+        "Disculpe, yo no entiendo.",
+        "No comprendo, disculpe.",
+        "Disculpe, no comprendo.",
+        "No entiendo, perdone.",
+        "Perdone, no entiendo.",
+        "No entiendo, perdón.",
+        "Perdón, no entiendo.",
+        "No le entiendo, disculpe.",
+        "Disculpe, no le entiendo."
+      ],
+      "wordIds": ["u01-w22", "u01-w36", "u01-w37"],
+      "register": "lei"
+    },
+    {
+      "id": "u01-p23",
+      "it": "Può ripetere, per favore?",
+      "es": "¿Puede repetir, por favor?",
+      "acceptsIt": ["Per favore, può ripetere?"],
+      "acceptsEs": [
+        "Por favor, ¿puede repetir?",
+        "¿Puede usted repetir, por favor?",
+        "¿Usted puede repetir, por favor?",
+        "¿Puede repetirlo, por favor?",
+        "¿Lo puede repetir, por favor?",
+        "¿Me lo puede repetir, por favor?",
+        "¿Me puede repetir, por favor?"
+      ],
+      "wordIds": ["u01-w21", "u01-w38"],
+      "register": "lei"
+    },
+    {
+      "id": "u01-p24",
+      "it": "Lei parla spagnolo?",
+      "es": "¿Usted habla español?",
+      "acceptsIt": ["Parla spagnolo?", "Lei parla lo spagnolo?", "Parla lo spagnolo?", "Parla spagnolo, Lei?"],
+      "acceptsEs": [
+        "¿Habla español?",
+        "¿Habla usted español?",
+        "¿Usted habla castellano?",
+        "¿Habla castellano?",
+        "¿Habla usted castellano?"
+      ],
+      "wordIds": ["u01-w16", "u01-w33", "u01-w39"],
+      "register": "lei",
+      "noteId": "u01-n1"
+    },
+    {
+      "id": "u01-p25",
+      "it": "Benvenuta a Genova!",
+      "es": "¡Bienvenida a Génova!",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w40"],
+      "register": "neutral"
+    }
+  ],
+  "dialogue": {
+    "id": "u01-d",
+    "titleEs": "El primer día de clases",
+    "lines": [
+      {
+        "speaker": "Anna",
+        "it": "Ciao, benvenuta! Io sono Anna.",
+        "es": "¡Hola, bienvenida! Yo soy Anna."
+      },
+      {
+        "speaker": "Poli",
+        "it": "Ciao, Anna, piacere! Mi chiamo Poli.",
+        "es": "¡Hola, Anna, mucho gusto! Me llamo Poli."
+      },
+      {
+        "speaker": "Anna",
+        "it": "Che bel nome! Come stai?",
+        "es": "¡Qué lindo nombre! ¿Cómo estás?"
+      },
+      {
+        "speaker": "Poli",
+        "it": "Molto bene, grazie. Di dove sei?",
+        "es": "Muy bien, gracias. ¿De dónde eres?"
+      },
+      {
+        "speaker": "Anna",
+        "it": "Sono di Genova. Parli molto bene!",
+        "es": "Soy de Génova. ¡Hablas muy bien!"
+      },
+      {
+        "speaker": "Poli",
+        "it": "Sei gentile! Parlo solo un po' di italiano.",
+        "es": "¡Qué amable! Hablo solo un poco de italiano."
+      },
+      {
+        "speaker": "Anna",
+        "it": "Piano piano! A domani, Poli.",
+        "es": "¡De a poco! Hasta mañana, Poli."
+      },
+      {
+        "speaker": "Poli",
+        "it": "Grazie, Anna. A domani!",
+        "es": "Gracias, Anna. ¡Hasta mañana!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u01-q1",
+        "promptEs": "¿De dónde es Anna?",
+        "options": ["De Roma", "De Génova", "De Milán"],
+        "answer": 1
+      },
+      {
+        "id": "u01-q2",
+        "promptEs": "¿Cuánto italiano dice Poli que habla?",
+        "options": ["Solo un poco", "Nada", "Mucho"],
+        "answer": 0
+      },
+      {
+        "id": "u01-q3",
+        "promptEs": "¿Cuándo se vuelven a ver?",
+        "options": ["Esta noche", "La próxima semana", "Mañana"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u01-n1",
+      "titleEs": "Tú y usted: tu y Lei",
+      "bodyEs": "Con la familia, los amigos, los compañeros de curso y los vecinos con confianza se usa tu, igual que nuestro «tú». Con un adulto que no conoces o con quien no tienes confianza, y en tiendas y oficinas, se usa Lei, que es nuestro «usted». El verbo cambia, como en español: come stai es «cómo estás» y come sta es «cómo está usted». Aquí escribimos Lei con mayúscula para que lo reconozcas.",
+      "examples": [
+        {
+          "it": "Come stai, Pablo?",
+          "es": "¿Cómo estás, Pablo?"
+        },
+        {
+          "it": "Come sta, signora?",
+          "es": "¿Cómo está, señora?"
+        }
+      ]
+    },
+    {
+      "id": "u01-n2",
+      "titleEs": "Soy, eres, es: sono, sei, è",
+      "bodyEs": "Sono es «soy», sei es «eres» y è es «es». Con Lei también se usa è: Lei è, «usted es». Sono también es «son». Igual que en español, casi nunca hace falta decir «yo» o «tú»: basta con el verbo. Fíjate en la tilde: è es «es», y e sin tilde es «y». Para decir que estás bien o mal se usa otro verbo: sto bene, «estoy bien». Pero para el ánimo y otros estados se usa essere: sono stanca, «estoy cansada»; sono felice, «estoy feliz».",
+      "examples": [
+        {
+          "it": "Sono Anna.",
+          "es": "Soy Anna."
+        },
+        {
+          "it": "Sei molto gentile.",
+          "es": "Eres muy amable."
+        },
+        {
+          "it": "Marco è italiano.",
+          "es": "Marco es italiano."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u01-l1",
+      "kind": "content",
+      "wordIds": [
+        "u01-w01",
+        "u01-w02",
+        "u01-w03",
+        "u01-w04",
+        "u01-w05",
+        "u01-w06",
+        "u01-w07",
+        "u01-w08",
+        "u01-w09",
+        "u01-w10",
+        "u01-w11"
+      ],
+      "phraseIds": ["u01-p01", "u01-p02", "u01-p03", "u01-p04", "u01-p05", "u01-p06"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u01-l2",
+      "kind": "content",
+      "wordIds": [
+        "u01-w12",
+        "u01-w13",
+        "u01-w14",
+        "u01-w15",
+        "u01-w16",
+        "u01-w17",
+        "u01-w18",
+        "u01-w19",
+        "u01-w20",
+        "u01-w21",
+        "u01-w22"
+      ],
+      "phraseIds": ["u01-p07", "u01-p08", "u01-p09", "u01-p10", "u01-p11", "u01-p12"],
+      "noteIds": ["u01-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u01-l3",
+      "kind": "content",
+      "wordIds": ["u01-w23", "u01-w24", "u01-w25", "u01-w26", "u01-w27", "u01-w28", "u01-w29", "u01-w30"],
+      "phraseIds": ["u01-p13", "u01-p14", "u01-p15", "u01-p16", "u01-p17", "u01-p18"],
+      "noteIds": ["u01-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u01-l4",
+      "kind": "content",
+      "wordIds": [
+        "u01-w31",
+        "u01-w32",
+        "u01-w33",
+        "u01-w34",
+        "u01-w35",
+        "u01-w36",
+        "u01-w37",
+        "u01-w38",
+        "u01-w39",
+        "u01-w40"
+      ],
+      "phraseIds": ["u01-p19", "u01-p20", "u01-p21", "u01-p22", "u01-p23", "u01-p24", "u01-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u01-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ]
+}

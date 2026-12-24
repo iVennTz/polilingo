@@ -1,0 +1,44 @@
+{
+  "stages": [
+    {
+      "id": 1,
+      "titleEs": "Primeros pasos",
+      "unitIds": ["u01", "u02"]
+    },
+    {
+      "id": 2,
+      "titleEs": "El barrio",
+      "unitIds": []
+    },
+    {
+      "id": 3,
+      "titleEs": "La vida diaria",
+      "unitIds": []
+    },
+    {
+      "id": 4,
+      "titleEs": "Salud y trámites",
+      "unitIds": []
+    },
+    {
+      "id": 5,
+      "titleEs": "Gente",
+      "unitIds": []
+    },
+    {
+      "id": 6,
+      "titleEs": "Contar lo que pasó",
+      "unitIds": []
+    },
+    {
+      "id": 7,
+      "titleEs": "Planes y opiniones",
+      "unitIds": []
+    },
+    {
+      "id": 8,
+      "titleEs": "Soltura",
+      "unitIds": []
+    }
+  ]
+}
