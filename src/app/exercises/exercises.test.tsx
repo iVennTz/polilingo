@@ -217,3 +217,52 @@ test('completar: elegir la palabra correcta da correct', async () => {
   await screen.getByRole('button', { name: 'Continuar' }).click();
   expect(onDone).toHaveBeenCalledWith('correct', 'parlo');
 });
+
+// Propias: la línea que dice qué hacer.
+const choose = (direction: Direction): Exercise => ({
+  kind: 'choose',
+  id: 'x#1',
+  itemId: 'u01-w01',
+  direction,
+  prompt: 'ciao',
+  options: ['hola', 'pan', 'casa', 'sol'],
+  answer: 0,
+});
+const INSTRUCTIONS: [string, Exercise][] = [
+  ['¿Qué significa?', choose('it-es')],
+  ['Elige cómo se dice en italiano', choose('es-it')],
+  ['Une las parejas', { kind: 'match', id: 'x#1', pairs: [{ itemId: 'u01-w01', it: 'pane', es: 'pan' }] }],
+  [
+    'Forma la frase en italiano',
+    {
+      kind: 'order',
+      id: 'x#1',
+      itemId: 'u01-p01',
+      promptEs: 'Hola',
+      tokens: ['ciao'],
+      solution: ['ciao'],
+      accepts: [],
+    },
+  ],
+  [
+    'Completa la frase',
+    {
+      kind: 'fill',
+      id: 'x#1',
+      itemId: 'u01-w01',
+      before: '',
+      after: '!',
+      answer: 'ciao',
+      options: ['ciao'],
+      es: 'Hola',
+    },
+  ],
+  ['Escribe en italiano', write('Buenos días', ['Buongiorno'])],
+  ['Escribe en español', write('Buongiorno', ['Buenos días'], 'it-es')],
+];
+
+test.each(INSTRUCTIONS)('arriba del ejercicio dice "%s"', async (instruction, exercise) => {
+  const screen = await render(<ExerciseView exercise={exercise} lexicon={new Set()} onDone={vi.fn()} />);
+  await expect.element(screen.getByText(instruction)).toBeVisible();
+  expect(screen.container.firstElementChild!.textContent).toBe(instruction);
+});

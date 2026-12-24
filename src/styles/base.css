@@ -120,6 +120,11 @@ p a[href] {
   font-weight: bold;
 }
 
+/* Con menos peso que el enunciado, que va debajo. */
+.instruction {
+  color: var(--color-muted);
+}
+
 .prompt {
   font-weight: bold;
 }
