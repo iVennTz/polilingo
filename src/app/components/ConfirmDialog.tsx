@@ -8,7 +8,7 @@ export function ConfirmDialog({
   onConfirm,
   onCancel,
 }: {
-  question: string;
+  question: React.ReactNode;
   confirmLabel: string;
   onConfirm: () => void;
   onCancel: () => void;

@@ -639,3 +639,32 @@ test.each([
   expect(Object.keys(disk.progress.lessons)).toEqual(['u01-l1', 'u01-l2']);
   expect(disk.lastBackupDay).toBe(today);
 });
+
+// La confirmación de recuperar dice qué entra y qué hay (pedido de Pablo).
+
+const withLessons = (count: number): AppState => {
+  const s = done();
+  const lessons = Object.fromEntries(
+    Array.from({ length: count }, (_, i) => [`u01-l${i + 1}`, { day: '2026-12-21', perfect: true }]),
+  );
+  return { ...s, progress: { ...s.progress, lessons } };
+};
+const replaces = (detail: string) => `${CONFIRM} ${detail}`;
+
+test.each([
+  [3, 5, 'Trae 3 lecciones y ahora tienes 5.'],
+  [1, 0, 'Trae 1 lección y ahora tienes 0.'],
+  [0, 1, 'Trae 0 lecciones y ahora tienes 1.'],
+])('un respaldo con %i lecciones, teniendo %i, lo dice antes de reemplazar', async (incoming, inPhone, detail) => {
+  const { screen } = await renderApp({ state: withLessons(inPhone), route: ME });
+  const file = backupFile(exportBackup(withLessons(incoming), new Date()));
+  await userEvent.upload(screen.getByTestId('backup-file'), file);
+  await expect.element(screen.getByText(replaces(detail), { exact: true })).toBeVisible();
+});
+test('recuperar lo apartado dice lo mismo antes de reemplazar', async () => {
+  const older = withLessons(3);
+  const store = fakeStore({ setAside: older, adoptSetAside: async () => older });
+  const { screen } = await renderApp({ store, state: withLessons(5), route: ME });
+  await button(screen, 'Recuperarlo').click();
+  await expect.element(screen.getByText(replaces('Trae 3 lecciones y ahora tienes 5.'), { exact: true })).toBeVisible();
+});

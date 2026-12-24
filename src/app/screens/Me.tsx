@@ -12,6 +12,10 @@ import { daysText } from './LessonResult';
 
 const GOALS = [1, 2, 3] as const;
 
+/** Las lecciones hechas: lo que dice cuánto avance hay. */
+const lessonsDone = ({ progress }: AppState) => Object.keys(progress.lessons).length;
+const lessonsText = (count: number) => (count === 1 ? '1 lección' : `${count} lecciones`);
+
 const IMPORT_ERRORS: Record<Extract<ImportResult, { ok: false }>['reason'], string> = {
   corrupt: 'Este archivo está dañado.',
   'not-polilingo': 'Este archivo no es de Polilingo.',
@@ -27,7 +31,9 @@ export function Me() {
   const fileInput = useRef<HTMLInputElement>(null);
   // Respaldar no depende de poder leer: lo jugado se tiene que poder sacar del teléfono. Pide una lección, para que
   // nunca salga vacío, y un avance más nuevo no está a la vista.
-  const canBackUp = Object.keys(state.progress.lessons).length > 0 && !hadNewerState;
+  const done = lessonsDone(state);
+  const canBackUp = done > 0 && !hadNewerState;
+  const incoming = replacement === 'setAside' ? setAside : replacement; // lo que entraría al confirmar
   // Un diálogo que quedó abierto ya no podría guardar lo que reemplace: se cierra.
   if (unreadable && replacement) setReplacement(null);
 
@@ -63,7 +69,7 @@ export function Me() {
         {GOALS.map((goal) => (
           <li key={goal}>
             <Button aria-pressed={settings.dailyGoal === goal} onClick={() => change({ dailyGoal: goal })}>
-              {goal === 1 ? '1 lección' : `${goal} lecciones`}
+              {lessonsText(goal)}
             </Button>
           </li>
         ))}
@@ -107,9 +113,15 @@ export function Me() {
 
       <p>{`Versión ${__APP_VERSION__}`}</p>
 
-      {replacement && (
+      {incoming && (
         <ConfirmDialog
-          question="Esto reemplaza tu avance actual."
+          question={
+            // Dos frases, cada una en su elemento: el aviso y lo que se compara.
+            <>
+              <span>Esto reemplaza tu avance actual.</span>{' '}
+              <span>{`Trae ${lessonsText(lessonsDone(incoming))} y ahora tienes ${done}.`}</span>
+            </>
+          }
           confirmLabel="Reemplazar"
           onConfirm={replace}
           onCancel={() => setReplacement(null)}
