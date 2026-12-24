@@ -23,7 +23,7 @@ const NO_VOICE =
   'Este teléfono no tiene voz italiana instalada. Las lecciones siguen sin ejercicios de escuchar. Puedes instalarla en los ajustes de voz del teléfono y activarlos de nuevo en Yo.';
 const NO_STT = 'Este navegador no reconoce la voz. Las lecciones siguen sin ejercicios de hablar.';
 const NO_MIC =
-  'Sin permiso de micrófono. Las lecciones siguen sin ejercicios de hablar. Puedes activarlos de nuevo en Yo.';
+  'Sin permiso de micrófono. Las lecciones siguen sin ejercicios de hablar. Puedes activarlos de nuevo en Yo. Antes, permite el micrófono en los ajustes de Chrome.';
 const choose = (n: number): Exercise => ({
   kind: 'choose',
   id: `u01-l2#${n}`,

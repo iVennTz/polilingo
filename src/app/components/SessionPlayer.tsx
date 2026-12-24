@@ -20,7 +20,7 @@ const NO_VOICE =
   'Este teléfono no tiene voz italiana instalada. Las lecciones siguen sin ejercicios de escuchar. Puedes instalarla en los ajustes de voz del teléfono y activarlos de nuevo en Yo.';
 const NO_STT = 'Este navegador no reconoce la voz. Las lecciones siguen sin ejercicios de hablar.';
 const NO_MIC =
-  'Sin permiso de micrófono. Las lecciones siguen sin ejercicios de hablar. Puedes activarlos de nuevo en Yo.';
+  'Sin permiso de micrófono. Las lecciones siguen sin ejercicios de hablar. Puedes activarlos de nuevo en Yo. Antes, permite el micrófono en los ajustes de Chrome.';
 
 /** Si con estos ajustes, y con la voz en pausa o no, el ejercicio se omite solo. */
 function isSkipped(exercise: Exercise, settings: Settings, paused: boolean): boolean {
