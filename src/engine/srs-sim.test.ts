@@ -24,16 +24,26 @@ const byStability = (memory: Record<string, ItemMemory>, today: string, limit: n
     .toSorted((a, b) => a.stability - b.stability || a.itemId.localeCompare(b.itemId))
     .slice(0, limit)
     .map((m) => m.itemId);
-test('el orden del repaso deja más recuerdo que repasar primero lo de menor estabilidad', () => {
-  expect(simulate(BASE).meanRecall).toBeGreaterThan(simulate({ ...BASE, pick: byStability }).meanRecall); // medido: 0,747 a 0,755 contra 0,724 a 0,731
-});
-test('sin tope de repasos no queda atraso, y los vencidos del día 200 están entre 90 y 180', () => {
-  const last = simulate({ ...BASE, reviewsPerDay: 1000 }).days.at(-1)!;
-  expect(last.day).toBe(200);
-  expect(last.backlog).toBeLessThan(REVIEW_MIN); // medido: 0
-  expect(last.due).toBeGreaterThanOrEqual(90); // medido con el orden que se adopta: 115 a 144. La tabla de la primera medición (127 a 131) es del orden anterior
-  expect(last.due).toBeLessThanOrEqual(180);
-});
+// Cada una simula 200 días dos veces o sin tope: con la suite entera en paralelo pasan los 5 s por omisión.
+const SLOW_MS = 30_000;
+test(
+  'el orden del repaso deja más recuerdo que repasar primero lo de menor estabilidad',
+  () => {
+    expect(simulate(BASE).meanRecall).toBeGreaterThan(simulate({ ...BASE, pick: byStability }).meanRecall); // medido: 0,747 a 0,755 contra 0,724 a 0,731
+  },
+  SLOW_MS,
+);
+test(
+  'sin tope de repasos no queda atraso, y los vencidos del día 200 están entre 90 y 180',
+  () => {
+    const last = simulate({ ...BASE, reviewsPerDay: 1000 }).days.at(-1)!;
+    expect(last.day).toBe(200);
+    expect(last.backlog).toBeLessThan(REVIEW_MIN); // medido: 0
+    expect(last.due).toBeGreaterThanOrEqual(90); // medido con el orden que se adopta: 115 a 144. La tabla de la primera medición (127 a 131) es del orden anterior
+    expect(last.due).toBeLessThanOrEqual(180);
+  },
+  SLOW_MS,
+);
 test('con un repaso al día, al menos 45 de cada 100 fallos vuelven en tres días o menos', () => {
   expect(simulate(BASE).failedBack3).toBeGreaterThanOrEqual(0.45); // medido: 0,56 a 0,62
 });
