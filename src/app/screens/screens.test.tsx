@@ -602,3 +602,40 @@ test('al reabrir con un avance dañado, ya sin aviso, tampoco sale un respaldo v
   await expect.element(button(screen, 'Guardar respaldo')).toBeDisabled();
   await expect.element(button(screen, 'Recuperar respaldo')).toBeEnabled();
 });
+// El gesto de compartir se resuelve al volver a la app, que es cuando se está releyendo.
+test.each([
+  ['tras una lectura fallida', true],
+  ['sin que haya fallado ninguna', false],
+])('respaldar con la relectura pendiente, %s, no pisa lo que guardó otra ventana', async (_, failedBefore) => {
+  stubShare(async () => {});
+  const mine = done();
+  const lessons = { ...mine.progress.lessons, 'u01-l2': { day: today, perfect: true } };
+  let disk: AppState = { ...mine, progress: { ...mine.progress, lessons } }; // otra ventana hizo la segunda lección
+  let broken = failedBefore;
+  let finishRead: ((s: AppState) => void) | undefined;
+  const save = vi.fn(async (s: AppState) => {
+    disk = s;
+  });
+  const load = () => {
+    if (broken) return Promise.reject(new Error('ilegible'));
+    return new Promise<AppState>((resolve) => {
+      finishRead = resolve;
+    });
+  };
+  const { screen, state } = await renderApp({ store: fakeStore({ save, load }), state: mine, route: ME });
+  if (failedBefore) {
+    comeBack();
+    await expect.element(screen.getByText(NOT_SAVED)).toBeVisible();
+    broken = false;
+  }
+  comeBack();
+  await expect.poll(() => finishRead).toBeDefined();
+  const read = disk; // lo que la lectura encontró, antes de que se toque "Guardar respaldo"
+  await button(screen, 'Guardar respaldo').click();
+  await expect.poll(() => state().lastBackupDay).toBe(today);
+  const savedSoFar = save.mock.calls.length;
+  finishRead!(read);
+  await expect.poll(() => save.mock.calls.length).toBeGreaterThan(savedSoFar); // lo que guarda `appOpened`
+  expect(Object.keys(disk.progress.lessons)).toEqual(['u01-l1', 'u01-l2']);
+  expect(disk.lastBackupDay).toBe(today);
+});

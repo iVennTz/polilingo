@@ -63,7 +63,9 @@ function createApp(store: OpenedStore, content: Content, initial: AppState) {
   }
 
   function apply(action: Action) {
-    dispatched += 1;
+    // Respaldar no cambia el avance: no deja viejo lo que se esté leyendo ni, sin poder releer, le gana después.
+    const backup = action.type === 'backupExported';
+    if (!backup) dispatched += 1;
     // Junto a la hora corregida va la del teléfono: sin ella, corregir la fecha vencería una lección a medias.
     const timed = 'now' in action ? { phoneNow: phoneNow(), ...action } : action;
     const state = reduce(snapshot.state, timed, content);
@@ -74,7 +76,7 @@ function createApp(store: OpenedStore, content: Content, initial: AppState) {
     if (!snapshot.unread) save(state);
     else {
       // Ni abrir la app ni respaldar es jugar: por eso la memoria no le gana después a lo que haya guardado.
-      unsaved ||= action.type !== 'appOpened' && action.type !== 'backupExported';
+      unsaved ||= action.type !== 'appOpened' && !backup;
       set({ saveFailed: true });
     }
   }
@@ -99,6 +101,7 @@ function createApp(store: OpenedStore, content: Content, initial: AppState) {
     // haya fallado la relectura: hasta que una salga bien no se escribe. Lo leído entonces tampoco se toma (abajo).
     if (writeFailed && !snapshot.unread) return;
     const before = dispatched;
+    const backupDay = snapshot.state.lastBackupDay;
     let saved: AppState | null;
     try {
       saved = await store.load();
@@ -108,7 +111,11 @@ function createApp(store: OpenedStore, content: Content, initial: AppState) {
     }
     set({ unread: false, hadNewerState: store.hadNewerState, setAside: store.setAside });
     // Si algo pasó mientras se leía, lo leído ya es viejo. Lo jugado sin poder guardar tampoco se cambia por ello.
-    if (saved && dispatched === before && !writeFailed && !unsaved) set({ state: saved });
+    if (saved && dispatched === before && !writeFailed && !unsaved) {
+      // Un respaldo hecho mientras se leía no está en lo leído: se le anota.
+      const { lastBackupDay } = snapshot.state;
+      set({ state: lastBackupDay === backupDay ? saved : { ...saved, lastBackupDay } });
+    }
   }
 
   /** La app volvió a la vista: relee lo guardado y revisa el día. */
