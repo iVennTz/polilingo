@@ -80,6 +80,11 @@ Publicar es hacer push a `main`: `.github/workflows/deploy.yml` corre las prueba
 Pages bajo `/polilingo/`. El flujo todavía no ha corrido. Como el repo es público y un historial publicado no se
 despublica, antes de cada push se revisa todo el historial: sin material privado y sin credenciales.
 
+## Licencias
+
+Los avisos de las librerías que viajan en lo compilado están en [`public/LICENSES.md`](public/LICENSES.md), que se
+publica con la app. `src/licenses.test.ts` falla si falta alguno o si una actualización deja uno atrasado.
+
 ## Qué queda para las Etapas siguientes
 
 | Etapa | Qué entrega                                                                                                                     |

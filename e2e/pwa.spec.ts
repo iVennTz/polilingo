@@ -69,3 +69,12 @@ test('la lista de instalación no trae la página de la prueba 3D ni Three.js', 
   expect(urls.some((u) => u.endsWith('index.html'))).toBe(true); // la lista se leyó
   for (const url of urls) expect(url).not.toMatch(/pruebas\/|prueba3d|three/);
 });
+test('los avisos de las librerías van publicados y se pueden abrir con la app instalada', async ({ page }) => {
+  await page.goto('/polilingo/');
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+  const response = await page.goto('/polilingo/LICENSES.md');
+  expect(await response!.text()).toContain('# Licencias');
+});
