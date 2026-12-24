@@ -1,0 +1,68 @@
+// Racha de días seguidos. Cada día perdido gasta un comodín de su semana ISO; sin comodín, la racha vuelve a 0.
+import { addDays, diffDays, weekKey } from './calendar';
+
+export interface StreakState {
+  current: number;
+  best: number;
+  lastActiveDay: string | null;
+  checkedThrough: string | null; // último día ya revisado por reconcile
+  jokerWeek: string | null; // semana ISO de los comodines gastados
+  jokersUsed: number; // cuántos van en ella
+}
+
+export const JOKERS_PER_WEEK = 2;
+
+export const initialStreak: StreakState = {
+  current: 0,
+  best: 0,
+  lastActiveDay: null,
+  checkedThrough: null,
+  jokerWeek: null,
+  jokersUsed: 0,
+};
+
+const MILESTONES = [7, 30, 100] as const;
+
+// Una última actividad más adelante que esto respecto de hoy se toma por una fecha mal puesta.
+const MAX_DAYS_AHEAD = 2;
+
+/** El más tardío de dos días; `null` no cuenta. */
+const latest = (a: string | null, b: string | null) => (a === null || (b !== null && b > a) ? b : a);
+
+/** Pone la racha al día al abrir la app. Repetirla el mismo día no cambia nada. */
+export function reconcile(s: StreakState, today: string): StreakState {
+  if (s.lastActiveDay !== null && diffDays(today, s.lastActiveDay) > MAX_DAYS_AHEAD) {
+    const yesterday = addDays(today, -1);
+    return { ...s, lastActiveDay: yesterday, checkedThrough: yesterday };
+  }
+
+  const from = latest(s.lastActiveDay, s.checkedThrough);
+  if (from === null || today <= from) return s;
+
+  let { current, jokerWeek, jokersUsed } = s;
+  // Con la racha en 0 no queda nada que proteger, así que no se gastan comodines.
+  for (let day = addDays(from, 1); day < today && current > 0; day = addDays(day, 1)) {
+    const week = weekKey(day);
+    const used = week === jokerWeek ? jokersUsed : 0;
+    if (used < JOKERS_PER_WEEK) {
+      jokerWeek = week;
+      jokersUsed = used + 1;
+    } else {
+      current = 0;
+    }
+  }
+  return { ...s, current, jokerWeek, jokersUsed, checkedThrough: addDays(today, -1) };
+}
+
+/** Anota que hoy estudió. Suma solo si hoy es posterior al último día contado. */
+export function recordActivity(s: StreakState, today: string): StreakState {
+  const state = reconcile(s, today);
+  if (state.lastActiveDay !== null && today <= state.lastActiveDay) return state;
+  const current = state.current + 1;
+  return { ...state, current, best: Math.max(state.best, current), lastActiveDay: today };
+}
+
+/** El hito que se acaba de alcanzar, si `next` es uno y antes no se había llegado. */
+export function streakMilestone(prev: number, next: number): 7 | 30 | 100 | null {
+  return MILESTONES.find((milestone) => next === milestone && prev < milestone) ?? null;
+}
