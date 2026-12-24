@@ -1,0 +1,161 @@
+// Única puerta de cambios al estado. Es una función pura: el día, la hora y la semilla llegan en la acción.
+import type { Content } from '../content/schema';
+import { buildLesson, itemIdsOf } from '../engine/exercises';
+import { completeLesson, type ProgressEvent } from '../engine/progress';
+import { rewardGoal, rewardLesson, rewardReview } from '../engine/rewards';
+import { makeRng } from '../engine/rng';
+import { startSession, submit, summarize, type Outcome, type SessionState } from '../engine/session';
+import { applyResult, buildReview, dueItems, REVIEW_MIN, REVIEW_SIZE } from '../engine/srs';
+import { streakFromDays, streakMilestone } from '../engine/streak';
+import type { AppState, Settings } from '../storage/state';
+
+export type Action =
+  | { type: 'appOpened'; today: string; now: number }
+  | { type: 'lessonStarted'; lessonId: string; seed: number; now: number }
+  | { type: 'reviewStarted'; seed: number; now: number; today: string }
+  | { type: 'answered'; exerciseId: string; outcome: Outcome }
+  | { type: 'sessionFinished'; today: string }
+  | { type: 'sessionAbandoned' }
+  | { type: 'voicePaused'; until: number }
+  | { type: 'settingsChanged'; patch: Partial<Settings> }
+  | { type: 'backupExported'; today: string }
+  | { type: 'imported'; state: AppState };
+
+export const VOICE_PAUSE_MS = 15 * 60 * 1000;
+const SESSION_MAX_MS = 24 * 60 * 60 * 1000;
+const REVIEW_ID = 'review'; // el `lessonId` del repaso del día
+
+/** La pausa vale si no ha vencido. Una que termina más lejos de lo que dura una pausa viene de un reloj mal puesto. */
+export function isVoicePaused(settings: Settings, now: number): boolean {
+  const left = settings.voicePausedUntil - now;
+  return left > 0 && left <= VOICE_PAUSE_MS;
+}
+
+export function reduce(state: AppState, action: Action, content: Content): AppState {
+  switch (action.type) {
+    case 'appOpened': {
+      const session = state.activeSession;
+      const expired = session !== null && action.now - session.startedAt > SESSION_MAX_MS;
+      const streak = streakFromDays(Object.keys(state.activity), action.today);
+      return { ...state, streak, activeSession: expired ? null : session };
+    }
+    case 'lessonStarted': {
+      const found = content.units
+        .flatMap((unit) => unit.lessons.map((lesson) => ({ unit, lesson })))
+        .find(({ lesson }) => lesson.id === action.lessonId);
+      // Una lección que no está en el contenido no se puede armar.
+      if (!found) return state;
+      const { unit, lesson } = found;
+      const voice = voiceFor(state.settings, action.now);
+      const exercises = buildLesson(lesson, { unit, pool: unit.words, rng: makeRng(action.seed), ...voice });
+      return withSession(state, startSession(lesson.id, action.seed, exercises, action.now));
+    }
+    case 'reviewStarted': {
+      // Lo que ya no está en el contenido no cuenta ni ocupa cupo.
+      const known = new Set(content.units.flatMap((unit) => [...unit.words, ...unit.phrases]).map((item) => item.id));
+      const memory = Object.fromEntries(Object.entries(state.memory).filter(([itemId]) => known.has(itemId)));
+      const due = dueItems(memory, action.today, REVIEW_SIZE);
+      if (due.length < REVIEW_MIN) return state;
+      const exercises = buildReview(due, content.units, makeRng(action.seed), voiceFor(state.settings, action.now));
+      return withSession(state, startSession(REVIEW_ID, action.seed, exercises, action.now));
+    }
+    case 'answered': {
+      if (!state.activeSession) return state;
+      const activeSession = submit(state.activeSession, action.exerciseId, action.outcome);
+      return activeSession === state.activeSession ? state : { ...state, activeSession };
+    }
+    case 'sessionFinished':
+      return finishSession(state, action.today, content);
+    case 'sessionAbandoned':
+      return { ...state, activeSession: null };
+    case 'voicePaused':
+      return { ...state, settings: { ...state.settings, voicePausedUntil: action.until } };
+    case 'settingsChanged':
+      return { ...state, settings: { ...state.settings, ...action.patch } };
+    case 'backupExported':
+      return { ...state, lastBackupDay: action.today };
+    case 'imported':
+      return { ...action.state, activeSession: null, lastResult: null };
+    default:
+      // Si aparece una acción sin su caso, falla el chequeo de tipos.
+      action satisfies never;
+      return state;
+  }
+}
+
+/** Escuchar y hablar van en una sesión si están encendidos en los ajustes y la voz no está en pausa. */
+function voiceFor(settings: Settings, now: number): { listen: boolean; speak: boolean } {
+  const paused = isVoicePaused(settings, now);
+  return { listen: settings.listen && !paused, speak: settings.speak && !paused };
+}
+
+/** La sesión nueva reemplaza a la que hubiera y deja atrás el resultado anterior. */
+function withSession(state: AppState, activeSession: SessionState): AppState {
+  return { ...state, activeSession, lastResult: null };
+}
+
+/** Cierra una sesión terminada: la anota, la paga y la quita. Sin una terminada no hace nada, así no paga dos veces. */
+function finishSession(state: AppState, today: string, content: Content): AppState {
+  const session = state.activeSession;
+  if (session?.phase !== 'done') return state;
+
+  const { total, firstTryCorrect, perfect, items } = summarize(session);
+  const isReview = session.lessonId === REVIEW_ID;
+  const completed = isReview
+    ? null
+    : completeLesson(content.course, content.units, state.progress, session.lessonId, perfect, today);
+  const kind = completed && !completed.repeated ? 'lesson' : 'review';
+
+  const memory = { ...state.memory };
+  for (const { itemId, correct } of items) memory[itemId] = applyResult(memory[itemId], itemId, correct, today);
+  // Lo que se omitió y nunca se había visto entra como fallado, para que vuelva mañana.
+  for (const itemId of session.queue.flatMap(itemIdsOf))
+    memory[itemId] ??= applyResult(undefined, itemId, false, today);
+
+  const before = state.activity[today] ?? { lessons: 0, reviews: 0, goalRewarded: false };
+  const lessons = before.lessons + (isReview ? 0 : 1);
+  const reviews = before.reviews + (isReview ? 1 : 0);
+  const goalMet = lessons >= state.settings.dailyGoal;
+  const payGoal = goalMet && !before.goalRewarded;
+  const activity = {
+    ...state.activity,
+    [today]: { lessons, reviews, goalRewarded: before.goalRewarded || payGoal },
+  };
+
+  // El hito compara la racha sin y con esta sesión, las dos calculadas hoy: la copia guardada puede estar vieja.
+  const streak = streakFromDays(Object.keys(activity), today);
+  const milestone = streakMilestone(streakFromDays(Object.keys(state.activity), today).current, streak.current);
+
+  let wallet = kind === 'lesson' ? rewardLesson(state.wallet, perfect) : rewardReview(state.wallet);
+  if (payGoal) wallet = rewardGoal(wallet);
+
+  const emitted: ProgressEvent[] = [...(completed?.events ?? [])];
+  if (milestone) emitted.push({ type: 'streakMilestone', days: milestone, day: today });
+  const lastSeq = state.events.at(-1)?.seq ?? 0;
+
+  return {
+    ...state,
+    progress: completed?.progress ?? state.progress,
+    memory,
+    streak,
+    wallet,
+    activity,
+    events: [...state.events, ...emitted.map((event, i) => ({ ...event, seq: lastSeq + i + 1 }))],
+    activeSession: null,
+    lastResult: {
+      lessonId: session.lessonId,
+      kind,
+      day: today,
+      total,
+      firstTryCorrect,
+      perfect,
+      gained: {
+        points: wallet.points - state.wallet.points,
+        moves: wallet.moves - state.wallet.moves,
+        spins: wallet.spins - state.wallet.spins,
+      },
+      goalMet,
+      streak: streak.current,
+    },
+  };
+}
