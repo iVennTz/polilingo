@@ -60,3 +60,14 @@ Identificadores: `w` palabra, `p` frase, `d` diálogo, `q` pregunta, `n` nota. �
 
 - `u02-p03` contiene ahora «mia», que es la respuesta de un ejercicio de completar de la lección 1 (`u02-p02`). Para que no quede a la vista, `u02-p03` y la palabra `u02-w05` pasaron a la lección 2, y `u02-p13` y `u02-w20` pasaron a la lección 1. `u02-p03` lleva además la nota `u02-n1`.
 - Se revisó si alguna variante nueva deja sin sentido escribir lo que se oye u ordenar la frase, y no se descartó ninguna. Tres permiten omitir una palabra que se oye: `u01-p10` sin «sto», y `u02-p03` y `u02-p17` sin el artículo. Lo escrito sigue siendo italiano correcto, igual que cuando se omite el pronombre.
+
+## Ronda 1: respuestas con pronombre sujeto
+
+La revisión de reglas encontró tres frases que marcaban mal una respuesta válida con el pronombre dicho: `u01-p23` («Lei può ripetere, per favore?», «Può ripetere Lei, per favore?»), `u02-p13` («Io ti voglio bene, mamma!») y `u01-p09` («Io sto molto bene, grazie, e Lei?»). Se aceptan las cuatro respuestas.
+
+Se buscó el mismo hueco en las demás frases de las dos unidades, en italiano y en español, con un script que pone y quita el pronombre en cada respuesta aceptada y la corrige como la app. Se agregaron las que faltaban:
+
+- Italiano: `u01-p07`, `u01-p09`, `u01-p10`, `u01-p15`, `u01-p22`, `u01-p23`, `u01-p24`, `u02-p10`, `u02-p13`, `u02-p16` y `u02-p25`.
+- Español: `u01-p07`, `u01-p09`, `u01-p10`, `u01-p13`, `u01-p15`, `u01-p16`, `u01-p18`, `u01-p21`, `u01-p22`, `u01-p23`, `u01-p24`, `u02-p10`, `u02-p13`, `u02-p15`, `u02-p16` y `u02-p25`.
+
+No se agregó el pronombre entre el verbo y su complemento en italiano («Ha Lei figli?», «Parla Lei spagnolo?»), que suena anticuado, ni en las fórmulas («scusi», «nos vemos»), donde no se usa.

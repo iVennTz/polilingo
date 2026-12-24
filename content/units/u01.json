@@ -329,8 +329,20 @@
       "id": "u01-p07",
       "it": "Ciao, Pablo, come stai?",
       "es": "Hola, Pablo, ¿cómo estás?",
-      "acceptsIt": ["Ciao, Pablo, tu come stai?", "Ciao, come stai, Pablo?", "Ciao, Pablo, come stai tu?"],
-      "acceptsEs": ["Hola, Pablo, ¿cómo estás tú?", "Hola, Pablo, ¿tú cómo estás?", "Hola, ¿cómo estás, Pablo?"],
+      "acceptsIt": [
+        "Ciao, Pablo, tu come stai?",
+        "Ciao, come stai, Pablo?",
+        "Ciao, Pablo, come stai tu?",
+        "Ciao, tu come stai, Pablo?",
+        "Ciao, come stai tu, Pablo?"
+      ],
+      "acceptsEs": [
+        "Hola, Pablo, ¿cómo estás tú?",
+        "Hola, Pablo, ¿tú cómo estás?",
+        "Hola, ¿cómo estás, Pablo?",
+        "Hola, ¿tú cómo estás, Pablo?",
+        "Hola, ¿cómo estás tú, Pablo?"
+      ],
       "wordIds": ["u01-w01", "u01-w12"],
       "register": "tu",
       "noteId": "u01-n1"
@@ -361,8 +373,20 @@
       "id": "u01-p09",
       "it": "Molto bene, grazie, e Lei?",
       "es": "Muy bien, gracias, ¿y usted?",
-      "acceptsIt": ["Grazie, molto bene, e Lei?", "Sto molto bene, grazie, e Lei?"],
-      "acceptsEs": ["Gracias, muy bien, ¿y usted?", "Estoy muy bien, gracias, ¿y usted?"],
+      "acceptsIt": [
+        "Grazie, molto bene, e Lei?",
+        "Sto molto bene, grazie, e Lei?",
+        "Io molto bene, grazie, e Lei?",
+        "Grazie, io molto bene, e Lei?",
+        "Io sto molto bene, grazie, e Lei?"
+      ],
+      "acceptsEs": [
+        "Gracias, muy bien, ¿y usted?",
+        "Estoy muy bien, gracias, ¿y usted?",
+        "Yo muy bien, gracias, ¿y usted?",
+        "Gracias, yo muy bien, ¿y usted?",
+        "Yo estoy muy bien, gracias, ¿y usted?"
+      ],
       "wordIds": ["u01-w06", "u01-w14", "u01-w15", "u01-w16"],
       "register": "lei",
       "noteId": "u01-n1"
@@ -371,8 +395,14 @@
       "id": "u01-p10",
       "it": "Sto così così, e tu?",
       "es": "Estoy más o menos, ¿y tú?",
-      "acceptsIt": ["Io sto così così, e tu?", "Così così, e tu?"],
-      "acceptsEs": ["Yo estoy más o menos, ¿y tú?", "Más o menos, ¿y tú?", "Estoy así así, ¿y tú?"],
+      "acceptsIt": ["Io sto così così, e tu?", "Così così, e tu?", "Io così così, e tu?"],
+      "acceptsEs": [
+        "Yo estoy más o menos, ¿y tú?",
+        "Más o menos, ¿y tú?",
+        "Estoy así así, ¿y tú?",
+        "Yo más o menos, ¿y tú?",
+        "Yo estoy así así, ¿y tú?"
+      ],
       "wordIds": ["u01-w17", "u01-w18", "u01-w19"],
       "register": "tu",
       "noteId": "u01-n1"
@@ -408,7 +438,12 @@
       "it": "Buongiorno, mi chiamo Poli.",
       "es": "Buenos días, me llamo Poli.",
       "acceptsIt": ["Buongiorno, io mi chiamo Poli."],
-      "acceptsEs": ["Buenos días, yo me llamo Poli.", "Buen día, me llamo Poli.", "Buenos días, mi nombre es Poli."],
+      "acceptsEs": [
+        "Buenos días, yo me llamo Poli.",
+        "Buen día, me llamo Poli.",
+        "Buenos días, mi nombre es Poli.",
+        "Buen día, yo me llamo Poli."
+      ],
       "wordIds": ["u01-w02", "u01-w23"],
       "register": "neutral"
     },
@@ -430,7 +465,8 @@
         "Scusi, Lei come si chiama?",
         "Scusi, come si chiama Lei?",
         "Mi scusi, come si chiama?",
-        "Mi scusi, Lei come si chiama?"
+        "Mi scusi, Lei come si chiama?",
+        "Mi scusi, come si chiama Lei?"
       ],
       "acceptsEs": [
         "Disculpe, ¿cómo se llama usted?",
@@ -439,7 +475,9 @@
         "Perdone, ¿cómo se llama usted?",
         "Perdón, ¿cómo se llama?",
         "Perdón, ¿cómo se llama usted?",
-        "Disculpe, ¿cuál es su nombre?"
+        "Disculpe, ¿cuál es su nombre?",
+        "Perdone, ¿usted cómo se llama?",
+        "Perdón, ¿usted cómo se llama?"
       ],
       "wordIds": ["u01-w22", "u01-w25"],
       "register": "lei",
@@ -457,7 +495,11 @@
         "Soy Pablo, mucho gusto.",
         "Yo soy Pablo, mucho gusto.",
         "Soy Pablo, un gusto.",
-        "Soy Pablo, encantado."
+        "Soy Pablo, encantado.",
+        "Un gusto, yo soy Pablo.",
+        "Encantado, yo soy Pablo.",
+        "Yo soy Pablo, un gusto.",
+        "Yo soy Pablo, encantado."
       ],
       "wordIds": ["u01-w26", "u01-w27"],
       "register": "neutral",
@@ -483,7 +525,9 @@
         "¡Es usted muy amable!",
         "¡Usted es muy gentil!",
         "¡Es muy gentil!",
-        "¡Es usted muy gentil!"
+        "¡Es usted muy gentil!",
+        "¡Es muy amable usted!",
+        "¡Es muy gentil usted!"
       ],
       "wordIds": ["u01-w14", "u01-w16", "u01-w29", "u01-w30"],
       "register": "lei",
@@ -514,7 +558,13 @@
       "it": "Parlo un po' di italiano.",
       "es": "Hablo un poco de italiano.",
       "acceptsIt": ["Io parlo un po' di italiano.", "Parlo un po' d'italiano.", "Io parlo un po' d'italiano."],
-      "acceptsEs": ["Yo hablo un poco de italiano.", "Hablo algo de italiano.", "Hablo un poquito de italiano."],
+      "acceptsEs": [
+        "Yo hablo un poco de italiano.",
+        "Hablo algo de italiano.",
+        "Hablo un poquito de italiano.",
+        "Yo hablo algo de italiano.",
+        "Yo hablo un poquito de italiano."
+      ],
       "wordIds": ["u01-w33", "u01-w34", "u01-w35"],
       "register": "neutral"
     },
@@ -527,7 +577,9 @@
         "Scusi, non capisco.",
         "Scusi, io non capisco.",
         "Non capisco, mi scusi.",
-        "Mi scusi, non capisco."
+        "Mi scusi, non capisco.",
+        "Io non capisco, mi scusi.",
+        "Mi scusi, io non capisco."
       ],
       "acceptsEs": [
         "Yo no entiendo, disculpe.",
@@ -540,7 +592,15 @@
         "No entiendo, perdón.",
         "Perdón, no entiendo.",
         "No le entiendo, disculpe.",
-        "Disculpe, no le entiendo."
+        "Disculpe, no le entiendo.",
+        "Yo no comprendo, disculpe.",
+        "Disculpe, yo no comprendo.",
+        "Yo no entiendo, perdone.",
+        "Perdone, yo no entiendo.",
+        "Yo no entiendo, perdón.",
+        "Perdón, yo no entiendo.",
+        "Yo no le entiendo, disculpe.",
+        "Disculpe, yo no le entiendo."
       ],
       "wordIds": ["u01-w22", "u01-w36", "u01-w37"],
       "register": "lei"
@@ -549,7 +609,13 @@
       "id": "u01-p23",
       "it": "Può ripetere, per favore?",
       "es": "¿Puede repetir, por favor?",
-      "acceptsIt": ["Per favore, può ripetere?"],
+      "acceptsIt": [
+        "Per favore, può ripetere?",
+        "Lei può ripetere, per favore?",
+        "Può ripetere Lei, per favore?",
+        "Per favore, Lei può ripetere?",
+        "Per favore, può ripetere Lei?"
+      ],
       "acceptsEs": [
         "Por favor, ¿puede repetir?",
         "¿Puede usted repetir, por favor?",
@@ -557,7 +623,23 @@
         "¿Puede repetirlo, por favor?",
         "¿Lo puede repetir, por favor?",
         "¿Me lo puede repetir, por favor?",
-        "¿Me puede repetir, por favor?"
+        "¿Me puede repetir, por favor?",
+        "¿Puede repetir usted, por favor?",
+        "Por favor, ¿usted puede repetir?",
+        "Por favor, ¿puede repetir usted?",
+        "Por favor, ¿puede usted repetir?",
+        "¿Usted puede repetirlo, por favor?",
+        "¿Puede repetirlo usted, por favor?",
+        "¿Puede usted repetirlo, por favor?",
+        "¿Usted lo puede repetir, por favor?",
+        "¿Lo puede repetir usted, por favor?",
+        "¿Lo puede usted repetir, por favor?",
+        "¿Usted me lo puede repetir, por favor?",
+        "¿Me lo puede repetir usted, por favor?",
+        "¿Me lo puede usted repetir, por favor?",
+        "¿Usted me puede repetir, por favor?",
+        "¿Me puede repetir usted, por favor?",
+        "¿Me puede usted repetir, por favor?"
       ],
       "wordIds": ["u01-w21", "u01-w38"],
       "register": "lei"
@@ -566,13 +648,21 @@
       "id": "u01-p24",
       "it": "Lei parla spagnolo?",
       "es": "¿Usted habla español?",
-      "acceptsIt": ["Parla spagnolo?", "Lei parla lo spagnolo?", "Parla lo spagnolo?", "Parla spagnolo, Lei?"],
+      "acceptsIt": [
+        "Parla spagnolo?",
+        "Lei parla lo spagnolo?",
+        "Parla lo spagnolo?",
+        "Parla spagnolo, Lei?",
+        "Parla lo spagnolo Lei?"
+      ],
       "acceptsEs": [
         "¿Habla español?",
         "¿Habla usted español?",
         "¿Usted habla castellano?",
         "¿Habla castellano?",
-        "¿Habla usted castellano?"
+        "¿Habla usted castellano?",
+        "¿Habla español usted?",
+        "¿Habla castellano usted?"
       ],
       "wordIds": ["u01-w16", "u01-w33", "u01-w39"],
       "register": "lei",

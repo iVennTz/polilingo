@@ -372,8 +372,20 @@
       "id": "u02-p10",
       "it": "Zia Ximena, come stai?",
       "es": "Tía Ximena, ¿cómo estás?",
-      "acceptsIt": ["Come stai, zia Ximena?", "Zia Ximena, tu come stai?"],
-      "acceptsEs": ["¿Cómo estás, tía Ximena?", "Tía Ximena, ¿cómo estás tú?", "Tía Ximena, ¿tú cómo estás?"],
+      "acceptsIt": [
+        "Come stai, zia Ximena?",
+        "Zia Ximena, tu come stai?",
+        "Zia Ximena, come stai tu?",
+        "Tu come stai, zia Ximena?",
+        "Come stai tu, zia Ximena?"
+      ],
+      "acceptsEs": [
+        "¿Cómo estás, tía Ximena?",
+        "Tía Ximena, ¿cómo estás tú?",
+        "Tía Ximena, ¿tú cómo estás?",
+        "¿Tú cómo estás, tía Ximena?",
+        "¿Cómo estás tú, tía Ximena?"
+      ],
       "wordIds": ["u01-w12", "u02-w14"],
       "register": "tu"
     },
@@ -406,8 +418,16 @@
       "id": "u02-p13",
       "it": "Ti voglio bene, mamma!",
       "es": "¡Te quiero, mamá!",
-      "acceptsIt": ["Mamma, ti voglio bene!"],
-      "acceptsEs": ["¡Mamá, te quiero!", "¡Te quiero mucho, mamá!", "¡Mamá, te quiero mucho!"],
+      "acceptsIt": ["Mamma, ti voglio bene!", "Io ti voglio bene, mamma!", "Mamma, io ti voglio bene!"],
+      "acceptsEs": [
+        "¡Mamá, te quiero!",
+        "¡Te quiero mucho, mamá!",
+        "¡Mamá, te quiero mucho!",
+        "¡Yo te quiero, mamá!",
+        "¡Mamá, yo te quiero!",
+        "¡Yo te quiero mucho, mamá!",
+        "¡Mamá, yo te quiero mucho!"
+      ],
       "wordIds": ["u01-w15", "u02-w06", "u02-w20"],
       "register": "tu"
     },
@@ -430,7 +450,8 @@
         "¿Tú tienes un perro o un gato?",
         "¿Tienes tú un perro o un gato?",
         "¿Tienes perro o gato?",
-        "¿Tú tienes perro o gato?"
+        "¿Tú tienes perro o gato?",
+        "¿Tienes tú perro o gato?"
       ],
       "wordIds": ["u02-w22", "u02-w23", "u02-w24"],
       "register": "tu",
@@ -447,14 +468,20 @@
         "Lei ha dei figli, signora?",
         "Ha dei figli, signora?",
         "Signora, ha dei figli?",
-        "Signora, Lei ha dei figli?"
+        "Signora, Lei ha dei figli?",
+        "Ha figli Lei, signora?",
+        "Signora, ha figli Lei?",
+        "Ha dei figli Lei, signora?",
+        "Signora, ha dei figli Lei?"
       ],
       "acceptsEs": [
         "¿Tiene hijos, señora?",
         "¿Tiene usted hijos, señora?",
         "Señora, ¿usted tiene hijos?",
         "Señora, ¿tiene hijos?",
-        "Señora, ¿tiene usted hijos?"
+        "Señora, ¿tiene usted hijos?",
+        "¿Tiene hijos usted, señora?",
+        "Señora, ¿tiene hijos usted?"
       ],
       "wordIds": ["u01-w03", "u01-w16", "u02-w02", "u02-w25"],
       "register": "lei",
@@ -562,13 +589,19 @@
       "id": "u02-p25",
       "it": "Sono felice con la mia famiglia.",
       "es": "Soy feliz con mi familia.",
-      "acceptsIt": ["Io sono felice con la mia famiglia.", "Con la mia famiglia sono felice."],
+      "acceptsIt": [
+        "Io sono felice con la mia famiglia.",
+        "Con la mia famiglia sono felice.",
+        "Con la mia famiglia io sono felice."
+      ],
       "acceptsEs": [
         "Yo soy feliz con mi familia.",
         "Estoy feliz con mi familia.",
         "Yo estoy feliz con mi familia.",
         "Con mi familia soy feliz.",
-        "Con mi familia estoy feliz."
+        "Con mi familia estoy feliz.",
+        "Con mi familia yo soy feliz.",
+        "Con mi familia yo estoy feliz."
       ],
       "wordIds": ["u01-w27", "u02-w03", "u02-w08", "u02-w39"],
       "register": "neutral",
