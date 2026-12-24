@@ -221,7 +221,7 @@ test('con muchos fallados y poco cupo, entran los más recientes y a igualdad po
 });
 test('con el reloj atrasado, la probabilidad es la del día del último resultado', () => {
   const m = good(undefined, D0);
-  expect(recallProbability(m, '2026-12-01')).toBe(recallProbability(m, D0));
+  expect(recallProbability(m, '2026-12-19')).toBe(recallProbability(m, D0)); // 2 días: más que eso es fecha mal puesta
 });
 const acrossDst = () => {
   let m = good(undefined, '2027-03-26');
@@ -249,4 +249,41 @@ test('la zona horaria del teléfono no cambia ni las cuentas de días ni el repa
     if (before === undefined) delete process.env.TZ;
     else process.env.TZ = before;
   }
+});
+
+// Una fecha mal puesta: la memoria quedó con `last` más de 2 días después de hoy.
+const AHEAD = '2027-12-26'; // responde con el teléfono un año adelante
+const FIXED = '2026-12-27'; // y lo corrige
+const answeredAhead = () => good(good(undefined, D0), AHEAD);
+
+test('con la fecha adelantada y corregida, el ítem vuelve a salir en el repaso', () => {
+  expect(dueItems({ a: answeredAhead() }, FIXED, REVIEW_SIZE)).toEqual(['a']);
+});
+test('tras corregir la fecha, un acierto deja el ítem con las fechas de hoy', () => {
+  const m = good(answeredAhead(), FIXED);
+  expect(m).toMatchObject({ last: FIXED, reps: 3, failed: false });
+  expect(diffDays(FIXED, m.due)).toBeGreaterThanOrEqual(1);
+  expect(diffDays(FIXED, m.due)).toBeLessThanOrEqual(MAX_INTERVAL_DAYS);
+  expect(dueItems({ a: m }, FIXED, REVIEW_SIZE)).toEqual([]);
+});
+test('tras corregir la fecha, un error vence al día siguiente', () => {
+  const m = applyResult(answeredAhead(), 'a', false, FIXED);
+  expect(m).toMatchObject({ last: FIXED, due: '2026-12-28', reps: 3, lapses: 1, failed: true });
+});
+test('tras corregir la fecha, la probabilidad de recordarlo ya no es casi 1', () => {
+  const m = good(undefined, AHEAD);
+  const p = recallProbability(m, FIXED);
+  expect(p).toBeLessThan(0.95);
+  expect(p).toBe(recallProbability(m, m.due)); // se mira como si venciera hoy
+});
+test('con 2 días de desfase sigue siendo el mismo día, y con 3 la memoria se desplaza', () => {
+  const m = good(undefined, D0);
+  const two = addDays(D0, -2);
+  expect(good(m, two)).toBe(m);
+  expect(dueItems({ a: m }, two, 1)).toEqual([]);
+  expect(recallProbability(m, two)).toBe(recallProbability(m, D0));
+  const three = addDays(D0, -3);
+  expect(good(m, three)).toMatchObject({ last: three, reps: 2 });
+  expect(dueItems({ a: m }, three, 1)).toEqual(['a']);
+  expect(recallProbability(m, three)).toBe(recallProbability(m, m.due));
 });

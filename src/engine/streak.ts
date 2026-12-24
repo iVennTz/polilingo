@@ -1,5 +1,5 @@
 // Racha de días seguidos. Cada día perdido gasta un comodín de su semana ISO; sin comodín, la racha vuelve a 0.
-import { addDays, diffDays, weekKey } from './calendar';
+import { addDays, isFromWrongClock, weekKey } from './calendar';
 
 export interface StreakState {
   current: number;
@@ -23,15 +23,12 @@ export const initialStreak: StreakState = {
 
 const MILESTONES = [7, 30, 100] as const;
 
-// Una última actividad más adelante que esto respecto de hoy se toma por una fecha mal puesta.
-const MAX_DAYS_AHEAD = 2;
-
 /** El más tardío de dos días; `null` no cuenta. */
 const latest = (a: string | null, b: string | null) => (a === null || (b !== null && b > a) ? b : a);
 
 /** Pone la racha al día al abrir la app. Repetirla el mismo día no cambia nada. */
 export function reconcile(s: StreakState, today: string): StreakState {
-  if (s.lastActiveDay !== null && diffDays(today, s.lastActiveDay) > MAX_DAYS_AHEAD) {
+  if (s.lastActiveDay !== null && isFromWrongClock(s.lastActiveDay, today)) {
     const yesterday = addDays(today, -1);
     return { ...s, lastActiveDay: yesterday, checkedThrough: yesterday };
   }
@@ -60,6 +57,18 @@ export function recordActivity(s: StreakState, today: string): StreakState {
   if (state.lastActiveDay !== null && today <= state.lastActiveDay) return state;
   const current = state.current + 1;
   return { ...state, current, best: Math.max(state.best, current), lastActiveDay: today };
+}
+
+/**
+ * La racha que dejan los días estudiados. Se calcula entera cada vez, así que abrir la app con la fecha mal puesta no
+ * deja nada escrito, y los días que quedaron en el futuro se ignoran.
+ */
+export function streakFromDays(days: Iterable<string>, today: string): StreakState {
+  const state = [...new Set(days)]
+    .filter((day) => !isFromWrongClock(day, today))
+    .toSorted()
+    .reduce((s, day) => recordActivity(s, day), initialStreak);
+  return reconcile(state, today);
 }
 
 /** El hito que se acaba de alcanzar, si `next` es uno y antes no se había llegado. */

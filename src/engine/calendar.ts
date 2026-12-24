@@ -18,6 +18,12 @@ export function diffDays(from: string, to: string): number {
   return (Date.parse(to) - Date.parse(from)) / MS_PER_DAY;
 }
 
+/** Algo anotado hasta 2 días después de hoy puede ser un viaje; más adelante, salió de una fecha mal puesta. */
+export function isFromWrongClock(day: string, today: string): boolean {
+  // Comparar las cadenas primero evita leer fechas en el caso normal; la simulación de repaso lo nota.
+  return day > today && diffDays(today, day) > 2;
+}
+
 /** La semana ISO, de lunes a domingo, que es del año en que cae su jueves. */
 export function weekKey(day: string): string {
   const fromMonday = (new Date(Date.parse(day)).getUTCDay() + 6) % 7;

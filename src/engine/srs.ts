@@ -3,7 +3,7 @@ import { dateChrono, defineScheduler, Rating, State } from 'ts-fsrs';
 import { schedulerDesiredRetentionMiddleware } from 'ts-fsrs/middlewares';
 import { curve, FSRS7_DEFAULT_WEIGHTS, FSRS7Model } from 'ts-fsrs/models/fsrs-7';
 import type { Unit } from '../content/schema';
-import { addDays, diffDays } from './calendar';
+import { addDays, diffDays, isFromWrongClock } from './calendar';
 import { buildOne, type BuildContext, type Exercise } from './exercises';
 import type { Rng } from './rng';
 
@@ -53,8 +53,23 @@ function cardOf({ stability, stabilityFast, difficulty, due, last }: ItemMemory)
   };
 }
 
-export function applyResult(mem: ItemMemory | undefined, itemId: string, correct: boolean, today: string): ItemMemory {
-  // Con el reloj atrasado cuenta como el mismo día del último resultado.
+/**
+ * La memoria como se mira hoy. Si su último resultado quedó en el futuro, sus fechas salieron de un reloj mal puesto:
+ * se corren juntas, con el mismo intervalo, hasta que venza hoy.
+ */
+function seenFrom(mem: ItemMemory, today: string): ItemMemory {
+  if (!isFromWrongClock(mem.last, today)) return mem;
+  return { ...mem, last: addDays(today, -diffDays(mem.last, mem.due)), due: today };
+}
+
+export function applyResult(
+  stored: ItemMemory | undefined,
+  itemId: string,
+  correct: boolean,
+  today: string,
+): ItemMemory {
+  const mem = stored && seenFrom(stored, today);
+  // Con el reloj atrasado hasta 2 días cuenta como el mismo día del último resultado.
   const day = mem && today < mem.last ? mem.last : today;
   if (mem && correct && day === mem.last) return mem;
 
@@ -78,7 +93,9 @@ export function applyResult(mem: ItemMemory | undefined, itemId: string, correct
 
 /** Los que vencen hoy o antes: primero los fallados más recientes, con cupo, y después lo que venció antes. */
 export function dueItems(memory: Record<string, ItemMemory>, today: string, limit: number): string[] {
-  const due = Object.values(memory).filter((mem) => mem.due <= today);
+  const due = Object.values(memory)
+    .map((mem) => seenFrom(mem, today))
+    .filter((mem) => mem.due <= today);
   const failed = due
     .filter((mem) => mem.failed)
     .toSorted((a, b) => b.last.localeCompare(a.last) || a.itemId.localeCompare(b.itemId))
@@ -91,8 +108,9 @@ export function dueItems(memory: Record<string, ItemMemory>, today: string, limi
 
 /** La probabilidad de recordarlo ese día, de 0 a 1, según la curva de olvido del modelo. */
 export function recallProbability(mem: ItemMemory, today: string): number {
-  const elapsed = Math.max(diffDays(mem.last, today), 0);
-  return curve(FSRS7_DEFAULT_WEIGHTS, elapsed, mem).retrievability;
+  const seen = seenFrom(mem, today);
+  const elapsed = Math.max(diffDays(seen.last, today), 0);
+  return curve(FSRS7_DEFAULT_WEIGHTS, elapsed, seen).retrievability;
 }
 
 /** Un ejercicio por ítem, en el orden recibido; lo que ya no está en el contenido se salta. */

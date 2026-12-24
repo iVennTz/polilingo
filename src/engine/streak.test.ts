@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import { addDays } from './calendar';
-import { initialStreak, reconcile, recordActivity, streakMilestone, type StreakState } from './streak';
+import { initialStreak, reconcile, recordActivity, streakFromDays, streakMilestone, type StreakState } from './streak';
 
 const run = (days: string[]) => days.reduce((s, d) => recordActivity(s, d), initialStreak);
 
@@ -84,4 +84,56 @@ test('abrir la app cada día, varias veces, no cambia el resultado', () => {
     if (activeDays.has(day)) opened = recordActivity(recordActivity(opened, day), day);
   }
   expect(opened).toEqual(run([...activeDays]));
+});
+
+// La racha calculada desde los días estudiados, que es lo que queda en el registro de actividad.
+test('desde los días y con el reloj bien puesto da lo mismo que ir anotando, con huecos y comodines', () => {
+  // el 8 y el 11 los cubre un comodín, al 13 ya no le queda, y el 15 y el 16 gastan los dos de la semana siguiente
+  const days = ['2026-12-07', '2026-12-09', '2026-12-10', '2026-12-12', '2026-12-14', '2026-12-17', '2026-12-18'];
+  expect(streakFromDays(days, '2026-12-19')).toMatchObject({ current: 3, best: 4, jokersUsed: 2 });
+  for (const today of ['2026-12-18', '2026-12-19', '2026-12-25']) {
+    expect(streakFromDays(days, today)).toEqual(reconcile(run(days), today));
+  }
+});
+test('estudiar con la fecha un año adelantada y corregir deja la racha de antes', () => {
+  const before = ['2026-12-21', '2026-12-22', '2026-12-23'];
+  const wrong = [...before, '2027-12-24']; // el 24, con el teléfono un año adelante
+  expect(streakFromDays(wrong, '2026-12-24')).toEqual(streakFromDays(before, '2026-12-24'));
+  expect(streakFromDays(wrong, '2026-12-24')).toMatchObject({ current: 3, best: 3 });
+  expect(streakFromDays([...wrong, '2026-12-24'], '2026-12-24')).toMatchObject({ current: 4 });
+});
+test('estudiar con la fecha más de 2 días atrasada y corregir no hace perder la racha', () => {
+  const days = ['2026-12-21', '2026-12-22', '2026-12-23', '2026-12-14']; // el último, el 24 con el teléfono en el 14
+  expect(streakFromDays(days, '2026-12-24')).toMatchObject({ current: 3 });
+  expect(streakFromDays([...days, '2026-12-24'], '2026-12-24')).toMatchObject({ current: 4 });
+});
+test('un día 2 días adelante cuenta y uno 3 días adelante se ignora', () => {
+  expect(streakFromDays(['2026-12-21', '2026-12-23'], '2026-12-21')).toMatchObject({
+    current: 2,
+    lastActiveDay: '2026-12-23',
+  });
+  expect(streakFromDays(['2026-12-21', '2026-12-24'], '2026-12-21')).toMatchObject({
+    current: 1,
+    lastActiveDay: '2026-12-21',
+  });
+});
+test('desde los días, cruzar de año no rompe la racha ni renueva los comodines', () => {
+  const daily = ['2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02'];
+  expect(streakFromDays(daily, '2027-01-02')).toMatchObject({ current: 4, jokersUsed: 0 });
+  expect(streakFromDays(['2026-12-30', '2027-01-02'], '2027-01-02')).toMatchObject({
+    current: 2,
+    jokerWeek: '2026-W53',
+    jokersUsed: 2,
+  });
+});
+test('sin días estudiados la racha está en cero', () => {
+  expect(streakFromDays([], '2026-12-21')).toEqual(initialStreak);
+});
+test('desde los días no importa el orden ni que se repitan', () => {
+  const days = ['2026-12-21', '2026-12-22', '2026-12-24'];
+  const want = streakFromDays(days, '2026-12-24');
+  expect(want).toMatchObject({ current: 3, jokersUsed: 1 });
+  const messy = ['2026-12-24', '2026-12-22', '2026-12-21', '2026-12-24', '2026-12-22'];
+  expect(streakFromDays(messy, '2026-12-24')).toEqual(want);
+  expect(streakFromDays(new Set(messy).values(), '2026-12-24')).toEqual(want);
 });
