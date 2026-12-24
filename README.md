@@ -44,8 +44,16 @@ que permite cambiar de versión sin reiniciar. Es solo para pruebas locales.
    - cada frase usa palabras ya presentadas, ninguna palabra repite una de otra unidad y cada nota sale en alguna
      lección.
 3. Agregar `uNN` a `unitIds` de su etapa en `content/course.json`. El archivo de la unidad se carga solo.
-4. Correr `npm test`. `src/content/real-content.test.ts` pide además que todo sustantivo tenga género, que la
-   respuesta correcta de las preguntas cambie de lugar y que cada nota la ilustren al menos tres frases.
+4. Correr `npm test`. `src/content/real-content.test.ts` pide además:
+   - que todo sustantivo tenga género;
+   - que la respuesta correcta de las preguntas del diálogo no esté siempre en el mismo lugar;
+   - que cada nota la ilustren al menos tres frases;
+   - que cada lección de contenido tenga al menos dos palabras que aparezcan tal cual, sueltas, en alguna de sus frases
+     (de ahí salen los dos ejercicios de completar) y al menos dos frases de tres palabras o más (las de ordenar);
+   - que, armada con varias semillas, cada lección salga completa (15 ejercicios; 12 el repaso) y pase por todas sus
+     palabras y frases;
+   - que `u01` y `u02` sigan siendo las primeras (los números van con dos dígitos) y que `u02`, la de la familia, los
+     nombre a todos.
 5. Revisar el italiano antes de publicarlo. La revisión de las dos primeras unidades quedó en `content/review-log.md`.
 
 ## Banderas de depuración
@@ -70,7 +78,7 @@ ni deploy.
 
 Publicar es hacer push a `main`: `.github/workflows/deploy.yml` corre las pruebas y, solo si pasan, publica en GitHub
 Pages bajo `/polilingo/`. El flujo todavía no ha corrido. Como el repo es público y un historial publicado no se
-despublica, antes de cada push se revisa todo el historial: sin apellidos, sin material privado y sin credenciales.
+despublica, antes de cada push se revisa todo el historial: sin material privado y sin credenciales.
 
 ## Qué queda para las Etapas siguientes
 
