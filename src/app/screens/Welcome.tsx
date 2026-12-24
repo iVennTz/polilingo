@@ -87,6 +87,8 @@ function SpeakStep() {
   const [talk, setTalk] = useState<'ask' | 'listening' | 'good' | 'off'>('ask');
   const [retry, setRetry] = useState('');
   const declined = useRef(false);
+  const mic = useRef<AbortController>(null);
+  useEffect(() => () => mic.current?.abort(), []);
 
   useEffect(() => {
     if (!supported) dispatch({ type: 'settingsChanged', patch: { speak: false } });
@@ -94,6 +96,7 @@ function SpeakStep() {
 
   function turnOff() {
     declined.current = true;
+    mic.current?.abort();
     dispatch({ type: 'settingsChanged', patch: { speak: false } });
     setTalk('off');
   }
@@ -101,9 +104,11 @@ function SpeakStep() {
   async function listen() {
     setTalk('listening');
     setRetry('');
-    const result = await listenOnce();
+    mic.current = new AbortController();
+    const { signal } = mic.current;
+    const result = await listenOnce(signal);
     // "Ahora no" mientras escuchaba ya dejó resuelto el paso.
-    if (declined.current) return;
+    if (declined.current || signal.aborted) return;
     if (result.ok && spokenMatches(result.alternatives, uiAudio.welcomeSpeak)) setTalk('good');
     else if (!result.ok && (result.reason === 'denied' || result.reason === 'unsupported')) turnOff();
     else {

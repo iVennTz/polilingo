@@ -266,6 +266,7 @@ test('"Ahora no" mientras escucha apaga hablar, y lo que llegue después no cuen
   await screen.getByRole('button', { name: 'Hablar' }).click();
   await screen.getByRole('button', { name: 'Ahora no' }).click();
   await expect.element(screen.getByText(NO_SPEAK)).toBeVisible();
+  expect(vi.mocked(listenOnce).mock.calls[0][0]?.aborted).toBe(true); // el micrófono se apaga
   mic.answer({ ok: true, alternatives: ['buongiorno'] });
   await new Promise((resolve) => setTimeout(resolve, 100)); // que la respuesta alcance a llegar a la pantalla
   await expect.element(screen.getByText('Bien', { exact: true })).not.toBeInTheDocument();

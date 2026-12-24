@@ -16,6 +16,9 @@ const GUARD_PER_CHAR_MS = 150;
 // Da por terminada la frase en curso. El motor no siempre avisa cuando se la corta.
 let finishCurrent: (() => void) | undefined;
 
+// Sube cada vez que se manda callar: lo pedido antes ya no suena.
+let round = 0;
+
 // Se lee en cada llamada: no todos los navegadores la traen.
 const synthesis = (): SpeechSynthesis | undefined => globalThis.speechSynthesis;
 
@@ -65,7 +68,9 @@ export function voiceStatus(): 'ready' | 'missing' | 'unknown' {
 export async function speak(text: string, opts: { slow?: boolean } = {}): Promise<void> {
   const synth = synthesis();
   if (!synth) return;
+  const asked = round;
   await listVoices();
+  if (asked !== round) return;
   const voices = synth.getVoices();
   const voice = voices[pickItalianVoice(voices)];
   if (!voice) return;
@@ -90,4 +95,11 @@ export async function speak(text: string, opts: { slow?: boolean } = {}): Promis
     synth.cancel();
     synth.speak(utterance);
   });
+}
+
+/** Calla lo que está sonando y descarta lo que estaba por sonar. */
+export function stopSpeaking(): void {
+  round += 1;
+  finishCurrent?.();
+  synthesis()?.cancel();
 }

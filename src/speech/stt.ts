@@ -3,7 +3,10 @@
 export type ListenReason = 'unsupported' | 'denied' | 'offline' | 'no-speech' | 'aborted';
 export type ListenResult = { ok: true; alternatives: string[] } | { ok: false; reason: ListenReason; detail?: string };
 
-const LISTEN_TIMEOUT_MS = 8000;
+// Cuánto se escucha desde que el micrófono oye, y otra vez desde que ella empieza a hablar.
+const LISTEN_WINDOW_MS = 8000;
+// Tope de toda la espera, con el permiso incluido, por si el navegador no avisa nada.
+const LISTEN_MAX_MS = 60_000;
 const MAX_ALTERNATIVES = 3;
 
 // Los códigos que no están aquí dan `aborted`.
@@ -25,8 +28,9 @@ interface Recognition {
   maxAlternatives: number;
   addEventListener(type: 'result', listener: (event: SpeechRecognitionEvent) => void): void;
   addEventListener(type: 'error', listener: (event: SpeechRecognitionErrorEvent) => void): void;
-  addEventListener(type: 'end', listener: () => void): void;
+  addEventListener(type: 'audiostart' | 'speechstart' | 'end', listener: () => void): void;
   start(): void;
+  stop(): void;
   abort(): void;
 }
 type RecognitionConstructor = new () => Recognition;
@@ -44,16 +48,25 @@ export function sttSupported(): boolean {
   return recognitionConstructor() !== undefined;
 }
 
-/** Escucha una frase en italiano. Un silencio, o pasarse de plazo, es `no-speech`. */
-export function listenOnce(timeoutMs = LISTEN_TIMEOUT_MS): Promise<ListenResult> {
+/**
+ * Escucha una frase en italiano. Un silencio, o pasarse de plazo, es `no-speech`. Con `signal` abortada el micrófono se
+ * apaga y lo oído se descarta.
+ */
+export function listenOnce(signal?: AbortSignal): Promise<ListenResult> {
   const Constructor = recognitionConstructor();
   if (!Constructor) return Promise.resolve({ ok: false, reason: 'unsupported' });
+  const aborted: ListenResult = { ok: false, reason: 'aborted' };
+  if (signal?.aborted) return Promise.resolve(aborted);
 
   return new Promise((resolve) => {
-    let timer: ReturnType<typeof setTimeout> | undefined;
+    let deadline: ReturnType<typeof setTimeout> | undefined;
+    let limit: ReturnType<typeof setTimeout> | undefined;
+    let cancel: (() => void) | undefined;
     // Vale el primer desenlace: una promesa ignora los que lleguen después.
     const finish = (result: ListenResult) => {
-      clearTimeout(timer);
+      clearTimeout(deadline);
+      clearTimeout(limit);
+      if (cancel) signal?.removeEventListener('abort', cancel);
       resolve(result);
     };
     const silence: ListenResult = { ok: false, reason: 'no-speech' };
@@ -63,6 +76,17 @@ export function listenOnce(timeoutMs = LISTEN_TIMEOUT_MS): Promise<ListenResult>
       const recognition = new Constructor();
       recognition.lang = 'it-IT';
       recognition.maxAlternatives = MAX_ALTERNATIVES;
+      /** Cumplido el plazo deja de grabar con `stop()`, que entrega lo oído; `abort()` lo botaría. */
+      const listenOn = () => {
+        clearTimeout(deadline);
+        deadline = setTimeout(() => recognition.stop(), LISTEN_WINDOW_MS);
+      };
+      const giveUp = (result: ListenResult) => {
+        finish(result);
+        recognition.abort();
+      };
+      recognition.addEventListener('audiostart', listenOn);
+      recognition.addEventListener('speechstart', listenOn);
       recognition.addEventListener('result', ({ results, resultIndex }) => {
         finish({ ok: true, alternatives: Array.from(results[resultIndex], (heard) => heard.transcript) });
       });
@@ -70,13 +94,12 @@ export function listenOnce(timeoutMs = LISTEN_TIMEOUT_MS): Promise<ListenResult>
         finish({ ok: false, reason: listenReason(error), detail: error });
       });
       recognition.addEventListener('end', () => finish(silence));
-      timer = setTimeout(() => {
-        finish(silence);
-        recognition.abort();
-      }, timeoutMs);
+      cancel = () => giveUp(aborted);
+      signal?.addEventListener('abort', cancel);
+      limit = setTimeout(() => giveUp(silence), LISTEN_MAX_MS);
       recognition.start();
     } catch {
-      finish({ ok: false, reason: 'aborted' });
+      finish(aborted);
     }
   });
 }

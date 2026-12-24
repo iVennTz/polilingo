@@ -4,7 +4,7 @@ import { buildLexicon } from '../../engine/check';
 import { skillOf, type Exercise } from '../../engine/exercises';
 import { current, type Outcome, type SessionState } from '../../engine/session';
 import { sttSupported } from '../../speech/stt';
-import { ttsReady, voiceStatus } from '../../speech/tts';
+import { stopSpeaking, ttsReady, voiceStatus } from '../../speech/tts';
 import type { Settings } from '../../storage/state';
 import { now, today } from '../clock';
 import { ExerciseView, type ExerciseProps } from '../exercises/ExerciseView';
@@ -206,6 +206,9 @@ function Turn({ settings, ...props }: ExerciseProps & { settings: Settings }) {
   const [paused] = useState(() => isVoicePaused(settings, now()));
   const unusable = isSkipped(props.exercise, settings, paused);
   const { id } = props.exercise;
+
+  // Lo que estuviera sonando no sigue en el ejercicio que viene ni fuera de la lección.
+  useEffect(() => () => stopSpeaking(), []);
 
   useEffect(() => {
     if (unusable) dispatch({ type: 'answered', exerciseId: id, outcome: 'skipped' });

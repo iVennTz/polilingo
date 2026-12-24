@@ -480,3 +480,25 @@ test('micrófono negado y solo queda repetir un fallado: el aviso sale con la re
   expect(state().activeSession!.phase).toBe('retry');
   expect(times()).toBe(1);
 });
+
+test('"Ahora no puedo hablar" y salir del ejercicio apagan el micrófono y callan el audio', async () => {
+  const signals: AbortSignal[] = [];
+  vi.mocked(listenOnce).mockImplementation((signal) => {
+    signals.push(signal!);
+    return new Promise(() => {});
+  });
+  const cancel = vi.spyOn(speechSynthesis, 'cancel');
+  const lesson = withQueue([say(1), choose(2)]);
+  for (const [first, second] of [['Ahora no puedo hablar'], ['Salir', 'Sí, salir']] as const) {
+    const { screen } = await renderApp({ state: lesson, route: LESSON_2 });
+    await screen.getByRole('button', { name: 'Hablar' }).click();
+    const signal = signals.at(-1)!;
+    expect(signal.aborted).toBe(false);
+    cancel.mockClear();
+    await screen.getByRole('button', { name: first, exact: true }).click();
+    if (second) await screen.getByRole('button', { name: second, exact: true }).click();
+    await expect.poll(() => signal.aborted).toBe(true);
+    expect(cancel).toHaveBeenCalled();
+    await screen.unmount();
+  }
+});

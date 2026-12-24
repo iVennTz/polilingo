@@ -1,6 +1,6 @@
 import { afterEach, expect, test, vi } from 'vitest';
 import { listenOnce, listenReason, sttSupported } from './stt';
-import { listVoices, pickItalianVoice, speak, ttsReady, voiceStatus, type VoiceInfo } from './tts';
+import { listVoices, pickItalianVoice, speak, stopSpeaking, ttsReady, voiceStatus, type VoiceInfo } from './tts';
 
 const v = (lang: string, localService = false): VoiceInfo => ({ lang, name: lang, localService });
 test('prefiere it-IT', () => {
@@ -166,6 +166,7 @@ test('un error entrega su motivo y su código, y el silencio es no-speech', asyn
 
   vi.useFakeTimers();
   const waiting = listenOnce();
+  FakeRecognition.last.emit('audiostart'); // el micrófono empieza a oír
   await vi.advanceTimersByTimeAsync(8000); // nadie dice nada
   expect(await waiting).toEqual({ ok: false, reason: 'no-speech' });
 });
@@ -241,4 +242,85 @@ test('la voz italiana falta solo si la lista llegó; vacía, todavía no se sabe
   expect(voiceStatus()).toBe('missing');
   synth.voices = [v('es-ES'), v('it-IT')];
   expect(voiceStatus()).toBe('ready');
+});
+
+// El plazo del micrófono.
+const heard = (transcript: string) => ({
+  resultIndex: 0,
+  results: [Object.assign([{ transcript }], { isFinal: true })],
+});
+/** Empieza a escuchar con un reconocimiento falso y el reloj detenido, y anota cómo se lo corta. */
+function startListening(signal?: AbortSignal) {
+  vi.useFakeTimers();
+  vi.stubGlobal('SpeechRecognition', FakeRecognition);
+  const seen: { result?: unknown } = {};
+  void listenOnce(signal).then((result) => {
+    seen.result = result;
+  });
+  const recognition = FakeRecognition.last;
+  const stop = vi.spyOn(recognition, 'stop').mockImplementation(() => {});
+  const abort = vi.spyOn(recognition, 'abort').mockImplementation(() => {});
+  return { recognition, seen, stop, abort };
+}
+test('el plazo corre desde que el micrófono oye, no mientras ella da el permiso', async () => {
+  const { recognition, seen, stop, abort } = startListening();
+  await vi.advanceTimersByTimeAsync(20_000); // leyendo el permiso
+  expect(seen.result).toBeUndefined();
+  recognition.emit('audiostart');
+  await vi.advanceTimersByTimeAsync(7999);
+  expect(stop).not.toHaveBeenCalled();
+  await vi.advanceTimersByTimeAsync(1);
+  expect(stop).toHaveBeenCalledTimes(1);
+  expect(abort).not.toHaveBeenCalled(); // abort() botaría lo oído
+  recognition.emit('result', heard('buongiorno')); // lo que entrega stop()
+  await vi.advanceTimersByTimeAsync(0);
+  expect(seen.result).toEqual({ ok: true, alternatives: ['buongiorno'] });
+  expect(vi.getTimerCount()).toBe(0);
+});
+test('cuando ella empieza a hablar, el plazo se alarga', async () => {
+  const { recognition, stop } = startListening();
+  recognition.emit('audiostart');
+  await vi.advanceTimersByTimeAsync(6000);
+  recognition.emit('speechstart');
+  await vi.advanceTimersByTimeAsync(7999);
+  expect(stop).not.toHaveBeenCalled();
+  await vi.advanceTimersByTimeAsync(1);
+  expect(stop).toHaveBeenCalledTimes(1);
+});
+test('un reconocimiento que no avisa nada termina a los 60 segundos', async () => {
+  const { seen, abort } = startListening();
+  await vi.advanceTimersByTimeAsync(59_999);
+  expect(seen.result).toBeUndefined();
+  await vi.advanceTimersByTimeAsync(1);
+  expect(seen.result).toEqual({ ok: false, reason: 'no-speech' });
+  expect(abort).toHaveBeenCalledTimes(1);
+});
+test('con la señal abortada el micrófono se apaga, y abortada de antes ni se enciende', async () => {
+  const controller = new AbortController();
+  const { seen, abort } = startListening(controller.signal);
+  controller.abort();
+  await vi.advanceTimersByTimeAsync(0);
+  expect(seen.result).toEqual({ ok: false, reason: 'aborted' });
+  expect(abort).toHaveBeenCalledTimes(1);
+  expect(vi.getTimerCount()).toBe(0);
+  const start = vi.spyOn(FakeRecognition.prototype, 'start');
+  await expect(listenOnce(controller.signal)).resolves.toEqual({ ok: false, reason: 'aborted' });
+  expect(start).not.toHaveBeenCalled();
+});
+test('callar corta lo que suena y descarta lo que estaba por sonar', async () => {
+  const synth = stubSynth([v('it-IT')]);
+  const playing = speak('uno');
+  await vi.waitFor(() => expect(synth.spoken).toHaveLength(1));
+  const cancels = synth.cancel.mock.calls.length;
+  stopSpeaking();
+  await expect(playing).resolves.toBeUndefined();
+  expect(synth.cancel.mock.calls.length).toBeGreaterThan(cancels);
+
+  synth.voices = [];
+  const waiting = speak('due'); // todavía esperando las voces
+  stopSpeaking();
+  synth.voices = [v('it-IT')];
+  synth.emit('voiceschanged');
+  await waiting;
+  expect(synth.spoken).toHaveLength(1);
 });

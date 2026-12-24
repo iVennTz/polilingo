@@ -1,5 +1,5 @@
 // Decir la frase en voz alta. Nunca termina en 'wrong': si no sale, se sigue sin que cuente como error.
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Exercise } from '../../engine/exercises';
 import { SPEAK_ATTEMPTS, spokenMatches } from '../../engine/spoken';
 import { listenOnce } from '../../speech/stt';
@@ -20,11 +20,17 @@ export function Speak({ exercise, micNotice, onDone }: ExerciseProps<Extract<Exe
   const [denied, setDenied] = useState(false);
   const { target, es } = exercise;
   const expected = <span lang="it">{target}</span>;
+  const mic = useRef<AbortController>(null);
+  // Al salir del ejercicio, o con "Ahora no puedo hablar", que lo quita de la pantalla, el micrófono se apaga.
+  useEffect(() => () => mic.current?.abort(), []);
 
   async function listen() {
     setListening(true);
     setRetry('');
-    const result = await listenOnce();
+    mic.current = new AbortController();
+    const { signal } = mic.current;
+    const result = await listenOnce(signal);
+    if (signal.aborted) return;
     setListening(false);
     const alternatives = result.ok ? result.alternatives : [];
     setHeard(alternatives[0] ?? '');
