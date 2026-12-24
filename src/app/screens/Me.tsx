@@ -19,15 +19,15 @@ const IMPORT_ERRORS: Record<Extract<ImportResult, { ok: false }>['reason'], stri
 };
 
 export function Me() {
-  const { state, persistent, setAside, hadCorruptState, unreadable, dispatch, adoptSetAside } = useApp();
+  const { state, persistent, setAside, hadNewerState, unreadable, dispatch, adoptSetAside } = useApp();
   const { settings, streak } = state;
   const [error, setError] = useState('');
   // Lo que reemplazaría el avance si ella lo confirma: un respaldo leído o el avance apartado.
   const [replacement, setReplacement] = useState<AppState | 'setAside' | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
-  // Tras un avance dañado se parte de cero: no hay nada que respaldar hasta que vuelva a haber avance. Recuperar sigue
-  // abierto, que es lo que pide el aviso de ese caso.
-  const nothingToBackUp = hadCorruptState && Object.keys(state.progress.lessons).length === 0;
+  // Respaldar no depende de poder leer: lo jugado se tiene que poder sacar del teléfono. Pide una lección, para que
+  // nunca salga vacío, y un avance más nuevo no está a la vista.
+  const canBackUp = Object.keys(state.progress.lessons).length > 0 && !hadNewerState;
   // Un diálogo que quedó abierto ya no podría guardar lo que reemplace: se cierra.
   if (unreadable && replacement) setReplacement(null);
 
@@ -75,7 +75,7 @@ export function Me() {
       <BackupReminder />
       {!persistent && <Notice>Este teléfono puede borrar tu avance. Guarda un respaldo.</Notice>}
       <div className="actions">
-        <Button disabled={unreadable || nothingToBackUp} onClick={() => void saveBackup()}>
+        <Button disabled={!canBackUp} onClick={() => void saveBackup()}>
           Guardar respaldo
         </Button>
         <Button disabled={unreadable} onClick={() => fileInput.current!.click()}>

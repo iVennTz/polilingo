@@ -73,7 +73,8 @@ function createApp(store: OpenedStore, content: Content, initial: AppState) {
     // Sin saber qué hay guardado no se escribe encima, y se avisa que no se está guardando.
     if (!snapshot.unread) save(state);
     else {
-      unsaved ||= action.type !== 'appOpened';
+      // Ni abrir la app ni respaldar es jugar: por eso la memoria no le gana después a lo que haya guardado.
+      unsaved ||= action.type !== 'appOpened' && action.type !== 'backupExported';
       set({ saveFailed: true });
     }
   }

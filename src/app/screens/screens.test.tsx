@@ -1,4 +1,5 @@
 // Con renderApp y onboarded de 'src/test/render'; userEvent es el de Vitest Browser Mode.
+import { openDB } from 'idb';
 import { afterEach, expect, onTestFinished, test, vi } from 'vitest';
 import { userEvent } from 'vitest/browser';
 import { addDays, dayKey } from '../../engine/calendar';
@@ -6,7 +7,7 @@ import type { Exercise } from '../../engine/exercises';
 import { current, startSession } from '../../engine/session';
 import type { ItemMemory } from '../../engine/srs';
 import { BACKUP_MIME, backupFileName, exportBackup, importBackup } from '../../storage/backup';
-import { memoryStore, type Store } from '../../storage/db';
+import { memoryStore, openStore, type Store } from '../../storage/db';
 import { initialState, type AppState } from '../../storage/state';
 import { play, playFirstLesson, testContent } from '../../test/helpers';
 import { fakeStore, onboarded, renderApp } from '../../test/render';
@@ -441,7 +442,7 @@ test('terminado un repaso, ni "Seguir" ni "atrás" dejan una entrada que empiece
   expect(state().activeSession).toBeNull();
 });
 
-// Ronda 1: sin un avance legible no se guarda ni se recupera respaldo.
+// Sin un avance legible no se recupera respaldo. Guardarlo pide al menos una lección y que no sea de una versión más nueva.
 
 const NOT_SAVED = 'No se pudo guardar tu avance en este teléfono';
 const UNREADABLE = 'No se pudo leer tu avance. Si tienes un respaldo, recupéralo en Yo.';
@@ -468,7 +469,7 @@ test('con un avance de una versión más nueva no se guarda ni se recupera, hast
       return null;
     },
   });
-  const { screen, state } = await renderApp({ store, route: ME });
+  const { screen, state } = await renderApp({ store, state: done(), route: ME }); // con lecciones: apaga la versión
   await expectButtons(screen, 'toBeDisabled');
   await expect.element(screen.getByText('Actualiza Polilingo para ver tu avance.')).toBeVisible();
   // Forzado, sin esperar a que se habilite: uno deshabilitado no hace nada.
@@ -480,7 +481,7 @@ test('con un avance de una versión más nueva no se guarda ni se recupera, hast
   comeBack();
   await expectButtons(screen, 'toBeEnabled');
 });
-test('si leer falló al arrancar, no se guarda ni se recupera en una sesión que no puede escribir', async () => {
+test('si leer falló al arrancar y no hay lecciones, no se guarda ni se recupera', async () => {
   const { store, initial } = await startFrom(fakeStore({ load: () => Promise.reject(new Error('ilegible')) }));
   const { screen } = await renderApp({ store, state: onboarded(initial), route: ME });
   await expectButtons(screen, 'toBeDisabled', SAVE_AND_RECOVER);
@@ -490,7 +491,7 @@ test('si leer falló al arrancar, no se guarda ni se recupera en una sesión que
   await settle();
   await expectButtons(screen, 'toBeDisabled', SAVE_AND_RECOVER);
 });
-test('si releer falla, no se guarda ni se recupera hasta que una lectura salga bien', async () => {
+test('si releer falla, no se recupera hasta que una lectura salga bien, pero sí se puede respaldar', async () => {
   let broken = true;
   const store = fakeStore({
     setAside: done(),
@@ -505,7 +506,8 @@ test('si releer falla, no se guarda ni se recupera hasta que una lectura salga b
   await expect.element(screen.getByText(CONFIRM)).toBeVisible();
   comeBack();
   await expect.element(screen.getByText(CONFIRM)).not.toBeInTheDocument(); // el diálogo abierto ya no puede cumplir
-  await expectButtons(screen, 'toBeDisabled');
+  await expectButtons(screen, 'toBeDisabled', ['Recuperar respaldo', 'Recuperarlo']);
+  await expect.element(button(screen, 'Guardar respaldo')).toBeEnabled();
   await expect.element(screen.getByText(NOT_SAVED)).toBeVisible();
   broken = false;
   comeBack();
@@ -532,4 +534,71 @@ test('que falle el guardado no quita el respaldo, que es la salida', async () =>
   await screen.getByRole('button', { name: '2 lecciones' }).click();
   await expect.element(screen.getByText(NOT_SAVED)).toBeVisible();
   await expectButtons(screen, 'toBeEnabled', SAVE_AND_RECOVER);
+});
+test('lo jugado después de una relectura fallida se puede respaldar, y el archivo lo trae', async () => {
+  const share = vi.fn(async (_data: ShareData) => {});
+  stubShare(share);
+  const save = vi.fn(async (_s: AppState) => {});
+  // Sin ninguna lección hecha y con la primera a un ejercicio de terminar.
+  const choose: Exercise = {
+    kind: 'choose',
+    id: 'u01-l1#1',
+    itemId: 'u01-w01',
+    direction: 'it-es',
+    prompt: 'ciao',
+    options: ['hola', 'pan', 'casa', 'sol'],
+    answer: 0,
+  };
+  const s = onboarded(initialState());
+  const { screen } = await renderApp({
+    store: fakeStore({ load: () => Promise.reject(new Error('ilegible')), save }),
+    state: {
+      ...s,
+      settings: { ...s.settings, listen: false, speak: false },
+      activeSession: startSession('u01-l1', 1, [choose], Date.now()),
+    },
+    route: { name: 'lesson', lessonId: 'u01-l1' },
+  });
+  comeBack();
+  await expect.element(screen.getByText(NOT_SAVED)).toBeVisible();
+  for (const name of ['Entendido', 'hola', 'Comprobar', 'Continuar', 'Seguir'])
+    await screen.getByRole('button', { name, exact: true }).click();
+  await screen.getByRole('link', { name: 'Yo' }).click();
+  expect(save).not.toHaveBeenCalled(); // la lección está solo en la memoria
+  await button(screen, 'Guardar respaldo').click();
+  await expect.poll(() => share.mock.calls.length).toBe(1);
+  const file = importBackup(await share.mock.calls[0][0].files![0].text());
+  expect(file.ok && Object.keys(file.state.progress.lessons)).toEqual(['u01-l1']);
+});
+test('respaldar mientras no se puede releer no hace que la memoria pise lo que guardó otra ventana', async () => {
+  stubShare(async () => {});
+  const mine = done();
+  const other: AppState = { ...mine, settings: { ...mine.settings, dailyGoal: 3 } };
+  let broken = true;
+  const load = async () => {
+    if (broken) throw new Error('ilegible');
+    return other;
+  };
+  const { screen, state } = await renderApp({ store: fakeStore({ load }), state: mine, route: ME });
+  comeBack();
+  await expect.element(screen.getByText(NOT_SAVED)).toBeVisible();
+  await button(screen, 'Guardar respaldo').click();
+  await expect.poll(() => state().lastBackupDay).toBe(today);
+  broken = false;
+  comeBack();
+  await expect.poll(() => state().settings.dailyGoal).toBe(3); // tomó lo guardado
+});
+test('al reabrir con un avance dañado, ya sin aviso, tampoco sale un respaldo vacío', async () => {
+  // El almacén de verdad: el primer arranque aparta lo dañado y guarda desde cero, y el segundo ya no avisa.
+  const db = await openDB('polilingo', 1, { upgrade: (opened) => void opened.createObjectStore('kv') });
+  await db.put('kv', { schemaVersion: 1 }, 'state');
+  db.close();
+  const first = await startFrom(await openStore());
+  expect(first.store.hadCorruptState).toBe(true);
+  await first.store.save(first.initial);
+  const second = await startFrom(await openStore());
+  expect(second.store.hadCorruptState).toBe(false);
+  const { screen } = await renderApp({ store: second.store, state: onboarded(second.initial), route: ME });
+  await expect.element(button(screen, 'Guardar respaldo')).toBeDisabled();
+  await expect.element(button(screen, 'Recuperar respaldo')).toBeEnabled();
 });
