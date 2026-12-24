@@ -1,0 +1,7 @@
+node_modules
+dist
+material/
+.claude/
+.worktrees/
+test-results
+playwright-report

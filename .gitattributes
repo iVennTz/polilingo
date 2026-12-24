@@ -1,0 +1,2 @@
+# El formateador exige LF. Sin esto, con core.autocrlf=true un checkout deja CRLF y `npm run check` falla.
+* text=auto eol=lf

@@ -1,0 +1,45 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family);
+  font-size: var(--font-base);
+  line-height: 1.5;
+}
+
+/* Los controles no heredan la letra por defecto: sin esto quedan bajo los 17 px. */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Todo lo que se toca mide al menos 48 px. */
+button,
+input,
+select,
+textarea,
+a[href],
+[role='button'],
+[role='switch'],
+[role='checkbox'],
+[role='radio'],
+[role='option'],
+[role='tab'] {
+  min-width: var(--tap);
+  min-height: var(--tap);
+}
+
+/* Un enlace en línea ignora las medidas mínimas. */
+a[href] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
