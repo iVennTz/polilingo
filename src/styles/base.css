@@ -184,6 +184,13 @@ p a[href] {
   margin-top: var(--space);
 }
 
+/* El informe de la prueba de voz, cuando hay que copiarlo a mano. */
+.report-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
 .dialogue {
   padding: 0;
   list-style: none;

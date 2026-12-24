@@ -43,12 +43,34 @@ export function VoiceTest() {
   const [voices, setVoices] = useState<VoiceInfo[]>([]);
   const [results, setResults] = useState<Results>({});
   const [listening, setListening] = useState(false);
+  const [playing, setPlaying] = useState(0); // cuántas frases pedidas no han terminado: otra "Oír" corta la anterior
   const [written, setWritten] = useState('');
+  const [copy, setCopy] = useState<{ done: true } | { done: false; text: string }>();
   const promptId = useId();
 
   useEffect(() => {
-    void listVoices().then(setVoices);
+    const read = () => void listVoices().then(setVoices);
+    read();
+    // El teléfono puede entregar las voces tarde, o cambiarlas si ella instala una.
+    globalThis.speechSynthesis?.addEventListener('voiceschanged', read);
+    return () => globalThis.speechSynthesis?.removeEventListener('voiceschanged', read);
   }, []);
+
+  async function hear(phrase: string) {
+    setPlaying((count) => count + 1);
+    await speak(phrase);
+    setPlaying((count) => count - 1);
+  }
+
+  async function copyReport() {
+    const text = buildReport(voices, results, written);
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopy({ done: true });
+    } catch {
+      setCopy({ done: false, text });
+    }
+  }
 
   async function say(phrase: string) {
     setListening(true);
@@ -74,8 +96,11 @@ export function VoiceTest() {
             <li key={phrase}>
               <p lang="it">{phrase}</p>
               <div className="actions">
-                <Button onClick={() => void speak(phrase)}>Oír</Button>
-                <Button disabled={listening} onClick={() => void say(phrase)}>
+                {/* Lo que suena se colaría por el micrófono. */}
+                <Button disabled={listening} onClick={() => void hear(phrase)}>
+                  Oír
+                </Button>
+                <Button disabled={listening || playing > 0} onClick={() => void say(phrase)}>
                   Decir
                 </Button>
                 {result?.ok && (
@@ -103,13 +128,16 @@ export function VoiceTest() {
         value={written}
         onChange={(event) => setWritten(event.target.value)}
       />
-      <Button
-        primary
-        className="check"
-        onClick={() => void navigator.clipboard.writeText(buildReport(voices, results, written))}
-      >
+      <Button primary className="check" onClick={() => void copyReport()}>
         Copiar resultado
       </Button>
+      {copy?.done === true && <p role="status">Copiado</p>}
+      {copy?.done === false && (
+        <>
+          <p role="status">No se pudo copiar. Selecciona el texto de abajo.</p>
+          <pre className="report-text">{copy.text}</pre>
+        </>
+      )}
     </main>
   );
 }

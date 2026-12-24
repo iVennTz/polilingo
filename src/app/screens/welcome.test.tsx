@@ -285,3 +285,44 @@ test('en la prueba de voz, "Oír" dice la frase y los diez "Decir" esperan mient
   await expect.element(say.first()).toBeEnabled();
   await expect.element(screen.getByText('No', { exact: true })).toBeVisible();
 });
+const openVoiceTest = () => renderApp({ state: initialState(), route: { name: 'voiceTest' } });
+test('las voces que llegan tarde aparecen en la prueba de voz', async () => {
+  const { screen } = await openVoiceTest(); // la lista parte vacía
+  await expect.element(screen.getByRole('button', { name: 'Copiar resultado' })).toBeVisible();
+  vi.mocked(listVoices).mockResolvedValue([{ lang: 'it-IT', name: 'Voce tardiva', localService: true }]);
+  speechSynthesis.dispatchEvent(new Event('voiceschanged'));
+  await expect.element(screen.getByText('Voce tardiva, it-IT, local', { exact: true })).toBeVisible();
+});
+test('en la prueba de voz no se puede oír mientras escucha, ni decir mientras suena', async () => {
+  const mic = holdMic();
+  const sounds: (() => void)[] = [];
+  vi.mocked(speak).mockImplementation(() => new Promise<void>((resolve) => sounds.push(resolve)));
+  const { screen } = await openVoiceTest();
+  const hear = screen.getByRole('button', { name: 'Oír' });
+  const say = screen.getByRole('button', { name: 'Decir' });
+  await say.first().click();
+  await expect.element(hear.first()).toBeDisabled();
+  mic.answer({ ok: false, reason: 'no-speech' });
+  await expect.element(hear.first()).toBeEnabled();
+  await hear.first().click();
+  await hear.nth(1).click(); // corta la primera y suena la segunda
+  await expect.element(say.first()).toBeDisabled();
+  sounds[0]();
+  await new Promise((resolve) => setTimeout(resolve, 50));
+  await expect.element(say.first()).toBeDisabled();
+  sounds[1]();
+  await expect.element(say.first()).toBeEnabled();
+});
+test('copiar el resultado confirma «Copiado»', async () => {
+  vi.spyOn(navigator.clipboard, 'writeText').mockResolvedValue();
+  const { screen } = await openVoiceTest();
+  await screen.getByRole('button', { name: 'Copiar resultado' }).click();
+  await expect.element(screen.getByText('Copiado', { exact: true })).toBeVisible();
+});
+test('si no se pudo copiar el resultado, lo dice y deja el texto para seleccionarlo', async () => {
+  vi.spyOn(navigator.clipboard, 'writeText').mockRejectedValue(new DOMException('sin permiso', 'NotAllowedError'));
+  const { screen } = await openVoiceTest();
+  await screen.getByRole('button', { name: 'Copiar resultado' }).click();
+  await expect.element(screen.getByText('No se pudo copiar. Selecciona el texto de abajo.')).toBeVisible();
+  expect(document.querySelector('pre')?.textContent).toContain(`userAgent: ${navigator.userAgent}`);
+});
