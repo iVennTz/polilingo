@@ -259,6 +259,8 @@ p a[href] {
 
 .progress progress {
   flex: 1;
+  /* La barra trae un ancho propio de 10em: sin esto no se encoge y con letra grande empuja la pantalla. */
+  width: 0;
   accent-color: var(--color-primary);
 }
 
