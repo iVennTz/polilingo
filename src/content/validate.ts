@@ -44,18 +44,22 @@ function issue(code: IssueCode, unitId: string, message: string, itemId?: string
 
 function courseShapeIssues(course: Course, units: Unit[], complete: boolean): Issue[] {
   const loaded = new Set(units.map((unit) => unit.id));
-  const listed = new Set(course.stages.flatMap((stage) => stage.unitIds));
+  const listed = new Set<string>();
   const issues: Issue[] = [];
-  for (const unit of units) {
-    if (!listed.has(unit.id)) {
-      issues.push(issue('course-shape', unit.id, `La unidad ${unit.id} no está en ninguna etapa`));
-    }
-  }
   for (const stage of course.stages) {
     for (const unitId of stage.unitIds) {
+      if (listed.has(unitId)) {
+        issues.push(issue('course-shape', unitId, `La unidad ${unitId} está más de una vez en las etapas`));
+      }
+      listed.add(unitId);
       if (!loaded.has(unitId)) {
         issues.push(issue('course-shape', unitId, `La etapa ${stage.id} nombra ${unitId}, que no existe`));
       }
+    }
+  }
+  for (const unit of units) {
+    if (!listed.has(unit.id)) {
+      issues.push(issue('course-shape', unit.id, `La unidad ${unit.id} no está en ninguna etapa`));
     }
   }
   if (!complete) return issues;
@@ -129,6 +133,11 @@ function sizeIssues(unit: Unit): Issue[] {
   const last = unit.lessons.at(-1);
   if (last && last.kind !== 'review') {
     issues.push(issue('size', unit.id, 'La última lección debe ser de repaso', last.id));
+  }
+  for (const lesson of unit.lessons.slice(0, -1)) {
+    if (lesson.kind === 'review') {
+      issues.push(issue('size', unit.id, 'Solo la última lección puede ser de repaso', lesson.id));
+    }
   }
   return issues;
 }

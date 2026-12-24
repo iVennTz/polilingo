@@ -70,3 +70,24 @@ test('el diálogo en dos lecciones o en ninguna', () => {
   v.lessons[0].withDialogue = false;
   expect(codes(validateCourse(makeCourse([v]), [v], { complete: false }))).toContain('lesson-coverage');
 });
+test('una unidad repetida en las etapas del curso', () => {
+  // 39 unidades y 'u01' otra vez en la última etapa: parecen 8 etapas de 5.
+  const units = Array.from({ length: 39 }, (_, i) =>
+    makeUnit(`u${String(i + 1).padStart(2, '0')}`, Math.floor(i / 5) + 1, (i % 5) + 1),
+  );
+  const course = makeCourse(units);
+  course.stages[7].unitIds.push('u01');
+  for (const complete of [false, true]) {
+    const issues = validateCourse(course, units, { complete });
+    expect(issues.map((x) => [x.code, x.unitId])).toEqual([['course-shape', 'u01']]);
+  }
+});
+test('una segunda lección de repaso entre las cuatro primeras', () => {
+  const u = u1();
+  const [first, second] = u.lessons;
+  first.wordIds.push(...second.wordIds.splice(0));
+  first.phraseIds.push(...second.phraseIds.splice(0));
+  second.kind = 'review';
+  const issues = validateCourse(makeCourse([u]), [u], { complete: false });
+  expect(issues.filter((x) => x.code === 'size').map((x) => x.itemId)).toEqual(['u01-l2']);
+});
