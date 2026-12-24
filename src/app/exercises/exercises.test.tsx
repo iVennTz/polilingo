@@ -1,6 +1,7 @@
 // Corre en el navegador de las pruebas (el Chrome ya instalado). `lexicon` es el léxico del idioma de la respuesta:
 // el italiano en sentido es-it, el español en it-es.
 import { expect, test, vi } from 'vitest';
+import { userEvent } from 'vitest/browser';
 import { render } from 'vitest-browser-react';
 import type { Direction, Exercise } from '../../engine/exercises';
 import { ExerciseView } from './ExerciseView';
@@ -43,6 +44,28 @@ test('escribir: una consonante doble de menos se marca mal y lo explica', async 
   await expect.element(screen.getByText('Ojo con la doble consonante. La respuesta es: la mattina')).toBeVisible();
   await screen.getByRole('button', { name: 'Continuar' }).click();
   expect(onDone).toHaveBeenCalledWith('wrong', 'la matina');
+});
+test('escribir: la tecla Enter comprueba, solo con algo escrito y una sola vez', async () => {
+  const onDone = vi.fn();
+  const screen = await render(
+    <ExerciseView exercise={write('Buenos días', ['Buongiorno'])} lexicon={new Set()} onDone={onDone} />,
+  );
+  const field = screen.getByRole('textbox');
+  const next = screen.getByRole('button', { name: 'Continuar' });
+  for (const nothing of ['', '   ']) {
+    await field.fill(nothing);
+    await userEvent.type(field, '{Enter}');
+    await expect.element(next).not.toBeInTheDocument();
+  }
+  await field.fill('Buonasera');
+  await userEvent.type(field, '{Enter}');
+  await expect.element(screen.getByText('La respuesta es: Buongiorno')).toBeVisible();
+  expect(document.activeElement).not.toBe(field.element()); // el teclado se cierra, como al tocar "Comprobar"
+  await userEvent.type(field, '{Enter}');
+  expect(onDone).not.toHaveBeenCalled();
+  await next.click();
+  expect(onDone).toHaveBeenCalledTimes(1);
+  expect(onDone).toHaveBeenCalledWith('wrong', 'Buonasera');
 });
 test('elegir: la opción correcta da correct', async () => {
   const onDone = vi.fn();

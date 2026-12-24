@@ -29,6 +29,12 @@ export function TextAnswer({
 }) {
   const [text, setText] = useState('');
   const [graded, setGraded] = useState<Graded | null>(null);
+  const ready = text.trim() !== '';
+
+  function check() {
+    const { result, issue, expected } = checkText(text, accepts, answerLang, lexicon);
+    setGraded({ result, issue, expected: <span lang={answerLang}>{expected}</span> });
+  }
 
   return (
     <>
@@ -38,18 +44,20 @@ export function TextAnswer({
         readOnly={graded !== null}
         value={text}
         onChange={(event) => setText(event.target.value)}
+        onKeyDown={(event) => {
+          if (event.key !== 'Enter' || !ready || graded) return;
+          event.currentTarget.blur(); // cierra el teclado, para que se vea la corrección
+          check();
+        }}
       />
       <CheckBar
         exercise={exercise}
         userAnswer={text}
         graded={graded}
-        ready={text.trim() !== ''}
+        ready={ready}
         note={note}
         gender={gender}
-        onCheck={() => {
-          const { result, issue, expected } = checkText(text, accepts, answerLang, lexicon);
-          setGraded({ result, issue, expected: <span lang={answerLang}>{expected}</span> });
-        }}
+        onCheck={check}
         onDone={onDone}
       >
         {children}
