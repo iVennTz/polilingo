@@ -6,7 +6,7 @@ import type { SessionState } from '../engine/session';
 import type { ItemMemory } from '../engine/srs';
 import { initialStreak, type StreakState } from '../engine/streak';
 
-/** La versión del estado que esta app conoce. La sube cada Etapa que agrega datos al estado. */
+/** La versión del estado que esta app conoce. La sube cada Etapa que agrega datos, y con ella convierte la anterior. */
 export const CURRENT_SCHEMA_VERSION = 1;
 
 export interface Settings {
@@ -72,6 +72,8 @@ export class StateError extends Error {
 }
 
 // Los esquemas descartan los campos que no conocen: un dato nuevo exige subir CURRENT_SCHEMA_VERSION y declararlo aquí.
+// Subir la versión obliga además a que `migrate` convierta la anterior antes de validar: si no, todo estado guardado y
+// todo respaldo anterior quedan ilegibles y la app parte vacía. Lo exige state.test.ts con un estado congelado.
 // Un tipo de ejercicio o de evento que falte aquí vuelve ilegible todo el estado.
 const day = z.iso.date();
 const texts = z.array(z.string());

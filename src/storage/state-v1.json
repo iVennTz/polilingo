@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "settings": {
+    "dailyGoal": 2,
+    "listen": true,
+    "speak": false,
+    "voicePausedUntil": 1797940800000,
+    "onboarded": true
+  },
+  "progress": {
+    "lessons": {
+      "u01-l1": { "day": "2026-12-20", "perfect": true },
+      "u01-l2": { "day": "2026-12-21", "perfect": false }
+    },
+    "skippedStages": [2]
+  },
+  "memory": {
+    "u01-w01": {
+      "itemId": "u01-w01",
+      "due": "2026-12-24",
+      "last": "2026-12-21",
+      "stability": 2.3065,
+      "stabilityFast": 1.2931,
+      "difficulty": 2.1181,
+      "reps": 2,
+      "lapses": 0,
+      "failed": false
+    },
+    "u01-p01": {
+      "itemId": "u01-p01",
+      "due": "2026-12-22",
+      "last": "2026-12-21",
+      "stability": 0.212,
+      "stabilityFast": 0.212,
+      "difficulty": 6.4133,
+      "reps": 1,
+      "lapses": 1,
+      "failed": true
+    }
+  },
+  "streak": {
+    "current": 2,
+    "best": 30,
+    "lastActiveDay": "2026-12-21",
+    "checkedThrough": "2026-12-21",
+    "jokerWeek": "2026-W51",
+    "jokersUsed": 1
+  },
+  "wallet": { "points": 25, "moves": 27, "spins": 1, "materials": { "madera": 3 } },
+  "activity": {
+    "2026-12-20": { "lessons": 1, "reviews": 0, "goalRewarded": false },
+    "2026-12-21": { "lessons": 1, "reviews": 1, "goalRewarded": false }
+  },
+  "events": [
+    { "type": "firstLesson", "day": "2026-12-20", "seq": 1 },
+    { "type": "lessonCompleted", "lessonId": "u01-l1", "unitId": "u01", "day": "2026-12-20", "seq": 2 },
+    { "type": "unitCompleted", "unitId": "u01", "day": "2026-12-20", "seq": 3 },
+    { "type": "stageCompleted", "stage": 1, "day": "2026-12-20", "seq": 4 },
+    { "type": "courseCompleted", "day": "2026-12-20", "seq": 5 },
+    { "type": "streakMilestone", "days": 7, "day": "2026-12-20", "seq": 6 },
+    { "type": "streakMilestone", "days": 30, "day": "2026-12-20", "seq": 7 },
+    { "type": "streakMilestone", "days": 100, "day": "2026-12-21", "seq": 8 }
+  ],
+  "activeSession": {
+    "lessonId": "u01-l3",
+    "seed": 1797854400000,
+    "queue": [
+      {
+        "kind": "choose",
+        "id": "u01-l3#1",
+        "itemId": "u01-w21",
+        "noteId": "u01-n1",
+        "direction": "it-es",
+        "prompt": "ciao",
+        "options": ["hola", "pan", "casa", "sol"],
+        "answer": 0
+      },
+      {
+        "kind": "match",
+        "id": "u01-l3#2",
+        "pairs": [
+          { "itemId": "u01-w22", "it": "pane", "es": "pan" },
+          { "itemId": "u01-w23", "it": "sole", "es": "sol" }
+        ]
+      },
+      {
+        "kind": "listenChoose",
+        "id": "u01-l3#3",
+        "itemId": "u01-w24",
+        "audioText": "casa",
+        "options": ["casa", "pan", "sol", "hola"],
+        "answer": 0
+      },
+      {
+        "kind": "order",
+        "id": "u01-l3#4",
+        "itemId": "u01-p13",
+        "noteId": "u01-n1",
+        "promptEs": "Mañana voy al mercado",
+        "tokens": ["vado", "pane", "domani", "mercato", "al"],
+        "solution": ["domani", "vado", "al", "mercato"],
+        "accepts": [["vado", "al", "mercato", "domani"]]
+      },
+      {
+        "kind": "fill",
+        "id": "u01-l3#5",
+        "itemId": "u01-w25",
+        "before": "Io",
+        "after": "italiano",
+        "answer": "parlo",
+        "options": ["parlo", "mangio", "vado", "sono"],
+        "es": "Yo hablo italiano"
+      },
+      {
+        "kind": "write",
+        "id": "u01-l3#6",
+        "itemId": "u01-p14",
+        "direction": "es-it",
+        "prompt": "Buenos días",
+        "accepts": ["Buongiorno"]
+      },
+      {
+        "kind": "listenWrite",
+        "id": "u01-l3#7",
+        "itemId": "u01-p15",
+        "audioText": "Come stai?",
+        "accepts": ["Come stai?"]
+      },
+      { "kind": "speak", "id": "u01-l3#8", "itemId": "u01-p16", "target": "Buonasera", "es": "Buenas tardes" },
+      {
+        "kind": "dialogue",
+        "id": "u01-l3#9",
+        "dialogueId": "u01-d",
+        "question": { "id": "u01-q1", "promptEs": "¿Qué pide?", "options": ["pan", "agua", "café"], "answer": 2 }
+      }
+    ],
+    "cursor": 9,
+    "retry": [
+      {
+        "kind": "fill",
+        "id": "u01-l3#5",
+        "itemId": "u01-w25",
+        "before": "Io",
+        "after": "italiano",
+        "answer": "parlo",
+        "options": ["parlo", "mangio", "vado", "sono"],
+        "es": "Yo hablo italiano"
+      },
+      {
+        "kind": "write",
+        "id": "u01-l3#6",
+        "itemId": "u01-p14",
+        "direction": "es-it",
+        "prompt": "Buenos días",
+        "accepts": ["Buongiorno"]
+      }
+    ],
+    "firstTry": {
+      "u01-l3#1": "correct",
+      "u01-l3#2": "almost",
+      "u01-l3#3": "skipped",
+      "u01-l3#4": "correct",
+      "u01-l3#5": "wrong",
+      "u01-l3#6": "wrong",
+      "u01-l3#7": "almost",
+      "u01-l3#8": "skipped",
+      "u01-l3#9": "correct"
+    },
+    "phase": "retry",
+    "startedAt": 1797854400000
+  },
+  "lastResult": {
+    "lessonId": "u01-l2",
+    "kind": "lesson",
+    "day": "2026-12-21",
+    "total": 15,
+    "firstTryCorrect": 13,
+    "perfect": false,
+    "gained": { "points": 10, "moves": 10, "spins": 0 },
+    "goalMet": false,
+    "streak": 2
+  },
+  "lastBackupDay": "2026-12-21"
+}
