@@ -2,6 +2,9 @@
 import { expect, test, type Page } from '@playwright/test';
 import { answerCurrent, finishWelcome } from './helpers';
 
+// Recorren lecciones enteras: con un servidor lento, los 30 segundos de siempre no alcanzan.
+const WHOLE_LESSONS_MS = 90_000;
+
 const HOME = '/polilingo/?debug=1&seed=1';
 const ME = `${HOME}#/yo`;
 const LESSON = `${HOME}#/leccion/u01-l1`;
@@ -13,6 +16,7 @@ const lessonShown = (page: Page) => expect(page.getByRole('button', { name: /^(E
 
 for (const width of [360, 412]) {
   test(`sin desplazamiento horizontal a ${width} px`, async ({ page }) => {
+    test.setTimeout(WHOLE_LESSONS_MS);
     await page.setViewportSize({ width, height: 800 });
     await page.goto(HOME);
     await finishWelcome(page);
@@ -34,6 +38,7 @@ for (const width of [360, 412]) {
 // con nota, midiendo la nota, cada ejercicio y el resultado.
 for (const width of [360, 412]) {
   test(`con la letra al 200 % las lecciones no se salen a lo ancho a ${width} px`, async ({ page }) => {
+    test.setTimeout(WHOLE_LESSONS_MS);
     await page.setViewportSize({ width, height: 800 });
     await page.goto(HOME);
     await finishWelcome(page);
