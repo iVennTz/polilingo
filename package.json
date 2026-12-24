@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "e2e": "playwright test",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.sw.json",
     "check": "oxlint --deny-warnings && oxfmt --check",
     "format": "oxfmt",
     "srs:sim": "tsx scripts/srs-sim.ts"
@@ -40,7 +40,10 @@
     "vite": "8.4.4",
     "vite-plugin-pwa": "2.0.0",
     "vitest": "5.1.2",
-    "vitest-browser-react": "2.3.0"
+    "vitest-browser-react": "2.3.0",
+    "workbox-core": "7.4.1",
+    "workbox-precaching": "7.4.1",
+    "workbox-routing": "7.4.1"
   },
   "engines": {
     "node": ">=24"

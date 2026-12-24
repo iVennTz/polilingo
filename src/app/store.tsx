@@ -128,6 +128,7 @@ function createApp(store: OpenedStore, content: Content, initial: AppState) {
   return {
     content,
     readFailed: store.readFailed === true,
+    memoryOnly: store.memoryOnly === true,
     dispatch,
     resume,
     /** Al arrancar no hace falta releer: el estado se acaba de cargar. */
@@ -194,6 +195,7 @@ export function useToday(): string {
 
 export function useApp(): Snapshot & {
   unreadable: boolean; // lo guardado no se pudo leer o es de una versión más nueva: aquí no se puede escribir
+  unsavedProgress: boolean; // puede haber avance que solo está en memoria: recargar la página lo perdería
   content: Content;
   dispatch: (a: Action) => void;
   adoptSetAside: () => Promise<void>; // recupera el avance apartado, si lo hay
@@ -201,5 +203,14 @@ export function useApp(): Snapshot & {
   const app = useController();
   const snapshot = useSyncExternalStore(app.subscribe, app.getSnapshot);
   const unreadable = app.readFailed || snapshot.unread || snapshot.hadNewerState;
-  return { ...snapshot, unreadable, content: app.content, dispatch: app.dispatch, adoptSetAside: app.adoptSetAside };
+  // `saveFailed` cubre también lo jugado sin poder releer, que sigue sin guardarse aunque la relectura ya salga bien.
+  const unsavedProgress = snapshot.saveFailed || snapshot.unread || app.memoryOnly;
+  return {
+    ...snapshot,
+    unreadable,
+    unsavedProgress,
+    content: app.content,
+    dispatch: app.dispatch,
+    adoptSetAside: app.adoptSetAside,
+  };
 }

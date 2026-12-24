@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Notice } from './components/Notice';
+import { ReloadPrompt } from './components/ReloadPrompt';
 import { TabBar } from './components/TabBar';
 import { useRoute, type Route } from './router';
 import { Learn } from './screens/Learn';
@@ -25,6 +26,7 @@ export function App() {
 
   return (
     <>
+      <ReloadPrompt />
       {hadNewerState && <Notice>Actualiza Polilingo para ver tu avance.</Notice>}
       {hadCorruptState && <Notice>No se pudo leer tu avance. Si tienes un respaldo, recupéralo en Yo.</Notice>}
       {saveFailed && <Notice>No se pudo guardar tu avance en este teléfono</Notice>}

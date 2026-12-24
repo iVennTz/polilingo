@@ -6,3 +6,4 @@ material/
 test-results
 playwright-report
 .superpowers/
+.vitest/

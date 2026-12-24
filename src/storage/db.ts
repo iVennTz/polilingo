@@ -6,6 +6,7 @@ export interface Store {
   load(): Promise<AppState | null>;
   save(s: AppState): Promise<void>;
   persistent: boolean;
+  memoryOnly?: boolean; // sin IndexedDB: recargar pierde lo guardado
   hadCorruptState: boolean;
   hadNewerState: boolean;
   setAside: AppState | null; // tras load(): lo apartado que ya se puede leer y no se adoptó solo
@@ -44,6 +45,7 @@ export function memoryStore(): Store {
       saved = state;
     },
     persistent: false,
+    memoryOnly: true,
     hadCorruptState: false,
     hadNewerState: false,
     setAside: null,
