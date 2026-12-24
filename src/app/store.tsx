@@ -84,8 +84,9 @@ function createApp(store: Store, content: Content, initial: AppState) {
 
   /** Toma lo que haya guardado, por si otra ventana avanzó. */
   async function reread() {
-    // Con un guardado fallido, lo guardado quedó atrás y pisaría lo ganado.
-    if (writeFailed) return;
+    // Con un guardado fallido, lo guardado quedó atrás y pisaría lo ganado: no hay para qué releer. Salvo que además
+    // haya fallado la relectura: hasta que una salga bien no se escribe. Lo leído entonces tampoco se toma (abajo).
+    if (writeFailed && !unread) return;
     const before = dispatched;
     let saved: AppState | null;
     try {

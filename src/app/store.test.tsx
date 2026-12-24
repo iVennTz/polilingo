@@ -149,3 +149,28 @@ test('lo que se juega mientras no se puede releer no se pierde cuando la lectura
   expect(app().state.activeSession?.lessonId).toBe('u01-l2');
   await expect.poll(() => app().saveFailed).toBe(false);
 });
+
+test('si guardar y releer fallan a la vez, vuelve a guardar cuando el almacenamiento se recupera', async () => {
+  const mine = onboarded(playFirstLesson());
+  const box = { disk: mine, broken: true };
+  const save = vi.fn(async (s: AppState) => {
+    if (box.broken) throw new Error('sin espacio');
+    box.disk = s;
+  });
+  const load = async () => {
+    if (box.broken) throw new Error('sin espacio');
+    return box.disk;
+  };
+  const app = await renderProvider(fakeStore({ save, load }), mine);
+  // La relectura empieza con el guardado todavía en curso: fallan los dos.
+  app().dispatch({ type: 'lessonStarted', lessonId: 'u01-l2', seed: 1, now: now() });
+  comeBack();
+  await expect.poll(() => app().state.streak.checkedThrough).toBe(dayBefore(0)); // terminó de volver
+  expect(app().saveFailed).toBe(true);
+
+  box.broken = false;
+  comeBack();
+  await expect.poll(() => box.disk.activeSession?.lessonId).toBe('u01-l2'); // volvió a guardar
+  expect(app().state.activeSession?.lessonId).toBe('u01-l2'); // lo guardado, que estaba atrasado, no pisó la memoria
+  await expect.poll(() => app().saveFailed).toBe(false);
+});
