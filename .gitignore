@@ -5,3 +5,4 @@ material/
 .worktrees/
 test-results
 playwright-report
+.superpowers/
