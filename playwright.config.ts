@@ -5,6 +5,8 @@ const ORIGIN = 'http://localhost:4173';
 
 export default defineConfig({
   testDir: 'e2e',
+  // En GitHub, un `test.only` olvidado hace fallar la corrida en vez de saltarse el resto.
+  forbidOnly: !!process.env.CI,
   // El Chrome instalado en el computador (tarea 1.1), con el tamaño de un teléfono.
   use: {
     baseURL: ORIGIN,

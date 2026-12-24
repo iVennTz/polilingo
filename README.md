@@ -1,5 +1,96 @@
 # Polilingo
 
+App web para que Poli aprenda italiano: un curso por lecciones cortas, con la interfaz en español de Chile. Se instala
+en el teléfono como una app, funciona sin internet después de la primera carga y guarda el avance en el propio
+teléfono. No tiene cuentas, analítica ni servicios pagados, y no hay un servidor propio detrás. Lo único que puede
+salir a un tercero es la voz: el reconocimiento de Chrome, solo al tocar "Hablar", y el texto de una frase al
+escucharla si la voz italiana del teléfono no es local.
+
+Hoy trae la Etapa 1: el motor del curso y dos unidades piloto, con un estilo provisional. **Todavía no está
+publicada:** la dirección se anota aquí cuando lo esté.
+
+## Comandos
+
+Se necesita Node 24 o superior y Google Chrome instalado (las pruebas lo usan; no se descarga ningún navegador).
+
+| Comando             | Qué hace                                                                           |
+| ------------------- | ---------------------------------------------------------------------------------- |
+| `npm ci`            | Instala las dependencias con las versiones exactas del proyecto                    |
+| `npm run dev`       | Servidor de desarrollo. Ahí no hay service worker                                  |
+| `npm run build`     | Compila a `dist/`                                                                  |
+| `npm run preview`   | Sirve lo compilado en `http://localhost:4173/polilingo/`                           |
+| `npm test`          | Pruebas de la lógica (Node) y de las pantallas (Chrome)                            |
+| `npm run e2e`       | Pruebas de punta a punta. Antes: `npm run build`, y libres los puertos 4173 y 4174 |
+| `npm run check`     | Oxlint y revisión del formato                                                      |
+| `npm run format`    | Aplica el formato                                                                  |
+| `npm run typecheck` | Revisa los tipos de la app y del service worker                                    |
+| `npm run srs:sim`   | Imprime la curva de la simulación del repaso                                       |
+
+Antes de cada commit pasan `check`, `typecheck`, `test`, `build` y `e2e`.
+
+`e2e/update.spec.ts` compila dos veces (`dist-a` y `dist-b`) y las sirve con `node e2e/serve.mjs <carpeta> <puerto>`,
+que permite cambiar de versión sin reiniciar. Es solo para pruebas locales.
+
+## Cómo agregar una unidad
+
+1. Crear `content/units/uNN.json` con la forma de `u01.json`; el detalle está en `src/content/schema.ts`. Los
+   identificadores llevan el prefijo de la unidad (`uNN-w01`, `uNN-p01`, `uNN-l1`). Son estables: no se reutilizan ni
+   se renumeran, porque el avance guardado los nombra.
+2. Cumplir las reglas de `src/content/validate.ts`:
+   - de 30 a 47 palabras, de 20 a 28 frases, de 6 a 10 líneas de diálogo, de 2 a 4 preguntas y 1 o 2 notas;
+   - cinco lecciones: cuatro de contenido y la última de repaso, con las listas vacías;
+   - cada palabra, cada frase y el diálogo en exactamente una lección de contenido, con hasta 12 palabras (11 en la
+     del diálogo) y 7 frases por lección;
+   - cada frase usa palabras ya presentadas, ninguna palabra repite una de otra unidad y cada nota sale en alguna
+     lección.
+3. Agregar `uNN` a `unitIds` de su etapa en `content/course.json`. El archivo de la unidad se carga solo.
+4. Correr `npm test`. `src/content/real-content.test.ts` pide además que todo sustantivo tenga género, que la
+   respuesta correcta de las preguntas cambie de lugar y que cada nota la ilustren al menos tres frases.
+5. Revisar el italiano antes de publicarlo. La revisión de las dos primeras unidades quedó en `content/review-log.md`.
+
+## Banderas de depuración
+
+Van antes del `#`, por ejemplo `/polilingo/?debug=1&seed=1#/leccion/u01-l1`.
+
+- `?debug=1` expone `window.__polilingo`: `state()` (el estado completo), `currentExercise()` (el ejercicio a la vista,
+  con su respuesta) y `finishOnboarding()` (salta la bienvenida). Lo usan las pruebas de punta a punta. Sin la bandera
+  no hay nada expuesto.
+- `?seed=N` fija el azar: la misma lección arma los mismos ejercicios en el mismo orden.
+
+`#/prueba-voz` es la página que prueba las voces, el reconocimiento y el teclado del teléfono.
+
+## Publicación
+
+Regla del 2026-12-23: el push que publica lo ejecuta el agente, por delegación de Pablo, y **cada publicación necesita
+su sí en la conversación** de esa publicación, salvo que su pedido ya la incluya. Sin ese sí no hay push, repo remoto
+ni deploy.
+
+Publicar es hacer push a `main`: `.github/workflows/deploy.yml` corre las pruebas y, solo si pasan, publica en GitHub
+Pages bajo `/polilingo/`. El flujo todavía no ha corrido. Como el repo es público y un historial publicado no se
+despublica, antes de cada push se revisa todo el historial: sin apellidos, sin material privado y sin credenciales.
+
+## Qué queda para las Etapas siguientes
+
+| Etapa | Qué entrega                                                                                                                     |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------- |
+| 1     | Falta la página de prueba de 3D y la primera publicación                                                                        |
+| 0     | Pruebas de riesgo: la voz y el 3D en el teléfono, y el plano desde un video                                                     |
+| 1b    | Voz grabada y "escucha y repite" cuando no hay reconocimiento                                                                   |
+| 2     | Dirección creativa: el estilo definitivo y el personaje                                                                         |
+| 3     | El contenido completo (38 unidades más), prueba de nivel y saltar etapas del curso                                              |
+| 4     | La casa: una maqueta 3D que se va decorando                                                                                     |
+| 5     | Juegos (combinar tres, frase escondida y ruleta) y la economía completa. Puntos, movimientos, materiales y giros ya se acumulan |
+| 6     | Pulido: cartas, sonidos, celebraciones, accesibilidad y recuperar el respaldo compartiéndolo                                    |
+| 7     | Revisión independiente, publicación final y entrega                                                                             |
+
+Desde la primera publicación, todo dato nuevo del estado guardado sube su versión, convierte la anterior en `migrate`
+y repite la prueba de actualización partiendo de `e2e/fixtures/state-vN.json`.
+
+## Versiones instaladas
+
+React 19.3.1, Vite 8.4.4, TypeScript 7.0.2, Zod 4.6.7, idb 8.0.4, ts-fsrs 6.0.1, vite-plugin-pwa 2.0.0, Workbox 7.4.1,
+Vitest 5.1.2, Playwright 1.66.0, Oxlint 1.98.0 y Oxfmt 0.83.0.
+
 ## Decisiones
 
 Lo que se eligió en cada tarea y por qué. Las tareas siguientes suman lo suyo.
@@ -23,3 +114,10 @@ Lo que se eligió en cada tarea y por qué. Las tareas siguientes suman lo suyo.
   CRLF y el formateador rechaza los archivos.
 - **Esquema estricto** (`z.strictObject`): un campo mal escrito en el contenido falla en vez de perderse en
   silencio. El esquema revisa formas y prefijos; que lo referenciado exista lo revisa `validate.ts`.
+
+### Tarea 1.17: pruebas de punta a punta
+
+- **Las pruebas responden leyendo el ejercicio** (`window.__polilingo`), no el texto del contenido: cambiar una unidad
+  no las rompe.
+- **La barra de avance se encoge** (`width: 0` en `base.css`): con su ancho propio, desde letra al 150 % empujaba la
+  lección fuera de la pantalla.
