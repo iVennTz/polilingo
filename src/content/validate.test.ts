@@ -91,3 +91,20 @@ test('una segunda lección de repaso entre las cuatro primeras', () => {
   const issues = validateCourse(makeCourse([u]), [u], { complete: false });
   expect(issues.filter((x) => x.code === 'size').map((x) => x.itemId)).toEqual(['u01-l2']);
 });
+test('una lección sin diálogo admite 12 palabras y no 13', () => {
+  const u = u1();
+  u.lessons[1].wordIds.push(...u.lessons[2].wordIds.splice(0, 2)); // la lección 2 queda con 12: justo en su tope
+  expect(validateCourse(makeCourse([u]), [u], { complete: false })).toEqual([]);
+  u.lessons[1].wordIds.push(...u.lessons[2].wordIds.splice(0, 1)); // 13: se pasa
+  const issues = validateCourse(makeCourse([u]), [u], { complete: false });
+  expect(codes(issues)).toEqual(['lesson-overflow']);
+  expect(issues[0].itemId).toBe('u01-l2');
+});
+test('la lección con diálogo admite una palabra menos, y ninguna pasa de 7 frases', () => {
+  const a = u1();
+  a.lessons[0].wordIds.push(...a.lessons[1].wordIds.splice(0, 2)); // 12 palabras donde el tope es 11
+  expect(codes(validateCourse(makeCourse([a]), [a], { complete: false }))).toEqual(['lesson-overflow']);
+  const b = u1();
+  b.lessons[2].phraseIds.push(...b.lessons[1].phraseIds.splice(0, 2)); // 8 frases donde el tope es 7; sus palabras quedan en una lección anterior
+  expect(codes(validateCourse(makeCourse([b]), [b], { complete: false }))).toEqual(['lesson-overflow']);
+});

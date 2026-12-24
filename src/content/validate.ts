@@ -1,3 +1,9 @@
+import {
+  LESSON_MAX_PHRASES,
+  LESSON_MAX_PHRASES_DIALOGUE,
+  LESSON_MAX_WORDS,
+  LESSON_MAX_WORDS_DIALOGUE,
+} from '../engine/exercises';
 import type { Course, Unit } from './schema';
 
 export type IssueCode =
@@ -31,6 +37,7 @@ export function validateCourse(course: Course, units: Unit[], opts: { complete: 
     ...units.flatMap((unit) => [
       ...sizeIssues(unit),
       ...coverageIssues(unit),
+      ...overflowIssues(unit),
       ...lessonRefIssues(unit),
       ...noteIssues(unit),
     ]),
@@ -168,6 +175,20 @@ function coverageIssues(unit: Unit): Issue[] {
     }
   }
   return issues;
+}
+
+/** Una lección de contenido con más palabras o frases de las que alcanzan a tener su ejercicio. */
+function overflowIssues(unit: Unit): Issue[] {
+  return unit.lessons.flatMap((lesson) => {
+    if (lesson.kind !== 'content') return [];
+    const maxWords = lesson.withDialogue ? LESSON_MAX_WORDS_DIALOGUE : LESSON_MAX_WORDS;
+    const maxPhrases = lesson.withDialogue ? LESSON_MAX_PHRASES_DIALOGUE : LESSON_MAX_PHRASES;
+    const words = lesson.wordIds.length;
+    const phrases = lesson.phraseIds.length;
+    if (words <= maxWords && phrases <= maxPhrases) return [];
+    const message = `${lesson.id} tiene ${words} palabras y ${phrases} frases: caben ${maxWords} y ${maxPhrases}`;
+    return [issue('lesson-overflow', unit.id, message, lesson.id)];
+  });
 }
 
 /** Las lecciones y el `noteId` de palabras y frases solo apuntan a cosas de su propia unidad. */
