@@ -63,6 +63,25 @@ test('sin IndexedDB usa memoria y lo declara', async () => {
   expect((await openStore()).persistent).toBe(false);
   vi.unstubAllGlobals();
 });
+test('si la base no se deja abrir, no se da por vacía: ni se lee ni se guarda', async () => {
+  // Una base de una versión mayor que la que pide la app: abrirla falla de verdad, con lo guardado adentro.
+  const newer = await openDB('polilingo', 2, { upgrade: (db) => void db.createObjectStore('kv') });
+  await newer.put('kv', firstLesson(), 'state');
+  newer.close();
+  const store = await openStore();
+  expect(store.persistent).toBe(false);
+  await expect(store.load()).rejects.toThrow();
+  await expect(store.save(initialState())).rejects.toThrow();
+});
+test('si abrir falla una vez, reintenta y lee lo guardado', async () => {
+  await (await openStore()).save(firstLesson());
+  const open = vi.spyOn(indexedDB, 'open').mockImplementationOnce(() => {
+    throw new DOMException('no se pudo abrir', 'UnknownError');
+  });
+  expect(await (await openStore()).load()).toEqual(firstLesson());
+  expect(open).toHaveBeenCalledTimes(2);
+  vi.restoreAllMocks();
+});
 test('un estado guardado ilegible se aparta y no se borra', async () => {
   const bad = { schemaVersion: 1, wallet: 'x' };
   await putRaw('state', bad);

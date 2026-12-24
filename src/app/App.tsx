@@ -14,7 +14,7 @@ import { useApp } from './store';
 
 export function App() {
   const [route, navigate] = useRoute();
-  const { state, saveFailed, hadCorruptState, hadNewerState, unreadable } = useApp();
+  const { state, saveFailed, hadCorruptState, hadNewerState, unreadable, readFailed } = useApp();
   // Con un avance guardado que no se pudo leer no se sabe si ya hizo la bienvenida, y lo que respondiera ahí podría
   // quedar encima de lo suyo.
   const welcomePending = !state.settings.onboarded && !unreadable && !hadCorruptState;
@@ -27,6 +27,7 @@ export function App() {
   return (
     <>
       <ReloadPrompt />
+      {readFailed && <Notice>No se pudo leer tu avance. La app no lo ha borrado: ciérrala y ábrela de nuevo.</Notice>}
       {hadNewerState && <Notice>Actualiza Polilingo para ver tu avance.</Notice>}
       {hadCorruptState && <Notice>No se pudo leer tu avance. Si tienes un respaldo, recupéralo en Yo.</Notice>}
       {saveFailed && <Notice>No se pudo guardar tu avance en este teléfono</Notice>}

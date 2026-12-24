@@ -196,6 +196,7 @@ export function useToday(): string {
 export function useApp(): Snapshot & {
   unreadable: boolean; // lo guardado no se pudo leer o es de una versión más nueva: aquí no se puede escribir
   unsavedProgress: boolean; // puede haber avance que solo está en memoria: recargar la página lo perdería
+  readFailed: boolean; // al arrancar no se pudo leer lo guardado: hay que cerrar la app y abrirla de nuevo
   content: Content;
   dispatch: (a: Action) => void;
   adoptSetAside: () => Promise<void>; // recupera el avance apartado, si lo hay
@@ -209,6 +210,7 @@ export function useApp(): Snapshot & {
     ...snapshot,
     unreadable,
     unsavedProgress,
+    readFailed: app.readFailed,
     content: app.content,
     dispatch: app.dispatch,
     adoptSetAside: app.adoptSetAside,

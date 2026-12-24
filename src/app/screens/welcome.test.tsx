@@ -3,6 +3,7 @@ import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import uiAudio from '../../../content/ui-audio.json';
 import { listenOnce, sttSupported, type ListenResult } from '../../speech/stt';
 import { listVoices, speak, ttsReady } from '../../speech/tts';
+import { openStore } from '../../storage/db';
 import { initialState } from '../../storage/state';
 import { fakeStore, renderApp } from '../../test/render';
 import { parseRoute, type Route } from '../router';
@@ -191,6 +192,25 @@ test.each(UNREAD)('si lo guardado %s, no hay bienvenida', async (_case, open) =>
   await expect.element(screen.getByRole('button', { name: 'Continuar' })).toBeVisible();
   expect(parseRoute(location.hash)).toEqual({ name: 'learn' });
   await expect.element(screen.getByRole('button', { name: 'Empezar' })).not.toBeInTheDocument();
+});
+const NOT_READ = 'No se pudo leer tu avance. La app no lo ha borrado: ciérrala y ábrela de nuevo.';
+test('si la base no se deja abrir, no parece recién instalada: sin bienvenida, con aviso y sin "Recuperar"', async () => {
+  vi.spyOn(indexedDB, 'open').mockImplementation(() => {
+    throw new DOMException('no se pudo abrir', 'UnknownError');
+  });
+  const { store, initial } = await startFrom(await openStore());
+  const { screen } = await renderApp({ store, state: initial, route: WELCOME });
+  await expect.element(screen.getByText(NOT_READ)).toBeVisible();
+  await expect.element(screen.getByRole('button', { name: 'Continuar' })).toBeVisible();
+  expect(parseRoute(location.hash)).toEqual({ name: 'learn' });
+  await screen.getByRole('link', { name: 'Yo' }).click();
+  await expect.element(screen.getByText(NOT_READ)).toBeVisible();
+  await expect.element(screen.getByRole('button', { name: 'Recuperar respaldo' })).toBeDisabled();
+});
+test('si leer falla al arrancar, avisa que el avance no se ha borrado', async () => {
+  const { store, initial } = await startFrom(fakeStore({ load: () => Promise.reject(new Error('ilegible')) }));
+  const { screen } = await renderApp({ store, state: initial });
+  await expect.element(screen.getByText(NOT_READ)).toBeVisible();
 });
 test('con lo guardado dañado se puede entrar a Yo a recuperar un respaldo', async () => {
   const store = fakeStore({ hadCorruptState: true });

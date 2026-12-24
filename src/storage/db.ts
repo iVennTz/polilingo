@@ -17,26 +17,41 @@ const DB_NAME = 'polilingo';
 const KV = 'kv';
 const STATE = 'state';
 const ASIDE = 'state-corrupt';
+// Lo que se espera antes de cada reintento de abrir la base.
+const RETRY_MS = [200, 800];
 
 interface Schema extends DBSchema {
   kv: { key: typeof STATE | typeof ASIDE; value: unknown };
 }
 
 export async function openStore(): Promise<Store> {
-  let db: IDBPDatabase<Schema>;
-  try {
-    db = await openDB<Schema>(DB_NAME, 1, {
-      upgrade: (opened) => {
-        opened.createObjectStore(KV);
-      },
-    });
-  } catch {
-    return memoryStore();
+  for (let attempt = 0; ; attempt += 1) {
+    let db: IDBPDatabase<Schema>;
+    try {
+      db = await openDB<Schema>(DB_NAME, 1, {
+        upgrade: (opened) => {
+          opened.createObjectStore(KV);
+        },
+      });
+    } catch (error) {
+      if (attempt === RETRY_MS.length) return unopenedStore(error);
+      await new Promise((resolve) => setTimeout(resolve, RETRY_MS[attempt]));
+      continue;
+    }
+    return diskStore(db, await askPersistence());
   }
-  return diskStore(db, await askPersistence());
 }
 
-/** Cuando IndexedDB no está disponible: el estado dura lo que dure la app abierta. */
+/**
+ * Cuando la base no se deja abrir. Lo guardado puede seguir ahí, así que no se da por vacía: ni se lee ni se escribe,
+ * y `startFrom` la trata como un avance que no se pudo leer.
+ */
+function unopenedStore(cause: unknown): Store {
+  const fail = () => Promise.reject(new Error('No se pudo abrir lo guardado', { cause }));
+  return { ...memoryStore(), load: fail, save: fail };
+}
+
+/** Sin disco: el estado dura lo que dure la app abierta. */
 export function memoryStore(): Store {
   let saved: AppState | null = null;
   return {
