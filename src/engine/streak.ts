@@ -61,14 +61,19 @@ export function recordActivity(s: StreakState, today: string): StreakState {
 
 /**
  * La racha que dejan los días estudiados. Se calcula entera cada vez, así que abrir la app con la fecha mal puesta no
- * deja nada escrito, y los días que quedaron en el futuro se ignoran.
+ * deja nada escrito. Un día hasta 2 después de hoy suma sin cobrar huecos; uno más adelante se ignora.
  */
 export function streakFromDays(days: Iterable<string>, today: string): StreakState {
-  const state = [...new Set(days)]
-    .filter((day) => !isFromWrongClock(day, today))
-    .toSorted()
-    .reduce((s, day) => recordActivity(s, day), initialStreak);
-  return reconcile(state, today);
+  const known = [...new Set(days)].filter((day) => !isFromWrongClock(day, today)).toSorted();
+  const untilToday = known.filter((day) => day <= today).reduce((s, day) => recordActivity(s, day), initialStreak);
+
+  let state = reconcile(untilToday, today);
+  // Lo que hay entre hoy y un día posterior todavía no pasa, así que no puede contar como perdido.
+  for (const day of known.filter((d) => d > today)) {
+    const current = state.current + 1;
+    state = { ...state, current, best: Math.max(state.best, current), lastActiveDay: day };
+  }
+  return state;
 }
 
 /** El hito que se acaba de alcanzar, si `next` es uno y antes no se había llegado. */

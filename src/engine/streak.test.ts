@@ -137,3 +137,15 @@ test('desde los días no importa el orden ni que se repitan', () => {
   expect(streakFromDays(messy, '2026-12-24')).toEqual(want);
   expect(streakFromDays(new Set(messy).values(), '2026-12-24')).toEqual(want);
 });
+test('un día anotado más adelante suma, pero no cobra como perdidos los días que todavía no pasan', () => {
+  // del 11 de septiembre al 20 de diciembre sin faltar (101 días), faltan el 21 y el 22, y sigue del 23 al 25
+  const daily = Array.from({ length: 101 }, (_, i) => addDays('2026-09-11', i));
+  const days = [...daily, '2026-12-23', '2026-12-24', '2026-12-25', '2026-12-28']; // el 28, anotado por error
+  expect(streakFromDays(days, '2026-12-26')).toMatchObject({
+    current: 105,
+    best: 105,
+    lastActiveDay: '2026-12-28',
+    checkedThrough: '2026-12-25',
+  });
+  expect(streakFromDays([...days, '2026-12-26'], '2026-12-26')).toMatchObject({ current: 106, best: 106 });
+});
