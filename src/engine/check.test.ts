@@ -99,7 +99,7 @@ test('el léxico español trae los tokens sin tildes, conserva la ñ y no se mez
   expect(buildLexicon([u], 'it').has('mañana')).toBe(false); // cada léxico trae solo su idioma
 });
 
-// Además de las de la tarea. Lo escrito no está en el léxico: así la respuesta la decide la regla de la última letra
+// Además de las de la tarea. Lo escrito no está en el léxico: así la respuesta la decide la regla de la terminación
 // y no la de "es otra palabra conocida". Y la doble frente a varias respuestas aceptadas.
 test('cambiar, quitar, repetir o invertir la última letra es mal, no errata', () => {
   for (const input of ['parlari', 'parlar', 'parlaree', 'parlaer']) {
@@ -109,9 +109,66 @@ test('cambiar, quitar, repetir o invertir la última letra es mal, no errata', (
     expect(es(input, ['amigo'])).toEqual({ result: 'wrong', expected: 'amigo' });
   }
 });
-test('dos letras vecinas invertidas antes de la última: casi', () => {
+test('dos letras vecinas invertidas antes de las dos últimas: casi', () => {
   expect(it('buongoirno', ['buongiorno'])).toEqual({ result: 'almost', expected: 'buongiorno', issue: 'typo' });
 });
 test('la consonante doble manda aunque con otra aceptada sea una errata', () => {
   expect(it('matina', ['martina', 'mattina'])).toEqual({ result: 'wrong', expected: 'mattina', issue: 'double' });
+});
+
+// Reglas que Pablo cambió el 2026-12-24. Tampoco aquí lo mal escrito está en el léxico.
+test('tocar la penúltima letra es mal, en italiano y en español', () => {
+  expect(it('mangiano', ['mangiamo'])).toEqual({ result: 'wrong', expected: 'mangiamo' });
+  expect(it('amice', ['amiche'])).toEqual({ result: 'wrong', expected: 'amiche' });
+  expect(es('hotels', ['hoteles'])).toEqual({ result: 'wrong', expected: 'hoteles' });
+  // Una letra de menos, una de más y dos invertidas que alcanzan la penúltima.
+  for (const input of ['mangiao', 'mangiamno', 'mangimao']) {
+    expect(it(input, ['mangiamo'])).toEqual({ result: 'wrong', expected: 'mangiamo' });
+  }
+});
+test('una errata antes de las dos últimas letras sigue siendo casi', () => {
+  // Justo antes de la penúltima: una cambiada, una de menos, una de más y dos invertidas.
+  for (const input of ['mangiemo', 'mangimo', 'mangiaamo', 'mangaimo']) {
+    expect(it(input, ['mangiamo'])).toEqual({ result: 'almost', expected: 'mangiamo', issue: 'typo' });
+  }
+});
+test('cq es consonante doble: quitarla o ponerla de más es mal', () => {
+  for (const [input, accept] of [
+    ['aqua', 'acqua'],
+    ['aquistare', 'acquistare'],
+    ['acquila', 'aquila'],
+  ]) {
+    expect(it(input, [accept])).toEqual({ result: 'wrong', expected: accept, issue: 'double' });
+  }
+});
+test('en italiano, el apóstrofo puesto en vez de la tilde es una tilde faltante', () => {
+  for (const mark of ["'", '’', '‘', '‛', 'ʼ', '′', '´', '`']) {
+    expect(it(`perche${mark}`, ['perché'])).toEqual({ result: 'almost', expected: 'perché', issue: 'accent' });
+  }
+  for (const [input, accept] of [
+    ["e' bello", 'è bello'],
+    ["la citta' e bella", 'La città è bella'],
+    ["dov'e' il bagno", "Dov'è il bagno?"],
+  ]) {
+    expect(it(input, [accept])).toEqual({ result: 'almost', expected: accept, issue: 'accent' });
+  }
+});
+test('el apóstrofo en vez de la tilde no tapa otro error', () => {
+  expect(it("perche' la matina", ['perché la mattina'])).toEqual({
+    result: 'wrong',
+    expected: 'perché la mattina',
+    issue: 'double',
+  });
+});
+test('los demás apóstrofos quedan como estaban', () => {
+  for (const text of ["un po'", "l'acqua", "dov'è", "un'ora"]) expect(it(text, [text]).result).toBe('correct');
+  expect(it("l' acqua", ["l'acqua"]).result).toBe('correct');
+  expect(it("da'", ['da'])).toEqual({ result: 'wrong', expected: 'da' }); // no se espera tilde
+  expect(es("cafe'", ['café'])).toEqual({ result: 'wrong', expected: 'café' }); // la regla es solo del italiano
+});
+test('un emoji no deja restos en la respuesta', () => {
+  // El corazón trae pegado un selector de variación (U+FE0F), que no se ve.
+  for (const input of ['ciao \u2764\uFE0F', 'ciao\u2764\uFE0F', '\u2764\uFE0F ciao']) {
+    expect(it(input, ['ciao'])).toEqual({ result: 'correct', expected: 'ciao' });
+  }
 });

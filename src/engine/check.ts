@@ -11,6 +11,8 @@ export interface Verdict {
 
 // Una errata solo se perdona en palabras de este largo o más: en las cortas, una letra hace otra palabra.
 const TYPO_MIN_LETTERS = 5;
+// Y solo antes de la terminación: en las últimas letras cambian género, número y persona.
+const ENDING_LETTERS = 2;
 
 const plain = (text: string) => stripAccents(normalize(text));
 
@@ -35,17 +37,24 @@ export function checkText(input: string, accepts: string[], lang: Lang, lexicon:
   const exact = accepts.find((accept) => normalize(accept) === written);
   if (exact !== undefined) return { result: 'correct', expected: exact };
 
-  const bare = stripAccents(written);
-  const unaccented = accepts.find((accept) => plain(accept) === bare);
-  if (unaccented !== undefined) {
+  // Desde aquí se comparan las palabras sin tildes, contra cada aceptada.
+  const compared = accepts.map((accept) => {
+    const wanted = tokens(normalize(accept));
+    let typed = tokens(written);
+    if (lang === 'it') typed = typed.map((word, i) => withoutAccentApostrophe(word, wanted[i]));
+    return { accept, got: typed.map(stripAccents), want: wanted.map(stripAccents) };
+  });
+
+  const unaccented = compared.find(({ got, want }) => got.join(' ') === want.join(' '));
+  if (unaccented) {
     return lang === 'it'
-      ? { result: 'almost', expected: unaccented, issue: 'accent' }
-      : { result: 'correct', expected: unaccented };
+      ? { result: 'almost', expected: unaccented.accept, issue: 'accent' }
+      : { result: 'correct', expected: unaccented.accept };
   }
 
   // Las reglas que siguen solo miran las aceptadas que difieren en una sola palabra.
-  const near = accepts.flatMap((accept) => {
-    const change = singleChange(tokens(bare), tokens(plain(accept)));
+  const near = compared.flatMap(({ accept, got, want }) => {
+    const change = singleChange(got, want);
     return change ? [{ accept, ...change }] : [];
   });
   // La consonante doble va primero: cambia el significado y no puede pasar como errata.
@@ -57,6 +66,16 @@ export function checkText(input: string, accepts: string[], lang: Lang, lexicon:
   return typo ? { result: 'almost', expected: typo.accept, issue: 'typo' } : wrong;
 }
 
+/**
+ * `perche'` por `perché` es la tilde escrita como apóstrofo: se le quita, y queda como una tilde faltante. Solo si la
+ * palabra esperada termina en esa vocal con tilde.
+ */
+function withoutAccentApostrophe(got: string, want = ''): string {
+  const ending = want.slice(-1);
+  const vowel = stripAccents(ending);
+  return vowel !== ending && got.endsWith(`${vowel}'`) ? got.slice(0, -1) : got;
+}
+
 /** La palabra escrita y la esperada, si hay la misma cantidad de palabras y exactamente una es distinta. */
 function singleChange(written: string[], expected: string[]) {
   if (written.length !== expected.length) return undefined;
@@ -64,9 +83,14 @@ function singleChange(written: string[], expected: string[]) {
   return changes.length === 1 ? changes[0] : undefined;
 }
 
-/** Una letra de más o de menos en un par de consonantes iguales: `nono` por `nonno`, `cassa` por `casa`. */
+/**
+ * Una letra de más o de menos en un par de consonantes iguales: `nono` por `nonno`, `cassa` por `casa`. `cq` es la q
+ * doble del italiano, así que también `aqua` por `acqua`.
+ */
 function isDoubleSlip(got: string, want: string): boolean {
-  const [longer, shorter] = got.length > want.length ? [got, want] : [want, got];
+  const [shorter, longer] = [got, want]
+    .map((word) => word.replaceAll('cq', 'qq'))
+    .toSorted((a, b) => a.length - b.length);
   for (let i = 1; i < longer.length; i += 1) {
     const paired = longer[i] === longer[i - 1] && /(?![aeiou])\p{L}/u.test(longer[i]);
     if (paired && longer.slice(0, i) + longer.slice(i + 1) === shorter) return true;
@@ -76,24 +100,24 @@ function isDoubleSlip(got: string, want: string): boolean {
 
 function isTypo(got: string, want: string, lexicon: ReadonlySet<string>): boolean {
   const letters = want.match(/\p{L}/gu)?.length ?? 0;
-  return letters >= TYPO_MIN_LETTERS && !lexicon.has(got) && isSlipBeforeLastLetter(got, want);
+  return letters >= TYPO_MIN_LETTERS && !lexicon.has(got) && isSlipBeforeEnding(got, want);
 }
 
 /**
  * Distancia de Damerau-Levenshtein 1 (una letra cambiada, de más, de menos, o dos vecinas invertidas) sin tocar la
- * última letra de ninguna de las dos palabras: ahí cambian género, número y persona. Recibe dos palabras distintas.
+ * terminación de ninguna de las dos palabras. Recibe dos palabras distintas.
  */
-function isSlipBeforeLastLetter(got: string, want: string): boolean {
+function isSlipBeforeEnding(got: string, want: string): boolean {
   // Primera posición en que difieren. Si sobra o falta una letra repetida, es la más a la derecha que puede ser.
   let i = 0;
   while (i < want.length && got[i] === want[i]) i += 1;
-  const last = Math.max(got.length, want.length) - 1;
+  const ending = Math.max(got.length, want.length) - ENDING_LETTERS;
 
   if (got.length !== want.length) {
     const [longer, shorter] = got.length > want.length ? [got, want] : [want, got];
-    return i < last && longer.slice(i + 1) === shorter.slice(i);
+    return i < ending && longer.slice(i + 1) === shorter.slice(i);
   }
-  if (got.slice(i + 1) === want.slice(i + 1)) return i < last;
+  if (got.slice(i + 1) === want.slice(i + 1)) return i < ending;
   const swapped = got[i] === want[i + 1] && got[i + 1] === want[i] && got.slice(i + 2) === want.slice(i + 2);
-  return swapped && i + 1 < last;
+  return swapped && i + 1 < ending;
 }

@@ -334,6 +334,48 @@ test('ordenar no repite palabras en los distractores ni toma por variante la mis
     expect(ex.accepts).toEqual([]);
   }
 });
+const nfd = (text: string) => text.normalize('NFD');
+test('completar no separa la tilde de su palabra aunque el contenido venga en dos piezas', () => {
+  const u = makeUnit();
+  u.words[0].it = nfd('città');
+  u.phrases[0].it = nfd("Dov'è la città?");
+  expect(buildOne('fill', 'u01-w01', ctx({ unit: u, pool: u.words }), 'a')).toMatchObject({
+    before: nfd("Dov'è la"),
+    after: '?',
+    answer: nfd('città'),
+  });
+});
+test('ordenar acepta toda variante que se pueda armar con las fichas del banco', () => {
+  const u = makeUnit();
+  u.phrases.forEach((p) => {
+    p.it = 'qui ora';
+  }); // las únicas fichas que pueden salir de distractor
+  u.phrases[0].it = 'Io sono Poli';
+  u.phrases[0].acceptsIt = [
+    'Sono Poli.', // omite una palabra de la solución
+    'Io sono Poli, qui!', // usa un distractor
+    'Io sono Poli domani', // pide una palabra que no está
+    'Io io sono Poli', // pide más copias de las que hay
+  ];
+  const ex = buildOne('order', 'u01-p01', ctx({ unit: u, pool: u.words }), 'a')!;
+  if (ex.kind !== 'order') throw new Error();
+  expect(ex.tokens.toSorted()).toEqual(['io', 'ora', 'poli', 'qui', 'sono']);
+  expect(ex.accepts).toEqual([
+    ['sono', 'poli'],
+    ['io', 'sono', 'poli', 'qui'],
+  ]);
+});
+test('ordenar cuenta las fichas repetidas', () => {
+  const u = makeUnit();
+  u.phrases[0].it = 'No, no, grazie.';
+  u.phrases[0].acceptsIt = ['No grazie no', 'No grazie', 'No no no'];
+  const ex = buildOne('order', 'u01-p01', ctx({ unit: u, pool: u.words }), 'a')!;
+  if (ex.kind !== 'order') throw new Error();
+  expect(ex.accepts).toEqual([
+    ['no', 'grazie', 'no'],
+    ['no', 'grazie'],
+  ]);
+});
 test('las alternativas son del mismo tipo de palabra cuando alcanzan', () => {
   const nouns = new Set(unit.words.filter((w) => w.pos === 'noun').map((w) => w.it));
   for (let seed = 1; seed <= 20; seed++) {

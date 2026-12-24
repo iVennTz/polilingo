@@ -266,15 +266,20 @@ function orderExercise(phrase: Phrase, ctx: BuildContext, id: string): Exercise 
   const solution = solutionOf(phrase);
   const others = ctx.unit.phrases.filter((p) => p.id !== phrase.id).flatMap(solutionOf);
   const extras = takeDistinct(ctx.rng.shuffle(others), DISTRACTOR_TOKENS, (token) => [token], solution);
+  const bank = ctx.rng.shuffle([...solution, ...extras]);
+  // Vale toda variante que se pueda armar con esas fichas, menos la que ya es la solución.
+  const accepts = phrase.acceptsIt
+    .map(wordsOf)
+    .filter((variant) => variant.join(' ') !== solution.join(' ') && canBuild(variant, bank));
   return {
     kind: 'order',
     id,
     itemId: phrase.id,
     noteId: phrase.noteId,
     promptEs: phrase.es,
-    tokens: ctx.rng.shuffle([...solution, ...extras]),
+    tokens: bank,
     solution,
-    accepts: phrase.acceptsIt.map(wordsOf).filter((variant) => isReordering(variant, solution)),
+    accepts,
   };
 }
 
@@ -292,13 +297,15 @@ function orderRank(phrase: Phrase): number {
   return Math.min(solutionOf(phrase).length, ORDER_MIN_WORDS);
 }
 
-function sortedWords(words: string[]): string {
-  return words.toSorted().join(' ');
-}
-
-/** Exactamente las mismas palabras, en otro orden. */
-function isReordering(variant: string[], solution: string[]): boolean {
-  return sortedWords(variant) === sortedWords(solution) && variant.join(' ') !== solution.join(' ');
+/** Cada palabra tiene su ficha: una repetida necesita tantas fichas como veces sale. */
+function canBuild(words: string[], bank: string[]): boolean {
+  const left = [...bank];
+  return words.every((word) => {
+    const at = left.indexOf(word);
+    if (at < 0) return false;
+    left.splice(at, 1);
+    return true;
+  });
 }
 
 /**

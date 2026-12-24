@@ -3,10 +3,6 @@
 // Cada teclado escribe el apóstrofo a su manera.
 const APOSTROPHES = /[‘’‛ʼ′´`]/g;
 
-// Palabras completas que terminan en apóstrofo (truncamientos): el espacio que les sigue separa dos palabras.
-// Cualquier otra palabra con apóstrofo final es una elisión y va pegada a la siguiente.
-const TRUNCATIONS = new Set(["po'", "mo'", "be'", "va'", "fa'", "da'", "di'", "sta'"]);
-
 export function normalize(text: string): string {
   return (
     text
@@ -14,9 +10,15 @@ export function normalize(text: string): string {
       .normalize('NFC')
       .toLowerCase()
       .replace(APOSTROPHES, "'")
+      // El selector de variación que acompaña a un emoji no se ve y no es parte de ninguna palabra.
+      .replace(/\p{Variation_Selector}/gu, '')
       // Puntuación y espacios se vuelven un solo espacio.
       .replace(/[^\p{L}\p{M}\p{N}']+/gu, ' ')
-      .replace(/(\p{L}+') (?=[\p{L}\p{N}])/gu, (spaced, word: string) => (TRUNCATIONS.has(word) ? spaced : word))
+      // Tras una consonante, el apóstrofo es una elisión (`l'`, `dov'`) y va pegado a la palabra siguiente. Tras una
+      // vocal cierra una palabra: un truncamiento (`po'`, `va'`) o un apóstrofo puesto en vez de la tilde (`e'`).
+      .replace(/(\p{L})' (?=[\p{L}\p{N}])/gu, (spaced, letter: string) =>
+        'aeiou'.includes(stripAccents(letter)) ? spaced : `${letter}'`,
+      )
       .trim()
   );
 }
