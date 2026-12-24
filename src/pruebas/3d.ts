@@ -42,6 +42,8 @@ const BOUNDS = SPREAD + TORUS_RADIUS + TORUS_TUBE;
 const FIELD_OF_VIEW = 50;
 const WINDOW_MS = 5000;
 const REFRESH_MS = 500;
+/** Con más que esto entre dos cuadros algo detuvo el dibujo (otra aplicación encima, la pantalla apagada). */
+const STALL_MS = 1000;
 
 interface Reading {
   average: number;
@@ -201,6 +203,12 @@ function start(renderer: WebGLRenderer) {
   }
 
   function measure(now: number) {
+    const last = frames.at(-1);
+    // Un corte no es parte de la medida: se empieza de nuevo en vez de darla por buena.
+    if (last !== undefined && now - last > STALL_MS) {
+      restart();
+      return;
+    }
     frames.push(now);
     while (frames.length > 1 && now - frames[1] >= WINDOW_MS) frames.shift();
     const span = now - frames[0];
