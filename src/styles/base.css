@@ -184,3 +184,36 @@ p a[href] {
 .feedback .button {
   margin-right: var(--space);
 }
+
+.session-top,
+.progress {
+  display: flex;
+  align-items: center;
+  gap: var(--space);
+}
+
+.progress {
+  flex: 1;
+}
+
+.progress progress {
+  flex: 1;
+  accent-color: var(--color-primary);
+}
+
+.note ul {
+  padding-left: var(--space);
+}
+
+dialog {
+  max-width: var(--width-screen);
+  padding: var(--space);
+  border: var(--border) solid var(--color-muted);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+dialog .button {
+  margin-right: var(--space);
+}

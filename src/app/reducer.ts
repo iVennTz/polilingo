@@ -23,7 +23,7 @@ export type Action =
 
 export const VOICE_PAUSE_MS = 15 * 60 * 1000;
 const SESSION_MAX_MS = 24 * 60 * 60 * 1000;
-const REVIEW_ID = 'review'; // el `lessonId` del repaso del día
+export const REVIEW_ID = 'review'; // el `lessonId` del repaso del día
 
 /** La pausa vale si no ha vencido. Una que termina más lejos de lo que dura una pausa viene de un reloj mal puesto. */
 export function isVoicePaused(settings: Settings, now: number): boolean {

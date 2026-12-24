@@ -1,0 +1,241 @@
+// Con renderApp, onboarded, withQueue y fakeStore de 'src/test/render'.
+import { expect, test, vi } from 'vitest';
+import { addDays, dayKey } from '../../engine/calendar';
+import type { Exercise } from '../../engine/exercises';
+import { current } from '../../engine/session';
+import { initialState, type AppState } from '../../storage/state';
+import { playFirstLesson, testContent } from '../../test/helpers';
+import { fakeStore, onboarded, renderApp, withQueue } from '../../test/render';
+import { reduce } from '../reducer';
+import { parseRoute, type Route } from '../router';
+
+const note = testContent.units[0].notes[0]; // 'u01-n1', la nota de la lección 'u01-l1'
+const LESSON_1: Route = { name: 'lesson', lessonId: 'u01-l1' };
+const LESSON_2: Route = { name: 'lesson', lessonId: 'u01-l2' };
+// Sin escuchar ni hablar: sus ejercicios llegan en la tarea 1.13
+const quiet = (): AppState => {
+  const s = onboarded(initialState());
+  return { ...s, settings: { ...s.settings, listen: false, speak: false } };
+};
+// La lección 'u01-l1' ya empezada, con dos ejercicios respondidos: el cursor queda en el tercero
+const atThird = (): AppState => {
+  let s = reduce(quiet(), { type: 'lessonStarted', lessonId: 'u01-l1', seed: 1, now: Date.now() }, testContent);
+  for (let i = 0; i < 2; i++)
+    s = reduce(s, { type: 'answered', exerciseId: current(s.activeSession!)!.id, outcome: 'correct' }, testContent);
+  return s;
+};
+const choose = (n: number): Exercise => ({
+  kind: 'choose',
+  id: `u01-l2#${n}`,
+  itemId: 'u01-w11',
+  direction: 'it-es',
+  prompt: 'ciao',
+  options: ['hola', 'pan', 'casa', 'sol'],
+  answer: 0,
+});
+const write = (n: number, noteId?: string): Exercise => ({
+  kind: 'write',
+  id: `u01-l2#${n}`,
+  itemId: 'u01-p07',
+  direction: 'es-it',
+  prompt: 'Buenos días',
+  accepts: ['Buongiorno'],
+  ...(noteId ? { noteId } : {}),
+});
+
+test('retoma una lección en curso en el mismo ejercicio', async () => {
+  const s = atThird();
+  const { screen, state } = await renderApp({ state: s, route: LESSON_1 });
+  await expect.element(screen.getByText('3 de 15')).toBeVisible();
+  expect(state().activeSession).toEqual(s.activeSession); // no la empezó de nuevo
+});
+test('si guardar falla, avisa y deja seguir', async () => {
+  const failing = fakeStore({
+    save: async () => {
+      throw new Error('sin espacio');
+    },
+  });
+  const { screen } = await renderApp({ store: failing, state: withQueue([choose(1), choose(2)]), route: LESSON_2 });
+  await screen.getByRole('button', { name: 'hola' }).click();
+  await screen.getByRole('button', { name: 'Comprobar' }).click();
+  await screen.getByRole('button', { name: 'Continuar' }).click();
+  await expect.element(screen.getByText('No se pudo guardar tu avance en este teléfono')).toBeVisible();
+  await expect.element(screen.getByText('2 de 2')).toBeVisible();
+});
+test('una lección con nota la muestra antes del primer ejercicio', async () => {
+  const { screen } = await renderApp({ state: quiet(), route: LESSON_1 });
+  await expect.element(screen.getByText(note.titleEs)).toBeVisible();
+  await expect.element(screen.getByText('1 de 15')).not.toBeInTheDocument(); // la nota no es un ejercicio
+  await screen.getByRole('button', { name: 'Entendido' }).click();
+  await expect.element(screen.getByText('1 de 15')).toBeVisible();
+  await expect.element(screen.getByText(note.titleEs)).not.toBeInTheDocument();
+});
+test('cada respuesta se compara con las palabras de su idioma', async () => {
+  const content = structuredClone(testContent);
+  const words = content.units[0].words;
+  words[0].it = 'posta';
+  words[1].it = 'porta';
+  words[2].es = 'pesos';
+  words[3].es = 'besos';
+  const toItalian: Exercise = {
+    kind: 'write',
+    id: 'u01-l2#1',
+    itemId: 'u01-p07',
+    direction: 'es-it',
+    prompt: 'el correo',
+    accepts: ['posta'],
+  };
+  const toSpanish: Exercise = {
+    kind: 'write',
+    id: 'u01-l2#2',
+    itemId: 'u01-p08',
+    direction: 'it-es',
+    prompt: 'i pesi',
+    accepts: ['pesos'],
+  };
+  const { screen } = await renderApp({ content, state: withQueue([toItalian, toSpanish]), route: LESSON_2 });
+  // con los léxicos cruzados o vacíos, las dos saldrían como error de tipeo
+  for (const [answer, feedback] of [
+    ['porta', 'La respuesta es: posta'],
+    ['besos', 'La respuesta es: pesos'],
+  ]) {
+    await screen.getByRole('textbox').fill(answer);
+    await screen.getByRole('button', { name: 'Comprobar' }).click();
+    await expect.element(screen.getByText(feedback)).toBeVisible();
+    await screen.getByRole('button', { name: 'Continuar' }).click();
+    await expect.element(screen.getByText(feedback)).not.toBeInTheDocument();
+  }
+});
+test('fallar un ejercicio con nota ofrece "Ver la nota" y la despliega', async () => {
+  const { screen } = await renderApp({ state: withQueue([write(1, note.id), choose(2)]), route: LESSON_2 });
+  await screen.getByRole('textbox').fill('Buonasera');
+  await screen.getByRole('button', { name: 'Comprobar' }).click();
+  await expect.element(screen.getByText('La respuesta es: Buongiorno')).toBeVisible();
+  await expect.element(screen.getByText(note.titleEs)).not.toBeInTheDocument();
+  await screen.getByRole('button', { name: 'Ver la nota' }).click();
+  await expect.element(screen.getByText(note.titleEs)).toBeVisible();
+});
+test('fallar un ejercicio sin nota no ofrece "Ver la nota"', async () => {
+  const { screen } = await renderApp({ state: withQueue([write(1), choose(2)]), route: LESSON_2 });
+  await screen.getByRole('textbox').fill('Buonasera');
+  await screen.getByRole('button', { name: 'Comprobar' }).click();
+  await expect.element(screen.getByText('La respuesta es: Buongiorno')).toBeVisible();
+  await expect.element(screen.getByRole('button', { name: 'Ver la nota' })).not.toBeInTheDocument();
+});
+test('al retomar una lección ya empezada no se vuelve a mostrar la nota', async () => {
+  const { screen } = await renderApp({ state: atThird(), route: LESSON_1 });
+  await expect.element(screen.getByText('3 de 15')).toBeVisible();
+  await expect.element(screen.getByText(note.titleEs)).not.toBeInTheDocument();
+  await expect.element(screen.getByRole('button', { name: 'Entendido' })).not.toBeInTheDocument();
+});
+test('con un avance de una versión más nueva, pide actualizar y no guarda encima', async () => {
+  const save = vi.fn(async (_s: AppState) => {});
+  const newer = fakeStore({ save, hadNewerState: true });
+  const { screen, state } = await renderApp({ store: newer, state: quiet(), route: LESSON_1 });
+  await expect.element(screen.getByText('Actualiza Polilingo para ver tu avance.')).toBeVisible();
+  await expect.poll(() => state().activeSession?.lessonId).toBe('u01-l1'); // la app sigue: la lección empezó
+  expect(save).not.toHaveBeenCalled();
+});
+test('si guardar había fallado, volver a primer plano no relee lo guardado', async () => {
+  const load = vi.fn(async () => onboarded(playFirstLesson())); // lo guardado quedó atrás: no tiene la lección en curso
+  const failing = fakeStore({
+    load,
+    save: async () => {
+      throw new Error('sin espacio');
+    },
+  });
+  const { screen, state } = await renderApp({
+    store: failing,
+    state: withQueue([choose(1), choose(2)]),
+    route: LESSON_2,
+  });
+  await screen.getByRole('button', { name: 'hola' }).click();
+  await screen.getByRole('button', { name: 'Comprobar' }).click();
+  await screen.getByRole('button', { name: 'Continuar' }).click();
+  await expect.element(screen.getByText('No se pudo guardar tu avance en este teléfono')).toBeVisible();
+  document.dispatchEvent(new Event('visibilitychange'));
+  await expect.poll(() => state().streak.checkedThrough).toBe(addDays(dayKey(new Date()), -1)); // appOpened sí se despachó
+  expect(load).not.toHaveBeenCalled();
+  await expect.element(screen.getByText('2 de 2')).toBeVisible(); // la lección en curso sigue ahí
+});
+test('si responde mientras se relee lo guardado, lo leído se descarta', async () => {
+  let finishLoad!: (s: AppState) => void;
+  const slow = fakeStore({
+    load: () =>
+      new Promise<AppState | null>((resolve) => {
+        finishLoad = resolve;
+      }),
+  });
+  const { screen, state } = await renderApp({ store: slow, state: withQueue([choose(1), choose(2)]), route: LESSON_2 });
+  document.dispatchEvent(new Event('visibilitychange')); // empieza a releer
+  await screen.getByRole('button', { name: 'hola' }).click();
+  await screen.getByRole('button', { name: 'Comprobar' }).click();
+  await screen.getByRole('button', { name: 'Continuar' }).click();
+  await expect.element(screen.getByText('2 de 2')).toBeVisible();
+  finishLoad(onboarded(playFirstLesson())); // lo leído llega tarde y no tiene la lección en curso
+  await expect.poll(() => state().streak.checkedThrough).toBe(addDays(dayKey(new Date()), -1)); // appOpened sí se despachó
+  await expect.element(screen.getByText('2 de 2')).toBeVisible();
+});
+test('cuando un guardado posterior sale bien, el aviso se quita', async () => {
+  let fail = true;
+  const flaky = fakeStore({
+    save: async () => {
+      if (fail) throw new Error('sin espacio');
+    },
+  });
+  const { screen } = await renderApp({ store: flaky, state: withQueue([choose(1), choose(2)]), route: LESSON_2 });
+  const answer = async () => {
+    await screen.getByRole('button', { name: 'hola' }).click();
+    await screen.getByRole('button', { name: 'Comprobar' }).click();
+    await screen.getByRole('button', { name: 'Continuar' }).click();
+  };
+  await answer(); // el primer ejercicio: guardar falla
+  await expect.element(screen.getByText('No se pudo guardar tu avance en este teléfono')).toBeVisible();
+  fail = false;
+  await answer(); // el segundo: guardar sale bien
+  await expect.element(screen.getByText('No se pudo guardar tu avance en este teléfono')).not.toBeInTheDocument();
+});
+test('confirmar "Salir" en una lección vuelve a Aprender y la deja guardada', async () => {
+  const s = atThird();
+  const { screen, state } = await renderApp({ state: s, route: LESSON_1 });
+  await screen.getByRole('button', { name: 'Salir', exact: true }).click();
+  await expect
+    .element(screen.getByText('¿Salir de la lección? Queda guardada por un día, o hasta que empieces otra.'))
+    .toBeVisible();
+  await screen.getByRole('button', { name: 'Sí, salir' }).click();
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
+  expect(state().activeSession).toEqual(s.activeSession); // sigue guardada: no se despacha nada
+});
+test('si la lección pasó las 24 horas, al volver a primer plano va a Aprender y no deja la pantalla vacía', async () => {
+  const s = atThird();
+  const old: AppState = { ...s, activeSession: { ...s.activeSession!, startedAt: Date.now() - 25 * 3600 * 1000 } };
+  const { screen, state } = await renderApp({ store: fakeStore(), state: old, route: LESSON_1 });
+  await expect.element(screen.getByText('3 de 15')).toBeVisible();
+  document.dispatchEvent(new Event('visibilitychange'));
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
+  expect(state().activeSession).toBeNull();
+});
+test('fallar dos veces el único pendiente lo muestra limpio cada vez, y al acertar termina', async () => {
+  const { screen, state } = await renderApp({ state: withQueue([choose(1)]), route: LESSON_2 });
+  for (let i = 0; i < 2; i++) {
+    await expect.element(screen.getByRole('button', { name: 'Comprobar' })).toBeDisabled(); // sin la respuesta anterior
+    await screen.getByRole('button', { name: 'pan' }).click();
+    await screen.getByRole('button', { name: 'Comprobar' }).click();
+    await expect.element(screen.getByText('La respuesta es: hola')).toBeVisible();
+    await screen.getByRole('button', { name: 'Continuar' }).click();
+    await expect.element(screen.getByText('La respuesta es: hola')).not.toBeInTheDocument();
+  }
+  expect(state().activeSession!.phase).toBe('retry');
+  await screen.getByRole('button', { name: 'hola' }).click();
+  await screen.getByRole('button', { name: 'Comprobar' }).click();
+  await screen.getByRole('button', { name: 'Continuar' }).click();
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'result' });
+});
+test('una lección que no existe o está bloqueada lleva a Aprender sin empezar nada', async () => {
+  for (const lessonId of ['u09-l1', 'u01-l3']) {
+    const { screen, state } = await renderApp({ state: quiet(), route: { name: 'lesson', lessonId } });
+    await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
+    expect(state().activeSession).toBeNull();
+    await screen.unmount(); // la segunda vuelta parte con la pantalla limpia
+  }
+});
