@@ -23,10 +23,9 @@ export function Welcome() {
   const [noListen, setNoListen] = useState(false);
 
   function heard(yes: boolean) {
-    if (!yes) {
-      dispatch({ type: 'settingsChanged', patch: { listen: false } });
-      setNoListen(true);
-    }
+    // Se guarda también el «Sí»: en una bienvenida repetida escuchar puede venir apagado.
+    dispatch({ type: 'settingsChanged', patch: { listen: yes } });
+    setNoListen(!yes);
     setStep('speak');
   }
 
@@ -109,8 +108,10 @@ function SpeakStep() {
     const result = await listenOnce(signal);
     // "Ahora no" mientras escuchaba ya dejó resuelto el paso.
     if (declined.current || signal.aborted) return;
-    if (result.ok && spokenMatches(result.alternatives, uiAudio.welcomeSpeak)) setTalk('good');
-    else if (!result.ok && (result.reason === 'denied' || result.reason === 'unsupported')) turnOff();
+    if (result.ok && spokenMatches(result.alternatives, uiAudio.welcomeSpeak)) {
+      dispatch({ type: 'settingsChanged', patch: { speak: true } });
+      setTalk('good');
+    } else if (!result.ok && (result.reason === 'denied' || result.reason === 'unsupported')) turnOff();
     else {
       setTalk('ask');
       setRetry(!result.ok && result.reason === 'no-speech' ? NOTHING_HEARD : NOT_UNDERSTOOD);

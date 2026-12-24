@@ -327,3 +327,15 @@ test('si no se pudo copiar el resultado, lo dice y deja el texto para selecciona
   await expect.element(screen.getByText('No se pudo copiar. Selecciona el texto de abajo.')).toBeVisible();
   expect(document.querySelector('pre')?.textContent).toContain(`userAgent: ${navigator.userAgent}`);
 });
+test('al repetir la bienvenida, contestar «Sí» y lograr «Bien» vuelven a encender escuchar y hablar', async () => {
+  vi.mocked(listenOnce).mockResolvedValue({ ok: true, alternatives: ['buongiorno'] });
+  const fresh = initialState();
+  const off = { ...fresh, settings: { ...fresh.settings, listen: false, speak: false } };
+  const { screen, state } = await renderApp({ state: off, route: WELCOME });
+  await toListenStep(screen);
+  await screen.getByRole('button', { name: 'Sí', exact: true }).click();
+  expect(state().settings).toMatchObject({ listen: true, speak: false });
+  await screen.getByRole('button', { name: 'Hablar' }).click();
+  await expect.element(screen.getByText('Bien', { exact: true })).toBeVisible();
+  await expect.poll(() => state().settings).toMatchObject({ listen: true, speak: true });
+});
