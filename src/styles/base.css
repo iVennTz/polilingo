@@ -119,3 +119,68 @@ p a[href] {
   color: var(--color-primary);
   font-weight: bold;
 }
+
+.prompt {
+  font-weight: bold;
+}
+
+.answer {
+  width: 100%;
+  padding: var(--space);
+  border: var(--border) solid var(--color-muted);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.button[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  box-shadow: inset 0 0 0 var(--border) var(--color-primary);
+}
+
+.check {
+  display: block;
+  margin-top: var(--space);
+}
+
+.match {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space);
+}
+
+.match .choices {
+  flex-direction: column;
+  flex-wrap: nowrap;
+}
+
+.match .button {
+  width: 100%;
+}
+
+.order-answer {
+  min-height: var(--tap);
+  margin-bottom: var(--space);
+  border-bottom: var(--border) solid var(--color-muted);
+}
+
+.feedback {
+  margin-top: var(--space);
+  padding: var(--space);
+  border: var(--border) solid var(--color-ok);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.feedback-almost {
+  border-color: var(--color-warn);
+}
+
+.feedback-wrong {
+  border-color: var(--color-bad);
+}
+
+.feedback .button {
+  margin-right: var(--space);
+}
