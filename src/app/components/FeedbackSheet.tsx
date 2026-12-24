@@ -4,6 +4,7 @@ import type { Verdict } from '../../engine/check';
 import type { Exercise } from '../../engine/exercises';
 import { Button } from './Button';
 import { NoteCard } from './NoteCard';
+import { Notice } from './Notice';
 import { ReportButton } from './ReportButton';
 
 /** Una respuesta ya corregida, lista para mostrar. */
@@ -34,6 +35,7 @@ export function FeedbackSheet({
   userAnswer,
   note,
   gender,
+  notice,
   onContinue,
 }: {
   graded: Graded;
@@ -41,6 +43,7 @@ export function FeedbackSheet({
   userAnswer: string;
   note?: GrammarNote;
   gender?: 'm' | 'f';
+  notice?: string; // un aviso que hay que ver antes de seguir
   onContinue: () => void;
 }) {
   const [noteShown, setNoteShown] = useState(false);
@@ -52,6 +55,7 @@ export function FeedbackSheet({
       {graded.result === 'wrong' &&
         note &&
         (noteShown ? <NoteCard note={note} /> : <Button onClick={() => setNoteShown(true)}>Ver la nota</Button>)}
+      {notice && <Notice>{notice}</Notice>}
       <Button primary onClick={onContinue}>
         Continuar
       </Button>

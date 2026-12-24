@@ -10,7 +10,7 @@ import { useApp } from '../store';
 import type { ExerciseProps } from './ExerciseView';
 import { PauseVoiceButton } from './voice';
 
-export function Speak({ exercise, onDone }: ExerciseProps<Extract<Exercise, { kind: 'speak' }>>) {
+export function Speak({ exercise, micNotice, onDone }: ExerciseProps<Extract<Exercise, { kind: 'speak' }>>) {
   const { dispatch } = useApp();
   const [listening, setListening] = useState(false);
   const [failed, setFailed] = useState(0); // intentos fallidos
@@ -55,7 +55,13 @@ export function Speak({ exercise, onDone }: ExerciseProps<Extract<Exercise, { ki
       </p>
       <p>{es}</p>
       {graded ? (
-        <FeedbackSheet graded={graded} exercise={exercise} userAnswer={heard} onContinue={() => next(graded.result)} />
+        <FeedbackSheet
+          graded={graded}
+          exercise={exercise}
+          userAnswer={heard}
+          notice={denied ? micNotice : undefined}
+          onContinue={() => next(graded.result)}
+        />
       ) : (
         <>
           <Button primary className="check" disabled={listening} onClick={() => void listen()}>

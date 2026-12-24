@@ -1,8 +1,8 @@
 // Juega la sesión activa. Lo usan la lección y el repaso.
 import { useEffect, useId, useRef, useState } from 'react';
 import { buildLexicon } from '../../engine/check';
-import { skillOf } from '../../engine/exercises';
-import { current, type Outcome } from '../../engine/session';
+import { skillOf, type Exercise } from '../../engine/exercises';
+import { current, type Outcome, type SessionState } from '../../engine/session';
 import { sttSupported } from '../../speech/stt';
 import { ttsReady } from '../../speech/tts';
 import type { Settings } from '../../storage/state';
@@ -20,6 +20,22 @@ const NO_VOICE =
 const NO_STT = 'Este navegador no reconoce la voz. Las lecciones siguen sin ejercicios de hablar.';
 const NO_MIC =
   'Sin permiso de micrófono. Las lecciones siguen sin ejercicios de hablar. Puedes activarlos de nuevo en Yo.';
+
+/** Si con estos ajustes, y con la voz en pausa o no, el ejercicio se omite solo. */
+function isSkipped(exercise: Exercise, settings: Settings, paused: boolean): boolean {
+  const skill = skillOf(exercise);
+  return (skill === 'listen' && (paused || !settings.listen)) || (skill === 'speak' && (paused || !settings.speak));
+}
+
+/** Lo que falta por presentar, con el actual primero: lo que no se ha respondido y lo que espera repetición. */
+const pending = ({ queue, cursor, retry }: SessionState) => [...queue.slice(cursor), ...retry];
+
+/**
+ * Si alguno de esos ejercicios se va a mostrar con hablar apagado, como queda al negar el micrófono. Sin pausa: con
+ * ella no se habría mostrado el de hablar.
+ */
+const anyShownWithoutMic = (exercises: Exercise[], settings: Settings) =>
+  exercises.some((exercise) => !isSkipped(exercise, { ...settings, speak: false }, false));
 
 /** La semilla de una sesión nueva: la de `?seed=N`, que fija el azar, o la hora. */
 export function sessionSeed(search = location.search): number {
@@ -75,6 +91,8 @@ export function SessionPlayer() {
   // Solo "escribir" del italiano al español se responde en español.
   const answeredInSpanish = exercise.kind === 'write' && exercise.direction === 'it-es';
   const review = session.lessonId === REVIEW_ID;
+  // El aviso del micrófono sale con el ejercicio siguiente. Si no va a haber otro, sale en la hoja del que lo negó.
+  const micNotice = anyShownWithoutMic(pending(session).slice(1), state.settings) ? undefined : NO_MIC;
 
   function done(exerciseId: string, outcome: Outcome) {
     dismiss(); // ella ya respondió: el aviso que hubiera se quita
@@ -106,6 +124,7 @@ export function SessionPlayer() {
         lexicon={answeredInSpanish ? lexicons.es : lexicons.it}
         note={note}
         gender={word?.gender}
+        micNotice={micNotice}
         onDone={(outcome) => done(exercise.id, outcome)}
       />
       {leaving && (
@@ -157,7 +176,11 @@ function useVoiceNotices(): { notices: string[]; dismiss: () => void } {
   const [speakBefore, setSpeakBefore] = useState(speak);
   if (speakBefore !== speak) {
     setSpeakBefore(speak);
-    if (!speak && !noStt) setNotices((shown) => [...shown, NO_MIC]);
+    // Si ya no se va a mostrar ningún ejercicio, el aviso salió en la hoja del que lo negó: aquí sería repetirlo.
+    const { activeSession } = state;
+    if (!speak && !noStt && activeSession && anyShownWithoutMic(pending(activeSession), state.settings)) {
+      setNotices((shown) => [...shown, NO_MIC]);
+    }
   }
 
   return { notices, dismiss: () => setNotices([]) };
@@ -171,9 +194,7 @@ function Turn({ settings, ...props }: ExerciseProps & { settings: Settings }) {
   const { dispatch } = useApp();
   // La pausa se mira al presentar el ejercicio: que pase la hora no vuelve a dibujar nada.
   const [paused] = useState(() => isVoicePaused(settings, now()));
-  const skill = skillOf(props.exercise);
-  const unusable =
-    (skill === 'listen' && (paused || !settings.listen)) || (skill === 'speak' && (paused || !settings.speak));
+  const unusable = isSkipped(props.exercise, settings, paused);
   const { id } = props.exercise;
 
   useEffect(() => {

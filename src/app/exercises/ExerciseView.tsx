@@ -17,6 +17,7 @@ export interface ExerciseProps<E extends Exercise = Exercise> {
   lexicon: ReadonlySet<string>; // el léxico del idioma en que se escribe la respuesta
   note?: GrammarNote; // la nota de `exercise.noteId`, ya buscada por la pantalla
   gender?: 'm' | 'f'; // el de la palabra de `exercise.itemId`, ya buscado por la pantalla
+  micNotice?: string; // el aviso para la hoja, si aquí niega el micrófono y no se va a ver otro ejercicio
   onDone: (outcome: Outcome, userAnswer: string) => void;
 }
 

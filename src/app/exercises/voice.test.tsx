@@ -5,7 +5,7 @@ import type { Exercise } from '../../engine/exercises';
 import { SPEAK_ATTEMPTS } from '../../engine/spoken';
 import { listenOnce, sttSupported } from '../../speech/stt';
 import { speak, ttsReady } from '../../speech/tts';
-import type { AppState } from '../../storage/state';
+import type { AppState, Settings } from '../../storage/state';
 import { testContent } from '../../test/helpers';
 import { renderApp, withQueue } from '../../test/render';
 import type { Route } from '../router';
@@ -378,4 +378,87 @@ test('diálogo: si ya no está en el contenido, la pregunta guardada se puede re
   await screen.getByRole('button', { name: 'Comprobar' }).click();
   await screen.getByRole('button', { name: 'Continuar' }).click();
   await expect.poll(() => firstTry(state)).toEqual({ 'u01-l2#1': 'correct' });
+});
+
+// El aviso del micrófono negado se ve siempre, y una sola vez.
+/** Cuenta los avisos con ese texto que llegan a la pantalla, aunque duren un instante. */
+function countNotices(text: string) {
+  const seen = new Set<Element>();
+  const scan = (records: MutationRecord[]) => {
+    const added = records.flatMap((record) => [...record.addedNodes]).filter((node) => node instanceof Element);
+    for (const element of added.flatMap((node) => [node, ...node.querySelectorAll('.notice')])) {
+      if (element.matches('.notice') && element.textContent === text) seen.add(element);
+    }
+  };
+  const observer = new MutationObserver(scan);
+  observer.observe(document.body, { childList: true, subtree: true });
+  return () => {
+    scan(observer.takeRecords());
+    return seen.size;
+  };
+}
+/** Toca "Hablar" con el micrófono negado y queda en la hoja del ejercicio. */
+async function deny(screen: Awaited<ReturnType<typeof renderApp>>['screen']) {
+  vi.mocked(listenOnce).mockResolvedValue({ ok: false, reason: 'denied' });
+  await screen.getByRole('button', { name: 'Hablar', exact: true }).click();
+  await expect.element(screen.getByText('Sigamos. Esto no cuenta como error.')).toBeVisible();
+}
+
+const NOTHING_AFTER: [string, Exercise[], Partial<Settings>][] = [
+  ['solo queda el otro de hablar', [say(1), say(2)], {}],
+  ['no queda ninguno', [say(1)], {}],
+  ['lo que queda es de escuchar, que está apagado', [say(1), listenChoose(2)], { listen: false }],
+];
+test.each(NOTHING_AFTER)(
+  'micrófono negado y %s: el aviso sale en la hoja, antes de "Continuar"',
+  async (_case, queue, settings) => {
+    const times = countNotices(NO_MIC);
+    const base = withQueue(queue);
+    const { screen, state } = await renderApp({
+      state: { ...base, settings: { ...base.settings, ...settings } },
+      route: LESSON_2,
+    });
+    await deny(screen);
+    const notice = screen.getByText(NO_MIC);
+    await expect.element(notice).toBeVisible();
+    const next = screen.getByRole('button', { name: 'Continuar' });
+    expect(notice.element().compareDocumentPosition(next.element())).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+    await next.click();
+    await expect.poll(() => state().activeSession).toBeNull(); // no quedaba nada: la lección terminó
+    expect(state().settings.speak).toBe(false);
+    await expect.element(screen.getByText(NO_MIC)).not.toBeInTheDocument();
+    expect(times()).toBe(1);
+  },
+);
+
+const SOMETHING_AFTER: [string, Exercise[], string][] = [
+  ['queda uno de leer', [say(1), choose(2)], '2 de 2'],
+  ['queda uno de escuchar', [say(1), say(2), listenChoose(3)], '3 de 3'],
+];
+test.each(SOMETHING_AFTER)(
+  'micrófono negado y %s: el aviso sale con ese, no en la hoja',
+  async (_case, queue, place) => {
+    const times = countNotices(NO_MIC);
+    const { screen } = await renderApp({ state: withQueue(queue), route: LESSON_2 });
+    await deny(screen);
+    await expect.element(screen.getByText(NO_MIC)).not.toBeInTheDocument();
+    await screen.getByRole('button', { name: 'Continuar' }).click();
+    await expect.element(screen.getByText(place)).toBeVisible();
+    await expect.element(screen.getByText(NO_MIC)).toBeVisible();
+    expect(times()).toBe(1);
+  },
+);
+
+test('micrófono negado y solo queda repetir un fallado: el aviso sale con la repetición', async () => {
+  const times = countNotices(NO_MIC);
+  const { screen, state } = await renderApp({ state: withQueue([choose(1), say(2)]), route: LESSON_2 });
+  await screen.getByRole('button', { name: 'pan' }).click();
+  await screen.getByRole('button', { name: 'Comprobar' }).click();
+  await screen.getByRole('button', { name: 'Continuar' }).click();
+  await deny(screen);
+  await expect.element(screen.getByText(NO_MIC)).not.toBeInTheDocument();
+  await screen.getByRole('button', { name: 'Continuar' }).click();
+  await expect.element(screen.getByText(NO_MIC)).toBeVisible();
+  expect(state().activeSession!.phase).toBe('retry');
+  expect(times()).toBe(1);
 });
