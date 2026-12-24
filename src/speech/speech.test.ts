@@ -1,0 +1,171 @@
+import { afterEach, expect, test, vi } from 'vitest';
+import { listenOnce, listenReason, sttSupported } from './stt';
+import { listVoices, pickItalianVoice, speak, ttsReady, type VoiceInfo } from './tts';
+
+const v = (lang: string, localService = false): VoiceInfo => ({ lang, name: lang, localService });
+test('prefiere it-IT', () => {
+  expect(pickItalianVoice([v('es-ES'), v('it-CH'), v('it-IT')])).toBe(2);
+});
+test('acepta otra variante italiana', () => {
+  expect(pickItalianVoice([v('es-ES'), v('it-CH')])).toBe(1);
+});
+test('a igualdad prefiere la local', () => {
+  expect(pickItalianVoice([v('it-IT'), v('it-IT', true)])).toBe(1);
+});
+test('sin voz italiana', () => {
+  expect(pickItalianVoice([v('es-ES'), v('en-US')])).toBe(-1);
+});
+test('sin reconocimiento en el navegador', async () => {
+  expect(sttSupported()).toBe(false); // Node no lo trae
+  expect(await listenOnce()).toEqual({ ok: false, reason: 'unsupported' });
+});
+test('cada código de error del navegador va a su motivo', () => {
+  const reasons = {
+    'not-allowed': 'denied',
+    'service-not-allowed': 'denied',
+    network: 'offline',
+    'no-speech': 'no-speech',
+    'language-not-supported': 'unsupported',
+    'audio-capture': 'aborted',
+    aborted: 'aborted',
+    'otro-codigo': 'aborted',
+  };
+  for (const [code, reason] of Object.entries(reasons)) expect(listenReason(code)).toBe(reason);
+});
+test('sin síntesis de voz en el navegador', async () => {
+  expect(await ttsReady()).toBe(false);
+  await expect(speak('ciao')).resolves.toBeUndefined(); // no lanza
+});
+
+// Un navegador falso. emit() avisa por `on<tipo>` y por addEventListener: la prueba no depende de cómo se escuche
+class FakeTarget extends EventTarget {
+  emit(type: string, extra: object = {}) {
+    const event = Object.assign(new Event(type), extra);
+    const handler: unknown = Reflect.get(this, `on${type}`);
+    if (typeof handler === 'function') handler.call(this, event);
+    this.dispatchEvent(event);
+  }
+}
+class FakeUtterance extends FakeTarget {
+  text: string;
+  lang = '';
+  rate = 1;
+  voice: VoiceInfo | null = null;
+  constructor(text = '') {
+    super();
+    this.text = text;
+  }
+}
+class FakeSynth extends FakeTarget {
+  voices: VoiceInfo[];
+  spoken: FakeUtterance[] = [];
+  cancel = vi.fn();
+  constructor(voices: VoiceInfo[]) {
+    super();
+    this.voices = voices;
+  }
+  get speaking() {
+    return this.spoken.length > 0;
+  }
+  getVoices() {
+    return this.voices;
+  }
+  speak(utterance: FakeUtterance) {
+    this.spoken.push(utterance);
+  }
+}
+class FakeRecognition extends FakeTarget {
+  static last: FakeRecognition;
+  lang = '';
+  maxAlternatives = 1;
+  continuous = false;
+  interimResults = false;
+  constructor() {
+    super();
+    FakeRecognition.last = this;
+  }
+  start() {}
+  stop() {
+    this.emit('end');
+  }
+  abort() {
+    this.emit('end');
+  }
+}
+const stubSynth = (voices: VoiceInfo[]) => {
+  const synth = new FakeSynth(voices);
+  vi.stubGlobal('speechSynthesis', synth);
+  vi.stubGlobal('SpeechSynthesisUtterance', FakeUtterance);
+  return synth;
+};
+const settle = () => new Promise((resolve) => setTimeout(resolve, 0)); // deja correr lo que esté pendiente
+afterEach(() => {
+  vi.useRealTimers();
+  vi.unstubAllGlobals();
+});
+
+test('hablar usa la voz italiana y la velocidad pedida, y se resuelve al terminar', async () => {
+  const voice = v('it-IT');
+  const synth = stubSynth([v('es-ES'), voice]);
+  let done = false;
+  const speaking = speak('ciao', { slow: true }).then(() => {
+    done = true;
+  });
+  await vi.waitFor(() => expect(synth.spoken).toHaveLength(1));
+  expect(synth.spoken[0]).toMatchObject({ text: 'ciao', lang: 'it-IT', rate: 0.7 });
+  expect(synth.spoken[0].voice).toBe(voice);
+  await settle();
+  expect(done).toBe(false); // todavía está sonando
+  synth.spoken[0].emit('end');
+  await speaking;
+  expect(done).toBe(true);
+});
+test('hablar de nuevo corta lo anterior, y un error también la resuelve', async () => {
+  const synth = stubSynth([v('it-IT')]);
+  const first = speak('uno');
+  await vi.waitFor(() => expect(synth.spoken).toHaveLength(1));
+  const cancels = synth.cancel.mock.calls.length;
+  const second = speak('due');
+  await vi.waitFor(() => expect(synth.spoken).toHaveLength(2));
+  expect(synth.cancel.mock.calls.length).toBeGreaterThan(cancels);
+  synth.spoken[0].emit('error', { error: 'interrupted' }); // lo que avisa el navegador cuando se corta
+  await expect(first).resolves.toBeUndefined();
+  synth.spoken[1].emit('error', { error: 'synthesis-failed' });
+  await expect(second).resolves.toBeUndefined();
+});
+test('si las voces llegan tarde, las espera', async () => {
+  const synth = stubSynth([]);
+  const listed = listVoices();
+  await settle();
+  synth.voices = [v('it-IT')];
+  synth.emit('voiceschanged');
+  expect(await listed).toEqual([v('it-IT')]);
+});
+test('escuchar entrega las alternativas', async () => {
+  vi.stubGlobal('SpeechRecognition', FakeRecognition);
+  const listening = listenOnce();
+  await settle();
+  expect(FakeRecognition.last).toMatchObject({ lang: 'it-IT', maxAlternatives: 3 });
+  const result = Object.assign([{ transcript: 'buongiorno' }, { transcript: 'buon giorno' }], { isFinal: true });
+  FakeRecognition.last.emit('result', { resultIndex: 0, results: [result] });
+  FakeRecognition.last.emit('end');
+  expect(await listening).toEqual({ ok: true, alternatives: ['buongiorno', 'buon giorno'] });
+});
+test('un error entrega su motivo y su código, y el silencio es no-speech', async () => {
+  vi.stubGlobal('webkitSpeechRecognition', FakeRecognition); // el nombre con prefijo, si el otro no existe
+  const failed = listenOnce();
+  await settle();
+  FakeRecognition.last.emit('error', { error: 'network' });
+  FakeRecognition.last.emit('end');
+  expect(await failed).toEqual({ ok: false, reason: 'offline', detail: 'network' });
+
+  const silent = listenOnce();
+  await settle();
+  FakeRecognition.last.emit('end'); // termina sin resultado y sin error
+  expect(await silent).toEqual({ ok: false, reason: 'no-speech' });
+
+  vi.useFakeTimers();
+  const waiting = listenOnce();
+  await vi.advanceTimersByTimeAsync(8000); // nadie dice nada
+  expect(await waiting).toEqual({ ok: false, reason: 'no-speech' });
+});
