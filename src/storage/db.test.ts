@@ -5,7 +5,7 @@ import { beforeEach, expect, test, vi } from 'vitest';
 import { reduce } from '../app/reducer';
 import { current as currentExercise } from '../engine/session';
 import { playFirstLesson, testContent } from '../test/helpers';
-import { memoryStore, openStore } from './db';
+import { memoryStore, openStore, StaleSaveError } from './db';
 import { CURRENT_SCHEMA_VERSION, initialState, migrate, StateError, type AppState } from './state';
 
 const firstLesson = playFirstLesson;
@@ -188,4 +188,56 @@ test('persistent es falso si persist no existe o falla', async () => {
     expect((await openStore()).persistent).toBe(false);
   }
   vi.unstubAllGlobals();
+});
+
+// Dos ventanas sobre la misma base. Cada guardado sube la revisión; la que quedó atrás no escribe.
+const openWindow = async () => {
+  const store = await openStore();
+  await store.load();
+  store.accept!();
+  return store;
+};
+const backedUp = (day: string): AppState => ({ ...firstLesson(), lastBackupDay: day });
+test('con dos ventanas, la que quedó atrás no escribe encima hasta que toma lo de la otra', async () => {
+  const [a, b] = [await openWindow(), await openWindow()];
+  await b.save(firstLesson());
+  await expect(a.save(initialState())).rejects.toBeInstanceOf(StaleSaveError);
+  expect(await getRaw('state')).toEqual(firstLesson());
+  expect(await a.load()).toEqual(firstLesson());
+  await expect(a.save(initialState())).rejects.toBeInstanceOf(StaleSaveError); // leer no es tomar
+  a.accept!();
+  await a.save(backedUp('2026-12-22'));
+  expect(await getRaw('state')).toEqual(backedUp('2026-12-22'));
+});
+test('un guardado pedido antes de tomar lo leído no pisa lo que la lectura encontró', async () => {
+  const [a, b] = [await openWindow(), await openWindow()];
+  await b.save(firstLesson());
+  const reading = a.load();
+  const early = a.save(initialState()); // se pidió con lo de antes en la memoria
+  const rejected = expect(early).rejects.toBeInstanceOf(StaleSaveError);
+  await reading;
+  a.accept!();
+  await rejected;
+  expect(await getRaw('state')).toEqual(firstLesson());
+});
+test('dos guardados seguidos de la misma ventana, sin esperar, entran los dos', async () => {
+  const a = await openWindow();
+  await Promise.all([a.save(firstLesson()), a.save(backedUp('2026-12-22'))]);
+  expect(await getRaw('state')).toEqual(backedUp('2026-12-22'));
+  expect(await getRaw('revision')).toBe(2);
+});
+test('un avance guardado sin revisión vale 0', async () => {
+  await putRaw('state', firstLesson());
+  const a = await openWindow();
+  await a.save(backedUp('2026-12-22'));
+  expect(await getRaw('revision')).toBe(1);
+});
+test('lo apartado no se adopta encima de una versión más nueva', async () => {
+  await putRaw('state-corrupt', firstLesson());
+  await putRaw('state', backedUp('2026-12-22'));
+  const a = await openWindow();
+  const newer = { ...initialState(), schemaVersion: CURRENT_SCHEMA_VERSION + 1 };
+  await putRaw('state', newer);
+  expect(await a.adoptSetAside()).toBeNull();
+  expect(await getRaw('state')).toEqual(newer);
 });

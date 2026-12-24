@@ -6,7 +6,7 @@ import { rewardGoal, rewardLesson, rewardReview } from '../engine/rewards';
 import { makeRng } from '../engine/rng';
 import { startSession, submit, summarize, type Outcome, type SessionState } from '../engine/session';
 import { applyResult, buildReview, dueItems, REVIEW_MIN, REVIEW_SIZE } from '../engine/srs';
-import { streakFromDays, streakMilestone } from '../engine/streak';
+import { streakFromDays, streakMilestone, type StreakState } from '../engine/streak';
 import type { AppState, Settings } from '../storage/state';
 
 export type Action =
@@ -54,6 +54,8 @@ export function reduce(state: AppState, action: Action, content: Content): AppSt
       const session = state.activeSession;
       const expired = session !== null && isExpired(session, action.now, action.phoneNow);
       const streak = streakFromDays(Object.keys(state.activity), action.today);
+      // Sin nada que cambiar sale el mismo estado, y así no se escribe.
+      if (!expired && sameStreak(streak, state.streak)) return state;
       return { ...state, streak, activeSession: expired ? null : session };
     }
     case 'lessonStarted': {
@@ -96,6 +98,36 @@ export function reduce(state: AppState, action: Action, content: Content): AppSt
       return state;
   }
 }
+
+/**
+ * Vuelve a hacer, sobre lo que guardó otra ventana, una acción que no se alcanzó a guardar. `before` y `after` son lo
+ * que tenía esta ventana antes y después de ella: la lección que ella está haciendo es la de aquí.
+ */
+export function replay(saved: AppState, action: Action, before: AppState, after: AppState, content: Content): AppState {
+  switch (action.type) {
+    case 'lessonStarted':
+    case 'reviewStarted':
+      // Los mismos ejercicios que ella ve, no otros armados con los ajustes de la otra ventana.
+      return { ...saved, activeSession: after.activeSession, lastResult: after.lastResult };
+    case 'answered':
+      return { ...saved, activeSession: after.activeSession };
+    case 'sessionFinished':
+      return reduce({ ...saved, activeSession: before.activeSession }, action, content);
+    case 'sessionAbandoned':
+      // Salir de la de aquí no descarta una que haya empezado la otra ventana.
+      return sameSession(saved.activeSession, before.activeSession) ? reduce(saved, action, content) : saved;
+    default:
+      return reduce(saved, action, content);
+  }
+}
+
+const sameSession = (a: SessionState | null, b: SessionState | null) =>
+  a?.lessonId === b?.lessonId && a?.seed === b?.seed && a?.startedAt === b?.startedAt;
+
+const sameStreak = (a: StreakState, b: StreakState) => {
+  const others = new Map(Object.entries(b));
+  return Object.entries(a).every(([key, value]) => others.get(key) === value);
+};
 
 /** Escuchar y hablar van en una sesión si están encendidos en los ajustes y la voz no está en pausa. */
 function voiceFor(settings: Settings, now: number): { listen: boolean; speak: boolean } {

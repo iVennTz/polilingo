@@ -1,10 +1,14 @@
-// El estado en IndexedDB. Lo guardado que no se puede leer se aparta en otra clave: no se borra ni se pisa.
+// El estado en IndexedDB. Lo guardado que no se puede leer se aparta en otra clave: no se borra ni se pisa. Cada cambio
+// sube un número de revisión, para que una ventana no escriba encima de lo que guardó otra sin haberlo leído.
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import { migrate, StateError, type AppState } from './state';
 
 export interface Store {
   load(): Promise<AppState | null>;
+  /** Falla con `StaleSaveError`, sin escribir, si otra ventana guardó después de lo último que se tomó. */
   save(s: AppState): Promise<void>;
+  /** Da por tomado lo que leyó el último `load()`: desde ahí parte lo que se guarde después. */
+  accept?(): void;
   persistent: boolean;
   memoryOnly?: boolean; // sin IndexedDB: recargar pierde lo guardado
   hadCorruptState: boolean;
@@ -17,11 +21,18 @@ const DB_NAME = 'polilingo';
 const KV = 'kv';
 const STATE = 'state';
 const ASIDE = 'state-corrupt';
+const REVISION = 'revision';
 // Lo que se espera antes de cada reintento de abrir la base.
 const RETRY_MS = [200, 800];
 
 interface Schema extends DBSchema {
-  kv: { key: typeof STATE | typeof ASIDE; value: unknown };
+  kv: { key: typeof STATE | typeof ASIDE | typeof REVISION; value: unknown };
+}
+
+export class StaleSaveError extends Error {
+  constructor() {
+    super('Otra ventana guardó después de lo leído');
+  }
 }
 
 export async function openStore(): Promise<Store> {
@@ -79,7 +90,19 @@ async function askPersistence(): Promise<boolean> {
   }
 }
 
+/** Un avance guardado antes de que hubiera revisiones vale 0. */
+const revisionOf = (raw: unknown) => (typeof raw === 'number' ? raw : 0);
+
 function diskStore(db: IDBPDatabase<Schema>, persistent: boolean): Store {
+  let base = 0; // la revisión de la que parte lo que tiene esta ventana
+  let seen = 0; // la que encontró el último load()
+  let jumps = 0; // cuántas veces la base saltó a algo que no escribió este guardado
+  const moveTo = (revision: number) => {
+    if (revision === base) return;
+    base = revision;
+    jumps += 1;
+  };
+
   const store: Store = {
     persistent,
     hadCorruptState: false,
@@ -91,6 +114,8 @@ function diskStore(db: IDBPDatabase<Schema>, persistent: boolean): Store {
       const tx = db.transaction(KV, 'readwrite');
       const saved = await tx.store.get(STATE);
       const apart = await tx.store.get(ASIDE);
+      const revision = revisionOf(await tx.store.get(REVISION));
+      seen = revision;
       const current = read(saved);
       store.hadCorruptState = false;
       store.hadNewerState = current === 'newer';
@@ -115,22 +140,48 @@ function diskStore(db: IDBPDatabase<Schema>, persistent: boolean): Store {
         result = current ?? null;
         if (typeof recovered === 'object') store.setAside = recovered;
       }
+      // Si cambió lo guardado, las demás ventanas tienen que enterarse.
+      if (writes.length > 0) {
+        seen = revision + 1;
+        writes.push(tx.store.put(seen, REVISION));
+      }
       await Promise.all([...writes, tx.done]);
       return result;
+    },
+
+    accept() {
+      moveTo(seen);
     },
 
     async save(state) {
       // Guardar encima de una versión más nueva la perdería.
       if (store.hadNewerState) return;
-      await db.put(KV, state, STATE);
+      const from = jumps; // lo que se guarda salió de la memoria de antes de este punto
+      const tx = db.transaction(KV, 'readwrite');
+      const revision = revisionOf(await tx.store.get(REVISION));
+      if (from !== jumps || revision !== base) {
+        await tx.done;
+        throw new StaleSaveError();
+      }
+      await Promise.all([tx.store.put(state, STATE), tx.store.put(revision + 1, REVISION), tx.done]);
+      base = seen = revision + 1;
     },
 
     async adoptSetAside() {
       if (!store.setAside) return null;
       const tx = db.transaction(KV, 'readwrite');
       const recovered = read(await tx.store.get(ASIDE));
-      if (typeof recovered !== 'object') return null;
-      await Promise.all([tx.store.put(recovered, STATE), tx.store.delete(ASIDE), tx.done]);
+      // Otra ventana pudo dejar entretanto un avance de una versión más nueva.
+      if (typeof recovered !== 'object' || read(await tx.store.get(STATE)) === 'newer') return null;
+      const next = revisionOf(await tx.store.get(REVISION)) + 1;
+      await Promise.all([
+        tx.store.put(recovered, STATE),
+        tx.store.put(next, REVISION),
+        tx.store.delete(ASIDE),
+        tx.done,
+      ]);
+      seen = next;
+      moveTo(next);
       store.setAside = null;
       return recovered;
     },

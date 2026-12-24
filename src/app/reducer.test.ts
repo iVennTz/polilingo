@@ -3,7 +3,7 @@ import { itemIdsOf, skillOf } from '../engine/exercises';
 import type { ItemMemory } from '../engine/srs';
 import { initialState, type AppState } from '../storage/state';
 import { play, playFirstLesson, testContent } from '../test/helpers';
-import { isVoicePaused, reduce, VOICE_PAUSE_MS, type Action } from './reducer';
+import { isVoicePaused, reduce, replay, VOICE_PAUSE_MS, type Action } from './reducer';
 
 const content = testContent;
 const firstLesson = playFirstLesson;
@@ -268,4 +268,30 @@ test('una sesión guardada sin la hora del teléfono vence como antes', () => {
   const old = reduce(initialState(), { type: 'lessonStarted', lessonId: 'u01-l1', seed: 1, now: 0 }, content);
   expect(openAt(old, 25 * HOUR, 5000)).toBeNull();
   expect(openAt(old, 23 * HOUR, 30 * DAY)).not.toBeNull();
+});
+
+test('abrir sin nada que cambiar devuelve el mismo estado', () => {
+  const s = open(firstLesson(), '2026-12-23');
+  expect(open(s, '2026-12-23')).toBe(s);
+  expect(open(initialState(), '2026-12-23')).toEqual(initialState());
+});
+
+// Volver a hacer, sobre lo que guardó otra ventana, lo que no se alcanzó a guardar.
+const startLesson = (s: AppState, lessonId: string, seed: number) =>
+  reduce(s, { type: 'lessonStarted', lessonId, seed, now: 0 }, content);
+test('salir de un repaso o una lección no descarta la que empezó otra ventana', () => {
+  const before = startLesson(initialState(), 'u01-l1', 1);
+  const after = reduce(before, { type: 'sessionAbandoned' }, content);
+  const other = startLesson(initialState(), 'u01-l2', 2);
+  expect(replay(other, { type: 'sessionAbandoned' }, before, after, content)).toBe(other);
+  expect(replay(before, { type: 'sessionAbandoned' }, before, after, content).activeSession).toBeNull();
+});
+test('la lección empezada en esta ventana es la que queda, con sus ejercicios', () => {
+  const before = initialState();
+  const action = { type: 'lessonStarted', lessonId: 'u01-l1', seed: 1, now: 0 } as const;
+  const after = reduce(before, action, content);
+  const other = reduce(before, { type: 'settingsChanged', patch: { listen: false } }, content);
+  const merged = replay(other, action, before, after, content);
+  expect(merged.activeSession).toBe(after.activeSession);
+  expect(merged.settings.listen).toBe(false);
 });

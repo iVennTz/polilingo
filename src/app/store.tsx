@@ -1,10 +1,10 @@
 // El estado de la app para React y su guardado.
 import { createContext, use, useEffect, useState, useSyncExternalStore } from 'react';
 import type { Content } from '../content/schema';
-import type { Store } from '../storage/db';
+import { StaleSaveError, type Store } from '../storage/db';
 import { initialState, type AppState } from '../storage/state';
 import { afterSync, now, phoneNow, syncClock, today } from './clock';
-import { reduce, type Action } from './reducer';
+import { reduce, replay, type Action } from './reducer';
 
 /** Lo que cambia mientras la app está abierta. Cada cambio deja un objeto nuevo. */
 interface Snapshot {
@@ -28,7 +28,9 @@ const refuseToSave = () => Promise.reject(new Error('Lo guardado no se pudo leer
  */
 export async function startFrom(store: Store): Promise<{ store: OpenedStore; initial: AppState }> {
   try {
-    return { store, initial: (await store.load()) ?? initialState() };
+    const saved = await store.load();
+    store.accept?.();
+    return { store, initial: saved ?? initialState() };
   } catch {
     return { store: { ...store, save: refuseToSave, readFailed: true }, initial: initialState() };
   }
@@ -50,6 +52,10 @@ function createApp(store: OpenedStore, content: Content, initial: AppState) {
   let dispatched = 0;
   let writeFailed = false; // el último guardado falló: lo guardado quedó atrás
   let unsaved = false; // se jugó sin poder guardar: manda lo que está en la memoria
+  // Las acciones que aún no están en el disco, por si hay que volver a hacerlas sobre lo que guardó otra ventana.
+  let pending: { n: number; action: Action; before: AppState; after: AppState }[] = [];
+  let count = 0;
+  let catchingUp = false;
 
   function set(patch: Partial<Snapshot>) {
     snapshot = { ...snapshot, ...patch };
@@ -68,9 +74,15 @@ function createApp(store: OpenedStore, content: Content, initial: AppState) {
     if (!backup) dispatched += 1;
     // Junto a la hora corregida va la del teléfono: sin ella, corregir la fecha vencería una lección a medias.
     const timed = 'now' in action ? { phoneNow: phoneNow(), ...action } : action;
-    const state = reduce(snapshot.state, timed, content);
-    if (state === snapshot.state) return;
-    set({ state });
+    const before = snapshot.state;
+    const state = reduce(before, timed, content);
+    if (state !== before) {
+      pending.push({ n: ++count, action: timed, before, after: state });
+      set({ state });
+    } else if (action.type !== 'appOpened' || !(writeFailed || unsaved || snapshot.unread)) {
+      // Sin cambios no se escribe, salvo al volver a la app con algo sin guardar o sin poder releer (se avisa abajo).
+      return;
+    }
     if (store.hadNewerState) return;
     // Sin saber qué hay guardado no se escribe encima, y se avisa que no se está guardando.
     if (!snapshot.unread) save(state);
@@ -83,16 +95,51 @@ function createApp(store: OpenedStore, content: Content, initial: AppState) {
 
   // Cada guardado lleva el estado completo: uno que sale bien cubre los que fallaron antes.
   function save(state: AppState) {
+    void write(state).catch((error: unknown) => {
+      if (error instanceof StaleSaveError) void catchUp();
+      else written(true);
+    });
+  }
+
+  async function write(state: AppState) {
     unsaved = false; // va la memoria entera
-    void store.save(state).then(
-      () => written(false),
-      () => written(true),
-    );
+    const upTo = count;
+    await store.save(state);
+    pending = pending.filter(({ n }) => n > upTo);
+    written(false);
   }
 
   function written(failed: boolean) {
     writeFailed = failed;
     set({ saveFailed: failed });
+  }
+
+  /**
+   * Otra ventana guardó después de lo que aquí se leyó: se relee, se vuelve a hacer encima lo que no se guardó y se
+   * guarda. Es un solo intento; si vuelve a fallar se avisa, y lo retoma la próxima acción o la vuelta a la app.
+   */
+  async function catchUp() {
+    if (catchingUp) return; // la que está en curso se lleva todo lo pendiente
+    catchingUp = true;
+    try {
+      const saved = await store.load();
+      if (store.hadNewerState) {
+        set({ hadNewerState: true });
+        return;
+      }
+      // Sin nada legible guardado, la memoria es lo mejor que hay.
+      const state = saved
+        ? pending.reduce((merged, p) => replay(merged, p.action, p.before, p.after, content), saved)
+        : snapshot.state;
+      store.accept?.();
+      set({ state, unread: false, setAside: store.setAside });
+      await write(state);
+    } catch (error) {
+      if (!(error instanceof StaleSaveError)) set({ unread: true });
+      written(true);
+    } finally {
+      catchingUp = false;
+    }
   }
 
   /** Toma lo que haya guardado, por si otra ventana avanzó. */
@@ -110,11 +157,17 @@ function createApp(store: OpenedStore, content: Content, initial: AppState) {
       return;
     }
     set({ unread: false, hadNewerState: store.hadNewerState, setAside: store.setAside });
-    // Si algo pasó mientras se leía, lo leído ya es viejo. Lo jugado sin poder guardar tampoco se cambia por ello.
-    if (saved && dispatched === before && !writeFailed && !unsaved) {
+    // Si algo pasó mientras se leía, lo leído ya es viejo. Lo jugado sin poder guardar tampoco se cambia por ello. Sin
+    // tomarlo, el próximo guardado nota que lo guardado cambió y junta las dos cosas.
+    if (saved && dispatched === before && !writeFailed && !unsaved && !catchingUp) {
+      store.accept?.();
       // Un respaldo hecho mientras se leía no está en lo leído: se le anota.
       const { lastBackupDay } = snapshot.state;
-      set({ state: lastBackupDay === backupDay ? saved : { ...saved, lastBackupDay } });
+      const backedUp = lastBackupDay !== backupDay;
+      const state = backedUp ? { ...saved, lastBackupDay } : saved;
+      set({ state });
+      // Lo anotado recién se guarda. Y si había un aviso de que no se guardaba, el guardado que sale bien lo quita.
+      if (backedUp || snapshot.saveFailed) save(state);
     }
   }
 

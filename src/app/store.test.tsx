@@ -1,13 +1,15 @@
 // Lo del proveedor que las pruebas de las pantallas no tocan.
 import { useLayoutEffect } from 'react';
+import { openDB } from 'idb';
 import { afterEach, expect, test, vi } from 'vitest';
 import { render } from 'vitest-browser-react';
 import { addDays, dayKey } from '../engine/calendar';
+import { openStore, StaleSaveError } from '../storage/db';
 import { initialState, migrate, type AppState } from '../storage/state';
 import { playFirstLesson, testContent } from '../test/helpers';
 import { fakeStore, onboarded, renderApp } from '../test/render';
-import { now, syncClock } from './clock';
-import { AppProvider, OpenOnStart, useApp } from './store';
+import { now, syncClock, today } from './clock';
+import { AppProvider, OpenOnStart, startFrom, useApp } from './store';
 
 const yesterday = () => addDays(dayKey(new Date()), -1);
 
@@ -173,4 +175,111 @@ test('si guardar y releer fallan a la vez, vuelve a guardar cuando el almacenami
   await expect.poll(() => box.disk.activeSession?.lessonId).toBe('u01-l2'); // volvió a guardar
   expect(app().state.activeSession?.lessonId).toBe('u01-l2'); // lo guardado, que estaba atrasado, no pisó la memoria
   await expect.poll(() => app().saveFailed).toBe(false);
+});
+
+// Dos ventanas de la app sobre la misma base real de Chrome.
+/** Lo guardado, leído como lo lee la app. */
+const onDisk = async () => (await (await openStore()).load())!;
+const lessonsOnDisk = async () => Object.keys((await onDisk()).progress.lessons).toSorted();
+/** Deja la base con ese avance y nada más. */
+async function seedDisk(state: AppState) {
+  const db = await openDB('polilingo', 1, { upgrade: (opened) => void opened.createObjectStore('kv') });
+  await db.clear('kv');
+  await db.put('kv', state, 'state');
+  db.close();
+}
+/** Una ventana más: lee de la base y arranca, como `main.tsx`. */
+async function openWindow(children: React.ReactNode = null) {
+  const { store, initial } = await startFrom(await openStore());
+  return renderProvider(store, initial, children);
+}
+/** Hace la lección entera en esa ventana. */
+async function study(app: Awaited<ReturnType<typeof openWindow>>, lessonId: string) {
+  app().dispatch({ type: 'lessonStarted', lessonId, seed: 1, now: now() });
+  await expect.poll(() => app().state.activeSession?.lessonId).toBe(lessonId);
+  for (const { id } of app().state.activeSession!.queue)
+    app().dispatch({ type: 'answered', exerciseId: id, outcome: 'correct' });
+  app().dispatch({ type: 'sessionFinished', today: today() });
+}
+
+test('lo que termina una ventana no lo borra la otra, y cada una se pone al día al guardar', async () => {
+  await seedDisk(onboarded(initialState()));
+  const a = await openWindow();
+  const b = await openWindow();
+  await study(b, 'u01-l1');
+  await expect.poll(lessonsOnDisk).toEqual(['u01-l1']);
+  a().dispatch({ type: 'settingsChanged', patch: { dailyGoal: 3 } });
+  await expect.poll(async () => (await onDisk()).settings.dailyGoal).toBe(3);
+  expect(await lessonsOnDisk()).toEqual(['u01-l1']);
+  await expect.poll(() => Object.keys(a().state.progress.lessons)).toEqual(['u01-l1']);
+  expect(a().saveFailed).toBe(false);
+});
+
+test('una lección terminada en la ventana atrasada se suma a la que terminó la otra', async () => {
+  await seedDisk(onboarded(initialState()));
+  const a = await openWindow();
+  const b = await openWindow();
+  await study(b, 'u01-l2');
+  await expect.poll(lessonsOnDisk).toEqual(['u01-l2']);
+  const onlyOne = (await onDisk()).wallet.points;
+  await study(a, 'u01-l1');
+  await expect.poll(lessonsOnDisk).toEqual(['u01-l1', 'u01-l2']);
+  expect((await onDisk()).wallet.points).toBeGreaterThan(onlyOne);
+  expect((await onDisk()).activity[today()].lessons).toBe(2);
+  expect(a().saveFailed).toBe(false);
+});
+
+test('la revisión del día al abrir, que espera la hora, no pisa lo que guardó otra ventana mientras tanto', async () => {
+  await seedDisk(onboarded(playFirstLesson()));
+  let answer!: (response: Response) => void;
+  vi.stubGlobal(
+    'fetch',
+    () =>
+      new Promise<Response>((resolve) => {
+        answer = resolve;
+      }),
+  );
+  const a = await openWindow(<OpenOnStart />);
+  const b = await openWindow();
+  await study(b, 'u01-l2');
+  await expect.poll(lessonsOnDisk).toEqual(['u01-l1', 'u01-l2']);
+  answer(serverReply(0));
+  await expect.poll(() => Object.keys(a().state.progress.lessons).toSorted()).toEqual(['u01-l1', 'u01-l2']);
+  expect(await lessonsOnDisk()).toEqual(['u01-l1', 'u01-l2']);
+});
+
+test('lo que se hace mientras se relee no pisa lo que guardó otra ventana', async () => {
+  await seedDisk(onboarded(initialState()));
+  const a = await openWindow();
+  // La otra ventana escribe directo con su almacén, así solo A vuelve a la vista.
+  const other = await openStore();
+  await other.load();
+  other.accept?.();
+  await other.save(onboarded(playFirstLesson()));
+  comeBack();
+  a().dispatch({ type: 'settingsChanged', patch: { dailyGoal: 3 } }); // antes de que termine de leer
+  await expect.poll(async () => (await onDisk()).settings.dailyGoal).toBe(3);
+  expect(await lessonsOnDisk()).toEqual(['u01-l1']);
+});
+
+test('si otra ventana vuelve a adelantarse, se reintenta una sola vez y se avisa', async () => {
+  const save = vi.fn(async (_s: AppState) => {
+    throw new StaleSaveError();
+  });
+  const load = vi.fn(async () => onboarded(initialState()));
+  const app = await renderProvider(fakeStore({ save, load }));
+  app().dispatch({ type: 'settingsChanged', patch: { dailyGoal: 3 } });
+  await expect.poll(() => app().saveFailed).toBe(true);
+  await new Promise((resolve) => setTimeout(resolve, 100));
+  expect(load).toHaveBeenCalledTimes(1);
+  expect(save).toHaveBeenCalledTimes(2);
+  expect(app().state.settings.dailyGoal).toBe(3); // sigue en la memoria
+});
+
+test('abrir la app sin nada que cambiar no guarda', async () => {
+  vi.stubGlobal('fetch', async () => serverReply(0));
+  const save = vi.fn(async (_s: AppState) => {});
+  await renderProvider(fakeStore({ save }), initialState(), <OpenOnStart />);
+  await new Promise((resolve) => setTimeout(resolve, 100));
+  expect(save).not.toHaveBeenCalled();
 });
