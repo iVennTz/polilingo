@@ -1,7 +1,7 @@
 // Contra `npm run preview`, con el contenido real.
 import { expect, test, type Page } from '@playwright/test';
 import { initialState, type AppState } from '../src/storage/state';
-import { answerCurrent, finishWelcome, playLesson, seedState } from './helpers';
+import { answerCurrent, finishWelcome, playLesson, seedState, waitForSave } from './helpers';
 
 const HOME = '/polilingo/?debug=1&seed=1';
 const ME = `${HOME}#/yo`;
@@ -42,6 +42,7 @@ test('recargar a mitad de lección retoma en el mismo ejercicio', async ({ page 
   for (let i = 0; i < 4; i++) await answerCurrent(page, 'right');
   await expect(page.getByText('5 de 15', { exact: true })).toBeVisible();
   const before = await currentId(page);
+  await waitForSave(page);
   await page.reload();
   await expect(page.getByText('5 de 15', { exact: true })).toBeVisible();
   expect(await currentId(page)).toBe(before);
@@ -57,6 +58,7 @@ test('sin internet se puede hacer una lección', async ({ page, context }) => {
   await page.goto(ME);
   await page.getByLabel('Ejercicios de hablar').click(); // hablar encendido; escuchar sigue apagado
   await expect.poll(async () => (await state(page)).settings).toMatchObject({ listen: false, speak: true });
+  await waitForSave(page);
   await context.setOffline(true);
   await page.reload();
   await page.goto(LESSON);
@@ -64,6 +66,7 @@ test('sin internet se puede hacer una lección', async ({ page, context }) => {
   await expect(page.getByText('Lección terminada')).toBeVisible();
   await expect(page.getByText('13 de 15', { exact: true })).toBeVisible(); // los dos de hablar se omitieron; no cuentan como error
   await context.setOffline(false); // vuelve la conexión
+  await waitForSave(page);
   await page.reload();
   await page.goto(ME);
   await expect(page.getByRole('button', { name: 'Guardar respaldo' })).toBeVisible();

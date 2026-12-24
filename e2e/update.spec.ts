@@ -4,7 +4,7 @@ import { expect, test, type APIRequestContext, type Page } from '@playwright/tes
 import { execSync, spawn, type ChildProcess } from 'node:child_process';
 import { addDays, dayKey } from '../src/engine/calendar';
 import { initialState, type AppState } from '../src/storage/state';
-import { seedState } from './helpers';
+import { seedState, waitForSave } from './helpers';
 
 const PORT = 4174;
 const ORIGIN = `http://localhost:${PORT}`;
@@ -89,6 +89,7 @@ async function openVersionA(page: Page) {
   await page.evaluate(() => window.__polilingo!.finishOnboarding());
   await page.goto(`${ORIGIN}/polilingo/?debug=1#/yo`);
   await expect(page.getByText('Versión a', { exact: true })).toBeVisible();
+  await waitForSave(page); // lo que sigue recarga la página
 }
 
 /** Publica la versión b y la app la busca como al volver a primer plano, sin recargarse. */
@@ -113,6 +114,7 @@ test('actualizar a una versión nueva no pierde el avance', async ({ page, reque
   expect(before.settings.onboarded).toBe(true);
   expect(before).toMatchObject(AVANCE);
 
+  await waitForSave(page);
   await request.post(`${ORIGIN}/__swap`, { data: { dir: 'dist-b' } });
   await page.reload();
   await expect(page.getByText('Hay una versión nueva')).toBeVisible({ timeout: 15_000 });

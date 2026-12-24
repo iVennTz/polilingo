@@ -61,6 +61,34 @@ export async function playLesson(page: Page, how: How): Promise<void> {
 }
 
 /**
+ * Espera a que lo guardado en IndexedDB sea lo que la app tiene en memoria. La app escribe sin que nadie la espere:
+ * recargar justo después de un cambio puede perderlo. Se llama antes de cada recarga que dependa de lo guardado.
+ * Necesita `?debug=1`.
+ */
+export async function waitForSave(page: Page): Promise<void> {
+  await expect(async () => {
+    const saved = await page.evaluate(
+      () =>
+        new Promise<unknown>((resolve, reject) => {
+          const open = indexedDB.open('polilingo', 1);
+          open.addEventListener('error', () => reject(open.error));
+          open.addEventListener('success', () => {
+            const db = open.result;
+            // Una lectura pedida después de una escritura espera a que ella termine.
+            const read = db.transaction('kv', 'readonly').objectStore('kv').get('state');
+            read.addEventListener('error', () => reject(read.error));
+            read.addEventListener('success', () => {
+              db.close();
+              resolve(read.result);
+            });
+          });
+        }),
+    );
+    expect(saved).toEqual(await page.evaluate(() => window.__polilingo!.state()));
+  }).toPass({ timeout: 10_000 });
+}
+
+/**
  * Deja `state` guardado tal cual, sin pasar por `migrate`, antes de que la app arranque. Se llama antes de la primera
  * visita a la app. El manifiesto es del mismo origen y no la carga.
  */
