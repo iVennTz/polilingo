@@ -50,28 +50,33 @@ export function listenOnce(timeoutMs = LISTEN_TIMEOUT_MS): Promise<ListenResult>
   if (!Constructor) return Promise.resolve({ ok: false, reason: 'unsupported' });
 
   return new Promise((resolve) => {
-    const recognition = new Constructor();
-    recognition.lang = 'it-IT';
-    recognition.maxAlternatives = MAX_ALTERNATIVES;
-
+    let timer: ReturnType<typeof setTimeout> | undefined;
     // Vale el primer desenlace: una promesa ignora los que lleguen después.
     const finish = (result: ListenResult) => {
       clearTimeout(timer);
       resolve(result);
     };
     const silence: ListenResult = { ok: false, reason: 'no-speech' };
-    const timer = setTimeout(() => {
-      finish(silence);
-      recognition.abort();
-    }, timeoutMs);
 
-    recognition.addEventListener('result', ({ results, resultIndex }) => {
-      finish({ ok: true, alternatives: Array.from(results[resultIndex], (heard) => heard.transcript) });
-    });
-    recognition.addEventListener('error', ({ error }) => {
-      finish({ ok: false, reason: listenReason(error), detail: error });
-    });
-    recognition.addEventListener('end', () => finish(silence));
-    recognition.start();
+    // El constructor y start() pueden lanzar en vez de avisar con `error`.
+    try {
+      const recognition = new Constructor();
+      recognition.lang = 'it-IT';
+      recognition.maxAlternatives = MAX_ALTERNATIVES;
+      recognition.addEventListener('result', ({ results, resultIndex }) => {
+        finish({ ok: true, alternatives: Array.from(results[resultIndex], (heard) => heard.transcript) });
+      });
+      recognition.addEventListener('error', ({ error }) => {
+        finish({ ok: false, reason: listenReason(error), detail: error });
+      });
+      recognition.addEventListener('end', () => finish(silence));
+      timer = setTimeout(() => {
+        finish(silence);
+        recognition.abort();
+      }, timeoutMs);
+      recognition.start();
+    } catch {
+      finish({ ok: false, reason: 'aborted' });
+    }
   });
 }

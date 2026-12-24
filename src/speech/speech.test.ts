@@ -169,3 +169,66 @@ test('un error entrega su motivo y su código, y el silencio es no-speech', asyn
   await vi.advanceTimersByTimeAsync(8000); // nadie dice nada
   expect(await waiting).toEqual({ ok: false, reason: 'no-speech' });
 });
+
+// Ajustes de la revisión. FakeSynth no avisa nada por su cuenta: es el motor que se queda callado.
+test('el teléfono escribe it_IT, y vale igual que it-IT', () => {
+  expect(pickItalianVoice([v('it_CH'), v('it_IT')])).toBe(1);
+});
+test('si el motor no avisa nada, hablar de nuevo resuelve la frase anterior', async () => {
+  const synth = stubSynth([v('it-IT')]);
+  let done = false;
+  void speak('uno').then(() => {
+    done = true;
+  });
+  await vi.waitFor(() => expect(synth.spoken).toHaveLength(1));
+  const second = speak('due');
+  await vi.waitFor(() => expect(synth.spoken).toHaveLength(2));
+  await settle();
+  expect(done).toBe(true);
+  synth.spoken[1].emit('end');
+  await second;
+});
+test.each([
+  { text: 'buongiorno', slow: false, deadline: 6500 }, // 5000 + 10 × 150 / 1
+  { text: 'come stai oggi', slow: true, deadline: 8000 }, // 5000 + 14 × 150 / 0,7
+])('si el motor no avisa nada, "$text" se da por terminada a los $deadline ms', async ({ text, slow, deadline }) => {
+  vi.useFakeTimers();
+  stubSynth([v('it-IT')]);
+  let done = false;
+  void speak(text, { slow }).then(() => {
+    done = true;
+  });
+  await vi.advanceTimersByTimeAsync(deadline - 1);
+  expect(done).toBe(false);
+  await vi.advanceTimersByTimeAsync(1);
+  expect(done).toBe(true);
+});
+test('al terminar de sonar no queda el temporizador de resguardo', async () => {
+  vi.useFakeTimers();
+  const synth = stubSynth([v('it-IT')]);
+  const speaking = speak('ciao');
+  await vi.advanceTimersByTimeAsync(0);
+  expect(vi.getTimerCount()).toBe(1);
+  synth.spoken[0].emit('end');
+  await speaking;
+  expect(vi.getTimerCount()).toBe(0);
+});
+test('si start() o el constructor lanzan, es aborted y no queda ningún temporizador', async () => {
+  vi.useFakeTimers();
+  class CannotStart extends FakeRecognition {
+    override start() {
+      throw new Error('InvalidStateError');
+    }
+  }
+  class CannotBuild extends FakeRecognition {
+    constructor() {
+      super();
+      throw new Error('NotSupportedError');
+    }
+  }
+  for (const broken of [CannotStart, CannotBuild]) {
+    vi.stubGlobal('SpeechRecognition', broken);
+    await expect(listenOnce()).resolves.toEqual({ ok: false, reason: 'aborted' });
+    expect(vi.getTimerCount()).toBe(0);
+  }
+});

@@ -9,15 +9,23 @@ export interface VoiceInfo {
 const VOICES_TIMEOUT_MS = 2000;
 const NORMAL_RATE = 1;
 const SLOW_RATE = 0.7;
+// Plazo de resguardo de una frase: una base más un tanto por letra, que crece si se habla lento.
+const GUARD_BASE_MS = 5000;
+const GUARD_PER_CHAR_MS = 150;
+
+// Da por terminada la frase en curso. El motor no siempre avisa cuando se la corta.
+let finishCurrent: (() => void) | undefined;
 
 // Se lee en cada llamada: no todos los navegadores la traen.
 const synthesis = (): SpeechSynthesis | undefined => globalThis.speechSynthesis;
 
 /** Índice de la mejor voz italiana, o -1. Primero `it-IT`; a igualdad, la que está en el teléfono. */
 export function pickItalianVoice(voices: readonly VoiceInfo[]): number {
-  const scores = voices.map(({ lang, localService }) =>
-    lang.startsWith('it') ? 1 + (lang === 'it-IT' ? 2 : 0) + (localService ? 1 : 0) : 0,
-  );
+  const scores = voices.map(({ lang, localService }) => {
+    // Chrome en Android escribe `it_IT`.
+    const tag = lang.replace('_', '-');
+    return tag.startsWith('it') ? 1 + (tag === 'it-IT' ? 2 : 0) + (localService ? 1 : 0) : 0;
+  });
   const best = Math.max(0, ...scores);
   return best > 0 ? scores.indexOf(best) : -1;
 }
@@ -55,10 +63,20 @@ export async function speak(text: string, opts: { slow?: boolean } = {}): Promis
   const utterance = new globalThis.SpeechSynthesisUtterance(text);
   utterance.voice = voice;
   utterance.lang = voice.lang;
-  utterance.rate = opts.slow ? SLOW_RATE : NORMAL_RATE;
+  const rate = opts.slow ? SLOW_RATE : NORMAL_RATE;
+  utterance.rate = rate;
   await new Promise<void>((resolve) => {
-    utterance.addEventListener('end', () => resolve());
-    utterance.addEventListener('error', () => resolve());
+    const finish = () => {
+      clearTimeout(timer);
+      resolve();
+    };
+    // Si el motor no avisa nada, la pantalla que espera no puede quedar trabada.
+    const timer = setTimeout(finish, GUARD_BASE_MS + (text.length * GUARD_PER_CHAR_MS) / rate);
+    utterance.addEventListener('end', finish);
+    utterance.addEventListener('error', finish);
+
+    finishCurrent?.();
+    finishCurrent = finish;
     synth.cancel();
     synth.speak(utterance);
   });
