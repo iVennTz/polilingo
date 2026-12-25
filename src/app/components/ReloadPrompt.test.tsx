@@ -30,6 +30,7 @@ vi.mock('virtual:pwa-register/react', () => ({
 const OFFLINE_READY = 'Lista para usarse sin internet';
 const NEW_VERSION = 'Hay una versión nueva';
 const UPDATE = { name: 'Actualizar' };
+const OFFLINE_READY_MS = 5000;
 const cannotRead = async (): Promise<AppState | null> => {
   throw new Error('no se puede leer');
 };
@@ -41,6 +42,7 @@ beforeEach(() => {
   plugin.options = undefined;
 });
 afterEach(() => {
+  vi.useRealTimers();
   delete (navigator.serviceWorker as { getRegistration?: unknown }).getRegistration;
   vi.unstubAllGlobals();
 });
@@ -53,12 +55,25 @@ function stubRegistration(registration: { waiting?: object | null; update?: () =
   });
 }
 
+const prompt = (reload: () => void) => (
+  <AppProvider store={fakeStore()} content={testContent} initial={onboarded(initialState())}>
+    <ReloadPrompt reload={reload} />
+  </AppProvider>
+);
+
+const noReload = () => {};
+
 async function renderPrompt(reload: () => void) {
-  return render(
-    <AppProvider store={fakeStore()} content={testContent} initial={onboarded(initialState())}>
-      <ReloadPrompt reload={reload} />
-    </AppProvider>,
-  );
+  return render(prompt(reload));
+}
+
+/**
+ * Adelanta el reloj falso y deja que React redibuje. Con él, las esperas de Vitest (`expect.element`) lo adelantan por
+ * su cuenta: la pantalla se mira directo, después de esto.
+ */
+async function pass(ms: number) {
+  vi.advanceTimersByTime(ms);
+  await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
 }
 
 test('sin novedades del service worker no muestra nada', async () => {
@@ -74,6 +89,34 @@ test('en la primera carga avisa que quedó lista para usarse sin internet', asyn
   const { screen } = await renderApp({ store: fakeStore() });
   await expect.element(screen.getByText(OFFLINE_READY)).toBeVisible();
   expect(screen.getByRole('button', UPDATE).query()).toBeNull();
+});
+
+test('«Lista para usarse sin internet» se quita sola a los 5 segundos de salir', async () => {
+  vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+  const screen = await renderPrompt(noReload);
+  const shown = () => screen.getByText(OFFLINE_READY).query() !== null;
+  await pass(60_000); // la instalación tarda: el plazo corre desde que sale el aviso, no desde que abre la app
+  expect(shown()).toBe(false);
+
+  plugin.offlineReady = true;
+  await screen.rerender(prompt(noReload));
+  await pass(0);
+  expect(shown()).toBe(true);
+  await pass(OFFLINE_READY_MS - 1);
+  expect(shown()).toBe(true);
+  await pass(1);
+  expect(shown()).toBe(false);
+});
+
+test('el aviso de versión nueva y su botón no se quitan solos', async () => {
+  vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+  plugin.needRefresh = true;
+  plugin.offlineReady = true;
+  const screen = await renderPrompt(noReload);
+  await pass(60_000);
+  expect(screen.getByText(OFFLINE_READY).query()).toBeNull();
+  expect(screen.getByText(NEW_VERSION).query()).not.toBeNull();
+  expect(screen.getByRole('button', UPDATE).query()).not.toBeNull();
 });
 
 test('con una versión nueva la ofrece y no actualiza por su cuenta', async () => {

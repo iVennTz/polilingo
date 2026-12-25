@@ -1,10 +1,13 @@
 // Los avisos del service worker: la app quedó lista para usarse sin internet, o hay una versión nueva. Es el único
 // lugar que lo registra.
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useRegisterSW } from 'virtual:pwa-register/react';
 import { useApp } from '../store';
 import { Button } from './Button';
 import { Notice } from './Notice';
+
+// Cuánto se ve que la app quedó lista: es una noticia, no algo que ella tenga que atender.
+const OFFLINE_READY_MS = 5000;
 
 export function ReloadPrompt({ reload = () => location.reload() }: { reload?: () => void }) {
   const { unsavedProgress } = useApp();
@@ -17,6 +20,12 @@ export function ReloadPrompt({ reload = () => location.reload() }: { reload?: ()
     // haya avance sin guardar. La recarga la hace `update`, en la ventana donde ella tocó el botón.
     onNeedReload: () => {},
   });
+  const [offlineReadyOver, setOfflineReadyOver] = useState(false);
+
+  useEffect(() => {
+    const timer = offlineReady ? setTimeout(() => setOfflineReadyOver(true), OFFLINE_READY_MS) : undefined;
+    return () => clearTimeout(timer);
+  }, [offlineReady]);
 
   useEffect(() => {
     // Una app que queda abierta días no se entera sola de una versión nueva.
@@ -46,7 +55,7 @@ export function ReloadPrompt({ reload = () => location.reload() }: { reload?: ()
 
   return (
     <>
-      {offlineReady && <Notice>Lista para usarse sin internet</Notice>}
+      {offlineReady && !offlineReadyOver && <Notice>Lista para usarse sin internet</Notice>}
       {needRefresh && (
         <Notice>
           <span>Hay una versión nueva</span>{' '}
