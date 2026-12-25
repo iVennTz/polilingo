@@ -69,7 +69,8 @@ export function Me() {
       <Switch label="Ejercicios de hablar" checked={settings.speak} onChange={(speak) => change({ speak })} />
 
       <BackupReminder />
-      {!persistent && <Notice>Este teléfono puede borrar tu avance. Guarda un respaldo.</Notice>}
+      {/* Sin una lección terminada todavía no hay nada que perder. */}
+      {!persistent && done > 0 && <Notice>Este teléfono puede borrar tu avance. Guarda un respaldo.</Notice>}
       <div className="actions">
         <Button disabled={!canBackUp} onClick={() => void saveBackup()}>
           Guardar respaldo

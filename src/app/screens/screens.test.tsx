@@ -223,9 +223,27 @@ test('Yo muestra la versión de la app en un elemento propio', async () => {
   const { screen } = await renderApp({ route: ME });
   await expect.element(screen.getByText(`Versión ${__APP_VERSION__}`, { exact: true })).toBeVisible();
 });
-test('si el teléfono puede borrar el avance, Yo lo avisa', async () => {
-  const { screen } = await renderApp({ store: memoryStore(), route: ME }); // su persistent es falso
-  await expect.element(screen.getByText('Este teléfono puede borrar tu avance. Guarda un respaldo.')).toBeVisible();
+const MAY_BE_ERASED = 'Este teléfono puede borrar tu avance. Guarda un respaldo.';
+
+test('si el teléfono puede borrar el avance y ya hay una lección hecha, Yo lo avisa', async () => {
+  const { screen } = await renderApp({ store: memoryStore(), state: done(), route: ME }); // su persistent es falso
+  await expect.element(screen.getByText(MAY_BE_ERASED)).toBeVisible();
+});
+test('sin ninguna lección terminada, Yo no avisa que el teléfono puede borrar el avance', async () => {
+  // Una lección a medias todavía no es una terminada.
+  const halfway = reduce(
+    onboarded(initialState()),
+    { type: 'lessonStarted', lessonId: 'u01-l1', seed: 1, now: Date.now() },
+    testContent,
+  );
+  const { screen } = await renderApp({ store: memoryStore(), state: halfway, route: ME });
+  await expect.element(screen.getByRole('button', { name: 'Guardar respaldo' })).toBeVisible();
+  await expect.element(screen.getByText(MAY_BE_ERASED)).not.toBeInTheDocument();
+});
+test('con almacenamiento persistente, Yo no avisa aunque haya lecciones', async () => {
+  const { screen } = await renderApp({ store: fakeStore(), state: done(), route: ME });
+  await expect.element(screen.getByRole('button', { name: 'Guardar respaldo' })).toBeVisible();
+  await expect.element(screen.getByText(MAY_BE_ERASED)).not.toBeInTheDocument();
 });
 test('con un avance anterior apartado, Yo ofrece recuperarlo y lo adopta tras confirmar', async () => {
   onLessonDay();
