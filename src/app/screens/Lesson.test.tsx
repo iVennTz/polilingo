@@ -1,5 +1,5 @@
 // Con renderApp, onboarded, withQueue y fakeStore de 'src/test/render'.
-import { expect, test, vi } from 'vitest';
+import { expect, onTestFinished, test, vi } from 'vitest';
 import { userEvent } from 'vitest/browser';
 import { addDays, dayKey } from '../../engine/calendar';
 import type { Exercise } from '../../engine/exercises';
@@ -306,6 +306,13 @@ test('después de salir, volver y terminar, "atrás" no empieza de nuevo la lecc
 const DISCARD = 'Tienes una lección a medias. Si partes otra, se pierde.';
 const KEEP = { name: 'Seguir la que tenía' };
 const START_OTHER = { name: 'Empezar la otra' };
+const DEAF_MS = 500; // lo que el diálogo, recién aparecido, ignora los toques
+/** Responde el diálogo cuando ya hace caso. */
+const answerDialog = async (screen: Awaited<ReturnType<typeof renderApp>>['screen'], button: { name: string }) => {
+  await expect.element(screen.getByRole('dialog')).toBeVisible();
+  await new Promise((resolve) => setTimeout(resolve, DEAF_MS + 100));
+  await screen.getByRole('button', button).click();
+};
 /** 'u01-l1' hecha y, de 'u01-l2', tantos ejercicios respondidos como se pidan. */
 const secondAt = (answered: number, startedAt = Date.now()): AppState => {
   const done = onboarded(playFirstLesson());
@@ -334,7 +341,7 @@ test('«Seguir la que tenía» vuelve a ella, en el mismo ejercicio, y "atrás" 
   const s = secondAt(2);
   const { screen, state } = await renderApp({ state: s });
   await screen.getByRole('button', { name: 'u01titulo, lección 1, hecha' }).click();
-  await screen.getByRole('button', KEEP).click();
+  await answerDialog(screen, KEEP);
   await expect.poll(() => parseRoute(location.hash)).toEqual(LESSON_2);
   await expect.element(screen.getByText(`3 de ${s.activeSession!.queue.length}`)).toBeVisible();
   expect(state().activeSession).toEqual(s.activeSession);
@@ -355,7 +362,7 @@ test('por su dirección también pregunta, y cerrar con Escape es seguir la que 
 
 test('«Empezar la otra» descarta la que tenía y parte la nueva desde el principio', async () => {
   const { screen, state } = await renderApp({ state: secondAt(2), route: LESSON_1 });
-  await screen.getByRole('button', START_OTHER).click();
+  await answerDialog(screen, START_OTHER);
   await expect.element(screen.getByText(note.titleEs)).toBeVisible(); // la nota de 'u01-l1', como al entrar de nuevo
   await expect.element(screen.getByText(DISCARD)).not.toBeInTheDocument();
   expect(state().activeSession).toMatchObject({ lessonId: 'u01-l1', cursor: 0 });
@@ -367,7 +374,7 @@ test('un repaso a medias también se pregunta, y «Seguir la que tenía» vuelve
   const activeSession = submit(startSession('review', 1, [choose(1), choose(2)], Date.now()), choose(1).id, 'correct');
   const { screen, state } = await renderApp({ state: { ...base, activeSession }, route: LESSON_1 });
   await expect.element(screen.getByText(DISCARD)).toBeVisible();
-  await screen.getByRole('button', KEEP).click();
+  await answerDialog(screen, KEEP);
   await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'review' });
   await expect.element(screen.getByText('2 de 2')).toBeVisible();
   expect(state().activeSession).toEqual(activeSession);
@@ -394,4 +401,54 @@ test('si la que estaba a medias vence mientras decide, parte la nueva y no queda
   await expect.element(screen.getByText(note.titleEs)).toBeVisible();
   await expect.element(screen.getByText(DISCARD)).not.toBeInTheDocument();
   expect(state().activeSession!.lessonId).toBe('u01-l1');
+});
+
+// Propias. El segundo toque de un doble toque en el mapa cae sobre un botón del diálogo que el primero abrió.
+
+/** El reloj falso solo lo mueve `pass`: por eso aquí no hay `locator.click()` ni `expect.element`, que lo adelantan. */
+const fakeClock = () => {
+  vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+  onTestFinished(() => void vi.useRealTimers());
+};
+async function pass(ms: number) {
+  vi.advanceTimersByTime(ms);
+  await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+}
+async function tapNow(element: Element) {
+  element.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+  await pass(0);
+}
+const nextRoute = () => new Promise((resolve) => window.addEventListener('hashchange', resolve, { once: true }));
+
+test('el segundo toque de un doble toque en el mapa no responde el diálogo hasta pasados 500 ms', async () => {
+  fakeClock();
+  const s = secondAt(2);
+  const { screen, state } = await renderApp({ state: s });
+  const button = (name: string) => screen.getByRole('button', { name }).element();
+  const moved = nextRoute();
+  await tapNow(button('u01titulo, lección 1, hecha'));
+  await moved;
+  await pass(0);
+  const tapBoth = async () => {
+    await tapNow(button(START_OTHER.name));
+    expect(state().activeSession).toEqual(s.activeSession);
+    await tapNow(button(KEEP.name));
+    expect(parseRoute(location.hash)).toEqual(LESSON_1);
+  };
+  await tapBoth();
+  await pass(DEAF_MS - 1);
+  await tapBoth();
+  await pass(1);
+  await tapNow(button(START_OTHER.name));
+  expect(state().activeSession).toMatchObject({ lessonId: 'u01-l1', cursor: 0 });
+});
+
+test('mientras ignora los toques, Escape sigue siendo «Seguir la que tenía»', async () => {
+  fakeClock();
+  const { screen } = await renderApp({ state: secondAt(1), route: LESSON_1 });
+  expect(screen.getByRole('dialog').query()).not.toBeNull();
+  const moved = nextRoute();
+  await userEvent.keyboard('{Escape}'); // el reloj no se ha movido desde que apareció
+  await moved;
+  expect(parseRoute(location.hash)).toEqual(LESSON_2);
 });

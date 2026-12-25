@@ -10,6 +10,9 @@ import { REVIEW_ID } from '../reducer';
 import { useRoute } from '../router';
 import { useApp } from '../store';
 
+// Cuánto ignora los toques la pregunta recién aparecida: un doble toque en el mapa la abre y la toca.
+const DISCARD_IGNORE_TAPS_MS = 500;
+
 export function Lesson({ lessonId }: { lessonId: string }) {
   const { state, content, dispatch } = useApp();
   const [, navigate] = useRoute();
@@ -48,6 +51,7 @@ export function Lesson({ lessonId }: { lessonId: string }) {
         cancelLabel="Seguir la que tenía"
         confirmLabel="Empezar la otra"
         cancelFirst
+        ignoreTapsMs={DISCARD_IGNORE_TAPS_MS}
         onCancel={resume}
         onConfirm={() => setAsking(false)}
       />
