@@ -4,8 +4,9 @@ import { userEvent } from 'vitest/browser';
 import { addDays, dayKey } from '../../engine/calendar';
 import type { Exercise } from '../../engine/exercises';
 import { current, startSession, submit } from '../../engine/session';
+import { memoryStore } from '../../storage/db';
 import { initialState, type AppState } from '../../storage/state';
-import { playFirstLesson, testContent } from '../../test/helpers';
+import { play, playFirstLesson, testContent } from '../../test/helpers';
 import { fakeStore, onboarded, renderApp, withQueue } from '../../test/render';
 import { reduce } from '../reducer';
 import { parseRoute, type Route } from '../router';
@@ -451,4 +452,41 @@ test('mientras ignora los toques, Escape sigue siendo «Seguir la que tenía»',
   await userEvent.keyboard('{Escape}'); // el reloj no se ha movido desde que apareció
   await moved;
   expect(parseRoute(location.hash)).toEqual(LESSON_2);
+});
+
+// Propias. Una respondida entera que no alcanzó a cerrarse (la app se cerró justo ahí) no está a medias: se cobra.
+
+/** Lo que deja el cierre de una sesión. */
+const earned = ({ wallet, activity, progress, memory, events }: AppState) => ({
+  wallet,
+  activity,
+  progress,
+  memory,
+  events,
+});
+const unpaidLesson = () => play(secondAt(0), 'correct');
+const unpaidReview = (): AppState => {
+  const only = startSession('review', 1, [choose(1)], Date.now());
+  return { ...secondAt(0), activeSession: submit(only, choose(1).id, 'correct') };
+};
+
+test.each([
+  ['una lección', unpaidLesson],
+  ['un repaso', unpaidReview],
+])('%s sin cobrar se cobra una sola vez y parte la otra, sin preguntar ni ir al resultado', async (_, unpaid) => {
+  const s = unpaid();
+  expect(s.activeSession!.phase).toBe('done');
+  const paid = reduce(s, { type: 'sessionFinished', today: dayKey(new Date()) }, testContent);
+  const store = memoryStore();
+  const { screen, state } = await renderApp({ store, state: s, route: LESSON_1 });
+  await expect.element(screen.getByText(note.titleEs)).toBeVisible(); // la nueva ya partió
+  await expect.element(screen.getByText(DISCARD)).not.toBeInTheDocument();
+  expect(earned(state())).toEqual(earned(paid));
+  expect(state().activeSession).toMatchObject({ lessonId: 'u01-l1', cursor: 0 });
+
+  document.dispatchEvent(new Event('visibilitychange')); // volver a la app relee lo guardado: no se cobra de nuevo
+  await new Promise((resolve) => setTimeout(resolve, 200));
+  expect(earned(state())).toEqual(earned(paid));
+  expect(earned((await store.load())!)).toEqual(earned(paid));
+  expect(parseRoute(location.hash)).toEqual(LESSON_1);
 });

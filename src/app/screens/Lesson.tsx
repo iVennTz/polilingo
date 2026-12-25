@@ -1,7 +1,7 @@
 // Una lección: las notas del principio y después sus ejercicios.
 import { useEffect, useRef, useState } from 'react';
 import { lessonStatus } from '../../engine/progress';
-import { now } from '../clock';
+import { now, today } from '../clock';
 import { Button } from '../components/Button';
 import { ConfirmDialog } from '../components/ConfirmDialog';
 import { NoteCard } from '../components/NoteCard';
@@ -23,9 +23,12 @@ export function Lesson({ lessonId }: { lessonId: string }) {
   const [notesSeen, setNotesSeen] = useState(0);
   useLeaveWhenOver(lessonId);
 
-  // Otra lección o un repaso con algo respondido: empezar esta se lo haría perder.
+  // Otra lección o un repaso a medias: empezar esta se lo haría perder.
   const other = state.activeSession;
-  const wouldLose = playable && other !== null && other.lessonId !== lessonId && other.cursor > 0;
+  const wouldLose =
+    playable && other !== null && other.lessonId !== lessonId && other.cursor > 0 && other.phase !== 'done';
+  // Uno respondido entero que no alcanzó a cerrarse (la app se cerró justo ahí) no está a medias: falta cobrarlo.
+  const unpaid = other?.phase === 'done';
   // Se le pregunta solo si ya estaba así al entrar, y hasta que ella elige.
   const [asking, setAsking] = useState(wouldLose);
 
@@ -36,8 +39,12 @@ export function Lesson({ lessonId }: { lessonId: string }) {
     entered.current = true;
     if (!playable) navigate({ name: 'learn' }, { replace: true });
     // Con su sesión guardada la retoma; si no, empieza una, que reemplaza la que haya.
-    else if (!session) dispatch({ type: 'lessonStarted', lessonId, seed: sessionSeed(), now: now() });
-  }, [asking, wouldLose, playable, session, lessonId, dispatch, navigate]);
+    else if (!session) {
+      // Se cobra antes de reemplazarlo, y sin pasar por el resultado: ella pidió la otra.
+      if (unpaid) dispatch({ type: 'sessionFinished', today: today() });
+      dispatch({ type: 'lessonStarted', lessonId, seed: sessionSeed(), now: now() });
+    }
+  }, [asking, wouldLose, playable, session, unpaid, lessonId, dispatch, navigate]);
 
   if (asking && wouldLose) {
     // Se reemplaza la entrada: "atrás" no vuelve a la que no quiso empezar.
