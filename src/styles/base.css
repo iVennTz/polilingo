@@ -229,6 +229,23 @@ p a[href] {
   overflow-wrap: anywhere;
 }
 
+/* Las dos fichas que no eran pareja. El anillo cortado lo dice sin depender del color. */
+.match .button-wrong {
+  border-color: var(--color-bad);
+  outline: calc(var(--border) * 3) dashed var(--color-bad);
+  outline-offset: var(--border);
+}
+
+/* Lo que solo oye el lector de pantalla. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .order-answer {
   min-height: var(--tap);
   margin-bottom: var(--space);
