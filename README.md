@@ -6,8 +6,9 @@ teléfono. No tiene cuentas, analítica ni servicios pagados, y no hay un servid
 salir a un tercero es la voz: el reconocimiento de Chrome, solo al tocar "Hablar", y el texto de una frase al
 escucharla si la voz italiana del teléfono no es local.
 
-Hoy trae la Etapa 1: el motor del curso y dos unidades piloto, con un estilo provisional. **Todavía no está
-publicada:** la dirección se anota aquí cuando lo esté.
+Hoy trae la Etapa 1: el motor del curso y dos unidades piloto, con un estilo provisional. Está publicada en
+<https://ivenntz.github.io/polilingo/>, con sus páginas de prueba de [voz](https://ivenntz.github.io/polilingo/#/prueba-voz)
+y de [3D](https://ivenntz.github.io/polilingo/pruebas/3d.html).
 
 ## Comandos
 
@@ -78,7 +79,7 @@ su sí en la conversación** de esa publicación, salvo que su pedido ya la incl
 ni deploy.
 
 Publicar es hacer push a `main`: `.github/workflows/deploy.yml` corre las pruebas y, solo si pasan, publica en GitHub
-Pages bajo `/polilingo/`. El flujo todavía no ha corrido. Como el repo es público y un historial publicado no se
+Pages bajo `/polilingo/`. Como el repo es público y un historial publicado no se
 despublica, antes de cada push se revisa todo el historial: sin material privado y sin credenciales.
 
 ## Licencias
@@ -90,7 +91,7 @@ publica con la app. `src/licenses.test.ts` falla si falta alguno o si una actual
 
 | Etapa | Qué entrega                                                                                                                     |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------- |
-| 1     | Falta la primera publicación                                                                                                    |
+| 1     | Publicada; falta hacer una lección en un teléfono                                                                               |
 | 0     | Pruebas de riesgo: la voz y el 3D en el teléfono, y el plano desde un video                                                     |
 | 1b    | Voz grabada y "escucha y repite" cuando no hay reconocimiento                                                                   |
 | 2     | Dirección creativa: el estilo definitivo y el personaje                                                                         |
