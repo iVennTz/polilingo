@@ -92,6 +92,28 @@ test('tras repetir una lección, el resultado muestra lo ganado en la repetició
   await expect.element(screen.getByText('15 puntos')).not.toBeInTheDocument();
   await expect.element(screen.getByText('17 movimientos')).not.toBeInTheDocument();
 });
+/** 'u01-l1' terminada, con sus primeros `skipped` ejercicios omitidos y el resto acertado. */
+const finishedSkipping = (skipped: number): AppState => {
+  let s = reduce(
+    onboarded(initialState()),
+    { type: 'lessonStarted', lessonId: 'u01-l1', seed: 1, now: 0 },
+    testContent,
+  );
+  s.activeSession!.queue.forEach(({ id }, i) => {
+    s = reduce(s, { type: 'answered', exerciseId: id, outcome: i < skipped ? 'skipped' : 'correct' }, testContent);
+  });
+  return reduce(s, { type: 'sessionFinished', today }, testContent);
+};
+test('lo omitido no cuenta en el total del resultado', async () => {
+  const { screen } = await renderApp({ state: finishedSkipping(2), route: { name: 'result' } });
+  await expect.element(screen.getByText('13 de 13', { exact: true })).toBeVisible();
+  await expect.element(screen.getByText('10 puntos', { exact: true })).toBeVisible(); // lo ganado es lo de siempre
+});
+test('si todo quedó omitido, el resultado no muestra aciertos', async () => {
+  const { screen } = await renderApp({ state: finishedSkipping(15), route: { name: 'result' } });
+  await expect.element(screen.getByText('Lección terminada')).toBeVisible();
+  await expect.element(screen.getByText(/^\d+ de \d+$/)).not.toBeInTheDocument();
+});
 test('sin un resultado guardado, la ruta de resultado lleva a Aprender', async () => {
   const { screen } = await renderApp({ route: { name: 'result' } }); // el estado por defecto trae lastResult: null
   await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });

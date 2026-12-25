@@ -25,7 +25,7 @@ export interface SessionResult {
   lessonId: string; // 'review' en el repaso del día
   kind: 'lesson' | 'review'; // 'review' para el repaso del día y para una lección repetida
   day: string;
-  total: number;
+  total: number; // los ejercicios de la sesión, sin los omitidos
   firstTryCorrect: number;
   perfect: boolean;
   gained: { points: number; moves: number; spins: number }; // lo que esta sesión sumó a la billetera

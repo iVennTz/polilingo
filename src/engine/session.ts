@@ -49,7 +49,8 @@ export function submit(s: SessionState, exerciseId: string, outcome: Outcome): S
 export function summarize(s: SessionState): Summary {
   const outcomes = Object.values(s.firstTry);
   return {
-    total: s.queue.length,
+    // Lo omitido al primer intento no está en el total: no se le puede pedir que lo haya acertado.
+    total: s.queue.length - outcomes.filter((outcome) => outcome === 'skipped').length,
     firstTryCorrect: outcomes.filter((outcome) => outcome === 'correct' || outcome === 'almost').length,
     perfect: !outcomes.includes('wrong'),
     // Una entrada por ejercicio e ítem: un ítem que salió en dos ejercicios aparece dos veces.

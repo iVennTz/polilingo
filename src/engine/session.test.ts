@@ -56,6 +56,14 @@ test('lo omitido no se repite ni cuenta como error', () => {
   expect(s.phase).toBe('done');
   expect(summarize(s)).toMatchObject({ perfect: true, firstTryCorrect: 0, items: [] });
 });
+test('el total no cuenta lo omitido al primer intento; lo fallado y después omitido, sí', () => {
+  let s = startSession('u01-l1', 1, xs.slice(0, 3), 0);
+  s = submit(s, xs[0].id, 'wrong');
+  s = submit(s, xs[1].id, 'skipped');
+  s = submit(s, xs[2].id, 'correct');
+  s = submit(s, xs[0].id, 'skipped'); // la repetición
+  expect(summarize(s)).toMatchObject({ total: 2, firstTryCorrect: 1, perfect: false });
+});
 test('casi cuenta como acierto', () => {
   expect(summarize(playAll(startSession('u01-l1', 1, xs, 0), 'almost')).firstTryCorrect).toBe(15);
 });

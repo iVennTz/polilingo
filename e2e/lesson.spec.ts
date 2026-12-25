@@ -64,7 +64,7 @@ test('sin internet se puede hacer una lección', async ({ page, context }) => {
   await page.goto(LESSON);
   await playLesson(page, 'right');
   await expect(page.getByText('Lección terminada')).toBeVisible();
-  await expect(page.getByText('13 de 15', { exact: true })).toBeVisible(); // los dos de hablar se omitieron; no cuentan como error
+  await expect(page.getByText('13 de 13', { exact: true })).toBeVisible(); // los dos de hablar se omitieron; no entran en la cuenta
   await context.setOffline(false); // vuelve la conexión
   await waitForSave(page);
   await page.reload();

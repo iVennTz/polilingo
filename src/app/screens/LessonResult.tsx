@@ -25,7 +25,8 @@ export function LessonResult() {
   return (
     <main className="screen">
       <h2>{review ? 'Repaso terminado' : 'Lección terminada'}</h2>
-      <p>{`${result.firstTryCorrect} de ${result.total}`}</p>
+      {/* Con todo omitido no hay nada que contar. */}
+      {result.total > 0 && <p>{`${result.firstTryCorrect} de ${result.total}`}</p>}
       <p>{`${result.gained.points} puntos`}</p>
       <p>{`${result.gained.moves} movimientos`}</p>
       <p>{`Racha: ${daysText(result.streak)}`}</p>
