@@ -185,3 +185,44 @@ test('un emoji no deja restos en la respuesta', () => {
     expect(it(input, ['ciao'])).toEqual({ result: 'correct', expected: 'ciao' });
   }
 });
+
+test("po' sin apóstrofo, o como pò, es como una tilde faltante", () => {
+  for (const input of ['un po', 'un pò', 'Un pò.']) {
+    expect(it(input, ["un po'"])).toEqual({ result: 'almost', expected: "un po'", issue: 'accent' });
+  }
+  const phrase = "Parlo un po' di italiano.";
+  for (const input of ['parlo un po di italiano', 'Parlo un pò di italiano']) {
+    expect(it(input, [phrase])).toEqual({ result: 'almost', expected: phrase, issue: 'accent' });
+  }
+  // La que calza es una de las variantes, y es la que se muestra.
+  expect(it("io parlo un po d'italiano", [phrase, "Io parlo un po' d'italiano."])).toEqual({
+    result: 'almost',
+    expected: "Io parlo un po' d'italiano.",
+    issue: 'accent',
+  });
+});
+test('el po sin apóstrofo no tapa otro error', () => {
+  expect(it('un po di matina', ["un po' di mattina"])).toEqual({
+    result: 'wrong',
+    expected: "un po' di mattina",
+    issue: 'double',
+  });
+});
+test("la regla de po' no toca ninguna otra palabra", () => {
+  for (const [input, accept] of [
+    // `po` escrito donde va otra palabra, y `po'` esperado con otra cosa escrita.
+    ['un po', 'un poco'],
+    ['po', 'poi'],
+    ['un poco', "un po'"],
+    ['un poi', "un po'"],
+    // Los demás truncamientos siguen pidiendo su apóstrofo.
+    ['va', "va'"],
+    ['da', "da'"],
+    // Al revés no: un apóstrofo donde no va sigue mal.
+    ["po'", 'po'],
+  ]) {
+    expect(it(input, [accept])).toEqual({ result: 'wrong', expected: accept });
+  }
+  // En español no hay tal regla.
+  expect(es('un po', ["un po'"])).toEqual({ result: 'wrong', expected: "un po'" });
+});

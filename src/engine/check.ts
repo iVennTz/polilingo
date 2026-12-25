@@ -41,7 +41,8 @@ export function checkText(input: string, accepts: string[], lang: Lang, lexicon:
   const compared = accepts.map((accept) => {
     const wanted = tokens(normalize(accept));
     let typed = tokens(written);
-    if (lang === 'it') typed = typed.map((word, i) => withoutAccentApostrophe(word, wanted[i]));
+    if (lang === 'it')
+      typed = typed.map((word, i) => withoutAccentApostrophe(withPoApostrophe(word, wanted[i]), wanted[i]));
     return { accept, got: typed.map(stripAccents), want: wanted.map(stripAccents) };
   });
 
@@ -64,6 +65,14 @@ export function checkText(input: string, accepts: string[], lang: Lang, lexicon:
   }
   const typo = near.find(({ got, want }) => isTypo(got, want, lexicon));
   return typo ? { result: 'almost', expected: typo.accept, issue: 'typo' } : wrong;
+}
+
+/**
+ * `po'` es `poco` cortado y su apóstrofo no es una tilde, pero escribir `po` o `pò` se perdona igual que una tilde
+ * faltante: se completa aquí. Ninguna otra palabra cortada (`va'`, `da'`) entra en esta regla.
+ */
+function withPoApostrophe(got: string, want = ''): string {
+  return want === "po'" && (got === 'po' || got === 'pò') ? want : got;
 }
 
 /**
