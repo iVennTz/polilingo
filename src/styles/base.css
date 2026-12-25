@@ -307,6 +307,7 @@ dialog {
   color: var(--color-text);
 }
 
-dialog .button {
-  margin-right: var(--space);
+/* El diálogo ya trae su relleno abajo. */
+dialog .actions {
+  margin-bottom: 0;
 }

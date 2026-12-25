@@ -3,8 +3,10 @@ import { useEffect, useRef, useState } from 'react';
 import { lessonStatus } from '../../engine/progress';
 import { now } from '../clock';
 import { Button } from '../components/Button';
+import { ConfirmDialog } from '../components/ConfirmDialog';
 import { NoteCard } from '../components/NoteCard';
 import { SessionPlayer, sessionSeed, useLeaveWhenOver } from '../components/SessionPlayer';
+import { REVIEW_ID } from '../reducer';
 import { useRoute } from '../router';
 import { useApp } from '../store';
 
@@ -18,15 +20,39 @@ export function Lesson({ lessonId }: { lessonId: string }) {
   const [notesSeen, setNotesSeen] = useState(0);
   useLeaveWhenOver(lessonId);
 
-  // Qué hacer al entrar se decide una sola vez.
+  // Otra lección o un repaso con algo respondido: empezar esta se lo haría perder.
+  const other = state.activeSession;
+  const wouldLose = playable && other !== null && other.lessonId !== lessonId && other.cursor > 0;
+  // Se le pregunta solo si ya estaba así al entrar, y hasta que ella elige.
+  const [asking, setAsking] = useState(wouldLose);
+
+  // Qué hacer al entrar se decide una sola vez; mientras ella no elija, todavía no.
   const entered = useRef(false);
   useEffect(() => {
-    if (entered.current) return;
+    if (entered.current || (asking && wouldLose)) return;
     entered.current = true;
     if (!playable) navigate({ name: 'learn' }, { replace: true });
     // Con su sesión guardada la retoma; si no, empieza una, que reemplaza la que haya.
     else if (!session) dispatch({ type: 'lessonStarted', lessonId, seed: sessionSeed(), now: now() });
-  }, [playable, session, lessonId, dispatch, navigate]);
+  }, [asking, wouldLose, playable, session, lessonId, dispatch, navigate]);
+
+  if (asking && wouldLose) {
+    // Se reemplaza la entrada: "atrás" no vuelve a la que no quiso empezar.
+    const resume = () =>
+      navigate(other.lessonId === REVIEW_ID ? { name: 'review' } : { name: 'lesson', lessonId: other.lessonId }, {
+        replace: true,
+      });
+    return (
+      <ConfirmDialog
+        question="Tienes una lección a medias. Si partes otra, se pierde."
+        cancelLabel="Seguir la que tenía"
+        confirmLabel="Empezar la otra"
+        cancelFirst
+        onCancel={resume}
+        onConfirm={() => setAsking(false)}
+      />
+    );
+  }
 
   // Hasta que la sesión es la suya no hay nada que jugar: la que haya es de otra.
   if (!playable || !session) return null;

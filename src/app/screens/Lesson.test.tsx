@@ -1,8 +1,9 @@
 // Con renderApp, onboarded, withQueue y fakeStore de 'src/test/render'.
 import { expect, test, vi } from 'vitest';
+import { userEvent } from 'vitest/browser';
 import { addDays, dayKey } from '../../engine/calendar';
 import type { Exercise } from '../../engine/exercises';
-import { current } from '../../engine/session';
+import { current, startSession, submit } from '../../engine/session';
 import { initialState, type AppState } from '../../storage/state';
 import { playFirstLesson, testContent } from '../../test/helpers';
 import { fakeStore, onboarded, renderApp, withQueue } from '../../test/render';
@@ -298,4 +299,99 @@ test('después de salir, volver y terminar, "atrás" no empieza de nuevo la lecc
   for (let i = 0; i < 2; i++) await back();
   expect(state().activeSession).toBeNull(); // una nueva, además, borraría el resultado
   expect(state().lastResult).not.toBeNull();
+});
+
+// Propias. Con algo respondido, otra lección no reemplaza a la que está a medias sin preguntar.
+
+const DISCARD = 'Tienes una lección a medias. Si partes otra, se pierde.';
+const KEEP = { name: 'Seguir la que tenía' };
+const START_OTHER = { name: 'Empezar la otra' };
+/** 'u01-l1' hecha y, de 'u01-l2', tantos ejercicios respondidos como se pidan. */
+const secondAt = (answered: number, startedAt = Date.now()): AppState => {
+  const done = onboarded(playFirstLesson());
+  const settings = { ...done.settings, listen: false, speak: false };
+  let s = reduce(
+    { ...done, settings },
+    { type: 'lessonStarted', lessonId: 'u01-l2', seed: 1, now: startedAt },
+    testContent,
+  );
+  for (let i = 0; i < answered; i++)
+    s = reduce(s, { type: 'answered', exerciseId: current(s.activeSession!)!.id, outcome: 'correct' }, testContent);
+  return s;
+};
+
+test('abrir otra desde el mapa con una a medias pregunta antes, y no la toca', async () => {
+  const s = secondAt(2);
+  const { screen, state } = await renderApp({ state: s });
+  await screen.getByRole('button', { name: 'u01titulo, lección 1, hecha' }).click();
+  await expect.element(screen.getByRole('dialog', { name: DISCARD })).toBeVisible();
+  await expect.element(screen.getByRole('button', KEEP)).toHaveFocus(); // lo que no pierde nada queda a mano
+  expect(state().activeSession).toEqual(s.activeSession);
+});
+
+test('«Seguir la que tenía» vuelve a ella, en el mismo ejercicio, y "atrás" no pregunta otra vez', async () => {
+  padHistory();
+  const s = secondAt(2);
+  const { screen, state } = await renderApp({ state: s });
+  await screen.getByRole('button', { name: 'u01titulo, lección 1, hecha' }).click();
+  await screen.getByRole('button', KEEP).click();
+  await expect.poll(() => parseRoute(location.hash)).toEqual(LESSON_2);
+  await expect.element(screen.getByText(`3 de ${s.activeSession!.queue.length}`)).toBeVisible();
+  expect(state().activeSession).toEqual(s.activeSession);
+  await back();
+  expect(parseRoute(location.hash)).toEqual({ name: 'learn' });
+  await expect.element(screen.getByText(DISCARD)).not.toBeInTheDocument();
+});
+
+test('por su dirección también pregunta, y cerrar con Escape es seguir la que tenía', async () => {
+  const s = secondAt(1);
+  const { screen, state } = await renderApp({ state: s, route: LESSON_1 });
+  await expect.element(screen.getByText(DISCARD)).toBeVisible();
+  await userEvent.keyboard('{Escape}');
+  await expect.poll(() => parseRoute(location.hash)).toEqual(LESSON_2);
+  await expect.element(screen.getByText(`2 de ${s.activeSession!.queue.length}`)).toBeVisible();
+  expect(state().activeSession).toEqual(s.activeSession);
+});
+
+test('«Empezar la otra» descarta la que tenía y parte la nueva desde el principio', async () => {
+  const { screen, state } = await renderApp({ state: secondAt(2), route: LESSON_1 });
+  await screen.getByRole('button', START_OTHER).click();
+  await expect.element(screen.getByText(note.titleEs)).toBeVisible(); // la nota de 'u01-l1', como al entrar de nuevo
+  await expect.element(screen.getByText(DISCARD)).not.toBeInTheDocument();
+  expect(state().activeSession).toMatchObject({ lessonId: 'u01-l1', cursor: 0 });
+  expect(parseRoute(location.hash)).toEqual(LESSON_1);
+});
+
+test('un repaso a medias también se pregunta, y «Seguir la que tenía» vuelve a él', async () => {
+  const base = secondAt(0);
+  const activeSession = submit(startSession('review', 1, [choose(1), choose(2)], Date.now()), choose(1).id, 'correct');
+  const { screen, state } = await renderApp({ state: { ...base, activeSession }, route: LESSON_1 });
+  await expect.element(screen.getByText(DISCARD)).toBeVisible();
+  await screen.getByRole('button', KEEP).click();
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'review' });
+  await expect.element(screen.getByText('2 de 2')).toBeVisible();
+  expect(state().activeSession).toEqual(activeSession);
+});
+
+test('sin ningún ejercicio respondido no pregunta', async () => {
+  const { screen, state } = await renderApp({ state: secondAt(0), route: LESSON_1 });
+  await expect.element(screen.getByText(note.titleEs)).toBeVisible();
+  await expect.element(screen.getByText(DISCARD)).not.toBeInTheDocument();
+  expect(state().activeSession!.lessonId).toBe('u01-l1');
+});
+
+test('abrir la misma que está a medias la retoma sin preguntar', async () => {
+  const { screen } = await renderApp({ state: secondAt(2), route: LESSON_2 });
+  await expect.element(screen.getByRole('button', { name: 'Comprobar' })).toBeVisible();
+  await expect.element(screen.getByText(DISCARD)).not.toBeInTheDocument();
+});
+
+test('si la que estaba a medias vence mientras decide, parte la nueva y no queda la pantalla vacía', async () => {
+  const s = secondAt(2, Date.now() - 25 * 3600 * 1000);
+  const { screen, state } = await renderApp({ store: fakeStore(), state: s, route: LESSON_1 });
+  await expect.element(screen.getByText(DISCARD)).toBeVisible();
+  document.dispatchEvent(new Event('visibilitychange'));
+  await expect.element(screen.getByText(note.titleEs)).toBeVisible();
+  await expect.element(screen.getByText(DISCARD)).not.toBeInTheDocument();
+  expect(state().activeSession!.lessonId).toBe('u01-l1');
 });

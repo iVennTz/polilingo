@@ -5,13 +5,17 @@ import { Button } from './Button';
 export function ConfirmDialog({
   question,
   confirmLabel,
+  cancelLabel = 'Cancelar',
+  cancelFirst = false,
   onConfirm,
   onCancel,
 }: {
   question: React.ReactNode;
   confirmLabel: string;
+  cancelLabel?: string;
+  cancelFirst?: boolean; // va primero y queda enfocado al abrir
   onConfirm: () => void;
-  onCancel: () => void;
+  onCancel: () => void; // también es lo que hacen Escape y "atrás"
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const questionId = useId();
@@ -22,11 +26,16 @@ export function ConfirmDialog({
     return () => element.close();
   }, []);
 
+  const cancel = <Button onClick={onCancel}>{cancelLabel}</Button>;
+
   return (
     <dialog ref={dialog} aria-labelledby={questionId} onCancel={onCancel}>
       <p id={questionId}>{question}</p>
-      <Button onClick={onConfirm}>{confirmLabel}</Button>
-      <Button onClick={onCancel}>Cancelar</Button>
+      <div className="actions">
+        {cancelFirst && cancel}
+        <Button onClick={onConfirm}>{confirmLabel}</Button>
+        {!cancelFirst && cancel}
+      </div>
     </dialog>
   );
 }
