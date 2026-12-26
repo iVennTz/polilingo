@@ -1,0 +1,419 @@
+[
+  {
+    "id": "planta-albahaca",
+    "kind": "plant",
+    "nameEs": "Albahaca",
+    "nameIt": "Basilico",
+    "model": "basil",
+    "cost": {
+      "plant": 60,
+      "tile": 15
+    }
+  },
+  {
+    "id": "planta-romero",
+    "kind": "plant",
+    "nameEs": "Romero",
+    "nameIt": "Rosmarino",
+    "model": "rosemary",
+    "cost": {
+      "plant": 65,
+      "tile": 15
+    }
+  },
+  {
+    "id": "planta-suculenta",
+    "kind": "plant",
+    "nameEs": "Suculenta",
+    "nameIt": "Pianta grassa",
+    "model": "succulent",
+    "cost": {
+      "plant": 45
+    }
+  },
+  {
+    "id": "planta-lavanda",
+    "kind": "plant",
+    "nameEs": "Lavanda",
+    "nameIt": "Lavanda",
+    "model": "lavender",
+    "cost": {
+      "plant": 70,
+      "tile": 20
+    }
+  },
+  {
+    "id": "planta-geranio",
+    "kind": "plant",
+    "nameEs": "Geranio",
+    "nameIt": "Geranio",
+    "model": "geranium",
+    "cost": {
+      "plant": 75,
+      "tile": 20
+    }
+  },
+  {
+    "id": "planta-cactus",
+    "kind": "plant",
+    "nameEs": "Cactus",
+    "nameIt": "Cactus",
+    "model": "cactus",
+    "cost": {
+      "plant": 70
+    }
+  },
+  {
+    "id": "planta-helecho",
+    "kind": "plant",
+    "nameEs": "Helecho",
+    "nameIt": "Felce",
+    "model": "fern",
+    "cost": {
+      "plant": 75,
+      "tile": 20
+    }
+  },
+  {
+    "id": "planta-olivo",
+    "kind": "plant",
+    "nameEs": "Olivo en maceta",
+    "nameIt": "Ulivo",
+    "model": "olive-tree",
+    "cost": {},
+    "rare": true
+  },
+  {
+    "id": "lampara-mesa",
+    "kind": "lamp",
+    "nameEs": "Lámpara de mesa",
+    "nameIt": "Lampada da tavolo",
+    "model": "table-lamp",
+    "cost": {
+      "wood": 45,
+      "tile": 25
+    }
+  },
+  {
+    "id": "lampara-lectura",
+    "kind": "lamp",
+    "nameEs": "Lámpara de lectura",
+    "nameIt": "Lampada da lettura",
+    "model": "reading-lamp",
+    "cost": {
+      "wood": 80
+    }
+  },
+  {
+    "id": "lampara-pie",
+    "kind": "lamp",
+    "nameEs": "Lámpara de pie",
+    "nameIt": "Lampada da terra",
+    "model": "floor-lamp",
+    "cost": {
+      "wood": 70,
+      "tile": 25
+    }
+  },
+  {
+    "id": "lampara-farol",
+    "kind": "lamp",
+    "nameEs": "Farol",
+    "nameIt": "Lanterna",
+    "model": "lantern",
+    "cost": {
+      "wood": 60,
+      "tile": 25
+    }
+  },
+  {
+    "id": "lampara-globo",
+    "kind": "lamp",
+    "nameEs": "Lámpara de globo",
+    "nameIt": "Lampada a globo",
+    "model": "globe-lamp",
+    "cost": {
+      "tile": 85
+    }
+  },
+  {
+    "id": "lampara-ceramica",
+    "kind": "lamp",
+    "nameEs": "Lámpara de cerámica",
+    "nameIt": "Lampada di ceramica",
+    "model": "ceramic-lamp",
+    "cost": {
+      "tile": 95
+    }
+  },
+  {
+    "id": "lampara-pantalla",
+    "kind": "lamp",
+    "nameEs": "Lámpara con pantalla de lino",
+    "nameIt": "Lampada con paralume",
+    "model": "shade-lamp",
+    "cost": {
+      "wood": 50,
+      "fabric": 45
+    }
+  },
+  {
+    "id": "lampara-laton",
+    "kind": "lamp",
+    "nameEs": "Lámpara de latón",
+    "nameIt": "Lampada d'ottone",
+    "model": "brass-lamp",
+    "cost": {},
+    "rare": true
+  },
+  {
+    "id": "cuadro-limones",
+    "kind": "picture",
+    "nameEs": "Cuadro de limones",
+    "nameIt": "Quadro con limoni",
+    "model": "picture-lemons",
+    "cost": {
+      "paint": 55,
+      "wood": 35
+    }
+  },
+  {
+    "id": "cuadro-hierbas",
+    "kind": "picture",
+    "nameEs": "Cuadro de hierbas",
+    "nameIt": "Quadro con erbe",
+    "model": "picture-herbs",
+    "cost": {
+      "paint": 50,
+      "wood": 30
+    }
+  },
+  {
+    "id": "cuadro-azulejos",
+    "kind": "picture",
+    "nameEs": "Cuadro de azulejos",
+    "nameIt": "Quadro con piastrelle",
+    "model": "picture-tiles",
+    "cost": {
+      "paint": 45,
+      "tile": 50
+    }
+  },
+  {
+    "id": "cuadro-formas",
+    "kind": "picture",
+    "nameEs": "Cuadro de formas",
+    "nameIt": "Quadro con forme",
+    "model": "picture-shapes",
+    "cost": {
+      "paint": 45,
+      "wood": 25
+    }
+  },
+  {
+    "id": "cuadro-mapa",
+    "kind": "picture",
+    "nameEs": "Mapa de Italia",
+    "nameIt": "Mappa d'Italia",
+    "model": "picture-map",
+    "cost": {
+      "paint": 60,
+      "wood": 35
+    }
+  },
+  {
+    "id": "cuadro-receta",
+    "kind": "picture",
+    "nameEs": "Receta enmarcada",
+    "nameIt": "Ricetta incorniciata",
+    "model": "picture-recipe",
+    "cost": {
+      "paint": 30,
+      "wood": 35
+    }
+  },
+  {
+    "id": "cuadro-flores",
+    "kind": "picture",
+    "nameEs": "Cuadro de flores",
+    "nameIt": "Quadro con fiori",
+    "model": "picture-flowers",
+    "cost": {
+      "paint": 60,
+      "wood": 35
+    }
+  },
+  {
+    "id": "cuadro-grabado",
+    "kind": "picture",
+    "nameEs": "Grabado antiguo",
+    "nameIt": "Stampa antica",
+    "model": "picture-engraving",
+    "cost": {},
+    "rare": true
+  },
+  {
+    "id": "cojin-lino",
+    "kind": "cushion",
+    "nameEs": "Cojín de lino",
+    "nameIt": "Cuscino di lino",
+    "model": "cushion-linen",
+    "cost": {
+      "fabric": 50
+    }
+  },
+  {
+    "id": "cojin-azul",
+    "kind": "cushion",
+    "nameEs": "Cojín azul",
+    "nameIt": "Cuscino blu",
+    "model": "cushion-blue",
+    "cost": {
+      "fabric": 55,
+      "paint": 15
+    }
+  },
+  {
+    "id": "cojin-verde",
+    "kind": "cushion",
+    "nameEs": "Cojín verde",
+    "nameIt": "Cuscino verde",
+    "model": "cushion-green",
+    "cost": {
+      "fabric": 65,
+      "paint": 15
+    }
+  },
+  {
+    "id": "cojin-rosa",
+    "kind": "cushion",
+    "nameEs": "Cojín rosa",
+    "nameIt": "Cuscino rosa",
+    "model": "cushion-pink",
+    "cost": {
+      "fabric": 70,
+      "paint": 20
+    }
+  },
+  {
+    "id": "cojin-rayas",
+    "kind": "cushion",
+    "nameEs": "Cojín a rayas",
+    "nameIt": "Cuscino a righe",
+    "model": "cushion-striped",
+    "cost": {
+      "fabric": 75,
+      "paint": 20
+    }
+  },
+  {
+    "id": "cojin-lunares",
+    "kind": "cushion",
+    "nameEs": "Cojín de lunares",
+    "nameIt": "Cuscino a pois",
+    "model": "cushion-dotted",
+    "cost": {
+      "fabric": 75,
+      "paint": 20
+    }
+  },
+  {
+    "id": "cojin-redondo",
+    "kind": "cushion",
+    "nameEs": "Cojín redondo",
+    "nameIt": "Cuscino rotondo",
+    "model": "cushion-round",
+    "cost": {
+      "fabric": 90
+    }
+  },
+  {
+    "id": "cojin-bordado",
+    "kind": "cushion",
+    "nameEs": "Cojín bordado",
+    "nameIt": "Cuscino ricamato",
+    "model": "cushion-embroidered",
+    "cost": {},
+    "rare": true
+  },
+  {
+    "id": "color-rosa",
+    "kind": "color",
+    "nameEs": "Rosa",
+    "nameIt": "Rosa",
+    "model": "#e3a79d",
+    "cost": {
+      "paint": 40
+    }
+  },
+  {
+    "id": "color-ocre",
+    "kind": "color",
+    "nameEs": "Ocre",
+    "nameIt": "Ocra",
+    "model": "#d6a04a",
+    "cost": {
+      "paint": 45
+    }
+  },
+  {
+    "id": "color-terracota",
+    "kind": "color",
+    "nameEs": "Terracota",
+    "nameIt": "Terracotta",
+    "model": "#b4573f",
+    "cost": {
+      "paint": 50
+    }
+  },
+  {
+    "id": "color-lino",
+    "kind": "color",
+    "nameEs": "Lino",
+    "nameIt": "Lino",
+    "model": "#e6e1d8",
+    "cost": {
+      "paint": 20
+    }
+  },
+  {
+    "id": "color-azul",
+    "kind": "color",
+    "nameEs": "Azul apagado",
+    "nameIt": "Blu polvere",
+    "model": "#3b6c92",
+    "cost": {
+      "paint": 55
+    }
+  },
+  {
+    "id": "color-verde",
+    "kind": "color",
+    "nameEs": "Verde apagado",
+    "nameIt": "Verde salvia",
+    "model": "#3f7a5e",
+    "cost": {
+      "paint": 60
+    }
+  },
+  {
+    "id": "color-baldosa",
+    "kind": "color",
+    "nameEs": "Gris baldosa",
+    "nameIt": "Grigio chiaro",
+    "model": "#c3cdcb",
+    "cost": {
+      "paint": 30
+    }
+  },
+  {
+    "id": "color-pizarra",
+    "kind": "color",
+    "nameEs": "Pizarra",
+    "nameIt": "Ardesia",
+    "model": "#5f6d72",
+    "cost": {
+      "paint": 65
+    }
+  }
+]

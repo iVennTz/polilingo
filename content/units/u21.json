@@ -1,0 +1,1351 @@
+{
+  "id": "u21",
+  "stage": 5,
+  "order": 21,
+  "titleEs": "Los vecinos y la conversación",
+  "titleIt": "Con i vicini",
+  "situationEs": "Conversas en la escalera con una vecina.",
+  "words": [
+    {
+      "id": "u21-w01",
+      "it": "vicina",
+      "es": "vecina",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["vicini", "vicine"]
+    },
+    {
+      "id": "u21-w02",
+      "it": "palazzo",
+      "es": "edificio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w03",
+      "it": "scala",
+      "es": "escalera",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["scale"]
+    },
+    {
+      "id": "u21-w04",
+      "it": "ascensore",
+      "es": "ascensor",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w05",
+      "it": "portone",
+      "es": "puerta principal (de un edificio)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w06",
+      "it": "cortile",
+      "es": "patio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w07",
+      "it": "piano terra",
+      "es": "primer piso, planta baja",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w08",
+      "it": "salutare",
+      "es": "saludar",
+      "pos": "verb",
+      "forms": ["salutando"]
+    },
+    {
+      "id": "u21-w09",
+      "it": "incontrare",
+      "es": "encontrarse con",
+      "pos": "verb",
+      "forms": ["incontro"]
+    },
+    {
+      "id": "u21-w10",
+      "it": "in questo momento",
+      "es": "en este momento",
+      "pos": "expr",
+      "noteId": "u21-n1"
+    },
+    {
+      "id": "u21-w11",
+      "it": "rumore",
+      "es": "ruido",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w12",
+      "it": "musica",
+      "es": "música",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u21-w13",
+      "it": "silenzio",
+      "es": "silencio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w14",
+      "it": "abbassare",
+      "es": "bajar (el volumen)",
+      "pos": "verb"
+    },
+    {
+      "id": "u21-w15",
+      "it": "campanello",
+      "es": "timbre (de la puerta)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w16",
+      "it": "bussare",
+      "es": "golpear la puerta",
+      "pos": "verb"
+    },
+    {
+      "id": "u21-w17",
+      "it": "trasloco",
+      "es": "mudanza",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w18",
+      "it": "condominio",
+      "es": "condominio, comunidad de un edificio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w19",
+      "it": "amministratore",
+      "es": "administrador",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u21-w20",
+      "it": "riunione",
+      "es": "reunión",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u21-w21",
+      "it": "davvero?",
+      "es": "¿de verdad?",
+      "pos": "expr",
+      "noteId": "u21-n2"
+    },
+    {
+      "id": "u21-w22",
+      "it": "che bello!",
+      "es": "¡qué lindo!",
+      "pos": "expr",
+      "noteId": "u21-n2"
+    },
+    {
+      "id": "u21-w23",
+      "it": "ma dai!",
+      "es": "¡no me digas!",
+      "pos": "expr",
+      "noteId": "u21-n2"
+    },
+    {
+      "id": "u21-w24",
+      "it": "allora",
+      "es": "entonces",
+      "pos": "adv",
+      "noteId": "u21-n2"
+    },
+    {
+      "id": "u21-w25",
+      "it": "infatti",
+      "es": "así es, efectivamente",
+      "pos": "adv",
+      "noteId": "u21-n2"
+    },
+    {
+      "id": "u21-w26",
+      "it": "comunque",
+      "es": "de todas maneras",
+      "pos": "adv",
+      "noteId": "u21-n2"
+    },
+    {
+      "id": "u21-w27",
+      "it": "figurati",
+      "es": "no es nada, ni lo digas",
+      "pos": "expr",
+      "noteId": "u21-n2"
+    },
+    {
+      "id": "u21-w28",
+      "it": "novità",
+      "es": "novedad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u21-w29",
+      "it": "come va?",
+      "es": "¿cómo te va?",
+      "pos": "expr"
+    },
+    {
+      "id": "u21-w30",
+      "it": "a proposito",
+      "es": "a propósito (de ese tema)",
+      "pos": "expr",
+      "noteId": "u21-n2"
+    },
+    {
+      "id": "u21-w31",
+      "it": "tranquillo",
+      "es": "tranquilo",
+      "pos": "adj"
+    },
+    {
+      "id": "u21-w32",
+      "it": "educato",
+      "es": "educado",
+      "pos": "adj"
+    },
+    {
+      "id": "u21-w33",
+      "it": "disponibile",
+      "es": "disponible, dispuesto a ayudar",
+      "pos": "adj"
+    },
+    {
+      "id": "u21-w34",
+      "it": "curioso",
+      "es": "curioso",
+      "pos": "adj",
+      "forms": ["curiosa"]
+    },
+    {
+      "id": "u21-w35",
+      "it": "antipatico",
+      "es": "antipático",
+      "pos": "adj"
+    },
+    {
+      "id": "u21-w36",
+      "it": "giovane",
+      "es": "joven",
+      "pos": "adj"
+    },
+    {
+      "id": "u21-w37",
+      "it": "anziano",
+      "es": "mayor, anciano",
+      "pos": "adj",
+      "forms": ["anziana"]
+    },
+    {
+      "id": "u21-w38",
+      "it": "chiacchierare",
+      "es": "conversar, charlar",
+      "pos": "verb",
+      "forms": ["chiacchierando", "chiacchieriamo"]
+    },
+    {
+      "id": "u21-w39",
+      "it": "diamoci del tu",
+      "es": "tratémonos de tú",
+      "pos": "expr"
+    },
+    {
+      "id": "u21-w40",
+      "it": "proprietario",
+      "es": "dueño",
+      "pos": "noun",
+      "gender": "m"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u21-p01",
+      "it": "Sto salutando la vicina.",
+      "es": "Estoy saludando a la vecina.",
+      "acceptsIt": ["Io sto salutando la mia vicina.", "Io sto salutando la vicina.", "Sto salutando la mia vicina."],
+      "acceptsEs": [
+        "Yo estoy saludando a la vecina.",
+        "Yo estoy saludando a mi vecina.",
+        "Estoy saludando a mi vecina."
+      ],
+      "wordIds": ["u01-w17", "u21-w01", "u21-w08"],
+      "register": "neutral",
+      "noteId": "u21-n1",
+      "traps": [
+        {
+          "it": "Sono salutando la vicina.",
+          "noteEs": "«Estar haciendo algo» se dice con stare: sto salutando."
+        },
+        {
+          "it": "Sto salutando alla vicina.",
+          "noteEs": "En italiano, a quien saludas va sin a: saluto la vicina."
+        }
+      ]
+    },
+    {
+      "id": "u21-p02",
+      "it": "Incontro spesso Bruna sulle scale.",
+      "es": "Me encuentro seguido con Bruna en la escalera.",
+      "acceptsIt": [
+        "Io incontro spesso Bruna sulle scale.",
+        "Io incontro spesso Bruna per le scale.",
+        "Incontro spesso Bruna per le scale.",
+        "Io spesso incontro Bruna sulle scale.",
+        "Io spesso incontro Bruna per le scale.",
+        "Spesso incontro Bruna sulle scale.",
+        "Spesso incontro Bruna per le scale.",
+        "Spesso io incontro Bruna sulle scale."
+      ],
+      "acceptsEs": [
+        "Yo me encuentro seguido con Bruna en la escalera.",
+        "Yo me encuentro seguido con Bruna en las escaleras.",
+        "Yo me encuentro a menudo con Bruna en la escalera.",
+        "Yo me encuentro a menudo con Bruna en las escaleras.",
+        "Me encuentro seguido con Bruna en las escaleras.",
+        "Me encuentro a menudo con Bruna en la escalera.",
+        "Me encuentro a menudo con Bruna en las escaleras.",
+        "Yo seguido me encuentro con Bruna en la escalera.",
+        "Yo seguido me encuentro con Bruna en las escaleras.",
+        "Yo a menudo me encuentro con Bruna en la escalera.",
+        "Yo a menudo me encuentro con Bruna en las escaleras.",
+        "Seguido me encuentro con Bruna en la escalera.",
+        "Seguido me encuentro con Bruna en las escaleras.",
+        "A menudo me encuentro con Bruna en la escalera.",
+        "A menudo me encuentro con Bruna en las escaleras.",
+        "Yo me encuentro con Bruna seguido en la escalera.",
+        "Yo me encuentro con Bruna a menudo en la escalera.",
+        "Me encuentro con Bruna seguido en la escalera.",
+        "Me encuentro con Bruna a menudo en la escalera."
+      ],
+      "wordIds": ["u11-w21", "u21-w03", "u21-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Incontro spesso a Bruna sulle scale.",
+          "noteEs": "«Encontrarse con» alguien es incontrare, directo: incontro Bruna."
+        }
+      ]
+    },
+    {
+      "id": "u21-p03",
+      "it": "L'ascensore è bloccato, salgo a piedi.",
+      "es": "El ascensor está atascado, subo a pie.",
+      "acceptsIt": [
+        "L'ascensore è bloccato, io salgo a piedi.",
+        "L'ascensore è bloccato, io vado a piedi.",
+        "L'ascensore è bloccato, vado a piedi.",
+        "L'ascensore è bloccato, io salgo per le scale.",
+        "L'ascensore è bloccato, io vado per le scale.",
+        "L'ascensore è bloccato, salgo per le scale.",
+        "L'ascensore è bloccato, vado per le scale."
+      ],
+      "acceptsEs": [
+        "El ascensor está atascado, yo subo a pie.",
+        "El ascensor está atascado, yo voy a pie.",
+        "El ascensor está atascado, voy a pie.",
+        "El ascensor está bloqueado, yo subo a pie.",
+        "El ascensor está bloqueado, yo voy a pie.",
+        "El ascensor está bloqueado, subo a pie.",
+        "El ascensor está bloqueado, voy a pie.",
+        "El ascensor está parado, yo subo a pie.",
+        "El ascensor está parado, yo voy a pie.",
+        "El ascensor está parado, subo a pie.",
+        "El ascensor está parado, voy a pie.",
+        "El ascensor está atascado, yo subo caminando.",
+        "El ascensor está atascado, yo subo por la escalera.",
+        "El ascensor está atascado, subo caminando.",
+        "El ascensor está atascado, subo por la escalera.",
+        "El ascensor está bloqueado, yo subo caminando.",
+        "El ascensor está bloqueado, yo subo por la escalera.",
+        "El ascensor está bloqueado, subo caminando.",
+        "El ascensor está bloqueado, subo por la escalera.",
+        "El ascensor está trabado, yo subo a pie.",
+        "El ascensor está trabado, subo a pie.",
+        "El ascensor está pegado, yo subo a pie.",
+        "El ascensor está pegado, subo a pie.",
+        "El ascensor está trabado, yo subo por la escalera.",
+        "El ascensor está trabado, subo por la escalera."
+      ],
+      "wordIds": ["u01-w29", "u10-w06", "u10-w11", "u17-w10", "u20-w20", "u21-w04"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Lo ascensore è bloccato, salgo a piedi.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'ascensore."
+        }
+      ]
+    },
+    {
+      "id": "u21-p04",
+      "it": "Il portone è aperto o chiuso?",
+      "es": "¿La puerta principal está abierta o cerrada?",
+      "acceptsIt": ["È aperto o chiuso il portone?"],
+      "acceptsEs": [
+        "¿La puerta de entrada está abierta o cerrada?",
+        "¿La puerta del edificio está abierta o cerrada?",
+        "¿El portón está abierto o cerrado?",
+        "¿Está abierta o cerrada la puerta principal?",
+        "¿Está abierta o cerrada la puerta de entrada?",
+        "¿Está abierta o cerrada la puerta del edificio?"
+      ],
+      "wordIds": ["u01-w29", "u07-w25", "u07-w26", "u21-w05"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il portone è aperta o chiusa?",
+          "noteEs": "Portone es masculino: aperto o chiuso."
+        }
+      ]
+    },
+    {
+      "id": "u21-p05",
+      "it": "In questo momento sto cucinando.",
+      "es": "En este momento estoy cocinando.",
+      "acceptsIt": [
+        "Io in questo momento sto cucinando.",
+        "In questo momento io sto cucinando.",
+        "Io sto cucinando in questo momento.",
+        "Sto cucinando in questo momento."
+      ],
+      "acceptsEs": [
+        "Yo en este momento estoy cocinando.",
+        "En este momento yo estoy cocinando.",
+        "Yo estoy cocinando en este momento.",
+        "Estoy cocinando en este momento."
+      ],
+      "wordIds": ["u01-w17", "u08-w21", "u11-w14", "u21-w10"],
+      "register": "neutral",
+      "noteId": "u21-n1",
+      "traps": [
+        {
+          "it": "In questo momento sono cucinando.",
+          "noteEs": "«Estar haciendo algo» se dice con stare: sto cucinando."
+        }
+      ]
+    },
+    {
+      "id": "u21-p06",
+      "it": "La bicicletta è in cortile, al piano terra.",
+      "es": "La bicicleta está en el patio, en el primer piso.",
+      "acceptsIt": [
+        "La bicicletta è in cortile, al pianterreno.",
+        "La bicicletta è in cortile, al pianoterra.",
+        "La bicicletta è nel cortile, al piano terra.",
+        "La bicicletta è nel cortile, al pianterreno.",
+        "La bicicletta è nel cortile, al pianoterra.",
+        "La bici è in cortile, al piano terra.",
+        "La bici è in cortile, al pianterreno.",
+        "La bici è in cortile, al pianoterra.",
+        "La bici è nel cortile, al piano terra.",
+        "La bici è nel cortile, al pianterreno.",
+        "La bici è nel cortile, al pianoterra."
+      ],
+      "acceptsEs": [
+        "La bicicleta está en el patio, en la planta baja.",
+        "La bici está en el patio, en el primer piso.",
+        "La bici está en el patio, en la planta baja.",
+        "La bicicleta está en el patio del primer piso.",
+        "La bicicleta está en el patio, en el 1er piso.",
+        "La bicicleta está en el patio, en el 1° piso."
+      ],
+      "wordIds": ["u01-w29", "u10-w05", "u21-w06", "u21-w07"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La bicicletta è in cortile, a il piano terra.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u21-p07",
+      "it": "Scusi, può abbassare la musica?",
+      "es": "Disculpe, ¿puede bajar la música?",
+      "acceptsIt": [
+        "Scusi, Lei può abbassare la musica?",
+        "Mi scusi, Lei può abbassare la musica?",
+        "Mi scusi, può abbassare la musica?",
+        "Scusi, può abbassare la musica, per favore?",
+        "Mi scusi, può abbassare la musica, per favore?",
+        "Scusi, può abbassare il volume della musica?",
+        "Mi scusi, può abbassare il volume della musica?"
+      ],
+      "acceptsEs": [
+        "Disculpe, ¿usted puede bajar la música?",
+        "Disculpe, ¿usted puede bajar el volumen de la música?",
+        "Disculpe, ¿puede bajar el volumen de la música?",
+        "Perdone, ¿usted puede bajar la música?",
+        "Perdone, ¿usted puede bajar el volumen de la música?",
+        "Perdone, ¿puede bajar la música?",
+        "Perdone, ¿puede bajar el volumen de la música?",
+        "Perdón, ¿usted puede bajar la música?",
+        "Perdón, ¿usted puede bajar el volumen de la música?",
+        "Perdón, ¿puede bajar la música?",
+        "Perdón, ¿puede bajar el volumen de la música?",
+        "Disculpe, ¿puede usted bajar la música?",
+        "Perdone, ¿puede usted bajar la música?",
+        "Perdón, ¿puede usted bajar la música?",
+        "Disculpe, ¿puede bajar la música, por favor?",
+        "Perdone, ¿puede bajar la música, por favor?",
+        "Disculpe, ¿puede bajarle a la música?",
+        "Perdone, ¿puede bajarle a la música?",
+        "Disculpe, ¿Ud. puede bajar la música?",
+        "Disculpe, ¿Ud. puede bajar el volumen de la música?",
+        "Perdone, ¿Ud. puede bajar la música?",
+        "Perdone, ¿Ud. puede bajar el volumen de la música?",
+        "Perdón, ¿Ud. puede bajar la música?",
+        "Perdón, ¿Ud. puede bajar el volumen de la música?",
+        "Disculpe, ¿puede Ud. bajar la música?",
+        "Perdone, ¿puede Ud. bajar la música?",
+        "Perdón, ¿puede Ud. bajar la música?"
+      ],
+      "wordIds": ["u01-w22", "u14-w01", "u21-w12", "u21-w14"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Scusi, può abassare la musica?",
+          "noteEs": "Abbassare lleva dos b y dos s."
+        }
+      ]
+    },
+    {
+      "id": "u21-p08",
+      "it": "Che rumore! Cosa stanno facendo?",
+      "es": "¡Qué ruido! ¿Qué están haciendo?",
+      "acceptsIt": [
+        "Che rumore! Che cosa stanno facendo?",
+        "Che rumore! Che stanno facendo?",
+        "Quanto rumore! Cosa stanno facendo?",
+        "Che rumore! Loro cosa stanno facendo?",
+        "Che rumore! Cosa stanno facendo loro?",
+        "Che rumore! Cosa fanno?"
+      ],
+      "acceptsEs": [
+        "¡Qué ruido! ¿Qué están haciendo ellos?",
+        "¡Cuánto ruido! ¿Qué están haciendo ellos?",
+        "¡Cuánto ruido! ¿Qué están haciendo?",
+        "¡Qué bulla! ¿Qué están haciendo?",
+        "¡Cuánta bulla! ¿Qué están haciendo?",
+        "¡Qué ruido! ¿Ellos qué están haciendo?",
+        "¡Qué ruido! ¿Qué hacen?"
+      ],
+      "wordIds": ["u01-w17", "u06-w24", "u11-w11", "u21-w11"],
+      "register": "neutral",
+      "noteId": "u21-n1",
+      "traps": [
+        {
+          "it": "Che rumore! Cosa sono facendo?",
+          "noteEs": "«Están haciendo» se dice con stare: stanno facendo."
+        }
+      ]
+    },
+    {
+      "id": "u21-p09",
+      "it": "I vicini stanno facendo il trasloco.",
+      "es": "Los vecinos están haciendo la mudanza.",
+      "acceptsIt": [
+        "I vicini stanno facendo un trasloco.",
+        "I vicini fanno il trasloco.",
+        "I vicini fanno un trasloco.",
+        "I vicini stanno traslocando."
+      ],
+      "acceptsEs": [
+        "Los vecinos están haciendo una mudanza.",
+        "Los vecinos se están mudando.",
+        "Los vecinos se están cambiando de casa.",
+        "Los vecinos se están cambiando.",
+        "Los vecinos están mudándose.",
+        "Los vecinos están cambiándose de casa.",
+        "Los vecinos están de mudanza."
+      ],
+      "wordIds": ["u01-w17", "u11-w11", "u21-w01", "u21-w17"],
+      "register": "neutral",
+      "noteId": "u21-n1",
+      "traps": [
+        {
+          "it": "I vicini stanno facendo la trasloco.",
+          "noteEs": "Trasloco es masculino: il trasloco."
+        }
+      ]
+    },
+    {
+      "id": "u21-p10",
+      "it": "Il campanello non suona, devo bussare.",
+      "es": "El timbre no suena, tengo que golpear la puerta.",
+      "acceptsIt": [
+        "Il campanello non suona, io devo bussare alla porta.",
+        "Il campanello non suona, io devo bussare.",
+        "Il campanello non suona, devo bussare alla porta.",
+        "Il campanello non suona, bisogna bussare.",
+        "Il campanello non funziona, bisogna bussare.",
+        "Il campanello non funziona, io devo bussare.",
+        "Il campanello non funziona, devo bussare."
+      ],
+      "acceptsEs": [
+        "El timbre no suena, yo tengo que golpear la puerta.",
+        "El timbre no suena, yo tengo que golpear.",
+        "El timbre no suena, yo tengo que tocar la puerta.",
+        "El timbre no suena, yo tengo que tocar a la puerta.",
+        "El timbre no suena, yo debo golpear la puerta.",
+        "El timbre no suena, yo debo golpear.",
+        "El timbre no suena, yo debo tocar la puerta.",
+        "El timbre no suena, yo debo tocar a la puerta.",
+        "El timbre no suena, tengo que golpear.",
+        "El timbre no suena, tengo que tocar la puerta.",
+        "El timbre no suena, tengo que tocar a la puerta.",
+        "El timbre no suena, debo golpear la puerta.",
+        "El timbre no suena, debo golpear.",
+        "El timbre no suena, debo tocar la puerta.",
+        "El timbre no suena, debo tocar a la puerta.",
+        "El timbre no suena, hay que golpear la puerta.",
+        "El timbre no suena, hay que golpear.",
+        "El timbre no funciona, yo tengo que golpear la puerta.",
+        "El timbre no funciona, tengo que golpear la puerta."
+      ],
+      "wordIds": ["u01-w36", "u14-w03", "u15-w36", "u21-w15", "u21-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il campanello non suona, devo di bussare.",
+          "noteEs": "Dovere va directo con el infinitivo, sin di: devo bussare."
+        }
+      ]
+    },
+    {
+      "id": "u21-p11",
+      "it": "Domani sera c'è la riunione di condominio.",
+      "es": "Mañana en la noche hay reunión del condominio.",
+      "acceptsIt": [
+        "Domani sera c'è la riunione del condominio.",
+        "Domani sera c'è una riunione di condominio.",
+        "Domani sera c'è una riunione del condominio.",
+        "Domani sera c'è riunione di condominio.",
+        "La riunione di condominio è domani sera.",
+        "C'è la riunione di condominio domani sera.",
+        "C'è una riunione di condominio domani sera.",
+        "C'è riunione di condominio domani sera."
+      ],
+      "acceptsEs": [
+        "Mañana en la noche hay reunión de condominio.",
+        "Mañana en la noche hay reunión del edificio.",
+        "Mañana en la noche hay reunión de la comunidad.",
+        "Mañana en la noche es la reunión del condominio.",
+        "Mañana en la noche es la reunión de condominio.",
+        "Mañana en la noche es la reunión del edificio.",
+        "Mañana en la noche es la reunión de la comunidad.",
+        "Mañana en la noche hay una reunión del condominio.",
+        "Mañana en la noche hay una reunión de condominio.",
+        "Mañana en la noche hay una reunión del edificio.",
+        "Mañana en la noche hay una reunión de la comunidad.",
+        "Mañana por la noche hay reunión del condominio.",
+        "Mañana por la noche es la reunión del condominio.",
+        "Mañana por la noche hay una reunión del condominio.",
+        "La reunión del condominio es mañana en la noche.",
+        "La reunión del edificio es mañana en la noche.",
+        "Hay reunión del condominio mañana en la noche."
+      ],
+      "wordIds": ["u01-w29", "u03-w27", "u03-w29", "u05-w03", "u21-w18", "u21-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Domani sera c'è il riunione di condominio.",
+          "noteEs": "Riunione es femenino, como «reunión»: la riunione."
+        }
+      ]
+    },
+    {
+      "id": "u21-p12",
+      "it": "Di notte voglio silenzio!",
+      "es": "¡De noche quiero silencio!",
+      "acceptsIt": [
+        "Io di notte voglio il silenzio!",
+        "Io di notte voglio silenzio!",
+        "Io la notte voglio il silenzio!",
+        "Io la notte voglio silenzio!",
+        "Di notte voglio il silenzio!",
+        "La notte voglio il silenzio!",
+        "La notte voglio silenzio!",
+        "Di notte io voglio silenzio!",
+        "Io voglio silenzio di notte!",
+        "Io voglio silenzio la notte!",
+        "Voglio silenzio di notte!",
+        "Voglio silenzio la notte!"
+      ],
+      "acceptsEs": [
+        "¡Yo de noche quiero silencio!",
+        "¡Yo en la noche quiero silencio!",
+        "¡Yo por la noche quiero silencio!",
+        "¡En la noche quiero silencio!",
+        "¡Por la noche quiero silencio!",
+        "¡De noche yo quiero silencio!",
+        "¡Yo quiero silencio de noche!",
+        "¡Yo quiero silencio en la noche!",
+        "¡Yo quiero silencio por la noche!",
+        "¡Quiero silencio de noche!",
+        "¡Quiero silencio en la noche!",
+        "¡Quiero silencio por la noche!"
+      ],
+      "wordIds": ["u03-w28", "u14-w02", "u21-w13"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Di notte voglio silencio!",
+          "noteEs": "Silenzio se escribe con z."
+        }
+      ]
+    },
+    {
+      "id": "u21-p13",
+      "it": "Ciao, Marta, come va? Ci sono novità?",
+      "es": "Hola, Marta, ¿cómo te va? ¿Hay novedades?",
+      "acceptsIt": [
+        "Ciao, Marta, come va? Hai novità?",
+        "Ciao, Marta, come va? Tu hai novità?",
+        "Ciao, Marta, come va? C'è qualche novità?",
+        "Ciao, Marta, come ti va? Ci sono novità?",
+        "Ciao, Marta, come va? Novità?"
+      ],
+      "acceptsEs": [
+        "Hola, Marta, ¿cómo te va? ¿Hay alguna novedad?",
+        "Hola, Marta, ¿cómo te va? ¿Alguna novedad?",
+        "Hola, Marta, ¿cómo te va? ¿Tienes novedades?",
+        "Hola, Marta, ¿cómo va? ¿Hay novedades?",
+        "Hola, Marta, ¿cómo va? ¿Hay alguna novedad?",
+        "Hola, Marta, ¿cómo va? ¿Alguna novedad?",
+        "Hola, Marta, ¿cómo va? ¿Tienes novedades?",
+        "Hola, Marta, ¿qué tal? ¿Hay novedades?",
+        "Hola, Marta, ¿qué tal? ¿Hay alguna novedad?",
+        "Hola, Marta, ¿qué tal? ¿Alguna novedad?",
+        "Hola, Marta, ¿qué tal? ¿Tienes novedades?",
+        "Hola, Marta, ¿cómo va todo? ¿Hay novedades?",
+        "Hola, Marta, ¿cómo va todo? ¿Hay alguna novedad?",
+        "Hola, Marta, ¿cómo va todo? ¿Alguna novedad?",
+        "Hola, Marta, ¿cómo va todo? ¿Tienes novedades?",
+        "Hola, Marta, ¿cómo te va? ¿Tú tienes novedades?",
+        "Hola, Marta, ¿cómo te va? ¿Novedades?"
+      ],
+      "wordIds": ["u01-w01", "u01-w27", "u05-w04", "u09-w01", "u21-w28", "u21-w29"],
+      "register": "tu",
+      "noteId": "u21-n2"
+    },
+    {
+      "id": "u21-p14",
+      "it": "Davvero? Ma dai!",
+      "es": "¿De verdad? ¡No me digas!",
+      "acceptsIt": ["Sul serio? Ma dai!", "Veramente? Ma dai!"],
+      "acceptsEs": [
+        "¿De verdad? ¡No te creo!",
+        "¿De verdad? ¡No puede ser!",
+        "¿En serio? ¡No me digas!",
+        "¿En serio? ¡No te creo!",
+        "¿En serio? ¡No puede ser!",
+        "¿De veras? ¡No me digas!",
+        "¿De veras? ¡No te creo!",
+        "¿De veras? ¡No puede ser!"
+      ],
+      "wordIds": ["u21-w21", "u21-w23"],
+      "register": "neutral",
+      "noteId": "u21-n2",
+      "traps": [
+        {
+          "it": "Davero? Ma dai!",
+          "noteEs": "Davvero lleva dos v."
+        }
+      ]
+    },
+    {
+      "id": "u21-p15",
+      "it": "Un nuovo lavoro? Che bello!",
+      "es": "¿Un trabajo nuevo? ¡Qué bueno!",
+      "acceptsIt": ["Un lavoro nuovo? Che bello!"],
+      "acceptsEs": [
+        "¿Un trabajo nuevo? ¡Qué lindo!",
+        "¿Un trabajo nuevo? ¡Qué bien!",
+        "¿Un trabajo nuevo? ¡Qué bonito!",
+        "¿Un nuevo trabajo? ¡Qué bueno!",
+        "¿Un nuevo trabajo? ¡Qué lindo!",
+        "¿Un nuevo trabajo? ¡Qué bien!",
+        "¿Un nuevo trabajo? ¡Qué bonito!",
+        "¿Una pega nueva? ¡Qué bueno!",
+        "¿Una pega nueva? ¡Qué lindo!",
+        "¿Una pega nueva? ¡Qué bien!"
+      ],
+      "wordIds": ["u02-w07", "u05-w34", "u11-w35", "u21-w22"],
+      "register": "neutral",
+      "noteId": "u21-n2",
+      "traps": [
+        {
+          "it": "Un nuovo lavoro? Che belo!",
+          "noteEs": "Bello lleva dos l."
+        }
+      ]
+    },
+    {
+      "id": "u21-p16",
+      "it": "Figurati, è un piacere!",
+      "es": "No es nada, ¡es un placer!",
+      "acceptsIt": ["Figurati, è un piacere per me!"],
+      "acceptsEs": [
+        "No es nada, ¡es un gusto!",
+        "Ni lo digas, ¡es un placer!",
+        "Ni lo digas, ¡es un gusto!",
+        "De nada, ¡es un placer!",
+        "De nada, ¡es un gusto!",
+        "Por nada, ¡es un placer!",
+        "Por nada, ¡es un gusto!",
+        "No hay de qué, ¡es un placer!",
+        "No hay de qué, ¡es un gusto!",
+        "No te preocupes, ¡es un placer!",
+        "No te preocupes, ¡es un gusto!",
+        "No es nada, ¡un placer!",
+        "Ni lo digas, ¡un placer!",
+        "De nada, ¡un placer!"
+      ],
+      "wordIds": ["u01-w26", "u01-w29", "u21-w27"],
+      "register": "tu",
+      "noteId": "u21-n2",
+      "traps": [
+        {
+          "it": "Figurati, è un placere!",
+          "noteEs": "«Placer» se dice piacere, con pi-."
+        }
+      ]
+    },
+    {
+      "id": "u21-p17",
+      "it": "A proposito, vieni alla riunione domani?",
+      "es": "A propósito, ¿vienes a la reunión mañana?",
+      "acceptsIt": [
+        "A proposito, tu vieni alla riunione domani?",
+        "A proposito, domani tu vieni alla riunione?",
+        "A proposito, domani vieni alla riunione?",
+        "A proposito, tu domani vieni alla riunione?",
+        "A proposito, vieni domani alla riunione?"
+      ],
+      "acceptsEs": [
+        "A propósito, ¿tú vienes a la reunión mañana?",
+        "A propósito, ¿mañana tú vienes a la reunión?",
+        "A propósito, ¿mañana vienes a la reunión?",
+        "A propósito, ¿tú mañana vienes a la reunión?",
+        "A propósito, ¿vienes mañana a la reunión?",
+        "A propósito, ¿vas a venir a la reunión mañana?",
+        "A propósito, ¿vas a la reunión mañana?"
+      ],
+      "wordIds": ["u03-w29", "u09-w02", "u21-w20", "u21-w30"],
+      "register": "tu",
+      "noteId": "u21-n2",
+      "traps": [
+        {
+          "it": "A proposito, vieni a la riunione domani?",
+          "noteEs": "En italiano, a + la se junta: alla."
+        }
+      ]
+    },
+    {
+      "id": "u21-p18",
+      "it": "Allora a domani! Comunque ti chiamo.",
+      "es": "¡Entonces hasta mañana! De todas maneras te llamo.",
+      "acceptsIt": [
+        "Allora a domani! Comunque ti chiamo io.",
+        "Allora a domani! Comunque io ti chiamo.",
+        "Allora a domani! Io comunque ti chiamo.",
+        "Allora a domani! Ti chiamo comunque.",
+        "Allora a domani! Io ti chiamo comunque.",
+        "A domani, allora! Comunque ti chiamo.",
+        "A domani, allora! Comunque ti chiamo io.",
+        "A domani, allora! Comunque io ti chiamo.",
+        "A domani, allora! Io comunque ti chiamo.",
+        "A domani, allora! Ti chiamo comunque.",
+        "A domani, allora! Io ti chiamo comunque.",
+        "Allora ci vediamo domani! Comunque ti chiamo."
+      ],
+      "acceptsEs": [
+        "¡Entonces hasta mañana! De todas formas te llamo.",
+        "¡Hasta mañana, entonces! De todas maneras te llamo.",
+        "¡Hasta mañana, entonces! De todas formas te llamo.",
+        "¡Entonces nos vemos mañana! De todas maneras te llamo.",
+        "¡Entonces nos vemos mañana! De todas formas te llamo.",
+        "¡Entonces hasta mañana! De todos modos te llamo.",
+        "¡Entonces hasta mañana! Igual te llamo.",
+        "¡Entonces hasta mañana! En todo caso te llamo.",
+        "¡Entonces hasta mañana! De todas maneras yo te llamo.",
+        "¡Entonces hasta mañana! De todas formas yo te llamo.",
+        "¡Entonces hasta mañana! Yo te llamo de todas maneras.",
+        "¡Entonces hasta mañana! Yo te llamo de todas formas.",
+        "¡Entonces hasta mañana! Te llamo de todas maneras.",
+        "¡Entonces hasta mañana! Te llamo de todas formas."
+      ],
+      "wordIds": ["u01-w09", "u03-w29", "u15-w05", "u21-w24", "u21-w26"],
+      "register": "tu",
+      "noteId": "u21-n2",
+      "traps": [
+        {
+          "it": "Allora a domani! Comunque te chiamo.",
+          "noteEs": "Antes del verbo, «te» se dice ti: ti chiamo."
+        }
+      ]
+    },
+    {
+      "id": "u21-p19",
+      "it": "Il proprietario è tranquillo ed educato.",
+      "es": "El dueño es tranquilo y educado.",
+      "acceptsIt": [
+        "Il proprietario è tranquillo e educato.",
+        "Il proprietario è educato e tranquillo.",
+        "Il padrone di casa è tranquillo ed educato.",
+        "Il padrone di casa è tranquillo e educato.",
+        "Il padrone di casa è educato e tranquillo."
+      ],
+      "acceptsEs": [
+        "El dueño es educado y tranquilo.",
+        "El propietario es tranquilo y educado.",
+        "El propietario es educado y tranquilo.",
+        "El dueño de casa es tranquilo y educado.",
+        "El dueño de casa es educado y tranquilo."
+      ],
+      "wordIds": ["u01-w29", "u21-w31", "u21-w32", "u21-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il propietario è tranquillo ed educato.",
+          "noteEs": "Proprietario lleva otra r: pro-prie-ta-rio."
+        }
+      ]
+    },
+    {
+      "id": "u21-p20",
+      "it": "La mia vicina è anziana e un po' curiosa.",
+      "es": "Mi vecina es mayor y un poco curiosa.",
+      "acceptsIt": ["La mia vicina è un po' curiosa e anziana.", "La mia vicina è anziana ed è un po' curiosa."],
+      "acceptsEs": [
+        "Mi vecina es mayor y un poquito curiosa.",
+        "Mi vecina es anciana y un poco curiosa.",
+        "Mi vecina es anciana y un poquito curiosa.",
+        "Mi vecina es una persona mayor y un poco curiosa.",
+        "Mi vecina es una persona mayor y un poquito curiosa.",
+        "Mi vecina es de edad y un poco curiosa.",
+        "Mi vecina es de edad y un poquito curiosa.",
+        "Mi vecina es mayor y algo curiosa.",
+        "Mi vecina es mayor y es un poco curiosa.",
+        "Mi vecina es mayor y un poco copuchenta.",
+        "Mi vecina es anciana y un poco copuchenta."
+      ],
+      "wordIds": ["u01-w29", "u01-w34", "u02-w03", "u21-w01", "u21-w34", "u21-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mia vicina è anziana e un po' curiosa.",
+          "noteEs": "Con «vecina», el posesivo lleva artículo: la mia vicina."
+        }
+      ]
+    },
+    {
+      "id": "u21-p21",
+      "it": "Conosco Bruna, è sempre disponibile.",
+      "es": "Conozco a Bruna, siempre está dispuesta a ayudar.",
+      "acceptsIt": [
+        "Io conosco Bruna, lei è sempre disponibile.",
+        "Io conosco Bruna, è sempre disponibile.",
+        "Conosco Bruna, lei è sempre disponibile."
+      ],
+      "acceptsEs": [
+        "Yo conozco a Bruna, ella siempre está dispuesta a ayudar.",
+        "Yo conozco a Bruna, ella siempre está disponible.",
+        "Yo conozco a Bruna, ella siempre está dispuesta.",
+        "Yo conozco a Bruna, siempre está dispuesta a ayudar.",
+        "Yo conozco a Bruna, siempre está disponible.",
+        "Yo conozco a Bruna, siempre está dispuesta.",
+        "Conozco a Bruna, ella siempre está dispuesta a ayudar.",
+        "Conozco a Bruna, ella siempre está disponible.",
+        "Conozco a Bruna, ella siempre está dispuesta.",
+        "Conozco a Bruna, siempre está disponible.",
+        "Conozco a Bruna, siempre está dispuesta.",
+        "Yo conozco a Bruna, ella está siempre dispuesta a ayudar.",
+        "Yo conozco a Bruna, ella está siempre disponible.",
+        "Yo conozco a Bruna, está siempre dispuesta a ayudar.",
+        "Yo conozco a Bruna, está siempre disponible.",
+        "Conozco a Bruna, ella está siempre dispuesta a ayudar.",
+        "Conozco a Bruna, ella está siempre disponible.",
+        "Conozco a Bruna, está siempre dispuesta a ayudar.",
+        "Conozco a Bruna, está siempre disponible."
+      ],
+      "wordIds": ["u01-w29", "u02-w38", "u15-w02", "u21-w33"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Conosco a Bruna, è sempre disponibile.",
+          "noteEs": "En italiano, a quien conoces va sin a: conosco Bruna."
+        }
+      ]
+    },
+    {
+      "id": "u21-p22",
+      "it": "Siamo vicine, diamoci del tu!",
+      "es": "Somos vecinas, ¡tratémonos de tú!",
+      "acceptsIt": [
+        "Noi siamo vicine, diamoci del tu!",
+        "Noi siamo vicine di casa, possiamo darci del tu!",
+        "Noi siamo vicine, possiamo darci del tu!",
+        "Siamo vicine di casa, possiamo darci del tu!",
+        "Siamo vicine, possiamo darci del tu!"
+      ],
+      "acceptsEs": [
+        "Nosotras somos vecinas, ¡tratémonos de tú!",
+        "Nosotras somos vecinas, ¡tuteémonos!",
+        "Nosotras somos vecinas, ¡podemos tratarnos de tú!",
+        "Nosotras somos vecinas, ¡podemos tutearnos!",
+        "Somos vecinas, ¡tuteémonos!",
+        "Somos vecinas, ¡podemos tratarnos de tú!",
+        "Somos vecinas, ¡podemos tutearnos!"
+      ],
+      "wordIds": ["u01-w19", "u02-w32", "u21-w01", "u21-w39"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Siamo vicine, diamoci di tu!",
+          "noteEs": "«Tratarse de tú» es darsi del tu, con del."
+        }
+      ]
+    },
+    {
+      "id": "u21-p23",
+      "it": "Chiacchierare con Lei è sempre un piacere.",
+      "es": "Conversar con usted siempre es un placer.",
+      "acceptsIt": [
+        "Chiacchierare con Lei è sempre piacevole.",
+        "Chiacchierare con Lei è sempre bello.",
+        "È sempre un piacere chiacchierare con Lei."
+      ],
+      "acceptsEs": [
+        "Conversar con usted siempre es un gusto.",
+        "Conversar con usted es siempre un placer.",
+        "Conversar con usted es siempre un gusto.",
+        "Charlar con usted siempre es un placer.",
+        "Charlar con usted siempre es un gusto.",
+        "Charlar con usted es siempre un placer.",
+        "Charlar con usted es siempre un gusto.",
+        "Siempre es un placer conversar con usted.",
+        "Siempre es un placer charlar con usted.",
+        "Siempre es un gusto conversar con usted.",
+        "Siempre es un gusto charlar con usted.",
+        "Es siempre un placer conversar con usted.",
+        "Es siempre un placer charlar con usted.",
+        "Es siempre un gusto conversar con usted.",
+        "Es siempre un gusto charlar con usted.",
+        "Conversar con Ud. siempre es un placer.",
+        "Conversar con Ud. siempre es un gusto.",
+        "Conversar con Ud. es siempre un placer.",
+        "Conversar con Ud. es siempre un gusto.",
+        "Charlar con Ud. siempre es un placer.",
+        "Charlar con Ud. siempre es un gusto.",
+        "Charlar con Ud. es siempre un placer.",
+        "Charlar con Ud. es siempre un gusto.",
+        "Siempre es un placer conversar con Ud.",
+        "Siempre es un placer charlar con Ud.",
+        "Siempre es un gusto conversar con Ud.",
+        "Siempre es un gusto charlar con Ud.",
+        "Es siempre un placer conversar con Ud.",
+        "Es siempre un placer charlar con Ud.",
+        "Es siempre un gusto conversar con Ud.",
+        "Es siempre un gusto charlar con Ud."
+      ],
+      "wordIds": ["u01-w16", "u01-w26", "u01-w29", "u02-w38", "u21-w38"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Chiachierare con Lei è sempre un piacere.",
+          "noteEs": "Lleva dos c en el medio: chiac-chie-ra-re."
+        }
+      ]
+    },
+    {
+      "id": "u21-p24",
+      "it": "L'amministratore è giovane e un po' antipatico.",
+      "es": "El administrador es joven y un poco antipático.",
+      "acceptsIt": [
+        "L'amministratore è giovane ed è un po' antipatico.",
+        "L'amministratore è un po' antipatico e giovane."
+      ],
+      "acceptsEs": [
+        "El administrador es joven y un poco pesado.",
+        "El administrador es joven y un poquito antipático.",
+        "El administrador es joven y un poquito pesado.",
+        "El administrador es joven y algo antipático.",
+        "El administrador es joven y algo pesado.",
+        "El administrador es joven y es un poco antipático."
+      ],
+      "wordIds": ["u01-w29", "u01-w34", "u21-w19", "u21-w35", "u21-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il amministratore è giovane e un po' antipatico.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'amministratore."
+        }
+      ]
+    },
+    {
+      "id": "u21-p25",
+      "it": "Stiamo chiacchierando in cortile.",
+      "es": "Estamos conversando en el patio.",
+      "acceptsIt": [
+        "Noi stiamo chiacchierando in cortile.",
+        "Noi stiamo chiacchierando nel cortile.",
+        "Noi stiamo parlando in cortile.",
+        "Noi stiamo parlando nel cortile.",
+        "Stiamo chiacchierando nel cortile.",
+        "Stiamo parlando in cortile.",
+        "Stiamo parlando nel cortile.",
+        "Noi stiamo facendo due chiacchiere in cortile.",
+        "Stiamo facendo due chiacchiere in cortile."
+      ],
+      "acceptsEs": [
+        "Nosotras estamos conversando en el patio.",
+        "Nosotras estamos charlando en el patio.",
+        "Nosotros estamos conversando en el patio.",
+        "Nosotros estamos charlando en el patio.",
+        "Estamos charlando en el patio."
+      ],
+      "wordIds": ["u01-w17", "u21-w06", "u21-w38"],
+      "register": "neutral",
+      "noteId": "u21-n1",
+      "traps": [
+        {
+          "it": "Siamo chiacchierando in cortile.",
+          "noteEs": "«Estamos conversando» se dice con stare: stiamo chiacchierando."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u21-d",
+    "titleEs": "Ruidos en el edificio",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno, signora Bruna! Come sta?",
+        "es": "Buenos días, señora Bruna. ¿Cómo está?"
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Bene, grazie! Ma cos'è questo rumore?",
+        "es": "Bien, gracias. Pero ¿qué es este ruido?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Al primo piano stanno facendo un trasloco.",
+        "es": "En el segundo piso están haciendo una mudanza."
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Davvero? E chi viene ad abitare lì?",
+        "es": "¿De verdad? ¿Y quién viene a vivir ahí?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Una donna giovane, con un cane. È molto simpatica.",
+        "es": "Una mujer joven, con un perro. Es muy simpática."
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Che bello! Ma l'ascensore è occupato, e la mia borsa è pesante.",
+        "es": "¡Qué bueno! Pero el ascensor está ocupado, y mi bolso está pesado."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Porto io la borsa, signora. Saliamo a piedi!",
+        "es": "Yo le llevo el bolso, señora. ¡Subamos a pie!"
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Grazie, Elena! Siamo vicine: diamoci del tu!",
+        "es": "¡Gracias, Elena! Somos vecinas: ¡tratémonos de tú!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene! Allora, Bruna, hai tempo per un caffè?",
+        "es": "¡Bueno! Entonces, Bruna, ¿tienes tiempo para un café?"
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Certo! Così chiacchieriamo un po'.",
+        "es": "¡Claro! Así conversamos un poco."
+      }
+    ],
+    "questions": [
+      {
+        "id": "u21-q1",
+        "promptEs": "¿Por qué hay ruido en el edificio?",
+        "options": ["Alguien escucha música", "Hay una reunión", "Hay una mudanza"],
+        "answer": 2
+      },
+      {
+        "id": "u21-q2",
+        "promptEs": "¿Quién viene a vivir al segundo piso?",
+        "options": ["Una mujer joven con un perro", "El administrador", "Una amiga de Elena"],
+        "answer": 0
+      },
+      {
+        "id": "u21-q3",
+        "promptEs": "¿Qué hace Elena por Bruna?",
+        "options": ["Le abre la puerta", "Le lleva el bolso", "Le llama el ascensor"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u21-n1",
+      "titleEs": "Stare y el gerundio: sto cucinando",
+      "bodyEs": "Para lo que pasa justo ahora se usa stare con el gerundio: sto cucinando, stai cucinando, sta cucinando, stiamo cucinando, state cucinando, stanno cucinando. No va con essere. Los verbos en -are normalmente terminan en -ando, como salutando, y los demás, en -endo: leggendo, dormendo. Fare es irregular: facendo. También se oye mucho el presente solo: cosa fai? puede ser «¿qué estás haciendo?».",
+      "examples": [
+        {
+          "it": "Cosa stai facendo?",
+          "es": "¿Qué estás haciendo?"
+        },
+        {
+          "it": "Sto cucinando il pesce.",
+          "es": "Estoy cocinando el pescado."
+        },
+        {
+          "it": "Il cane sta dormendo.",
+          "es": "El perro está durmiendo."
+        }
+      ]
+    },
+    {
+      "id": "u21-n2",
+      "titleEs": "Para seguir la charla: davvero?, che bello!",
+      "bodyEs": "Davvero? y ma dai! muestran sorpresa; ma dai! es más de confianza. Che bello! celebra algo bueno. Infatti confirma lo que se acaba de decir. Allora retoma o cierra un tema, como «entonces»; comunque, como «de todas maneras», vuelve a lo principal, y a proposito engancha con algo que se dijo. Figurati responde a un grazie de alguien a quien tratas de tu; con Lei se dice si figuri.",
+      "examples": [
+        {
+          "it": "Hai un nuovo cane? Che bello!",
+          "es": "¿Tienes un perro nuevo? ¡Qué lindo!"
+        },
+        {
+          "it": "È tardi. — Infatti, ho sonno!",
+          "es": "Es tarde. —Así es, ¡tengo sueño!"
+        },
+        {
+          "it": "Grazie, Anna! — Figurati!",
+          "es": "¡Gracias, Anna! —¡No es nada!"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u21-l1",
+      "kind": "content",
+      "wordIds": [
+        "u21-w01",
+        "u21-w02",
+        "u21-w03",
+        "u21-w04",
+        "u21-w05",
+        "u21-w06",
+        "u21-w07",
+        "u21-w08",
+        "u21-w09",
+        "u21-w10"
+      ],
+      "phraseIds": ["u21-p01", "u21-p02", "u21-p03", "u21-p04", "u21-p05", "u21-p06"],
+      "noteIds": ["u21-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u21-l2",
+      "kind": "content",
+      "wordIds": [
+        "u21-w11",
+        "u21-w12",
+        "u21-w13",
+        "u21-w14",
+        "u21-w15",
+        "u21-w16",
+        "u21-w17",
+        "u21-w18",
+        "u21-w19",
+        "u21-w20"
+      ],
+      "phraseIds": ["u21-p07", "u21-p08", "u21-p09", "u21-p10", "u21-p11", "u21-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u21-l3",
+      "kind": "content",
+      "wordIds": [
+        "u21-w21",
+        "u21-w22",
+        "u21-w23",
+        "u21-w24",
+        "u21-w25",
+        "u21-w26",
+        "u21-w27",
+        "u21-w28",
+        "u21-w29",
+        "u21-w30"
+      ],
+      "phraseIds": ["u21-p13", "u21-p14", "u21-p15", "u21-p16", "u21-p17", "u21-p18"],
+      "noteIds": ["u21-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u21-l4",
+      "kind": "content",
+      "wordIds": [
+        "u21-w31",
+        "u21-w32",
+        "u21-w33",
+        "u21-w34",
+        "u21-w35",
+        "u21-w36",
+        "u21-w37",
+        "u21-w38",
+        "u21-w39",
+        "u21-w40"
+      ],
+      "phraseIds": ["u21-p19", "u21-p20", "u21-p21", "u21-p22", "u21-p23", "u21-p24", "u21-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u21-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u01-w17": ["stai", "sta", "stiamo", "stanno"],
+    "u11-w11": ["facendo"],
+    "u11-w14": ["cucinando"],
+    "u11-w29": ["dormendo"],
+    "u10-w11": ["saliamo"]
+  }
+}

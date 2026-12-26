@@ -6,27 +6,54 @@ import { SPEAK_ATTEMPTS } from '../src/engine/spoken';
 
 type How = 'right' | 'wrong';
 
+declare global {
+  interface Window {
+    spoken?: string[]; // lo que se le mandó decir a la voz simulada del teléfono
+  }
+}
+
+/**
+ * Un teléfono con una sola voz, la de ese idioma; lo que dice queda en `window.spoken`. El Chrome de las pruebas puede no
+ * traer voces, o traer las del computador: así todas corren igual. Se llama antes de la primera visita.
+ */
+export async function phoneVoice(page: Page, lang = 'it-IT'): Promise<void> {
+  await page.addInitScript((voiceLang) => {
+    const spoken: string[] = [];
+    class Utterance extends EventTarget {
+      constructor(readonly text: string) {
+        super();
+      }
+    }
+    const synthesis = Object.assign(new EventTarget(), {
+      getVoices: () => [{ lang: voiceLang, name: voiceLang, localService: true }],
+      cancel: () => {},
+      speak: (utterance: Utterance) => {
+        spoken.push(utterance.text);
+        setTimeout(() => utterance.dispatchEvent(new Event('end')), 0);
+      },
+    });
+    Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: synthesis });
+    Object.assign(window, { SpeechSynthesisUtterance: Utterance, spoken });
+  }, lang);
+}
+
 // Sin voz que reconocer, `listenOnce` responde a más tardar a los 8 segundos.
 const SPEAK_TIMEOUT_MS = 15_000;
 
 const button = (scope: Page | Locator, name: string) => scope.getByRole('button', { name, exact: true });
 
-// Una nota trae "Entendido"; un ejercicio, "Comprobar", o "Hablar" el de decir la frase.
-const lessonShown = (page: Page) =>
-  expect(page.getByRole('button', { name: /^(Entendido|Comprobar|Hablar)$/ })).toBeVisible();
+// Una nota trae "Entendido"; un ejercicio, "Comprobar", o el de decir la frase, "Hablar" o "Todavía no".
+export const lessonShown = (page: Page) =>
+  expect(page.getByRole('button', { name: /^(Entendido|Comprobar|Hablar|Todavía no)$/ })).toBeVisible();
 
-/** Recorre la bienvenida y deja apagados escuchar y hablar: así no se depende de la voz ni del micrófono. */
+/**
+ * Recorre la bienvenida y deja escuchar encendido y hablar apagado. No toca "No", porque apaga escuchar solo si el
+ * audio alcanzó a sonar antes del toque, y eso es una carrera. La prueba que necesite escuchar apagado siembra el estado
+ * con `seedState`.
+ */
 export async function finishWelcome(page: Page): Promise<void> {
-  await button(page, 'Empezar').click();
-  await button(page, 'Seguir').click();
-  await button(page, 'No').click();
-  const notNow = button(page, 'Ahora no');
-  const done = button(page, 'Listo');
-  // Sin reconocimiento de voz no hay "Ahora no": el paso ofrece "Listo" de inmediato.
-  await expect(notNow.or(done)).toBeVisible();
-  if (await notNow.isVisible()) await notNow.click();
-  await done.click();
-  await expect(page.getByRole('link', { name: 'Aprender' })).toBeVisible();
+  for (const name of ['Empezar', 'Seguir', 'Sí', 'Ahora no', 'Listo']) await button(page, name).click();
+  await expect(page.getByRole('link', { name: 'Casa' })).toHaveAttribute('aria-current', 'page');
 }
 
 /** Responde el ejercicio a la vista, pasando antes las notas que haya, y sigue. */
@@ -116,7 +143,8 @@ export async function seedState(page: Page, state: unknown, origin = ''): Promis
   );
 }
 
-async function respond(page: Page, exercise: Exercise, how: How): Promise<void> {
+/** Responde un ejercicio sin comprobarlo ni seguir. */
+export async function respond(page: Page, exercise: Exercise, how: How): Promise<void> {
   const right = how === 'right';
   switch (exercise.kind) {
     case 'choose':
@@ -172,6 +200,13 @@ function spare({ tokens, solution }: Extract<Exercise, { kind: 'order' }>): stri
 /** En un navegador automatizado no hay voz que reconocer: intenta hasta que se sigue sin que cuente como error. */
 async function sayIt(page: Page): Promise<void> {
   const skipped = page.getByText('Sigamos. Esto no cuenta como error.');
+  // En «escucha y repite» no se intenta: ella se marca.
+  const notYet = button(page, 'Todavía no');
+  if (await notYet.isVisible()) {
+    await notYet.click();
+    await expect(skipped).toBeVisible();
+    return;
+  }
   const talk = page.getByRole('button', { name: 'Hablar', exact: true, disabled: false });
   for (let attempt = 0; attempt < SPEAK_ATTEMPTS && !(await skipped.isVisible()); attempt++) {
     await talk.click();

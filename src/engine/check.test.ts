@@ -1,6 +1,7 @@
 import { expect, test } from 'vitest';
 import { buildLexicon, checkText } from './check';
 import { normalize, tokens } from './normalize';
+import type { Trap } from '../content/schema';
 import { makeUnit } from '../test/fixtures';
 
 const LEX = new Set(['parlo', 'parla', 'porta', 'posta', 'casa', 'cosa', 'cassa', 'buongiorno', 'perche', "l'acqua"]);
@@ -225,4 +226,32 @@ test("la regla de po' no toca ninguna otra palabra", () => {
   }
   // En español no hay tal regla.
   expect(es('un po', ["un po'"])).toEqual({ result: 'wrong', expected: "un po'" });
+});
+
+const TRAPS = [{ it: 'Ho andata al mercato.', noteEs: 'Andare va con essere.' }];
+const verdict = (input: string, traps?: Trap[]) =>
+  checkText(input, ['Sono andata al mercato.'], 'it', new Set(), traps);
+test('una trampa se marca mal y explica por qué', () => {
+  expect(verdict('ho andata al mercato', TRAPS)).toEqual({
+    result: 'wrong',
+    expected: 'Sono andata al mercato.',
+    note: 'Andare va con essere.',
+  });
+});
+test('otra respuesta mala, una buena o no tener trampas no llevan explicación', () => {
+  expect(verdict('Vado al mercato', TRAPS)).not.toHaveProperty('note');
+  expect(verdict('sono andata al mercato', TRAPS)).toEqual({ result: 'correct', expected: 'Sono andata al mercato.' });
+  expect(verdict('ho andata al mercato')).not.toHaveProperty('note');
+});
+test('la trampa le gana a la explicación de la consonante doble', () => {
+  expect(checkText('late', ['latte'], 'it', new Set(), [{ it: 'late', noteEs: 'Con dos t.' }])).toMatchObject({
+    result: 'wrong',
+    note: 'Con dos t.',
+  });
+});
+test('la trampa se reconoce aunque le falten las tildes', () => {
+  expect(checkText('e li', ['È qui'], 'it', new Set(), [{ it: 'È lì', noteEs: 'Aquí es qui.' }])).toMatchObject({
+    result: 'wrong',
+    note: 'Aquí es qui.',
+  });
 });

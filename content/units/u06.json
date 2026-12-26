@@ -1,0 +1,1147 @@
+{
+  "id": "u06",
+  "stage": 2,
+  "order": 6,
+  "titleEs": "El mercado y el almacén",
+  "titleIt": "Al mercato",
+  "situationEs": "Compras fruta y verdura por peso.",
+  "words": [
+    {
+      "id": "u06-w01",
+      "it": "vorrei",
+      "es": "quisiera",
+      "pos": "verb",
+      "noteId": "u06-n1"
+    },
+    {
+      "id": "u06-w02",
+      "it": "chilo",
+      "es": "kilo",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u06-n1",
+      "forms": ["chili"]
+    },
+    {
+      "id": "u06-w03",
+      "it": "mezzo",
+      "es": "medio",
+      "pos": "adj"
+    },
+    {
+      "id": "u06-w04",
+      "it": "etto",
+      "es": "cien gramos",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u06-n1",
+      "forms": ["etti"]
+    },
+    {
+      "id": "u06-w05",
+      "it": "mela",
+      "es": "manzana",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["mele"]
+    },
+    {
+      "id": "u06-w06",
+      "it": "pera",
+      "es": "pera",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["pere"]
+    },
+    {
+      "id": "u06-w07",
+      "it": "arancia",
+      "es": "naranja (fruta)",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["arance"]
+    },
+    {
+      "id": "u06-w08",
+      "it": "limone",
+      "es": "limón",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u06-w09",
+      "it": "pesca",
+      "es": "durazno",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["pesche"]
+    },
+    {
+      "id": "u06-w10",
+      "it": "fragola",
+      "es": "frutilla",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["fragole"]
+    },
+    {
+      "id": "u06-w11",
+      "it": "frutta",
+      "es": "fruta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u06-w12",
+      "it": "verdura",
+      "es": "verdura",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u06-w13",
+      "it": "pomodoro",
+      "es": "tomate",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["pomodori"]
+    },
+    {
+      "id": "u06-w14",
+      "it": "patata",
+      "es": "papa",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["patate"]
+    },
+    {
+      "id": "u06-w15",
+      "it": "cipolla",
+      "es": "cebolla",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u06-w16",
+      "it": "aglio",
+      "es": "ajo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u06-w17",
+      "it": "carota",
+      "es": "zanahoria",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u06-w18",
+      "it": "insalata",
+      "es": "ensalada, lechuga",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u06-w19",
+      "it": "zucchina",
+      "es": "zapallo italiano",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["zucchine"]
+    },
+    {
+      "id": "u06-w20",
+      "it": "uovo",
+      "es": "huevo",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["uova"]
+    },
+    {
+      "id": "u06-w21",
+      "it": "bere",
+      "es": "beber",
+      "pos": "verb",
+      "noteId": "u06-n2",
+      "forms": ["bevi", "beviamo"]
+    },
+    {
+      "id": "u06-w22",
+      "it": "vendere",
+      "es": "vender",
+      "pos": "verb",
+      "noteId": "u06-n2",
+      "forms": ["vende", "vendono"]
+    },
+    {
+      "id": "u06-w23",
+      "it": "scegliere",
+      "es": "elegir",
+      "pos": "verb",
+      "noteId": "u06-n2",
+      "forms": ["scelgo", "scegli"]
+    },
+    {
+      "id": "u06-w24",
+      "it": "cosa",
+      "es": "cosa, qué",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u06-w25",
+      "it": "chiedere",
+      "es": "pedir, preguntar",
+      "pos": "verb",
+      "noteId": "u06-n2",
+      "forms": ["chiedo"]
+    },
+    {
+      "id": "u06-w26",
+      "it": "vedere",
+      "es": "ver",
+      "pos": "verb",
+      "noteId": "u06-n2"
+    },
+    {
+      "id": "u06-w27",
+      "it": "mercato",
+      "es": "mercado, feria",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u06-w28",
+      "it": "bancarella",
+      "es": "puesto (de feria)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u06-w29",
+      "it": "quale",
+      "es": "cuál",
+      "pos": "other"
+    },
+    {
+      "id": "u06-w30",
+      "it": "perché",
+      "es": "por qué, porque",
+      "pos": "other"
+    },
+    {
+      "id": "u06-w31",
+      "it": "quanto costa?",
+      "es": "¿cuánto cuesta?",
+      "pos": "expr",
+      "forms": ["quanto costano"]
+    },
+    {
+      "id": "u06-w32",
+      "it": "fresco",
+      "es": "fresco",
+      "pos": "adj"
+    },
+    {
+      "id": "u06-w33",
+      "it": "maturo",
+      "es": "maduro",
+      "pos": "adj",
+      "forms": ["mature"]
+    },
+    {
+      "id": "u06-w34",
+      "it": "caro",
+      "es": "caro, querido",
+      "pos": "adj"
+    },
+    {
+      "id": "u06-w35",
+      "it": "troppo",
+      "es": "demasiado",
+      "pos": "adv"
+    },
+    {
+      "id": "u06-w36",
+      "it": "più",
+      "es": "más",
+      "pos": "adv"
+    },
+    {
+      "id": "u06-w37",
+      "it": "meno",
+      "es": "menos",
+      "pos": "adv"
+    },
+    {
+      "id": "u06-w38",
+      "it": "tutto",
+      "es": "todo",
+      "pos": "other"
+    },
+    {
+      "id": "u06-w39",
+      "it": "di stagione",
+      "es": "de temporada",
+      "pos": "expr"
+    },
+    {
+      "id": "u06-w40",
+      "it": "buona giornata",
+      "es": "que tenga un buen día",
+      "pos": "expr"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u06-p01",
+      "it": "Vorrei un chilo di mele, per favore.",
+      "es": "Quisiera un kilo de manzanas, por favor.",
+      "acceptsIt": [
+        "Io vorrei un chilo di mele, per favore.",
+        "Per favore, vorrei un chilo di mele.",
+        "Per favore, io vorrei un chilo di mele."
+      ],
+      "acceptsEs": [
+        "Yo quisiera un kilo de manzanas, por favor.",
+        "Querría un kilo de manzanas, por favor.",
+        "Yo querría un kilo de manzanas, por favor.",
+        "Por favor, quisiera un kilo de manzanas.",
+        "Por favor, yo quisiera un kilo de manzanas.",
+        "Por favor, querría un kilo de manzanas.",
+        "Por favor, yo querría un kilo de manzanas."
+      ],
+      "wordIds": ["u01-w21", "u06-w01", "u06-w02", "u06-w05"],
+      "register": "lei",
+      "noteId": "u06-n1",
+      "traps": [
+        {
+          "it": "Vorrei un chilo mele, per favore.",
+          "noteEs": "Entre la cantidad y el producto va di: un chilo di mele."
+        }
+      ]
+    },
+    {
+      "id": "u06-p02",
+      "it": "Mezzo chilo di pesche, grazie.",
+      "es": "Medio kilo de duraznos, gracias.",
+      "acceptsIt": ["Un mezzo chilo di pesche, grazie.", "Grazie, mezzo chilo di pesche."],
+      "acceptsEs": ["Medio kilo de melocotones, gracias.", "Gracias, medio kilo de duraznos."],
+      "wordIds": ["u01-w06", "u06-w02", "u06-w03", "u06-w09"],
+      "register": "neutral",
+      "noteId": "u06-n1",
+      "traps": [
+        {
+          "it": "Mezzo chilo pesche, grazie.",
+          "noteEs": "Entre la cantidad y el producto va di: mezzo chilo di pesche."
+        }
+      ]
+    },
+    {
+      "id": "u06-p03",
+      "it": "Tre etti di fragole, per favore.",
+      "es": "Trescientos gramos de frutillas, por favor.",
+      "acceptsIt": [
+        "3 etti di fragole, per favore.",
+        "Per favore, tre etti di fragole.",
+        "Per favore, 3 etti di fragole.",
+        "Trecento grammi di fragole, per favore.",
+        "300 grammi di fragole, per favore."
+      ],
+      "acceptsEs": [
+        "Trescientos gramos de fresas, por favor.",
+        "300 gramos de frutillas, por favor.",
+        "300 gramos de fresas, por favor.",
+        "Por favor, trescientos gramos de frutillas.",
+        "Por favor, trescientos gramos de fresas.",
+        "Por favor, 300 gramos de frutillas.",
+        "Por favor, 300 gramos de fresas."
+      ],
+      "wordIds": ["u01-w21", "u03-w04", "u06-w04", "u06-w10"],
+      "register": "neutral",
+      "noteId": "u06-n1",
+      "traps": [
+        {
+          "it": "Tre etto di fragole, per favore.",
+          "noteEs": "Con tre, la medida va en plural: tre etti."
+        }
+      ]
+    },
+    {
+      "id": "u06-p04",
+      "it": "Vorrei due chili di arance.",
+      "es": "Quisiera dos kilos de naranjas.",
+      "acceptsIt": [
+        "Vorrei due chili d'arance.",
+        "Vorrei 2 chili di arance.",
+        "Vorrei 2 chili d'arance.",
+        "Io vorrei due chili di arance.",
+        "Io vorrei due chili d'arance.",
+        "Io vorrei 2 chili di arance.",
+        "Io vorrei 2 chili d'arance."
+      ],
+      "acceptsEs": [
+        "Quisiera 2 kilos de naranjas.",
+        "Yo quisiera dos kilos de naranjas.",
+        "Yo quisiera 2 kilos de naranjas.",
+        "Querría dos kilos de naranjas.",
+        "Querría 2 kilos de naranjas.",
+        "Yo querría dos kilos de naranjas.",
+        "Yo querría 2 kilos de naranjas."
+      ],
+      "wordIds": ["u03-w03", "u06-w01", "u06-w02", "u06-w07"],
+      "register": "lei",
+      "noteId": "u06-n1",
+      "traps": [
+        {
+          "it": "Vorrei due chilo di arance.",
+          "noteEs": "Con due, la medida va en plural: due chili."
+        }
+      ]
+    },
+    {
+      "id": "u06-p05",
+      "it": "Un limone e una pera, per favore.",
+      "es": "Un limón y una pera, por favor.",
+      "acceptsIt": ["Una pera e un limone, per favore.", "Per favore, un limone e una pera."],
+      "acceptsEs": ["Una pera y un limón, por favor.", "Por favor, un limón y una pera."],
+      "wordIds": ["u01-w21", "u06-w06", "u06-w08"],
+      "register": "neutral"
+    },
+    {
+      "id": "u06-p06",
+      "it": "La pesca è buona, la mela no.",
+      "es": "El durazno está rico, la manzana no.",
+      "acceptsIt": ["La pesca è buona, ma la mela no.", "La pesca è buona, invece la mela no."],
+      "acceptsEs": [
+        "El durazno está rico, pero la manzana no.",
+        "El durazno es rico, la manzana no.",
+        "El durazno es rico, pero la manzana no.",
+        "El durazno está bueno, la manzana no.",
+        "El durazno está bueno, pero la manzana no.",
+        "El durazno es bueno, la manzana no.",
+        "El durazno es bueno, pero la manzana no.",
+        "El melocotón está rico, la manzana no."
+      ],
+      "wordIds": ["u01-w29", "u04-w12", "u04-w39", "u06-w05", "u06-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il pesca è buona, la mela no.",
+          "noteEs": "Pesca es femenino en italiano: la pesca."
+        }
+      ]
+    },
+    {
+      "id": "u06-p07",
+      "it": "La frutta è qui, la verdura è lì.",
+      "es": "La fruta está aquí, la verdura está ahí.",
+      "acceptsIt": [
+        "La frutta è qui, la verdura è là.",
+        "La frutta è qui, la verdura lì.",
+        "La frutta è qui, la verdura là.",
+        "La frutta è qua, la verdura è lì.",
+        "La frutta è qua, la verdura è là.",
+        "La frutta è qua, la verdura lì.",
+        "La frutta è qua, la verdura là.",
+        "La frutta è qui e la verdura è lì."
+      ],
+      "acceptsEs": [
+        "La fruta está aquí, la verdura está allí.",
+        "La fruta está aquí, la verdura está allá.",
+        "La fruta está aquí, la verdura ahí.",
+        "La fruta está aquí, la verdura allí.",
+        "La fruta está aquí, la verdura allá.",
+        "La fruta está aquí y la verdura está ahí.",
+        "La fruta está aquí y la verdura está allí.",
+        "La fruta está aquí y la verdura está allá.",
+        "La fruta está acá, la verdura está ahí.",
+        "La fruta está acá, la verdura está allí.",
+        "La fruta está acá, la verdura está allá.",
+        "La fruta está acá, la verdura ahí.",
+        "La fruta está acá, la verdura allí.",
+        "La fruta está acá, la verdura allá.",
+        "La fruta está acá y la verdura está ahí.",
+        "La fruta está acá y la verdura está allí.",
+        "La fruta está acá y la verdura está allá."
+      ],
+      "wordIds": ["u01-w29", "u05-w16", "u05-w17", "u06-w11", "u06-w12"],
+      "register": "neutral"
+    },
+    {
+      "id": "u06-p08",
+      "it": "Vorrei un chilo di pomodori e una cipolla.",
+      "es": "Quisiera un kilo de tomates y una cebolla.",
+      "acceptsIt": [
+        "Io vorrei un chilo di pomodori e una cipolla.",
+        "Vorrei una cipolla e un chilo di pomodori.",
+        "Io vorrei una cipolla e un chilo di pomodori."
+      ],
+      "acceptsEs": [
+        "Yo quisiera un kilo de tomates y una cebolla.",
+        "Querría un kilo de tomates y una cebolla.",
+        "Yo querría un kilo de tomates y una cebolla.",
+        "Quisiera una cebolla y un kilo de tomates.",
+        "Yo quisiera una cebolla y un kilo de tomates."
+      ],
+      "wordIds": ["u06-w01", "u06-w02", "u06-w13", "u06-w15"],
+      "register": "lei",
+      "noteId": "u06-n1",
+      "traps": [
+        {
+          "it": "Vorrei un chilo pomodori e una cipolla.",
+          "noteEs": "Entre la cantidad y el producto va di: un chilo di pomodori."
+        }
+      ]
+    },
+    {
+      "id": "u06-p09",
+      "it": "Due chili di patate, per favore.",
+      "es": "Dos kilos de papas, por favor.",
+      "acceptsIt": [
+        "2 chili di patate, per favore.",
+        "Per favore, due chili di patate.",
+        "Per favore, 2 chili di patate."
+      ],
+      "acceptsEs": [
+        "Dos kilos de papa, por favor.",
+        "2 kilos de papas, por favor.",
+        "2 kilos de papa, por favor.",
+        "Por favor, dos kilos de papas.",
+        "Por favor, 2 kilos de papas."
+      ],
+      "wordIds": ["u01-w21", "u03-w03", "u06-w02", "u06-w14"],
+      "register": "neutral",
+      "noteId": "u06-n1",
+      "traps": [
+        {
+          "it": "Due chilo di patate, per favore.",
+          "noteEs": "Con due, la medida va en plural: due chili."
+        }
+      ]
+    },
+    {
+      "id": "u06-p10",
+      "it": "Una carota e un po' d'insalata.",
+      "es": "Una zanahoria y un poco de lechuga.",
+      "acceptsIt": [
+        "Una carota e un po' di insalata.",
+        "Un po' d'insalata e una carota.",
+        "Un po' di insalata e una carota."
+      ],
+      "acceptsEs": [
+        "Una zanahoria y un poco de ensalada.",
+        "Una zanahoria y un poquito de lechuga.",
+        "Una zanahoria y un poquito de ensalada.",
+        "Un poco de lechuga y una zanahoria.",
+        "Un poco de ensalada y una zanahoria."
+      ],
+      "wordIds": ["u01-w34", "u06-w17", "u06-w18"],
+      "register": "neutral"
+    },
+    {
+      "id": "u06-p11",
+      "it": "C'è l'aglio, ma non c'è la cipolla.",
+      "es": "Hay ajo, pero no hay cebolla.",
+      "acceptsIt": [
+        "C'è l'aglio, ma non c'è cipolla.",
+        "C'è aglio, ma non c'è la cipolla.",
+        "C'è aglio, ma non c'è cipolla.",
+        "C'è l'aglio, però non c'è la cipolla.",
+        "C'è l'aglio, ma la cipolla no.",
+        "L'aglio c'è, ma la cipolla no.",
+        "L'aglio c'è, ma la cipolla non c'è.",
+        "L'aglio c'è, ma non c'è la cipolla."
+      ],
+      "acceptsEs": [
+        "Hay ajo, pero no cebolla.",
+        "Hay ajo, pero cebolla no.",
+        "Está el ajo, pero no está la cebolla.",
+        "Está el ajo, pero la cebolla no.",
+        "Está el ajo, pero la cebolla no está.",
+        "Hay ajos, pero no hay cebolla.",
+        "Hay ajos, pero no hay cebollas."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u05-w03", "u06-w15", "u06-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è il aglio, ma non c'è la cipolla.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'aglio."
+        }
+      ]
+    },
+    {
+      "id": "u06-p12",
+      "it": "Vorrei due zucchine e dieci uova.",
+      "es": "Quisiera dos zapallos italianos y diez huevos.",
+      "acceptsIt": [
+        "Vorrei due zucchine e 10 uova.",
+        "Vorrei due zucchini e dieci uova.",
+        "Vorrei due zucchini e 10 uova.",
+        "Vorrei 2 zucchine e dieci uova.",
+        "Vorrei 2 zucchine e 10 uova.",
+        "Vorrei 2 zucchini e dieci uova.",
+        "Vorrei 2 zucchini e 10 uova.",
+        "Io vorrei due zucchine e dieci uova.",
+        "Io vorrei due zucchine e 10 uova.",
+        "Io vorrei due zucchini e dieci uova.",
+        "Io vorrei due zucchini e 10 uova.",
+        "Io vorrei 2 zucchine e dieci uova.",
+        "Io vorrei 2 zucchine e 10 uova.",
+        "Io vorrei 2 zucchini e dieci uova.",
+        "Io vorrei 2 zucchini e 10 uova.",
+        "Vorrei dieci uova e due zucchine.",
+        "Vorrei dieci uova e 2 zucchine.",
+        "Vorrei 10 uova e due zucchine.",
+        "Vorrei 10 uova e 2 zucchine.",
+        "Io vorrei dieci uova e due zucchine.",
+        "Io vorrei dieci uova e 2 zucchine.",
+        "Io vorrei 10 uova e due zucchine.",
+        "Io vorrei 10 uova e 2 zucchine."
+      ],
+      "acceptsEs": [
+        "Quisiera dos zapallos italianos y 10 huevos.",
+        "Quisiera dos zapallitos italianos y diez huevos.",
+        "Quisiera dos zapallitos italianos y 10 huevos.",
+        "Quisiera dos calabacines y diez huevos.",
+        "Quisiera dos calabacines y 10 huevos.",
+        "Quisiera 2 zapallos italianos y diez huevos.",
+        "Quisiera 2 zapallos italianos y 10 huevos.",
+        "Quisiera 2 zapallitos italianos y diez huevos.",
+        "Quisiera 2 zapallitos italianos y 10 huevos.",
+        "Quisiera 2 calabacines y diez huevos.",
+        "Quisiera 2 calabacines y 10 huevos.",
+        "Yo quisiera dos zapallos italianos y diez huevos.",
+        "Yo quisiera dos zapallos italianos y 10 huevos.",
+        "Yo quisiera dos zapallitos italianos y diez huevos.",
+        "Yo quisiera dos zapallitos italianos y 10 huevos.",
+        "Yo quisiera dos calabacines y diez huevos.",
+        "Yo quisiera dos calabacines y 10 huevos.",
+        "Yo quisiera 2 zapallos italianos y diez huevos.",
+        "Yo quisiera 2 zapallos italianos y 10 huevos.",
+        "Yo quisiera 2 zapallitos italianos y diez huevos.",
+        "Yo quisiera 2 zapallitos italianos y 10 huevos.",
+        "Yo quisiera 2 calabacines y diez huevos.",
+        "Yo quisiera 2 calabacines y 10 huevos.",
+        "Quisiera diez huevos y dos zapallos italianos.",
+        "Quisiera diez huevos y 2 zapallos italianos.",
+        "Quisiera 10 huevos y dos zapallos italianos.",
+        "Quisiera 10 huevos y 2 zapallos italianos.",
+        "Yo quisiera diez huevos y dos zapallos italianos.",
+        "Yo quisiera diez huevos y 2 zapallos italianos.",
+        "Yo quisiera 10 huevos y dos zapallos italianos.",
+        "Yo quisiera 10 huevos y 2 zapallos italianos.",
+        "Querría dos zapallos italianos y diez huevos.",
+        "Querría dos zapallos italianos y 10 huevos.",
+        "Querría 2 zapallos italianos y diez huevos.",
+        "Querría 2 zapallos italianos y 10 huevos.",
+        "Yo querría dos zapallos italianos y diez huevos.",
+        "Yo querría dos zapallos italianos y 10 huevos.",
+        "Yo querría 2 zapallos italianos y diez huevos.",
+        "Yo querría 2 zapallos italianos y 10 huevos."
+      ],
+      "wordIds": ["u03-w03", "u03-w12", "u06-w01", "u06-w19", "u06-w20"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Vorrei due zucchine e dieci uovi.",
+          "noteEs": "El plural de uovo es irregular: le uova."
+        }
+      ]
+    },
+    {
+      "id": "u06-p13",
+      "it": "Cosa vende questa bancarella?",
+      "es": "¿Qué vende este puesto?",
+      "acceptsIt": [
+        "Che cosa vende questa bancarella?",
+        "Che vende questa bancarella?",
+        "Cosa vendono in questa bancarella?",
+        "Che cosa vendono in questa bancarella?",
+        "Questa bancarella cosa vende?"
+      ],
+      "acceptsEs": [
+        "¿Qué cosa vende este puesto?",
+        "¿Qué cosas vende este puesto?",
+        "¿Qué venden en este puesto?",
+        "¿Qué se vende en este puesto?",
+        "¿Este puesto qué vende?"
+      ],
+      "wordIds": ["u02-w05", "u06-w22", "u06-w24", "u06-w28"],
+      "register": "neutral",
+      "noteId": "u06-n2"
+    },
+    {
+      "id": "u06-p14",
+      "it": "Perché non beviamo un caffè al mercato?",
+      "es": "¿Por qué no tomamos un café en el mercado?",
+      "acceptsIt": [
+        "Perché non prendiamo un caffè al mercato?",
+        "Perché non ci beviamo un caffè al mercato?",
+        "Perché non ci prendiamo un caffè al mercato?",
+        "Perché al mercato non beviamo un caffè?"
+      ],
+      "acceptsEs": [
+        "¿Por qué no tomamos un café en la feria?",
+        "¿Por qué no nos tomamos un café en el mercado?",
+        "¿Por qué no nos tomamos un café en la feria?",
+        "¿Por qué no bebemos un café en el mercado?",
+        "¿Por qué no bebemos un café en la feria?",
+        "¿Por qué en el mercado no tomamos un café?"
+      ],
+      "wordIds": ["u01-w36", "u04-w02", "u06-w21", "u06-w27", "u06-w30"],
+      "register": "tu",
+      "noteId": "u06-n2",
+      "traps": [
+        {
+          "it": "Perché non bebiamo un caffè al mercato?",
+          "noteEs": "Bere usa la raíz bev-, con v: beviamo."
+        }
+      ]
+    },
+    {
+      "id": "u06-p15",
+      "it": "Zia Ximena, quale scegli?",
+      "es": "Tía Ximena, ¿cuál eliges?",
+      "acceptsIt": [
+        "Zia Ximena, tu quale scegli?",
+        "Zia Ximena, quale scegli tu?",
+        "Zia Ximena, quale prendi?",
+        "Zia Ximena, tu quale prendi?",
+        "Quale scegli, zia Ximena?",
+        "Tu quale scegli, zia Ximena?"
+      ],
+      "acceptsEs": [
+        "Tía Ximena, ¿tú cuál eliges?",
+        "Tía Ximena, ¿cuál eliges tú?",
+        "Tía Ximena, ¿cuál escoges?",
+        "Tía Ximena, ¿tú cuál escoges?",
+        "Tía Ximena, ¿cuál escoges tú?",
+        "¿Cuál eliges, tía Ximena?",
+        "¿Tú cuál eliges, tía Ximena?",
+        "¿Cuál escoges, tía Ximena?",
+        "¿Tú cuál escoges, tía Ximena?"
+      ],
+      "wordIds": ["u02-w14", "u06-w23", "u06-w29"],
+      "register": "tu",
+      "noteId": "u06-n2"
+    },
+    {
+      "id": "u06-p16",
+      "it": "Io scelgo le pere, e Lei?",
+      "es": "Yo elijo las peras, ¿y usted?",
+      "acceptsIt": ["Io prendo le pere, e Lei?", "Prendo le pere, e Lei?", "Scelgo le pere, e Lei?"],
+      "acceptsEs": [
+        "Yo escojo las peras, ¿y usted?",
+        "Escojo las peras, ¿y usted?",
+        "Yo me quedo con las peras, ¿y usted?",
+        "Me quedo con las peras, ¿y usted?",
+        "Elijo las peras, ¿y usted?",
+        "Yo elijo las peras, ¿y Ud.?",
+        "Yo escojo las peras, ¿y Ud.?",
+        "Escojo las peras, ¿y Ud.?",
+        "Yo me quedo con las peras, ¿y Ud.?",
+        "Me quedo con las peras, ¿y Ud.?",
+        "Elijo las peras, ¿y Ud.?"
+      ],
+      "wordIds": ["u01-w16", "u06-w06", "u06-w23"],
+      "register": "lei",
+      "noteId": "u06-n2",
+      "traps": [
+        {
+          "it": "Io sceglio le pere, e Lei?",
+          "noteEs": "Con io, scegliere cambia: io scelgo."
+        }
+      ]
+    },
+    {
+      "id": "u06-p17",
+      "it": "Vorrei vedere il mercato.",
+      "es": "Quisiera ver el mercado.",
+      "acceptsIt": ["Io vorrei vedere il mercato."],
+      "acceptsEs": [
+        "Quisiera ver la feria.",
+        "Yo quisiera ver el mercado.",
+        "Yo quisiera ver la feria.",
+        "Querría ver el mercado.",
+        "Querría ver la feria.",
+        "Yo querría ver el mercado.",
+        "Yo querría ver la feria.",
+        "Me gustaría ver el mercado.",
+        "Me gustaría ver la feria.",
+        "A mí me gustaría ver el mercado.",
+        "A mí me gustaría ver la feria."
+      ],
+      "wordIds": ["u06-w01", "u06-w26", "u06-w27"],
+      "register": "neutral"
+    },
+    {
+      "id": "u06-p18",
+      "it": "Vorrei chiedere una cosa.",
+      "es": "Quisiera preguntar una cosa.",
+      "acceptsIt": [
+        "Vorrei chiederLe una cosa.",
+        "Vorrei domandare una cosa.",
+        "Io vorrei chiedere una cosa.",
+        "Io vorrei chiederLe una cosa.",
+        "Io vorrei domandare una cosa.",
+        "Vorrei fare una domanda.",
+        "Io vorrei fare una domanda."
+      ],
+      "acceptsEs": [
+        "Quisiera preguntar algo.",
+        "Quisiera preguntarle una cosa.",
+        "Quisiera preguntarle algo.",
+        "Quisiera pedir una cosa.",
+        "Quisiera pedir algo.",
+        "Yo quisiera preguntar una cosa.",
+        "Yo quisiera preguntar algo.",
+        "Yo quisiera preguntarle una cosa.",
+        "Yo quisiera preguntarle algo.",
+        "Yo quisiera pedir una cosa.",
+        "Yo quisiera pedir algo.",
+        "Quisiera hacer una pregunta.",
+        "Yo quisiera hacer una pregunta.",
+        "Querría preguntar una cosa.",
+        "Yo querría preguntar una cosa.",
+        "Me gustaría preguntar una cosa."
+      ],
+      "wordIds": ["u06-w01", "u06-w24", "u06-w25"],
+      "register": "lei"
+    },
+    {
+      "id": "u06-p19",
+      "it": "Quanto costa un chilo di pesche?",
+      "es": "¿Cuánto cuesta un kilo de duraznos?",
+      "acceptsIt": [
+        "Quanto viene un chilo di pesche?",
+        "Un chilo di pesche quanto costa?",
+        "Quanto costano le pesche al chilo?"
+      ],
+      "acceptsEs": [
+        "¿Cuánto cuesta el kilo de duraznos?",
+        "¿Cuánto vale un kilo de duraznos?",
+        "¿Cuánto vale el kilo de duraznos?",
+        "¿Cuánto sale un kilo de duraznos?",
+        "¿Cuánto sale el kilo de duraznos?",
+        "¿Cuánto cuestan los duraznos por kilo?",
+        "¿A cuánto está el kilo de duraznos?",
+        "¿Cuánto cuesta un kilo de melocotones?"
+      ],
+      "wordIds": ["u04-w32", "u06-w02", "u06-w09", "u06-w31"],
+      "register": "neutral",
+      "noteId": "u06-n1",
+      "traps": [
+        {
+          "it": "Quanto costa un chilo pesche?",
+          "noteEs": "Entre la cantidad y el producto va di: un chilo di pesche."
+        }
+      ]
+    },
+    {
+      "id": "u06-p20",
+      "it": "No, è troppo caro.",
+      "es": "No, es demasiado caro.",
+      "acceptsIt": ["No, costa troppo."],
+      "acceptsEs": ["No, está demasiado caro.", "No, cuesta demasiado."],
+      "wordIds": ["u01-w29", "u04-w12", "u06-w34", "u06-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "No, è troppo carro.",
+          "noteEs": "Caro lleva una sola r."
+        }
+      ]
+    },
+    {
+      "id": "u06-p21",
+      "it": "Il pomodoro è troppo maturo.",
+      "es": "El tomate está demasiado maduro.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u06-w13", "u06-w33", "u06-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il pomodoro sta troppo maturo.",
+          "noteEs": "«Estar maduro» se dice con essere: è maturo."
+        }
+      ]
+    },
+    {
+      "id": "u06-p22",
+      "it": "La verdura di stagione è più buona.",
+      "es": "La verdura de temporada es más rica.",
+      "acceptsIt": ["La verdura di stagione è migliore.", "È più buona la verdura di stagione."],
+      "acceptsEs": [
+        "La verdura de temporada está más rica.",
+        "La verdura de estación es más rica.",
+        "La verdura de estación está más rica.",
+        "La verdura de la estación es más rica.",
+        "La verdura de la estación está más rica.",
+        "La verdura de temporada es mejor.",
+        "La verdura de temporada es más buena.",
+        "Es más rica la verdura de temporada."
+      ],
+      "wordIds": ["u01-w29", "u04-w39", "u06-w12", "u06-w36", "u06-w39"],
+      "register": "neutral"
+    },
+    {
+      "id": "u06-p23",
+      "it": "Tutto fresco, signora!",
+      "es": "¡Todo fresco, señora!",
+      "acceptsIt": [
+        "È tutto fresco, signora!",
+        "Tutto è fresco, signora!",
+        "Signora, tutto fresco!",
+        "Signora, è tutto fresco!"
+      ],
+      "acceptsEs": [
+        "¡Está todo fresco, señora!",
+        "¡Todo está fresco, señora!",
+        "¡Es todo fresco, señora!",
+        "¡Señora, todo fresco!",
+        "¡Señora, está todo fresco!"
+      ],
+      "wordIds": ["u01-w03", "u06-w32", "u06-w38"],
+      "register": "lei"
+    },
+    {
+      "id": "u06-p24",
+      "it": "Un po' meno, per favore.",
+      "es": "Un poco menos, por favor.",
+      "acceptsIt": ["Per favore, un po' meno.", "Un po' di meno, per favore.", "Un poco meno, per favore."],
+      "acceptsEs": ["Por favor, un poco menos.", "Un poquito menos, por favor.", "Por favor, un poquito menos."],
+      "wordIds": ["u01-w21", "u01-w34", "u06-w37"],
+      "register": "neutral"
+    },
+    {
+      "id": "u06-p25",
+      "it": "Grazie, arrivederci e buona giornata!",
+      "es": "¡Gracias, hasta luego y que tenga un buen día!",
+      "acceptsIt": ["Grazie, buona giornata e arrivederci!", "Grazie e arrivederci, buona giornata!"],
+      "acceptsEs": [
+        "¡Gracias, hasta luego y que tenga buen día!",
+        "¡Gracias, chao y que tenga un buen día!",
+        "¡Gracias, chao y que tenga buen día!",
+        "¡Gracias, adiós y que tenga un buen día!",
+        "¡Gracias, nos vemos y que tenga un buen día!",
+        "¡Gracias, hasta luego y que le vaya bien!",
+        "¡Gracias, chao y que le vaya bien!",
+        "¡Gracias, que tenga un buen día y hasta luego!",
+        "¡Gracias, chau y que tenga un buen día!",
+        "¡Gracias, chau y que tenga buen día!",
+        "¡Gracias, chau y que le vaya bien!"
+      ],
+      "wordIds": ["u01-w06", "u01-w07", "u04-w39", "u06-w40"],
+      "register": "lei"
+    }
+  ],
+  "dialogue": {
+    "id": "u06-d",
+    "titleEs": "En un puesto del mercado",
+    "lines": [
+      {
+        "speaker": "venditrice",
+        "it": "Buongiorno, signora! Cosa desidera?",
+        "es": "¡Buenos días, señora! ¿Qué desea?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno! Vorrei un chilo di pesche. Sono mature?",
+        "es": "¡Buenos días! Quisiera un kilo de duraznos. ¿Están maduros?"
+      },
+      {
+        "speaker": "venditrice",
+        "it": "Le pesche no, ma le fragole sono mature e molto buone.",
+        "es": "Los duraznos no, pero las frutillas están maduras y muy ricas."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Quanto costano?",
+        "es": "¿Cuánto cuestan?"
+      },
+      {
+        "speaker": "venditrice",
+        "it": "Tre euro al chilo. Sono di stagione!",
+        "es": "Tres euros el kilo. ¡Son de temporada!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene, mezzo chilo di fragole. E due zucchine, per favore.",
+        "es": "Ya, medio kilo de frutillas. Y dos zapallos italianos, por favor."
+      },
+      {
+        "speaker": "venditrice",
+        "it": "Ecco! Altro?",
+        "es": "¡Aquí tiene! ¿Algo más?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "No, basta così. Quanto pago?",
+        "es": "No, eso es todo. ¿Cuánto es?"
+      },
+      {
+        "speaker": "venditrice",
+        "it": "Due euro in tutto. Grazie e buona giornata!",
+        "es": "Dos euros en total. ¡Gracias y que tenga un buen día!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie, anche a Lei!",
+        "es": "¡Gracias, igualmente!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u06-q1",
+        "promptEs": "¿Qué fruta recomienda la vendedora?",
+        "options": ["Los duraznos", "Las frutillas", "Las peras"],
+        "answer": 1
+      },
+      {
+        "id": "u06-q2",
+        "promptEs": "¿Cuánto cuesta el kilo de frutillas?",
+        "options": ["Tres euros", "Dos euros", "Cinco euros"],
+        "answer": 0
+      },
+      {
+        "id": "u06-q3",
+        "promptEs": "¿Qué verdura compra Elena?",
+        "options": ["Medio kilo de papas", "Un kilo de tomates", "Dos zapallos italianos"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u06-n1",
+      "titleEs": "Vorrei y las cantidades",
+      "bodyEs": "Para pedir algo con cortesía se usa vorrei, «quisiera»: vorrei un limone. Entre la cantidad y el producto va di, normalmente sin artículo: un chilo di mele, mezzo chilo di pesche, un etto di fragole. Desde dos, la medida va en plural: due chili, tre etti. Un etto son cien gramos: para «trescientos gramos», lo más común es tre etti.",
+      "examples": [
+        {
+          "it": "Vorrei un chilo di pere.",
+          "es": "Quisiera un kilo de peras."
+        },
+        {
+          "it": "Due etti di fragole, grazie.",
+          "es": "Doscientos gramos de frutillas, gracias."
+        },
+        {
+          "it": "Vorrei mezzo chilo di patate.",
+          "es": "Quisiera medio kilo de papas."
+        }
+      ]
+    },
+    {
+      "id": "u06-n2",
+      "titleEs": "Verbos en -ere en presente",
+      "bodyEs": "En presente, los verbos en -ere terminan normalmente así: vedo, vedi, vede, vediamo, vedete, vedono. La forma de Lei es la misma de «él» y «ella»: Lei vende, «usted vende». Algunos cambian un poco. Bere usa la raíz bev-: bevo, bevi, beve. Scegliere cambia con io y con loro: scelgo, scelgono.",
+      "examples": [
+        {
+          "it": "Cosa bevi?",
+          "es": "¿Qué tomas?"
+        },
+        {
+          "it": "Chiedo il conto.",
+          "es": "Pido la cuenta."
+        },
+        {
+          "it": "Vendono frutta e verdura.",
+          "es": "Venden fruta y verdura."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u06-l1",
+      "kind": "content",
+      "wordIds": [
+        "u06-w01",
+        "u06-w02",
+        "u06-w03",
+        "u06-w04",
+        "u06-w05",
+        "u06-w06",
+        "u06-w07",
+        "u06-w08",
+        "u06-w09",
+        "u06-w10"
+      ],
+      "phraseIds": ["u06-p01", "u06-p02", "u06-p03", "u06-p04", "u06-p05", "u06-p06"],
+      "noteIds": ["u06-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u06-l2",
+      "kind": "content",
+      "wordIds": [
+        "u06-w11",
+        "u06-w12",
+        "u06-w13",
+        "u06-w14",
+        "u06-w15",
+        "u06-w16",
+        "u06-w17",
+        "u06-w18",
+        "u06-w19",
+        "u06-w20"
+      ],
+      "phraseIds": ["u06-p07", "u06-p08", "u06-p09", "u06-p10", "u06-p11", "u06-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u06-l3",
+      "kind": "content",
+      "wordIds": [
+        "u06-w21",
+        "u06-w22",
+        "u06-w23",
+        "u06-w24",
+        "u06-w25",
+        "u06-w26",
+        "u06-w27",
+        "u06-w28",
+        "u06-w29",
+        "u06-w30"
+      ],
+      "phraseIds": ["u06-p13", "u06-p14", "u06-p15", "u06-p16", "u06-p17", "u06-p18"],
+      "noteIds": ["u06-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u06-l4",
+      "kind": "content",
+      "wordIds": [
+        "u06-w31",
+        "u06-w32",
+        "u06-w33",
+        "u06-w34",
+        "u06-w35",
+        "u06-w36",
+        "u06-w37",
+        "u06-w38",
+        "u06-w39",
+        "u06-w40"
+      ],
+      "phraseIds": ["u06-p19", "u06-p20", "u06-p21", "u06-p22", "u06-p23", "u06-p24", "u06-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u06-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u04-w39": ["buone"]
+  }
+}

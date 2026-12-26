@@ -1,0 +1,1182 @@
+{
+  "id": "u24",
+  "stage": 5,
+  "order": 24,
+  "titleEs": "Gustos: pintar y decorar",
+  "titleIt": "Mi piace dipingere",
+  "situationEs": "Hablas de lo que te gusta hacer.",
+  "words": [
+    {
+      "id": "u24-w01",
+      "it": "mi piace",
+      "es": "me gusta",
+      "pos": "expr",
+      "noteId": "u24-n1",
+      "forms": ["ti piace", "piace"]
+    },
+    {
+      "id": "u24-w02",
+      "it": "mi piacciono",
+      "es": "me gustan",
+      "pos": "expr",
+      "noteId": "u24-n1",
+      "forms": ["piacciono"]
+    },
+    {
+      "id": "u24-w03",
+      "it": "dipingere",
+      "es": "pintar (un cuadro)",
+      "pos": "verb",
+      "forms": ["dipingendo"]
+    },
+    {
+      "id": "u24-w04",
+      "it": "disegnare",
+      "es": "dibujar",
+      "pos": "verb"
+    },
+    {
+      "id": "u24-w05",
+      "it": "disegno",
+      "es": "dibujo",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["disegni"]
+    },
+    {
+      "id": "u24-w06",
+      "it": "pittura",
+      "es": "pintura",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u24-w07",
+      "it": "pennello",
+      "es": "pincel",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u24-w08",
+      "it": "acquerello",
+      "es": "acuarela",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["acquerelli"]
+    },
+    {
+      "id": "u24-w09",
+      "it": "tela",
+      "es": "lienzo",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u24-w10",
+      "it": "matita",
+      "es": "lápiz",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u24-w11",
+      "it": "giallo",
+      "es": "amarillo",
+      "pos": "adj",
+      "forms": ["gialla"]
+    },
+    {
+      "id": "u24-w12",
+      "it": "arancione",
+      "es": "naranjo, anaranjado",
+      "pos": "adj",
+      "forms": ["arancioni"]
+    },
+    {
+      "id": "u24-w13",
+      "it": "rosa",
+      "es": "rosado",
+      "pos": "adj"
+    },
+    {
+      "id": "u24-w14",
+      "it": "viola",
+      "es": "morado",
+      "pos": "adj"
+    },
+    {
+      "id": "u24-w15",
+      "it": "grigio",
+      "es": "gris",
+      "pos": "adj"
+    },
+    {
+      "id": "u24-w16",
+      "it": "marrone",
+      "es": "café (color)",
+      "pos": "adj",
+      "forms": ["marroni"]
+    },
+    {
+      "id": "u24-w17",
+      "it": "azzurro",
+      "es": "celeste",
+      "pos": "adj"
+    },
+    {
+      "id": "u24-w18",
+      "it": "vivace",
+      "es": "vivo (un color), animado",
+      "pos": "adj",
+      "forms": ["vivaci"]
+    },
+    {
+      "id": "u24-w19",
+      "it": "foglio",
+      "es": "hoja (de papel)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u24-w20",
+      "it": "decorare",
+      "es": "decorar",
+      "pos": "verb"
+    },
+    {
+      "id": "u24-w21",
+      "it": "a me sì",
+      "es": "a mí sí",
+      "pos": "expr",
+      "noteId": "u24-n2"
+    },
+    {
+      "id": "u24-w22",
+      "it": "a me no",
+      "es": "a mí no",
+      "pos": "expr",
+      "noteId": "u24-n2"
+    },
+    {
+      "id": "u24-w23",
+      "it": "anche a me",
+      "es": "a mí también",
+      "pos": "expr",
+      "noteId": "u24-n2"
+    },
+    {
+      "id": "u24-w24",
+      "it": "neanche a me",
+      "es": "a mí tampoco",
+      "pos": "expr",
+      "noteId": "u24-n2"
+    },
+    {
+      "id": "u24-w25",
+      "it": "mi interessa",
+      "es": "me interesa",
+      "pos": "expr"
+    },
+    {
+      "id": "u24-w26",
+      "it": "adorare",
+      "es": "adorar, encantarle a uno",
+      "pos": "verb",
+      "forms": ["adoro"]
+    },
+    {
+      "id": "u24-w27",
+      "it": "preferito",
+      "es": "favorito",
+      "pos": "adj"
+    },
+    {
+      "id": "u24-w28",
+      "it": "passione",
+      "es": "pasión",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u24-w29",
+      "it": "gusto",
+      "es": "gusto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u24-w30",
+      "it": "moda",
+      "es": "moda",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u24-w31",
+      "it": "pianta",
+      "es": "planta",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["piante"]
+    },
+    {
+      "id": "u24-w32",
+      "it": "vaso",
+      "es": "macetero, florero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u24-w33",
+      "it": "foglia",
+      "es": "hoja (de una planta)",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["foglie"]
+    },
+    {
+      "id": "u24-w34",
+      "it": "terra",
+      "es": "tierra",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u24-w35",
+      "it": "innaffiare",
+      "es": "regar",
+      "pos": "verb"
+    },
+    {
+      "id": "u24-w36",
+      "it": "stoffa",
+      "es": "género, tela (para coser)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u24-w37",
+      "it": "cucire",
+      "es": "coser",
+      "pos": "verb"
+    },
+    {
+      "id": "u24-w38",
+      "it": "bravo",
+      "es": "bueno (en algo), hábil",
+      "pos": "adj",
+      "forms": ["brava"]
+    },
+    {
+      "id": "u24-w39",
+      "it": "forbici",
+      "es": "tijeras",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u24-w40",
+      "it": "creare",
+      "es": "crear",
+      "pos": "verb"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u24-p01",
+      "it": "Mi piace dipingere.",
+      "es": "Me gusta pintar.",
+      "acceptsIt": ["A me piace dipingere.", "Dipingere mi piace.", "Mi piace pitturare."],
+      "acceptsEs": ["A mí me gusta pintar.", "Pintar me gusta."],
+      "wordIds": ["u24-w01", "u24-w03"],
+      "register": "neutral",
+      "noteId": "u24-n1",
+      "traps": [
+        {
+          "it": "Io piace dipingere.",
+          "noteEs": "«Me gusta» es mi piace: el gusto le pasa a uno, y por eso no va io."
+        }
+      ]
+    },
+    {
+      "id": "u24-p02",
+      "it": "Mi piacciono i tuoi disegni.",
+      "es": "Me gustan tus dibujos.",
+      "acceptsIt": ["A me piacciono i tuoi disegni.", "I tuoi disegni mi piacciono."],
+      "acceptsEs": ["A mí me gustan tus dibujos.", "Tus dibujos me gustan."],
+      "wordIds": ["u02-w29", "u24-w02", "u24-w05"],
+      "register": "tu",
+      "noteId": "u24-n1",
+      "traps": [
+        {
+          "it": "Mi piace i tuoi disegni.",
+          "noteEs": "Con varias cosas se dice mi piacciono, como «me gustan»."
+        }
+      ]
+    },
+    {
+      "id": "u24-p03",
+      "it": "Ti piace la pittura?",
+      "es": "¿Te gusta la pintura?",
+      "acceptsIt": ["A te piace la pittura?", "La pittura ti piace?"],
+      "acceptsEs": ["¿A ti te gusta la pintura?", "¿La pintura te gusta?"],
+      "wordIds": ["u24-w01", "u24-w06"],
+      "register": "tu",
+      "noteId": "u24-n1",
+      "traps": [
+        {
+          "it": "Te piace la pittura?",
+          "noteEs": "Antes del verbo, «te» se dice ti: ti piace."
+        }
+      ]
+    },
+    {
+      "id": "u24-p04",
+      "it": "Voglio disegnare con la matita.",
+      "es": "Quiero dibujar con lápiz.",
+      "acceptsIt": [
+        "Io voglio disegnare con la matita.",
+        "Io voglio disegnare a matita.",
+        "Voglio disegnare a matita.",
+        "Io voglio disegnare con una matita.",
+        "Voglio disegnare con una matita."
+      ],
+      "acceptsEs": [
+        "Yo quiero dibujar con lápiz.",
+        "Yo quiero dibujar con el lápiz.",
+        "Yo quiero dibujar con un lápiz.",
+        "Quiero dibujar con el lápiz.",
+        "Quiero dibujar con un lápiz.",
+        "Yo quiero dibujar a lápiz.",
+        "Yo quiero dibujar con lápiz grafito.",
+        "Quiero dibujar a lápiz.",
+        "Quiero dibujar con lápiz grafito."
+      ],
+      "wordIds": ["u14-w02", "u24-w04", "u24-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Voglio disegnare con il matita.",
+          "noteEs": "Matita es femenino en italiano: la matita."
+        }
+      ]
+    },
+    {
+      "id": "u24-p05",
+      "it": "Dove sono la tela e il pennello?",
+      "es": "¿Dónde están el lienzo y el pincel?",
+      "acceptsIt": ["Dove sono il pennello e la tela?", "Dov'è la tela e dov'è il pennello?"],
+      "acceptsEs": [
+        "¿Dónde están la tela y el pincel?",
+        "¿Dónde están el pincel y el lienzo?",
+        "¿Dónde están el pincel y la tela?",
+        "¿Dónde está el lienzo y el pincel?"
+      ],
+      "wordIds": ["u01-w27", "u24-w07", "u24-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Dove sono la tela e il penello?",
+          "noteEs": "Pennello lleva dos n y dos l."
+        }
+      ]
+    },
+    {
+      "id": "u24-p06",
+      "it": "Gli acquerelli sono sul tavolo.",
+      "es": "Las acuarelas están en la mesa.",
+      "acceptsIt": [
+        "Gli acquerelli sono sopra il tavolo.",
+        "Gli acquerelli sono sopra al tavolo.",
+        "Sul tavolo ci sono gli acquerelli."
+      ],
+      "acceptsEs": [
+        "Las acuarelas están sobre la mesa.",
+        "Las acuarelas están encima de la mesa.",
+        "Las acuarelas están arriba de la mesa.",
+        "En la mesa están las acuarelas."
+      ],
+      "wordIds": ["u01-w27", "u04-w28", "u24-w08"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Le acquerelli sono sul tavolo.",
+          "noteEs": "Acquerello es masculino y empieza con vocal: gli acquerelli."
+        }
+      ]
+    },
+    {
+      "id": "u24-p07",
+      "it": "Vorrei un foglio giallo.",
+      "es": "Quisiera una hoja amarilla.",
+      "acceptsIt": [
+        "Io vorrei un foglio giallo.",
+        "Io vorrei un foglio di carta giallo.",
+        "Io vorrei un foglio di carta gialla.",
+        "Vorrei un foglio di carta giallo.",
+        "Vorrei un foglio di carta gialla."
+      ],
+      "acceptsEs": [
+        "Yo quisiera una hoja amarilla.",
+        "Yo quisiera una hoja de papel amarilla.",
+        "Yo quisiera una hoja de papel amarillo.",
+        "Yo querría una hoja amarilla.",
+        "Yo querría una hoja de papel amarilla.",
+        "Yo querría una hoja de papel amarillo.",
+        "Quisiera una hoja de papel amarilla.",
+        "Quisiera una hoja de papel amarillo.",
+        "Querría una hoja amarilla.",
+        "Querría una hoja de papel amarilla.",
+        "Querría una hoja de papel amarillo.",
+        "A mí me gustaría una hoja amarilla.",
+        "Me gustaría una hoja amarilla.",
+        "Yo quisiera un papel amarillo.",
+        "Quisiera un papel amarillo."
+      ],
+      "wordIds": ["u06-w01", "u24-w11", "u24-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vorrei uno foglio giallo.",
+          "noteEs": "Uno va solo ante masculinos con z, s más consonante y pocos casos más: un foglio."
+        }
+      ]
+    },
+    {
+      "id": "u24-p08",
+      "it": "Il cielo è azzurro o grigio?",
+      "es": "¿El cielo está celeste o gris?",
+      "acceptsIt": ["È azzurro o grigio il cielo?", "Il cielo è grigio o azzurro?"],
+      "acceptsEs": [
+        "¿El cielo está azul o gris?",
+        "¿El cielo es celeste o gris?",
+        "¿El cielo es azul o gris?",
+        "¿Está celeste o gris el cielo?",
+        "¿Está azul o gris el cielo?",
+        "¿El cielo está gris o celeste?"
+      ],
+      "wordIds": ["u01-w29", "u12-w14", "u24-w15", "u24-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il cielo è azurro o grigio?",
+          "noteEs": "Azzurro lleva dos z y dos r."
+        }
+      ]
+    },
+    {
+      "id": "u24-p09",
+      "it": "Mi piacciono le pareti rosa.",
+      "es": "Me gustan las paredes rosadas.",
+      "acceptsIt": [
+        "A me piacciono le pareti rosa.",
+        "A me piacciono i muri rosa.",
+        "Mi piacciono i muri rosa.",
+        "Le pareti rosa mi piacciono."
+      ],
+      "acceptsEs": [
+        "A mí me gustan las paredes rosadas.",
+        "A mí me gustan las paredes rosa.",
+        "A mí me gustan las murallas rosadas.",
+        "A mí me gustan las murallas rosa.",
+        "Me gustan las paredes rosa.",
+        "Me gustan las murallas rosadas.",
+        "Me gustan las murallas rosa.",
+        "Las paredes rosadas me gustan."
+      ],
+      "wordIds": ["u05-w29", "u24-w02", "u24-w13"],
+      "register": "neutral",
+      "noteId": "u24-n1",
+      "traps": [
+        {
+          "it": "Mi piacciono le pareti rose.",
+          "noteEs": "El color rosa no cambia en plural: le pareti rosa."
+        }
+      ]
+    },
+    {
+      "id": "u24-p10",
+      "it": "Voglio decorare la camera con colori vivaci.",
+      "es": "Quiero decorar la pieza con colores vivos.",
+      "acceptsIt": [
+        "Io voglio decorare la camera con dei colori vivaci.",
+        "Io voglio decorare la camera con colori vivaci.",
+        "Io voglio decorare la stanza con dei colori vivaci.",
+        "Io voglio decorare la stanza con colori vivaci.",
+        "Io voglio decorare la camera da letto con dei colori vivaci.",
+        "Io voglio decorare la camera da letto con colori vivaci.",
+        "Voglio decorare la camera con dei colori vivaci.",
+        "Voglio decorare la stanza con dei colori vivaci.",
+        "Voglio decorare la stanza con colori vivaci.",
+        "Voglio decorare la camera da letto con dei colori vivaci.",
+        "Voglio decorare la camera da letto con colori vivaci.",
+        "Io voglio decorare la camera con colori vivi.",
+        "Io voglio decorare la camera con colori accesi.",
+        "Voglio decorare la camera con colori vivi.",
+        "Voglio decorare la camera con colori accesi."
+      ],
+      "acceptsEs": [
+        "Yo quiero decorar la pieza con colores vivos.",
+        "Yo quiero decorar la pieza con colores alegres.",
+        "Yo quiero decorar el dormitorio con colores vivos.",
+        "Yo quiero decorar el dormitorio con colores alegres.",
+        "Yo quiero decorar la habitación con colores vivos.",
+        "Yo quiero decorar la habitación con colores alegres.",
+        "Yo quiero decorar mi pieza con colores vivos.",
+        "Yo quiero decorar mi pieza con colores alegres.",
+        "Quiero decorar la pieza con colores alegres.",
+        "Quiero decorar el dormitorio con colores vivos.",
+        "Quiero decorar el dormitorio con colores alegres.",
+        "Quiero decorar la habitación con colores vivos.",
+        "Quiero decorar la habitación con colores alegres.",
+        "Quiero decorar mi pieza con colores vivos.",
+        "Quiero decorar mi pieza con colores alegres.",
+        "Yo quiero decorar la pieza con colores animados.",
+        "Yo quiero decorar la pieza con colores fuertes.",
+        "Quiero decorar la pieza con colores animados.",
+        "Quiero decorar la pieza con colores fuertes."
+      ],
+      "wordIds": ["u05-w07", "u13-w01", "u14-w02", "u24-w18", "u24-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Voglio decorare la camera con colori vivace.",
+          "noteEs": "Colori es plural y el adjetivo también: vivaci."
+        }
+      ]
+    },
+    {
+      "id": "u24-p11",
+      "it": "Le scarpe sono marroni o nere?",
+      "es": "¿Los zapatos son cafés o negros?",
+      "acceptsIt": [
+        "Le scarpe sono marrone o nere?",
+        "Sono marroni o nere le scarpe?",
+        "Le scarpe sono nere o marroni?"
+      ],
+      "acceptsEs": [
+        "¿Los zapatos son café o negros?",
+        "¿Los zapatos son marrones o negros?",
+        "¿Los zapatos son color café o negros?",
+        "¿Son cafés o negros los zapatos?",
+        "¿Son café o negros los zapatos?",
+        "¿Los zapatos son negros o cafés?"
+      ],
+      "wordIds": ["u01-w27", "u13-w03", "u13-w23", "u24-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Le scarpe sono marrones o nere?",
+          "noteEs": "En italiano el plural no lleva s: marroni."
+        }
+      ]
+    },
+    {
+      "id": "u24-p12",
+      "it": "Il fiore è arancione o viola?",
+      "es": "¿La flor es anaranjada o morada?",
+      "acceptsIt": ["Il fiore è arancio o viola?", "È arancione o viola il fiore?", "Il fiore è viola o arancione?"],
+      "acceptsEs": [
+        "¿La flor es anaranjada o violeta?",
+        "¿La flor es naranja o morada?",
+        "¿La flor es naranja o violeta?",
+        "¿La flor es color naranja o morada?",
+        "¿La flor es color naranja o violeta?",
+        "¿Es anaranjada o morada la flor?",
+        "¿La flor es morada o anaranjada?",
+        "¿La flor es color naranjo o morada?"
+      ],
+      "wordIds": ["u01-w29", "u22-w26", "u24-w12", "u24-w14"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La fiore è arancione o viola?",
+          "noteEs": "Fiore es masculino en italiano: il fiore."
+        }
+      ]
+    },
+    {
+      "id": "u24-p13",
+      "it": "A Marta piace la moda, a me no.",
+      "es": "A Marta le gusta la moda, a mí no.",
+      "acceptsIt": [
+        "A Marta piace la moda, ma a me no.",
+        "A Marta piace la moda, e a me no.",
+        "A Marta piace la moda, però a me no.",
+        "A Marta la moda piace, a me no."
+      ],
+      "acceptsEs": [
+        "A Marta le gusta la moda, pero a mí no.",
+        "A Marta le gusta la moda, y a mí no.",
+        "A Marta la moda le gusta, a mí no."
+      ],
+      "wordIds": ["u04-w12", "u24-w01", "u24-w22", "u24-w30"],
+      "register": "neutral",
+      "noteId": "u24-n2",
+      "traps": [
+        {
+          "it": "A Marta piace la moda, a mi no.",
+          "noteEs": "Después de una preposición, «mí» se dice me: a me."
+        }
+      ]
+    },
+    {
+      "id": "u24-p14",
+      "it": "Ti piace il giallo? A me sì!",
+      "es": "¿Te gusta el amarillo? ¡A mí sí!",
+      "acceptsIt": [
+        "A te piace il giallo? A me sì!",
+        "A te piace il giallo? Sì, a me sì!",
+        "A te piace il giallo? A me piace!",
+        "Ti piace il giallo? Sì, a me sì!",
+        "Ti piace il giallo? A me piace!",
+        "Ti piace il colore giallo? A me sì!"
+      ],
+      "acceptsEs": [
+        "¿A ti te gusta el amarillo? ¡A mí sí!",
+        "¿A ti te gusta el color amarillo? ¡A mí sí!",
+        "¿Te gusta el color amarillo? ¡A mí sí!",
+        "¿Te gusta el amarillo? ¡A mí me gusta!"
+      ],
+      "wordIds": ["u01-w20", "u24-w01", "u24-w11", "u24-w21"],
+      "register": "tu",
+      "noteId": "u24-n2",
+      "traps": [
+        {
+          "it": "Ti piacciono il giallo? A me sì!",
+          "noteEs": "Con una sola cosa va piace: ti piace il giallo?"
+        }
+      ]
+    },
+    {
+      "id": "u24-p15",
+      "it": "Piace anche a me!",
+      "es": "¡A mí también me gusta!",
+      "acceptsIt": ["Anche a me piace!"],
+      "acceptsEs": ["¡También a mí me gusta!", "¡Me gusta a mí también!", "¡Me gusta también a mí!"],
+      "wordIds": ["u02-w11", "u24-w01", "u24-w23"],
+      "register": "neutral",
+      "noteId": "u24-n2",
+      "traps": [
+        {
+          "it": "Piace anche me!",
+          "noteEs": "Piacere lleva a: anche a me."
+        }
+      ]
+    },
+    {
+      "id": "u24-p16",
+      "it": "La moda non mi interessa.",
+      "es": "La moda no me interesa.",
+      "acceptsIt": [
+        "Non mi interessa la moda.",
+        "A me la moda non interessa.",
+        "A me non interessa la moda.",
+        "La moda a me non interessa."
+      ],
+      "acceptsEs": [
+        "A mí no me interesa la moda.",
+        "No me interesa la moda.",
+        "A mí la moda no me interesa.",
+        "La moda a mí no me interesa."
+      ],
+      "wordIds": ["u01-w36", "u24-w25", "u24-w30"],
+      "register": "neutral",
+      "noteId": "u24-n2",
+      "traps": [
+        {
+          "it": "La moda non mi interesa.",
+          "noteEs": "Interessa lleva dos s."
+        }
+      ]
+    },
+    {
+      "id": "u24-p17",
+      "it": "Il mio colore preferito è il verde.",
+      "es": "Mi color favorito es el verde.",
+      "acceptsIt": [
+        "Il verde è il mio colore preferito.",
+        "Il mio colore preferito è verde.",
+        "Il colore che preferisco è il verde."
+      ],
+      "acceptsEs": [
+        "Mi color favorito es verde.",
+        "Mi color preferido es el verde.",
+        "Mi color preferido es verde.",
+        "El verde es mi color favorito.",
+        "El verde es mi color preferido."
+      ],
+      "wordIds": ["u01-w29", "u02-w01", "u13-w01", "u13-w05", "u24-w27"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mio colore preferito è il verde.",
+          "noteEs": "Con las cosas, el posesivo normalmente lleva artículo: il mio colore."
+        }
+      ]
+    },
+    {
+      "id": "u24-p18",
+      "it": "La pittura è la passione di Anna.",
+      "es": "La pintura es la pasión de Anna.",
+      "acceptsIt": ["La passione di Anna è la pittura.", "Dipingere è la passione di Anna."],
+      "acceptsEs": ["La pasión de Anna es la pintura.", "La pasión de Anna es pintar.", "Pintar es la pasión de Anna."],
+      "wordIds": ["u01-w29", "u24-w06", "u24-w28"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La pittura è la passione de Anna.",
+          "noteEs": "«De» se dice di: la passione di Anna."
+        }
+      ]
+    },
+    {
+      "id": "u24-p19",
+      "it": "Devo innaffiare le piante.",
+      "es": "Tengo que regar las plantas.",
+      "acceptsIt": [
+        "Io devo innaffiare le piante.",
+        "Io devo annaffiare le piante.",
+        "Io devo bagnare le piante.",
+        "Devo annaffiare le piante.",
+        "Devo bagnare le piante.",
+        "Io devo dare l'acqua alle piante.",
+        "Devo dare l'acqua alle piante."
+      ],
+      "acceptsEs": [
+        "Yo tengo que regar las plantas.",
+        "Yo tengo que regar las matas.",
+        "Yo debo regar las plantas.",
+        "Yo debo regar las matas.",
+        "Tengo que regar las matas.",
+        "Debo regar las plantas.",
+        "Debo regar las matas.",
+        "Yo tengo que echarles agua a las plantas.",
+        "Yo debo echarles agua a las plantas.",
+        "Tengo que echarles agua a las plantas.",
+        "Debo echarles agua a las plantas."
+      ],
+      "wordIds": ["u14-w03", "u24-w31", "u24-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo innaffiare le plante.",
+          "noteEs": "«Planta» se dice pianta, con pi-."
+        }
+      ]
+    },
+    {
+      "id": "u24-p20",
+      "it": "Nel vaso c'è poca terra.",
+      "es": "En el macetero hay poca tierra.",
+      "acceptsIt": ["C'è poca terra nel vaso."],
+      "acceptsEs": [
+        "En el macetero hay poquita tierra.",
+        "En la maceta hay poca tierra.",
+        "En la maceta hay poquita tierra.",
+        "Hay poca tierra en el macetero.",
+        "Hay poca tierra en la maceta.",
+        "El macetero tiene poca tierra."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u23-w21", "u24-w32", "u24-w34"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "In il vaso c'è poca terra.",
+          "noteEs": "En italiano, in + il se junta: nel."
+        }
+      ]
+    },
+    {
+      "id": "u24-p21",
+      "it": "La pianta ha una foglia gialla.",
+      "es": "La planta tiene una hoja amarilla.",
+      "acceptsIt": ["Sulla pianta c'è una foglia gialla."],
+      "acceptsEs": ["La mata tiene una hoja amarilla.", "La planta tiene una hojita amarilla."],
+      "wordIds": ["u02-w25", "u24-w11", "u24-w31", "u24-w33"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La pianta ha un foglio giallo.",
+          "noteEs": "La hoja de una planta es la foglia; il foglio es la de papel."
+        }
+      ]
+    },
+    {
+      "id": "u24-p22",
+      "it": "Con questa stoffa voglio creare una borsa.",
+      "es": "Con este género quiero crear un bolso.",
+      "acceptsIt": [
+        "Con questa stoffa io voglio creare una borsa.",
+        "Con questa stoffa io voglio fare una borsa.",
+        "Con questa stoffa voglio fare una borsa.",
+        "Con questo tessuto io voglio creare una borsa.",
+        "Con questo tessuto io voglio fare una borsa.",
+        "Con questo tessuto voglio creare una borsa.",
+        "Con questo tessuto voglio fare una borsa.",
+        "Io voglio creare una borsa con questa stoffa.",
+        "Io voglio fare una borsa con questa stoffa.",
+        "Voglio creare una borsa con questa stoffa.",
+        "Voglio fare una borsa con questa stoffa."
+      ],
+      "acceptsEs": [
+        "Con este género yo quiero crear un bolso.",
+        "Con este género yo quiero crear una cartera.",
+        "Con este género yo quiero hacer un bolso.",
+        "Con este género yo quiero hacer una cartera.",
+        "Con este género quiero crear una cartera.",
+        "Con este género quiero hacer un bolso.",
+        "Con este género quiero hacer una cartera.",
+        "Con esta tela yo quiero crear un bolso.",
+        "Con esta tela yo quiero crear una cartera.",
+        "Con esta tela yo quiero hacer un bolso.",
+        "Con esta tela yo quiero hacer una cartera.",
+        "Con esta tela quiero crear un bolso.",
+        "Con esta tela quiero crear una cartera.",
+        "Con esta tela quiero hacer un bolso.",
+        "Con esta tela quiero hacer una cartera.",
+        "Yo quiero crear un bolso con este género.",
+        "Yo quiero crear un bolso con esta tela.",
+        "Yo quiero crear una cartera con este género.",
+        "Yo quiero crear una cartera con esta tela.",
+        "Yo quiero hacer un bolso con este género.",
+        "Yo quiero hacer un bolso con esta tela.",
+        "Yo quiero hacer una cartera con este género.",
+        "Yo quiero hacer una cartera con esta tela.",
+        "Quiero crear un bolso con este género.",
+        "Quiero crear un bolso con esta tela.",
+        "Quiero crear una cartera con este género.",
+        "Quiero crear una cartera con esta tela.",
+        "Quiero hacer un bolso con este género.",
+        "Quiero hacer un bolso con esta tela.",
+        "Quiero hacer una cartera con este género.",
+        "Quiero hacer una cartera con esta tela."
+      ],
+      "wordIds": ["u02-w05", "u07-w39", "u14-w02", "u24-w36", "u24-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Con questa stofa voglio creare una borsa.",
+          "noteEs": "Stoffa lleva dos f."
+        }
+      ]
+    },
+    {
+      "id": "u24-p23",
+      "it": "Sei brava a cucire!",
+      "es": "¡Eres buena para coser!",
+      "acceptsIt": [
+        "Tu sei brava a cucire!",
+        "Tu sei brava nel cucire!",
+        "Tu sei brava nel cucito!",
+        "Sei brava nel cucire!",
+        "Sei brava nel cucito!",
+        "Sei brava tu a cucire!"
+      ],
+      "acceptsEs": [
+        "¡Tú eres buena para coser!",
+        "¡Tú eres hábil para coser!",
+        "¡Eres hábil para coser!",
+        "¡Tú eres buena cosiendo!",
+        "¡Tú eres hábil cosiendo!",
+        "¡Eres buena cosiendo!",
+        "¡Eres hábil cosiendo!",
+        "¡Tú coses bien!",
+        "¡Tú coses muy bien!",
+        "¡Coses bien!",
+        "¡Coses muy bien!",
+        "¡Qué bien coses!"
+      ],
+      "wordIds": ["u01-w28", "u24-w37", "u24-w38"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Sei brava per cucire!",
+          "noteEs": "«Buena para» algo es brava a: sei brava a cucire."
+        }
+      ]
+    },
+    {
+      "id": "u24-p24",
+      "it": "Dove sono le forbici?",
+      "es": "¿Dónde están las tijeras?",
+      "acceptsIt": ["Le forbici dove sono?"],
+      "acceptsEs": [
+        "¿Dónde está la tijera?",
+        "¿Las tijeras dónde están?",
+        "¿La tijera dónde está?",
+        "¿Dónde quedaron las tijeras?"
+      ],
+      "wordIds": ["u01-w27", "u24-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Dove sono i forbici?",
+          "noteEs": "Forbici es femenino, como «tijeras»: le forbici."
+        }
+      ]
+    },
+    {
+      "id": "u24-p25",
+      "it": "Mi piace cucire, ma non sono brava.",
+      "es": "Me gusta coser, pero no soy buena.",
+      "acceptsIt": [
+        "Mi piace cucire, ma io non sono brava.",
+        "Mi piace cucire, ma io non sono molto brava.",
+        "Mi piace cucire, ma non sono molto brava.",
+        "Mi piace cucire, però io non sono brava.",
+        "Mi piace cucire, però io non sono molto brava.",
+        "Mi piace cucire, però non sono brava.",
+        "Mi piace cucire, però non sono molto brava.",
+        "A me piace cucire, ma io non sono brava.",
+        "A me piace cucire, ma io non sono molto brava.",
+        "A me piace cucire, ma non sono brava.",
+        "A me piace cucire, ma non sono molto brava.",
+        "A me piace cucire, però io non sono brava.",
+        "A me piace cucire, però io non sono molto brava.",
+        "A me piace cucire, però non sono brava.",
+        "A me piace cucire, però non sono molto brava."
+      ],
+      "acceptsEs": [
+        "A mí me gusta coser, pero yo no soy buena.",
+        "A mí me gusta coser, pero yo no soy muy buena.",
+        "A mí me gusta coser, pero yo no soy hábil.",
+        "A mí me gusta coser, pero no soy buena.",
+        "A mí me gusta coser, pero no soy muy buena.",
+        "A mí me gusta coser, pero no soy hábil.",
+        "Me gusta coser, pero yo no soy buena.",
+        "Me gusta coser, pero yo no soy muy buena.",
+        "Me gusta coser, pero yo no soy hábil.",
+        "Me gusta coser, pero no soy muy buena.",
+        "Me gusta coser, pero no soy hábil.",
+        "A mí me gusta coser, pero yo no soy buena para eso.",
+        "A mí me gusta coser, pero no soy buena para eso.",
+        "Me gusta coser, pero yo no soy buena para eso.",
+        "Me gusta coser, pero no soy buena para eso.",
+        "A mí me gusta coser, pero no coso bien.",
+        "A mí me gusta coser, pero no se me da bien.",
+        "Me gusta coser, pero no coso bien.",
+        "Me gusta coser, pero no se me da bien."
+      ],
+      "wordIds": ["u01-w27", "u01-w36", "u24-w01", "u24-w37", "u24-w38"],
+      "register": "neutral",
+      "noteId": "u24-n1",
+      "traps": [
+        {
+          "it": "Mi piace cucire, ma no sono brava.",
+          "noteEs": "Antes de un verbo, «no» se dice non: non sono."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u24-d",
+    "titleEs": "Una tarde con pinceles",
+    "lines": [
+      {
+        "speaker": "Anna",
+        "it": "Che bello il tuo disegno, Elena! È una pianta?",
+        "es": "¡Qué lindo tu dibujo, Elena! ¿Es una planta?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, con le foglie verdi e i fiori rosa. Mi piacciono gli acquerelli!",
+        "es": "Sí, con hojas verdes y flores rosadas. ¡Me gustan las acuarelas!"
+      },
+      {
+        "speaker": "Anna",
+        "it": "Anche a me! E adoro i colori vivaci: il giallo, l'arancione...",
+        "es": "¡A mí también! Y me encantan los colores vivos: el amarillo, el naranjo..."
+      },
+      {
+        "speaker": "Elena",
+        "it": "A me piace il viola. E il grigio, ti piace?",
+        "es": "A mí me gusta el morado. Y el gris, ¿te gusta?"
+      },
+      {
+        "speaker": "Anna",
+        "it": "No, il grigio non mi piace.",
+        "es": "No, el gris no me gusta."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Neanche a me! È il colore della pioggia.",
+        "es": "¡A mí tampoco! Es el color de la lluvia."
+      },
+      {
+        "speaker": "Anna",
+        "it": "Sei molto brava! Per chi è il disegno?",
+        "es": "¡Dibujas muy bien! ¿Para quién es el dibujo?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Per Bruna: la sua passione sono le piante. E tu, cosa stai dipingendo?",
+        "es": "Para Bruna: su pasión son las plantas. ¿Y tú qué estás pintando?"
+      },
+      {
+        "speaker": "Anna",
+        "it": "Il mare! Ma non ho più azzurro.",
+        "es": "¡El mar! Pero ya no me queda celeste."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Allora facciamo una pausa: il tè è pronto!",
+        "es": "Entonces hagamos una pausa: ¡el té está listo!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u24-q1",
+        "promptEs": "¿Qué color no le gusta a ninguna de las dos?",
+        "options": ["El gris", "El amarillo", "El morado"],
+        "answer": 0
+      },
+      {
+        "id": "u24-q2",
+        "promptEs": "¿Para quién es el dibujo de Elena?",
+        "options": ["Para Marta", "Para Anna", "Para Bruna"],
+        "answer": 2
+      },
+      {
+        "id": "u24-q3",
+        "promptEs": "¿Qué está pintando Anna?",
+        "options": ["Una planta", "El mar", "La lluvia"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u24-n1",
+      "titleEs": "Mi piace, mi piacciono",
+      "bodyEs": "Funciona como «me gusta»: el verbo concuerda con lo que gusta. Con una sola cosa o con un infinitivo va piace: mi piace il mare, mi piace cucire. Con varias, piacciono: mi piacciono i colori. Para otras personas cambia el pronombre: ti piace, Le piace, ci piace, vi piace. Con un nombre va a: a Marta piace il giallo. Para negar, non va antes del pronombre: non mi piace.",
+      "examples": [
+        {
+          "it": "Mi piace il viola.",
+          "es": "Me gusta el morado."
+        },
+        {
+          "it": "Mi piacciono i fiori.",
+          "es": "Me gustan las flores."
+        },
+        {
+          "it": "Non mi piace stirare.",
+          "es": "No me gusta planchar."
+        }
+      ]
+    },
+    {
+      "id": "u24-n2",
+      "titleEs": "A me sì, a me no, anche a me, neanche a me",
+      "bodyEs": "Para comparar gustos con mi piace se usa a me, no io. Si a los dos les gusta: anche a me. Si a ninguno: neanche a me. Si opinan distinto: a me sì, a me no. Para dar énfasis a quién le gusta, a me reemplaza a mi: a me piace il mare; juntar los dos, a me mi piace, se oye mucho, pero al escribir se evita. Lo mismo con mi interessa: anche a me. Con los verbos que van con io se dice anch'io: dipingo. — Anch'io!",
+      "examples": [
+        {
+          "it": "Mi piace il mare. — Anche a me!",
+          "es": "Me gusta el mar. —¡A mí también!"
+        },
+        {
+          "it": "Non mi piace il caffè. — A me sì!",
+          "es": "No me gusta el café. —¡A mí sí!"
+        },
+        {
+          "it": "Non mi piacciono i cani. — Neanche a me.",
+          "es": "No me gustan los perros. —A mí tampoco."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u24-l1",
+      "kind": "content",
+      "wordIds": [
+        "u24-w01",
+        "u24-w02",
+        "u24-w03",
+        "u24-w04",
+        "u24-w05",
+        "u24-w06",
+        "u24-w07",
+        "u24-w08",
+        "u24-w09",
+        "u24-w10"
+      ],
+      "phraseIds": ["u24-p01", "u24-p02", "u24-p03", "u24-p04", "u24-p05", "u24-p06"],
+      "noteIds": ["u24-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u24-l2",
+      "kind": "content",
+      "wordIds": [
+        "u24-w11",
+        "u24-w12",
+        "u24-w13",
+        "u24-w14",
+        "u24-w15",
+        "u24-w16",
+        "u24-w17",
+        "u24-w18",
+        "u24-w19",
+        "u24-w20"
+      ],
+      "phraseIds": ["u24-p07", "u24-p08", "u24-p09", "u24-p10", "u24-p11", "u24-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u24-l3",
+      "kind": "content",
+      "wordIds": [
+        "u24-w21",
+        "u24-w22",
+        "u24-w23",
+        "u24-w24",
+        "u24-w25",
+        "u24-w26",
+        "u24-w27",
+        "u24-w28",
+        "u24-w29",
+        "u24-w30"
+      ],
+      "phraseIds": ["u24-p13", "u24-p14", "u24-p15", "u24-p16", "u24-p17", "u24-p18"],
+      "noteIds": ["u24-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u24-l4",
+      "kind": "content",
+      "wordIds": [
+        "u24-w31",
+        "u24-w32",
+        "u24-w33",
+        "u24-w34",
+        "u24-w35",
+        "u24-w36",
+        "u24-w37",
+        "u24-w38",
+        "u24-w39",
+        "u24-w40"
+      ],
+      "phraseIds": ["u24-p19", "u24-p20", "u24-p21", "u24-p22", "u24-p23", "u24-p24", "u24-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u24-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u02-w23": ["cani"],
+    "u05-w29": ["pareti"],
+    "u13-w01": ["colori"],
+    "u13-w03": ["nere"],
+    "u22-w26": ["fiori"]
+  }
+}

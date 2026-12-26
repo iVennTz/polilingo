@@ -4,7 +4,13 @@ import {
   LESSON_MAX_WORDS,
   LESSON_MAX_WORDS_DIALOGUE,
 } from '../engine/exercises';
-import type { Course, Unit } from './schema';
+import { checkText } from '../engine/check';
+import { normalize } from '../engine/normalize';
+import { italianIssues } from './italian-rules';
+import { doublePairIssues, plannedWordId, sameTranslationIssues, type ContentPlan } from './plan';
+import type { Course, CourseContent, Phrase, Unit } from './schema';
+import { planRuleIssues, unitIds, wordCount, type PendingWord } from './validate-plan';
+import { missingVariants } from './variants';
 
 export type IssueCode =
   | 'duplicate-id'
@@ -15,21 +21,97 @@ export type IssueCode =
   | 'note-unused'
   | 'vocab-not-introduced'
   | 'duplicate-text'
-  | 'course-shape';
+  | 'course-shape'
+  | 'unknown-token'
+  | 'ambiguous-prompt'
+  | 'missing-variant'
+  | 'id-removed'
+  | 'trap-accepted'
+  | 'uncontracted'
+  | 'wrong-article'
+  | 'wrong-auxiliary'
+  | 'a-before-person'
+  | 'bare-possessive'
+  | 'double-pair'
+  | 'same-translation'
+  | 'few-long-phrases'
+  | 'few-traps'
+  | 'word-ids'
+  | 'noun-gender'
+  | 'plan-mismatch'
+  | 'family-not-planned'
+  | 'too-many-glosses'
+  | 'not-playable'
+  | 'not-a-word'
+  | 'form-lemma'
+  | 'gender';
 
 /** `unitId` va vacío cuando la observación es del curso entero y no de una unidad. */
 export interface Issue {
   unitId: string;
   itemId?: string;
+  /** La forma señalada (`form-lemma`): se acepta una por una. */
+  form?: string;
   code: IssueCode;
   message: string;
+  /** Sin `level` es un error. Un aviso se puede aceptar con su motivo; un error, no. */
+  level?: 'error' | 'warning';
 }
 
 const STAGES_IN_COURSE = 8;
 const UNITS_PER_STAGE = 5;
+const MIN_LONG_PHRASES = 4;
+const LONG_PHRASE_WORDS = 3;
+
+export interface ValidateOptions {
+  complete: boolean;
+  /** Con el reparto se revisa además el contenido contra él. */
+  plan?: ContentPlan;
+}
 
 // Reglas entre unidades y dentro de cada una. La forma de cada archivo ya la revisó schema.ts.
-export function validateCourse(course: Course, units: Unit[], opts: { complete: boolean }): Issue[] {
+export function validateCourse(course: Course, units: Unit[], opts: ValidateOptions): Issue[] {
+  return validate(course, units, opts, []);
+}
+
+/**
+ * Una sola unidad, junto con las ya cerradas y sin exigir que esté en `course.json`; si ya está entre ellas, la
+ * reemplaza. Las palabras repartidas a una unidad con número menor cuentan como presentadas aunque su archivo
+ * todavía no exista, así las etapas del curso se pueden redactar a la vez.
+ */
+export function validateUnit(unit: Unit, closed: CourseContent, plan: ContentPlan): Issue[] {
+  // La pedida va al final: lo que comparta con otra se le atribuye a ella.
+  const others = closed.units.filter((other) => other.id !== unit.id);
+  const written = new Set([...others, unit].map((other) => other.id));
+  const pending = plan.syllabus.units
+    .filter((earlier) => earlier.id < unit.id && !written.has(earlier.id))
+    .flatMap((earlier) =>
+      earlier.words.map((word, i) => ({ id: plannedWordId(earlier.id, i), unitId: earlier.id, it: word.it })),
+    );
+  const course = withUnit(closed.course, unit);
+  return validate(course, [...others, unit], { complete: false, plan }, pending).filter(
+    (found) => found.unitId === unit.id,
+  );
+}
+
+/** El curso con la unidad en su etapa, ordenada por su número. Si ya estaba, el curso queda igual. */
+function withUnit(course: Course, unit: Unit): Course {
+  if (course.stages.some((stage) => stage.unitIds.includes(unit.id))) return course;
+  const stages = course.stages.some((stage) => stage.id === unit.stage)
+    ? course.stages
+    : [...course.stages, { id: unit.stage, titleEs: `Etapa ${unit.stage}`, unitIds: [] }];
+  return {
+    stages: stages.map((stage) =>
+      stage.id === unit.stage ? { ...stage, unitIds: [...stage.unitIds, unit.id].toSorted() } : stage,
+    ),
+  };
+}
+
+function validate(course: Course, units: Unit[], opts: ValidateOptions, pending: PendingWord[]): Issue[] {
+  const order = course.stages.flatMap((stage) => stage.unitIds);
+  const position = (unit: Unit) => (order.includes(unit.id) ? order.indexOf(unit.id) : order.length);
+  const ordered = units.toSorted((a, b) => position(a) - position(b));
+  const words = units.flatMap((unit) => unit.words.map((word) => ({ ...word, unitId: unit.id })));
   return [
     ...courseShapeIssues(course, units, opts.complete),
     ...duplicateIdIssues(units),
@@ -40,8 +122,16 @@ export function validateCourse(course: Course, units: Unit[], opts: { complete: 
       ...overflowIssues(unit),
       ...lessonRefIssues(unit),
       ...noteIssues(unit),
+      ...variantIssues(unit),
+      ...trapIssues(unit),
+      ...italianTextIssues(unit, opts.plan),
+      ...fewLongPhrasesIssues(unit),
     ]),
-    ...vocabIssues(course, units),
+    ...ambiguousPromptIssues(units),
+    ...sameTranslationIssues(words),
+    ...doublePairIssues(words),
+    ...vocabIssues(course, units, pending),
+    ...(opts.plan ? planRuleIssues(ordered, opts.plan, pending) : []),
   ];
 }
 
@@ -88,16 +178,7 @@ function duplicateIdIssues(units: Unit[]): Issue[] {
   const seen = new Set<string>();
   const issues: Issue[] = [];
   for (const unit of units) {
-    const ids = [
-      unit.id,
-      ...unit.words.map((word) => word.id),
-      ...unit.phrases.map((phrase) => phrase.id),
-      unit.dialogue.id,
-      ...unit.dialogue.questions.map((question) => question.id),
-      ...unit.notes.map((note) => note.id),
-      ...unit.lessons.map((lesson) => lesson.id),
-    ];
-    for (const id of ids) {
+    for (const id of unitIds(unit)) {
       if (seen.has(id)) issues.push(issue('duplicate-id', unit.id, `El identificador ${id} está repetido`, id));
       seen.add(id);
     }
@@ -227,16 +308,18 @@ function noteIssues(unit: Unit): Issue[] {
  * primera que lista la palabra o la frase. Lo que no está en ninguna etapa o lección no tiene orden que comparar:
  * eso ya lo reportan `course-shape` y `lesson-coverage`.
  */
-function vocabIssues(course: Course, units: Unit[]): Issue[] {
+function vocabIssues(course: Course, units: Unit[], pending: PendingWord[]): Issue[] {
   const unitOrder = course.stages.flatMap((stage) => stage.unitIds);
-  const words = new Map(
-    units.flatMap((unit) =>
+  const words = new Map([
+    // Las de una hermana sin escribir cuentan como presentadas antes: no tienen lección ni lugar en el curso.
+    ...pending.map((word) => [word.id, { unitId: word.unitId, lesson: -1 }] as const),
+    ...units.flatMap((unit) =>
       unit.words.map((word) => {
         const lesson = unit.lessons.findIndex((l) => l.wordIds.includes(word.id));
         return [word.id, { unitId: unit.id, lesson }] as const;
       }),
     ),
-  );
+  ]);
   const issues: Issue[] = [];
   for (const unit of units) {
     const position = unitOrder.indexOf(unit.id);
@@ -261,4 +344,105 @@ function vocabIssues(course: Course, units: Unit[]): Issue[] {
     }
   }
   return issues;
+}
+
+/** Las variantes mecánicas están todas, y ninguna de las excluidas sigue aceptada. */
+function variantIssues(unit: Unit): Issue[] {
+  return unit.phrases.flatMap((phrase) => {
+    const missing = missingVariants(phrase);
+    const answers = new Set([phrase.it, ...phrase.acceptsIt, phrase.es, ...phrase.acceptsEs].map(normalize));
+    const stillAccepted = (phrase.noVariants ?? [])
+      .map((variant) => variant.text)
+      .filter((text) => answers.has(normalize(text)));
+    const lists = [
+      ['falta en italiano', missing.it],
+      ['falta en español', missing.es],
+      ['está excluida y aceptada', stillAccepted],
+    ] as const;
+    const parts = lists
+      .filter(([, texts]) => texts.length > 0)
+      .map(([what, texts]) => `${what}: ${texts.map((text) => `"${text}"`).join(', ')}`);
+    if (parts.length === 0) return [];
+    return [issue('missing-variant', unit.id, `${phrase.id} ${parts.join('; ')}`, phrase.id)];
+  });
+}
+
+/** Una trampa que el motor aceptaría no enseña nada: si solo cambia la tilde, la da por «casi». */
+function trapIssues(unit: Unit): Issue[] {
+  return unit.phrases.flatMap((phrase) => {
+    const accepted = [phrase.it, ...phrase.acceptsIt];
+    return (phrase.traps ?? [])
+      .filter((trap) => {
+        // Con el léxico vacío: aquí solo importa lo que se perdona como tilde, no las erratas.
+        const { result, issue: slip } = checkText(trap.it, accepted, 'it', new Set());
+        return result === 'correct' || slip === 'accent';
+      })
+      .map((trap) => {
+        const message = `${phrase.id}: la trampa "${trap.it}" es una respuesta aceptada`;
+        return issue('trap-accepted', unit.id, message, phrase.id);
+      });
+  });
+}
+
+/** Los errores típicos de quien habla español, en el italiano que se enseña. Las trampas los traen a propósito. */
+function italianTextIssues(unit: Unit, plan: ContentPlan | undefined): Issue[] {
+  const people = plan ? [...plan.names.people, ...plan.names.family] : [];
+  const items: [itemId: string, texts: string[]][] = [
+    ...unit.phrases.map((phrase): [string, string[]] => [phrase.id, [phrase.it, ...phrase.acceptsIt]]),
+    [unit.dialogue.id, unit.dialogue.lines.map((line) => line.it)],
+    ...unit.notes.map((note): [string, string[]] => [note.id, note.examples.map((example) => example.it)]),
+  ];
+  return items.flatMap(([itemId, texts]) => {
+    // Las variantes de una frase repiten el mismo tramo: cada observación sale una vez por ítem.
+    const found = new Map(texts.flatMap((text) => italianIssues(text, people)).map((entry) => [entry.message, entry]));
+    return [...found.values()].map(({ code, level, message }) => ({
+      ...issue(code, unit.id, `${itemId} ${message}`, itemId),
+      ...(level === 'warning' ? { level } : {}),
+    }));
+  });
+}
+
+function fewLongPhrasesIssues(unit: Unit): Issue[] {
+  const long = unit.phrases.filter((phrase) => wordCount(phrase.it) >= LONG_PHRASE_WORDS).length;
+  if (long >= MIN_LONG_PHRASES) return [];
+  const message = `${long} frases de ${LONG_PHRASE_WORDS} palabras o más: conviene que sean ${MIN_LONG_PHRASES}`;
+  return [{ ...issue('few-long-phrases', unit.id, message), level: 'warning' }];
+}
+
+function accepts(phrase: Phrase, side: 'it' | 'es', text: string): boolean {
+  const answers = [phrase[side], ...(side === 'it' ? phrase.acceptsIt : phrase.acceptsEs)];
+  return answers.map(normalize).includes(normalize(text));
+}
+
+/**
+ * Dos frases que preguntan lo mismo, en un idioma o en el otro, tienen que aceptar las dos respuestas. Primero se
+ * agrupan por texto: comparar todas las frases entre sí tarda demasiado con el curso completo.
+ */
+function ambiguousPromptIssues(units: Unit[]): Issue[] {
+  const all = units.flatMap((unit) => unit.phrases.map((phrase) => ({ unitId: unit.id, phrase })));
+  const pairs = new Map<string, Issue>();
+  for (const [prompt, answer] of [
+    ['es', 'it'],
+    ['it', 'es'],
+  ] as const) {
+    const groups = Map.groupBy(all, (entry) => normalize(entry.phrase[prompt]));
+    for (const group of groups.values()) {
+      group.forEach((second, i) => {
+        for (const first of group.slice(0, i)) {
+          const key = `${first.phrase.id} ${second.phrase.id}`;
+          if (
+            accepts(first.phrase, answer, second.phrase[answer]) &&
+            accepts(second.phrase, answer, first.phrase[answer])
+          ) {
+            continue;
+          }
+          const message =
+            `${first.phrase.id} y ${second.phrase.id} se preguntan igual ("${second.phrase[prompt]}") ` +
+            'y no aceptan las dos respuestas';
+          pairs.set(key, issue('ambiguous-prompt', second.unitId, message, second.phrase.id));
+        }
+      });
+    }
+  }
+  return [...pairs.values()];
 }

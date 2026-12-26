@@ -1,0 +1,1479 @@
+{
+  "version": 1,
+  "provisional": false,
+  "walls": [
+    {
+      "id": "muro-cocina-norte",
+      "a": {
+        "x": 0,
+        "z": 0
+      },
+      "b": {
+        "x": 4.1,
+        "z": 0
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-cocina-balcon",
+      "a": {
+        "x": 0,
+        "z": 0
+      },
+      "b": {
+        "x": 0,
+        "z": 2.8
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-bano-oeste",
+      "a": {
+        "x": 0,
+        "z": 2.8
+      },
+      "b": {
+        "x": 0,
+        "z": 5.2
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-cocina-este",
+      "a": {
+        "x": 4.1,
+        "z": 0
+      },
+      "b": {
+        "x": 4.1,
+        "z": 0.95
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-cocina-dormitorio",
+      "a": {
+        "x": 4.1,
+        "z": 0.95
+      },
+      "b": {
+        "x": 4.1,
+        "z": 2.8
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-cocina-bano",
+      "a": {
+        "x": 0,
+        "z": 2.8
+      },
+      "b": {
+        "x": 2.3,
+        "z": 2.8
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-cocina-entrada",
+      "a": {
+        "x": 2.3,
+        "z": 2.8
+      },
+      "b": {
+        "x": 4.1,
+        "z": 2.8
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-bano-entrada",
+      "a": {
+        "x": 2.3,
+        "z": 2.8
+      },
+      "b": {
+        "x": 2.3,
+        "z": 5.2
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-bano-sur",
+      "a": {
+        "x": 0,
+        "z": 5.2
+      },
+      "b": {
+        "x": 2.3,
+        "z": 5.2
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-entrada-sur",
+      "a": {
+        "x": 2.3,
+        "z": 5.2
+      },
+      "b": {
+        "x": 4.1,
+        "z": 5.2
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-entrada-dormitorio",
+      "a": {
+        "x": 4.1,
+        "z": 2.8
+      },
+      "b": {
+        "x": 4.1,
+        "z": 3.75
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-entrada-living",
+      "a": {
+        "x": 4.1,
+        "z": 3.75
+      },
+      "b": {
+        "x": 4.1,
+        "z": 5.2
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-dormitorio-norte",
+      "a": {
+        "x": 4.1,
+        "z": 0.95
+      },
+      "b": {
+        "x": 7.7,
+        "z": 0.95
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-dormitorio-este",
+      "a": {
+        "x": 7.7,
+        "z": 0.95
+      },
+      "b": {
+        "x": 7.7,
+        "z": 3.75
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-dormitorio-living",
+      "a": {
+        "x": 4.1,
+        "z": 3.75
+      },
+      "b": {
+        "x": 7.7,
+        "z": 3.75
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-living-norte",
+      "a": {
+        "x": 7.7,
+        "z": 3.75
+      },
+      "b": {
+        "x": 8.3,
+        "z": 3.75
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-living-balcon",
+      "a": {
+        "x": 8.3,
+        "z": 3.75
+      },
+      "b": {
+        "x": 8.3,
+        "z": 7.35
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-living-sur",
+      "a": {
+        "x": 8.3,
+        "z": 7.35
+      },
+      "b": {
+        "x": 4.1,
+        "z": 7.35
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    },
+    {
+      "id": "muro-living-oeste",
+      "a": {
+        "x": 4.1,
+        "z": 5.2
+      },
+      "b": {
+        "x": 4.1,
+        "z": 7.35
+      },
+      "height": 2.8,
+      "thickness": 0.1
+    }
+  ],
+  "openings": [
+    {
+      "id": "puerta-cocina",
+      "wallId": "muro-cocina-entrada",
+      "kind": "door",
+      "offset": 0.08,
+      "width": 0.8,
+      "height": 2.15,
+      "sill": 0,
+      "connects": ["entrada", "cocina"]
+    },
+    {
+      "id": "puerta-bano",
+      "wallId": "muro-bano-entrada",
+      "kind": "door",
+      "offset": 0.7,
+      "width": 0.75,
+      "height": 2.15,
+      "sill": 0,
+      "connects": ["entrada", "bano"],
+      "swing": {
+        "into": "bano",
+        "hinge": "end"
+      }
+    },
+    {
+      "id": "puerta-dormitorio",
+      "wallId": "muro-entrada-dormitorio",
+      "kind": "door",
+      "offset": 0.08,
+      "width": 0.78,
+      "height": 2.15,
+      "sill": 0,
+      "connects": ["entrada", "dormitorio"],
+      "swing": {
+        "into": "dormitorio",
+        "hinge": "start",
+        "glass": true
+      }
+    },
+    {
+      "id": "puerta-living",
+      "wallId": "muro-entrada-living",
+      "kind": "door",
+      "offset": 0.09,
+      "width": 0.78,
+      "height": 2.15,
+      "sill": 0,
+      "connects": ["entrada", "living"]
+    },
+    {
+      "id": "puerta-calle",
+      "wallId": "muro-entrada-sur",
+      "kind": "door",
+      "offset": 0.85,
+      "width": 0.85,
+      "height": 2.15,
+      "sill": 0,
+      "closed": "wood"
+    },
+    {
+      "id": "puerta-balcon-cocina",
+      "wallId": "muro-cocina-balcon",
+      "kind": "door",
+      "offset": 0.8,
+      "width": 1.3,
+      "height": 2.3,
+      "sill": 0,
+      "closed": "glass",
+      "curtain": {
+        "color": "#efece4",
+        "drawn": false
+      }
+    },
+    {
+      "id": "puerta-balcon-living",
+      "wallId": "muro-living-balcon",
+      "kind": "door",
+      "offset": 1.1,
+      "width": 1.3,
+      "height": 2.3,
+      "sill": 0,
+      "closed": "glass",
+      "curtain": {
+        "color": "#c6c6c1",
+        "drawn": false
+      }
+    },
+    {
+      "id": "ventana-bano",
+      "wallId": "muro-bano-oeste",
+      "kind": "window",
+      "offset": 0.75,
+      "width": 0.9,
+      "height": 1.4,
+      "sill": 0.95,
+      "blind": "#8d806d"
+    },
+    {
+      "id": "ventana-dormitorio",
+      "wallId": "muro-dormitorio-este",
+      "kind": "window",
+      "offset": 0.6,
+      "width": 1.1,
+      "height": 1.5,
+      "sill": 0.7
+    }
+  ],
+  "terraces": [
+    {
+      "id": "terraza-cocina",
+      "polygon": [
+        {
+          "x": -1.85,
+          "z": 0.55
+        },
+        {
+          "x": -0.05,
+          "z": 0.55
+        },
+        {
+          "x": -0.05,
+          "z": 2.35
+        },
+        {
+          "x": -1.85,
+          "z": 2.35
+        }
+      ],
+      "table": {
+        "x": -1.4,
+        "z": 1.45
+      }
+    },
+    {
+      "id": "terraza-living",
+      "polygon": [
+        {
+          "x": 8.35,
+          "z": 4.6
+        },
+        {
+          "x": 10.15,
+          "z": 4.6
+        },
+        {
+          "x": 10.15,
+          "z": 6.4
+        },
+        {
+          "x": 8.35,
+          "z": 6.4
+        }
+      ],
+      "table": {
+        "x": 9.3,
+        "z": 5.5
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "id": "entrada",
+      "nameEs": "Recibidor",
+      "nameIt": "Ingresso",
+      "polygon": [
+        {
+          "x": 2.3,
+          "z": 2.8
+        },
+        {
+          "x": 4.1,
+          "z": 2.8
+        },
+        {
+          "x": 4.1,
+          "z": 5.2
+        },
+        {
+          "x": 2.3,
+          "z": 5.2
+        }
+      ],
+      "floor": "#5c7c66"
+    },
+    {
+      "id": "cocina",
+      "nameEs": "Cocina",
+      "nameIt": "Cucina",
+      "polygon": [
+        {
+          "x": 0,
+          "z": 0
+        },
+        {
+          "x": 4.1,
+          "z": 0
+        },
+        {
+          "x": 4.1,
+          "z": 2.8
+        },
+        {
+          "x": 0,
+          "z": 2.8
+        }
+      ],
+      "floor": "#8b765a",
+      "wall": "#f0e8d2"
+    },
+    {
+      "id": "living",
+      "nameEs": "Living",
+      "nameIt": "Salotto",
+      "polygon": [
+        {
+          "x": 4.1,
+          "z": 3.75
+        },
+        {
+          "x": 8.3,
+          "z": 3.75
+        },
+        {
+          "x": 8.3,
+          "z": 7.35
+        },
+        {
+          "x": 4.1,
+          "z": 7.35
+        }
+      ],
+      "floor": "#56705a",
+      "wall": "#f2eee2"
+    },
+    {
+      "id": "bano",
+      "nameEs": "Baño",
+      "nameIt": "Bagno",
+      "polygon": [
+        {
+          "x": 0,
+          "z": 2.8
+        },
+        {
+          "x": 2.3,
+          "z": 2.8
+        },
+        {
+          "x": 2.3,
+          "z": 5.2
+        },
+        {
+          "x": 0,
+          "z": 5.2
+        }
+      ],
+      "floor": "#2e5872",
+      "wall": "#c5d9e4"
+    },
+    {
+      "id": "dormitorio",
+      "nameEs": "Dormitorio",
+      "nameIt": "Camera",
+      "polygon": [
+        {
+          "x": 4.1,
+          "z": 0.95
+        },
+        {
+          "x": 7.7,
+          "z": 0.95
+        },
+        {
+          "x": 7.7,
+          "z": 3.75
+        },
+        {
+          "x": 4.1,
+          "z": 3.75
+        }
+      ],
+      "floor": "#47624f",
+      "wall": "#e8e6ee"
+    }
+  ],
+  "furniture": [
+    {
+      "id": "listones",
+      "roomId": "entrada",
+      "nameEs": "Panel de listones",
+      "nameIt": "Pannello di legno",
+      "model": "slat-panel",
+      "pos": {
+        "x": 2.53,
+        "z": 5.11
+      },
+      "rotY": 180,
+      "size": {
+        "w": 0.34,
+        "d": 0.08,
+        "h": 1.9
+      }
+    },
+    {
+      "id": "espejo",
+      "roomId": "entrada",
+      "nameEs": "Espejo",
+      "nameIt": "Specchio",
+      "model": "floor-mirror",
+      "pos": {
+        "x": 2.92,
+        "z": 5.11
+      },
+      "rotY": 180,
+      "size": {
+        "w": 0.42,
+        "d": 0.08,
+        "h": 1.9
+      }
+    },
+    {
+      "id": "paraguero",
+      "roomId": "entrada",
+      "nameEs": "Paragüero",
+      "nameIt": "Portaombrelli",
+      "model": "umbrella-basket",
+      "pos": {
+        "x": 2.5,
+        "z": 4.6
+      },
+      "rotY": 90,
+      "size": {
+        "w": 0.4,
+        "d": 0.28,
+        "h": 1.0
+      }
+    },
+    {
+      "id": "espejo-chico",
+      "roomId": "entrada",
+      "nameEs": "Espejo chico",
+      "nameIt": "Specchio piccolo",
+      "model": "hung-mirror",
+      "pos": {
+        "x": 2.385,
+        "z": 3.15
+      },
+      "rotY": 90,
+      "size": {
+        "w": 0.45,
+        "d": 0.06,
+        "h": 0.95
+      },
+      "y": 0.75
+    },
+    {
+      "id": "radiador",
+      "roomId": "entrada",
+      "nameEs": "Radiador",
+      "nameIt": "Termosifone",
+      "model": "radiator-decorated",
+      "pos": {
+        "x": 3.99,
+        "z": 4.9
+      },
+      "rotY": 270,
+      "size": {
+        "w": 0.45,
+        "d": 0.12,
+        "h": 1.0
+      }
+    },
+    {
+      "id": "pedestal",
+      "roomId": "entrada",
+      "nameEs": "Pedestal",
+      "nameIt": "Piedistallo",
+      "model": "pedestal",
+      "pos": {
+        "x": 3.72,
+        "z": 4.72
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.3,
+        "d": 0.3,
+        "h": 1.0
+      }
+    },
+    {
+      "id": "citofono",
+      "roomId": "entrada",
+      "nameEs": "Citófono",
+      "nameIt": "Citofono",
+      "model": "intercom",
+      "pos": {
+        "x": 4.01,
+        "z": 4.75
+      },
+      "rotY": 270,
+      "size": {
+        "w": 0.12,
+        "d": 0.07,
+        "h": 0.28
+      },
+      "y": 1.25
+    },
+    {
+      "id": "potus",
+      "roomId": "entrada",
+      "nameEs": "Potus",
+      "nameIt": "Pianta",
+      "model": "pothos",
+      "pos": {
+        "x": 3.6,
+        "z": 3.03
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.45,
+        "d": 0.35,
+        "h": 1.35
+      }
+    },
+    {
+      "id": "fogones",
+      "roomId": "cocina",
+      "nameEs": "Horno y encimera",
+      "nameIt": "Forno",
+      "model": "cooker",
+      "pos": {
+        "x": 0.45,
+        "z": 0.35
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.6,
+        "d": 0.6,
+        "h": 0.95
+      }
+    },
+    {
+      "id": "mueble-cocina",
+      "roomId": "cocina",
+      "nameEs": "Mesón",
+      "nameIt": "Piano di lavoro",
+      "model": "kitchen-run",
+      "pos": {
+        "x": 1.75,
+        "z": 0.35
+      },
+      "rotY": 0,
+      "size": {
+        "w": 2.0,
+        "d": 0.6,
+        "h": 1.35
+      }
+    },
+    {
+      "id": "alacena",
+      "roomId": "cocina",
+      "nameEs": "Muebles altos",
+      "nameIt": "Pensili",
+      "model": "wall-cabinets",
+      "pos": {
+        "x": 1.45,
+        "z": 0.23
+      },
+      "rotY": 0,
+      "size": {
+        "w": 2.6,
+        "d": 0.36,
+        "h": 0.9
+      },
+      "y": 1.45
+    },
+    {
+      "id": "tele-cocina",
+      "roomId": "cocina",
+      "nameEs": "Tele de la cocina",
+      "nameIt": "Televisione",
+      "model": "wall-tv",
+      "pos": {
+        "x": 3.35,
+        "z": 0.095
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.8,
+        "d": 0.09,
+        "h": 0.5
+      },
+      "y": 1.45
+    },
+    {
+      "id": "refrigerador",
+      "roomId": "cocina",
+      "nameEs": "Refrigerador",
+      "nameIt": "Frigorifero",
+      "model": "fridge-calendar",
+      "pos": {
+        "x": 1.975,
+        "z": 2.425
+      },
+      "rotY": 180,
+      "size": {
+        "w": 0.65,
+        "d": 0.65,
+        "h": 1.8
+      }
+    },
+    {
+      "id": "lavadora",
+      "roomId": "cocina",
+      "nameEs": "Lavadora",
+      "nameIt": "Lavatrice",
+      "model": "washer-counter",
+      "pos": {
+        "x": 1.32,
+        "z": 2.45
+      },
+      "rotY": 180,
+      "size": {
+        "w": 0.62,
+        "d": 0.6,
+        "h": 0.9
+      }
+    },
+    {
+      "id": "lavaplatos",
+      "roomId": "cocina",
+      "nameEs": "Lavaplatos",
+      "nameIt": "Lavandino",
+      "model": "sink-counter",
+      "pos": {
+        "x": 0.6,
+        "z": 2.45
+      },
+      "rotY": 180,
+      "size": {
+        "w": 0.82,
+        "d": 0.6,
+        "h": 1.15
+      }
+    },
+    {
+      "id": "mesa-cocina",
+      "roomId": "cocina",
+      "nameEs": "Mesa de la cocina",
+      "nameIt": "Tavolo",
+      "model": "marble-table",
+      "pos": {
+        "x": 3.55,
+        "z": 1.6
+      },
+      "rotY": 90,
+      "size": {
+        "w": 1.35,
+        "d": 0.75,
+        "h": 0.9
+      }
+    },
+    {
+      "id": "silla-cocina",
+      "roomId": "cocina",
+      "nameEs": "Silla",
+      "nameIt": "Sedia",
+      "model": "kitchen-chair",
+      "pos": {
+        "x": 2.94,
+        "z": 1.35
+      },
+      "rotY": 90,
+      "size": {
+        "w": 0.42,
+        "d": 0.42,
+        "h": 0.95
+      }
+    },
+    {
+      "id": "silla-cocina-2",
+      "roomId": "cocina",
+      "nameEs": "Otra silla",
+      "nameIt": "Sedia",
+      "model": "kitchen-chair",
+      "pos": {
+        "x": 3.55,
+        "z": 2.5
+      },
+      "rotY": 180,
+      "size": {
+        "w": 0.42,
+        "d": 0.42,
+        "h": 0.95
+      }
+    },
+    {
+      "id": "sofa",
+      "roomId": "living",
+      "nameEs": "Sofá",
+      "nameIt": "Divano",
+      "model": "white-sofa",
+      "pos": {
+        "x": 6.2,
+        "z": 4.23
+      },
+      "rotY": 0,
+      "size": {
+        "w": 1.6,
+        "d": 0.86,
+        "h": 0.85
+      }
+    },
+    {
+      "id": "lampara-pie",
+      "roomId": "living",
+      "nameEs": "Lámpara de pie",
+      "nameIt": "Lampada a stelo",
+      "model": "torchiere",
+      "pos": {
+        "x": 8.08,
+        "z": 3.98
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.3,
+        "d": 0.3,
+        "h": 1.85
+      }
+    },
+    {
+      "id": "mueble-living",
+      "roomId": "living",
+      "nameEs": "Mueble del living",
+      "nameIt": "Mobile",
+      "model": "wall-unit",
+      "pos": {
+        "x": 6.45,
+        "z": 7.05
+      },
+      "rotY": 180,
+      "size": {
+        "w": 2.3,
+        "d": 0.5,
+        "h": 1.75
+      }
+    },
+    {
+      "id": "tele-living",
+      "roomId": "living",
+      "nameEs": "Tele del living",
+      "nameIt": "Televisione",
+      "model": "wall-tv-on",
+      "pos": {
+        "x": 6.45,
+        "z": 7.05
+      },
+      "rotY": 180,
+      "size": {
+        "w": 1.0,
+        "d": 0.12,
+        "h": 0.62
+      },
+      "y": 1.75
+    },
+    {
+      "id": "mesa-comedor",
+      "roomId": "living",
+      "nameEs": "Mesa de comedor",
+      "nameIt": "Tavolo da pranzo",
+      "model": "round-table",
+      "pos": {
+        "x": 4.8,
+        "z": 5.85
+      },
+      "rotY": 0,
+      "size": {
+        "w": 1.05,
+        "d": 1.05,
+        "h": 0.9
+      }
+    },
+    {
+      "id": "silla-comedor",
+      "roomId": "living",
+      "nameEs": "Silla del comedor",
+      "nameIt": "Sedia",
+      "model": "dark-chair-cover",
+      "pos": {
+        "x": 5.58,
+        "z": 5.85
+      },
+      "rotY": 270,
+      "size": {
+        "w": 0.45,
+        "d": 0.42,
+        "h": 0.95
+      }
+    },
+    {
+      "id": "silla-comedor-2",
+      "roomId": "living",
+      "nameEs": "Otra silla",
+      "nameIt": "Sedia",
+      "model": "dark-chair",
+      "pos": {
+        "x": 4.8,
+        "z": 6.59
+      },
+      "rotY": 180,
+      "size": {
+        "w": 0.45,
+        "d": 0.4,
+        "h": 0.95
+      }
+    },
+    {
+      "id": "planta-living",
+      "roomId": "living",
+      "nameEs": "Planta",
+      "nameIt": "Pianta",
+      "model": "leafy-plant",
+      "pos": {
+        "x": 7.95,
+        "z": 6.55
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.45,
+        "d": 0.45,
+        "h": 1.5
+      }
+    },
+    {
+      "id": "arbol",
+      "roomId": "living",
+      "nameEs": "Árbol de Navidad",
+      "nameIt": "Albero di Natale",
+      "model": "christmas-tree",
+      "pos": {
+        "x": 7.95,
+        "z": 7.04
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.5,
+        "d": 0.5,
+        "h": 1.15
+      }
+    },
+    {
+      "id": "lampara-techo",
+      "roomId": "living",
+      "nameEs": "Lámpara de techo",
+      "nameIt": "Lampadario",
+      "model": "chandelier",
+      "pos": {
+        "x": 4.8,
+        "z": 5.85
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.65,
+        "d": 0.65,
+        "h": 0.8
+      },
+      "y": 2.0
+    },
+    {
+      "id": "barometro",
+      "roomId": "living",
+      "nameEs": "Barómetro",
+      "nameIt": "Barometro",
+      "model": "barometer",
+      "pos": {
+        "x": 8.22,
+        "z": 6.55
+      },
+      "rotY": 270,
+      "size": {
+        "w": 0.2,
+        "d": 0.06,
+        "h": 0.7
+      },
+      "y": 1.0
+    },
+    {
+      "id": "inodoro",
+      "roomId": "bano",
+      "nameEs": "Inodoro",
+      "nameIt": "Water",
+      "model": "high-tank-toilet",
+      "pos": {
+        "x": 0.37,
+        "z": 3.2
+      },
+      "rotY": 90,
+      "size": {
+        "w": 0.45,
+        "d": 0.62,
+        "h": 1.95
+      }
+    },
+    {
+      "id": "bide",
+      "roomId": "bano",
+      "nameEs": "Bidé",
+      "nameIt": "Bidet",
+      "model": "bidet",
+      "pos": {
+        "x": 0.96,
+        "z": 3.14
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.38,
+        "d": 0.56,
+        "h": 0.5
+      }
+    },
+    {
+      "id": "botiquin",
+      "roomId": "bano",
+      "nameEs": "Botiquín",
+      "nameIt": "Armadietto",
+      "model": "mirror-cabinet",
+      "pos": {
+        "x": 1.25,
+        "z": 2.93
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.5,
+        "d": 0.16,
+        "h": 0.6
+      },
+      "y": 1.0
+    },
+    {
+      "id": "lavamanos",
+      "roomId": "bano",
+      "nameEs": "Lavamanos",
+      "nameIt": "Lavandino",
+      "model": "sink-mirror",
+      "pos": {
+        "x": 1.85,
+        "z": 3.1
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.55,
+        "d": 0.45,
+        "h": 1.45
+      }
+    },
+    {
+      "id": "ducha",
+      "roomId": "bano",
+      "nameEs": "Ducha",
+      "nameIt": "Doccia",
+      "model": "curtain-shower",
+      "pos": {
+        "x": 0.83,
+        "z": 4.8
+      },
+      "rotY": 180,
+      "size": {
+        "w": 1.55,
+        "d": 0.7,
+        "h": 1.85
+      }
+    },
+    {
+      "id": "radiador-bano",
+      "roomId": "bano",
+      "nameEs": "Radiador del baño",
+      "nameIt": "Termosifone",
+      "model": "radiator",
+      "pos": {
+        "x": 0.11,
+        "z": 3.9
+      },
+      "rotY": 90,
+      "size": {
+        "w": 0.62,
+        "d": 0.12,
+        "h": 0.62
+      },
+      "y": 0.12
+    },
+    {
+      "id": "mesita-bano",
+      "roomId": "bano",
+      "nameEs": "Mesita plegable",
+      "nameIt": "Tavolino",
+      "model": "folding-table",
+      "pos": {
+        "x": 0.43,
+        "z": 3.95
+      },
+      "rotY": 90,
+      "size": {
+        "w": 0.68,
+        "d": 0.44,
+        "h": 0.85
+      }
+    },
+    {
+      "id": "cama",
+      "roomId": "dormitorio",
+      "nameEs": "Cama",
+      "nameIt": "Letto",
+      "model": "drawer-bed",
+      "pos": {
+        "x": 6.52,
+        "z": 2.725
+      },
+      "rotY": 180,
+      "size": {
+        "w": 1.6,
+        "d": 1.95,
+        "h": 0.75
+      }
+    },
+    {
+      "id": "ropero",
+      "roomId": "dormitorio",
+      "nameEs": "Ropero",
+      "nameIt": "Armadio",
+      "model": "dark-wardrobe",
+      "pos": {
+        "x": 6.95,
+        "z": 1.25
+      },
+      "rotY": 0,
+      "size": {
+        "w": 1.25,
+        "d": 0.5,
+        "h": 2.25
+      }
+    },
+    {
+      "id": "mueble-tele",
+      "roomId": "dormitorio",
+      "nameEs": "Mueble de la tele",
+      "nameIt": "Mobile TV",
+      "model": "tv-cabinet",
+      "pos": {
+        "x": 5.75,
+        "z": 1.22
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.95,
+        "d": 0.42,
+        "h": 0.8
+      }
+    },
+    {
+      "id": "tele-pieza",
+      "roomId": "dormitorio",
+      "nameEs": "Tele de la pieza",
+      "nameIt": "Televisione",
+      "model": "wall-tv-on",
+      "pos": {
+        "x": 5.75,
+        "z": 1.15
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.85,
+        "d": 0.1,
+        "h": 0.55
+      },
+      "y": 0.8
+    },
+    {
+      "id": "timon",
+      "roomId": "dormitorio",
+      "nameEs": "Timón",
+      "nameIt": "Timone",
+      "model": "ship-wheel",
+      "pos": {
+        "x": 5.75,
+        "z": 1.03
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.45,
+        "d": 0.05,
+        "h": 0.45
+      },
+      "y": 1.5
+    },
+    {
+      "id": "lampara-pieza",
+      "roomId": "dormitorio",
+      "nameEs": "Lámpara colgante",
+      "nameIt": "Lampadario",
+      "model": "hanging-lamp",
+      "pos": {
+        "x": 7.1,
+        "z": 2.4
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.45,
+        "d": 0.45,
+        "h": 0.9
+      },
+      "y": 1.9
+    },
+    {
+      "id": "sillon-redondo",
+      "roomId": "dormitorio",
+      "nameEs": "Silla redonda",
+      "nameIt": "Sedia",
+      "model": "round-chair",
+      "pos": {
+        "x": 4.5,
+        "z": 1.35
+      },
+      "rotY": 90,
+      "size": {
+        "w": 0.55,
+        "d": 0.55,
+        "h": 0.95
+      }
+    },
+    {
+      "id": "puf",
+      "roomId": "dormitorio",
+      "nameEs": "Puf",
+      "nameIt": "Pouf",
+      "model": "pouf",
+      "pos": {
+        "x": 4.47,
+        "z": 2.1
+      },
+      "rotY": 0,
+      "size": {
+        "w": 0.5,
+        "d": 0.5,
+        "h": 0.42
+      }
+    }
+  ],
+  "slots": [
+    {
+      "id": "punto-entrada-color",
+      "roomId": "entrada",
+      "kind": "color",
+      "pos": {
+        "x": 3.0,
+        "z": 4.0
+      },
+      "y": 1.2,
+      "rotY": 0
+    },
+    {
+      "id": "punto-entrada-planta",
+      "roomId": "entrada",
+      "kind": "plant",
+      "pos": {
+        "x": 3.9,
+        "z": 3.75
+      },
+      "y": 0,
+      "rotY": 0
+    },
+    {
+      "id": "punto-cocina-color",
+      "roomId": "cocina",
+      "kind": "color",
+      "pos": {
+        "x": 2.0,
+        "z": 1.4
+      },
+      "y": 1.2,
+      "rotY": 0
+    },
+    {
+      "id": "punto-cocina-planta",
+      "roomId": "cocina",
+      "kind": "plant",
+      "pos": {
+        "x": 2.45,
+        "z": 0.22
+      },
+      "y": 2.35,
+      "rotY": 0
+    },
+    {
+      "id": "punto-cocina-cuadro",
+      "roomId": "cocina",
+      "kind": "picture",
+      "pos": {
+        "x": 3.35,
+        "z": 0.075
+      },
+      "y": 0.85,
+      "rotY": 0
+    },
+    {
+      "id": "punto-living-color",
+      "roomId": "living",
+      "kind": "color",
+      "pos": {
+        "x": 5.5,
+        "z": 5.5
+      },
+      "y": 1.2,
+      "rotY": 0
+    },
+    {
+      "id": "punto-living-cuadro",
+      "roomId": "living",
+      "kind": "picture",
+      "pos": {
+        "x": 8.0,
+        "z": 3.82
+      },
+      "y": 1.25,
+      "rotY": 0
+    },
+    {
+      "id": "punto-living-cojin",
+      "roomId": "living",
+      "kind": "cushion",
+      "pos": {
+        "x": 5.75,
+        "z": 4.2
+      },
+      "y": 0.5,
+      "rotY": 0
+    },
+    {
+      "id": "punto-living-lampara",
+      "roomId": "living",
+      "kind": "lamp",
+      "pos": {
+        "x": 4.45,
+        "z": 7.05
+      },
+      "y": 0,
+      "rotY": 0
+    },
+    {
+      "id": "punto-living-planta",
+      "roomId": "living",
+      "kind": "plant",
+      "pos": {
+        "x": 8.08,
+        "z": 4.55
+      },
+      "y": 0,
+      "rotY": 0
+    },
+    {
+      "id": "punto-bano-color",
+      "roomId": "bano",
+      "kind": "color",
+      "pos": {
+        "x": 1.2,
+        "z": 4.0
+      },
+      "y": 1.2,
+      "rotY": 0
+    },
+    {
+      "id": "punto-bano-planta",
+      "roomId": "bano",
+      "kind": "plant",
+      "pos": {
+        "x": 1.95,
+        "z": 4.75
+      },
+      "y": 0,
+      "rotY": 0
+    },
+    {
+      "id": "punto-dormitorio-color",
+      "roomId": "dormitorio",
+      "kind": "color",
+      "pos": {
+        "x": 5.5,
+        "z": 2.0
+      },
+      "y": 1.2,
+      "rotY": 0
+    },
+    {
+      "id": "punto-dormitorio-cuadro",
+      "roomId": "dormitorio",
+      "kind": "picture",
+      "pos": {
+        "x": 4.75,
+        "z": 1.02
+      },
+      "y": 1.25,
+      "rotY": 0
+    },
+    {
+      "id": "punto-dormitorio-cojin",
+      "roomId": "dormitorio",
+      "kind": "cushion",
+      "pos": {
+        "x": 6.52,
+        "z": 3.15
+      },
+      "y": 0.56,
+      "rotY": 180
+    },
+    {
+      "id": "punto-dormitorio-lampara",
+      "roomId": "dormitorio",
+      "kind": "lamp",
+      "pos": {
+        "x": 7.47,
+        "z": 3.45
+      },
+      "y": 0,
+      "rotY": 0
+    }
+  ]
+}

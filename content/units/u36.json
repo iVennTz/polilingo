@@ -1,0 +1,1202 @@
+{
+  "id": "u36",
+  "stage": 8,
+  "order": 36,
+  "titleEs": "Los pronombres",
+  "titleIt": "Lo prendo, le scrivo",
+  "situationEs": "Resuelves encargos sin repetir nombres.",
+  "words": [
+    {
+      "id": "u36-w01",
+      "it": "subito",
+      "es": "de inmediato, enseguida",
+      "pos": "adv"
+    },
+    {
+      "id": "u36-w02",
+      "it": "togliere",
+      "es": "sacar, quitar",
+      "pos": "verb"
+    },
+    {
+      "id": "u36-w03",
+      "it": "roba",
+      "es": "cosas (en general)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w04",
+      "it": "oggetto",
+      "es": "objeto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u36-w05",
+      "it": "ce l'ho",
+      "es": "lo tengo",
+      "pos": "expr",
+      "noteId": "u36-n1"
+    },
+    {
+      "id": "u36-w06",
+      "it": "usare",
+      "es": "usar",
+      "pos": "verb"
+    },
+    {
+      "id": "u36-w07",
+      "it": "restituire",
+      "es": "devolver",
+      "pos": "verb",
+      "forms": ["restituirlo"]
+    },
+    {
+      "id": "u36-w08",
+      "it": "riportare",
+      "es": "devolver, llevar o traer de vuelta",
+      "pos": "verb",
+      "forms": ["riporto"]
+    },
+    {
+      "id": "u36-w09",
+      "it": "raccogliere",
+      "es": "recoger, juntar",
+      "pos": "verb",
+      "forms": ["raccolgo"]
+    },
+    {
+      "id": "u36-w10",
+      "it": "buttare",
+      "es": "botar, tirar a la basura",
+      "pos": "verb"
+    },
+    {
+      "id": "u36-w11",
+      "it": "fare commissioni",
+      "es": "hacer trámites, mandados",
+      "pos": "expr"
+    },
+    {
+      "id": "u36-w12",
+      "it": "parrucchiere",
+      "es": "peluquero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u36-w13",
+      "it": "calzolaio",
+      "es": "zapatero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u36-w14",
+      "it": "lavanderia",
+      "es": "lavandería",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w15",
+      "it": "tabaccheria",
+      "es": "tabaquería (vende boletos de bus)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w16",
+      "it": "edicola",
+      "es": "quiosco de diarios",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w17",
+      "it": "macelleria",
+      "es": "carnicería",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w18",
+      "it": "ferramenta",
+      "es": "ferretería",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w19",
+      "it": "libreria",
+      "es": "librería",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w20",
+      "it": "biblioteca",
+      "es": "biblioteca",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w21",
+      "it": "telefonare",
+      "es": "llamar por teléfono",
+      "pos": "verb",
+      "noteId": "u36-n2",
+      "forms": ["telefoniamo"]
+    },
+    {
+      "id": "u36-w22",
+      "it": "spiegare",
+      "es": "explicar",
+      "pos": "verb",
+      "forms": ["spiego"]
+    },
+    {
+      "id": "u36-w23",
+      "it": "mostrare",
+      "es": "mostrar",
+      "pos": "verb"
+    },
+    {
+      "id": "u36-w24",
+      "it": "regalare",
+      "es": "regalar",
+      "pos": "verb",
+      "noteId": "u36-n2"
+    },
+    {
+      "id": "u36-w25",
+      "it": "offrire",
+      "es": "ofrecer, convidar",
+      "pos": "verb",
+      "forms": ["offri"]
+    },
+    {
+      "id": "u36-w26",
+      "it": "insegnare",
+      "es": "enseñar",
+      "pos": "verb",
+      "noteId": "u36-n2",
+      "forms": ["insegno"]
+    },
+    {
+      "id": "u36-w27",
+      "it": "proporre",
+      "es": "proponer",
+      "pos": "verb",
+      "forms": ["proposto", "propongo"]
+    },
+    {
+      "id": "u36-w28",
+      "it": "suggerire",
+      "es": "sugerir",
+      "pos": "verb"
+    },
+    {
+      "id": "u36-w29",
+      "it": "ringraziare",
+      "es": "dar las gracias, agradecer",
+      "pos": "verb",
+      "forms": ["ringraziarti"]
+    },
+    {
+      "id": "u36-w30",
+      "it": "far sapere",
+      "es": "avisar, hacer saber",
+      "pos": "expr"
+    },
+    {
+      "id": "u36-w31",
+      "it": "email",
+      "es": "correo electrónico",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w32",
+      "it": "allegato",
+      "es": "archivo adjunto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u36-w33",
+      "it": "inviare",
+      "es": "enviar",
+      "pos": "verb",
+      "forms": ["invio"]
+    },
+    {
+      "id": "u36-w34",
+      "it": "inoltrare",
+      "es": "reenviar",
+      "pos": "verb"
+    },
+    {
+      "id": "u36-w35",
+      "it": "risposta",
+      "es": "respuesta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w36",
+      "it": "destinatario",
+      "es": "destinatario",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u36-w37",
+      "it": "cordiali saluti",
+      "es": "saludos cordiales",
+      "pos": "expr"
+    },
+    {
+      "id": "u36-w38",
+      "it": "stampare",
+      "es": "imprimir",
+      "pos": "verb"
+    },
+    {
+      "id": "u36-w39",
+      "it": "cartella",
+      "es": "carpeta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u36-w40",
+      "it": "a mano",
+      "es": "a mano",
+      "pos": "expr"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u36-p01",
+      "it": "Il passaporto? Sì, ce l'ho.",
+      "es": "¿El pasaporte? Sí, lo tengo.",
+      "acceptsIt": ["Il passaporto? Sì, io ce l'ho.", "Il passaporto? Sì, ce l'ho io."],
+      "acceptsEs": ["¿El pasaporte? Sí, yo lo tengo.", "¿El pasaporte? Sí, lo tengo yo."],
+      "wordIds": ["u01-w20", "u02-w21", "u19-w08", "u36-w05"],
+      "register": "neutral",
+      "noteId": "u36-n1",
+      "traps": [
+        {
+          "it": "Il passaporto? Sì, lo ho.",
+          "noteEs": "Para decir que tienes algo, se agrega ce y lo pierde la o: ce l'ho."
+        }
+      ]
+    },
+    {
+      "id": "u36-p02",
+      "it": "Devo buttare tutta questa roba.",
+      "es": "Tengo que botar todas estas cosas.",
+      "acceptsIt": [
+        "Io devo buttare tutta questa roba.",
+        "Io devo buttare via tutta questa roba.",
+        "Devo buttare via tutta questa roba."
+      ],
+      "acceptsEs": [
+        "Yo tengo que botar todas estas cosas.",
+        "Yo tengo que botar todo esto.",
+        "Yo tengo que tirar todas estas cosas.",
+        "Yo tengo que tirar todo esto.",
+        "Yo debo botar todas estas cosas.",
+        "Yo debo botar todo esto.",
+        "Yo debo tirar todas estas cosas.",
+        "Yo debo tirar todo esto.",
+        "Tengo que botar todo esto.",
+        "Tengo que tirar todas estas cosas.",
+        "Tengo que tirar todo esto.",
+        "Debo botar todas estas cosas.",
+        "Debo botar todo esto.",
+        "Debo tirar todas estas cosas.",
+        "Debo tirar todo esto."
+      ],
+      "wordIds": ["u02-w05", "u06-w38", "u14-w03", "u36-w03", "u36-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo buttare tutte questa roba.",
+          "noteEs": "Roba es singular, aunque nombre muchas cosas: tutta questa roba."
+        }
+      ]
+    },
+    {
+      "id": "u36-p03",
+      "it": "Devi togliere subito la tua roba dal divano.",
+      "es": "Tienes que sacar enseguida tus cosas del sofá.",
+      "acceptsIt": [
+        "Tu devi togliere subito la tua roba dal divano.",
+        "Tu devi togliere la tua roba dal divano subito.",
+        "Devi togliere la tua roba dal divano subito.",
+        "Tu devi subito togliere la tua roba dal divano.",
+        "Devi subito togliere la tua roba dal divano."
+      ],
+      "acceptsEs": [
+        "Tú tienes que sacar enseguida tus cosas del sofá.",
+        "Tú tienes que sacar enseguida tus cosas del sillón.",
+        "Tú tienes que sacar de inmediato tus cosas del sofá.",
+        "Tú tienes que quitar enseguida tus cosas del sofá.",
+        "Tienes que sacar enseguida tus cosas del sillón.",
+        "Tienes que sacar de inmediato tus cosas del sofá.",
+        "Tienes que quitar enseguida tus cosas del sofá.",
+        "Tú debes sacar enseguida tus cosas del sofá.",
+        "Debes sacar enseguida tus cosas del sofá.",
+        "Tú tienes que sacar tus cosas del sofá enseguida.",
+        "Tú tienes que sacar tus cosas del sofá de inmediato.",
+        "Tienes que sacar tus cosas del sofá enseguida.",
+        "Tienes que sacar tus cosas del sofá de inmediato.",
+        "Tienes que sacar altiro tus cosas del sofá.",
+        "Tú tienes que sacar altiro tus cosas del sofá.",
+        "Tienes que sacar altiro tus cosas del sillón.",
+        "Tú tienes que sacar altiro tus cosas del sillón."
+      ],
+      "wordIds": ["u02-w29", "u05-w14", "u14-w03", "u36-w01", "u36-w02", "u36-w03"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Devi togliere subito tua roba dal divano.",
+          "noteEs": "El posesivo normalmente lleva artículo: la tua roba."
+        }
+      ]
+    },
+    {
+      "id": "u36-p04",
+      "it": "Il libro? Voglio restituirlo subito.",
+      "es": "¿El libro? Quiero devolverlo enseguida.",
+      "acceptsIt": [
+        "Il libro? Io voglio restituirlo subito.",
+        "Il libro? Io lo voglio restituire subito.",
+        "Il libro? Lo voglio restituire subito."
+      ],
+      "acceptsEs": [
+        "¿El libro? Yo quiero devolverlo enseguida.",
+        "¿El libro? Yo quiero devolverlo de inmediato.",
+        "¿El libro? Quiero devolverlo de inmediato.",
+        "¿El libro? Yo lo quiero devolver enseguida.",
+        "¿El libro? Yo lo quiero devolver de inmediato.",
+        "¿El libro? Lo quiero devolver enseguida.",
+        "¿El libro? Lo quiero devolver de inmediato.",
+        "¿El libro? Quiero devolverlo altiro.",
+        "¿El libro? Yo quiero devolverlo altiro.",
+        "¿El libro? Lo quiero devolver altiro.",
+        "¿El libro? Yo lo quiero devolver altiro."
+      ],
+      "wordIds": ["u11-w39", "u14-w02", "u36-w01", "u36-w07"],
+      "register": "neutral",
+      "noteId": "u36-n1",
+      "traps": [
+        {
+          "it": "Il libro? Voglio lo restituire subito.",
+          "noteEs": "El pronombre no va en medio: voglio restituirlo o lo voglio restituire."
+        }
+      ]
+    },
+    {
+      "id": "u36-p05",
+      "it": "I giocattoli? Li raccolgo io.",
+      "es": "¿Los juguetes? Los recojo yo.",
+      "acceptsIt": ["I giocattoli? Io li raccolgo.", "I giocattoli? Li raccolgo."],
+      "acceptsEs": [
+        "¿Los juguetes? Yo los recojo.",
+        "¿Los juguetes? Los recojo.",
+        "¿Los juguetes? Yo los junto.",
+        "¿Los juguetes? Los junto.",
+        "¿Los juguetes? Los junto yo."
+      ],
+      "wordIds": ["u28-w34", "u36-w09"],
+      "register": "neutral",
+      "noteId": "u36-n1",
+      "traps": [
+        {
+          "it": "I giocattoli? Gli raccolgo io.",
+          "noteEs": "Gli es «a él». Para varias cosas en masculino va li: li raccolgo."
+        }
+      ]
+    },
+    {
+      "id": "u36-p06",
+      "it": "La bicicletta? La riporto domani.",
+      "es": "¿La bicicleta? La traigo de vuelta mañana.",
+      "acceptsIt": [
+        "La bicicletta? Io la riporto domani.",
+        "La bicicletta? Io la riporto indietro domani.",
+        "La bicicletta? La riporto indietro domani.",
+        "La bicicletta? Domani la riporto.",
+        "La bicicletta? Domani la riporto io.",
+        "La bicicletta? La riporto io domani."
+      ],
+      "acceptsEs": [
+        "¿La bicicleta? Yo la traigo de vuelta mañana.",
+        "¿La bicicleta? Yo la llevo de vuelta mañana.",
+        "¿La bicicleta? Yo la devuelvo mañana.",
+        "¿La bicicleta? La llevo de vuelta mañana.",
+        "¿La bicicleta? La devuelvo mañana.",
+        "¿La bicicleta? Mañana la traigo de vuelta.",
+        "¿La bicicleta? Mañana la traigo de vuelta yo.",
+        "¿La bicicleta? Mañana la llevo de vuelta.",
+        "¿La bicicleta? Mañana la llevo de vuelta yo.",
+        "¿La bicicleta? Mañana la devuelvo.",
+        "¿La bicicleta? Mañana la devuelvo yo."
+      ],
+      "wordIds": ["u03-w29", "u10-w05", "u36-w08"],
+      "register": "neutral",
+      "noteId": "u36-n1"
+    },
+    {
+      "id": "u36-p07",
+      "it": "Vado dal parrucchiere e poi in ferramenta.",
+      "es": "Voy donde el peluquero y después a la ferretería.",
+      "acceptsIt": [
+        "Io vado dal parrucchiere e poi in ferramenta.",
+        "Io vado dal parrucchiere e dopo in ferramenta.",
+        "Vado dal parrucchiere e dopo in ferramenta.",
+        "Io vado dal parrucchiere e poi alla ferramenta.",
+        "Io vado dal parrucchiere e poi dal ferramenta.",
+        "Vado dal parrucchiere e poi alla ferramenta.",
+        "Vado dal parrucchiere e poi dal ferramenta."
+      ],
+      "acceptsEs": [
+        "Yo voy donde el peluquero y después a la ferretería.",
+        "Yo voy donde el peluquero y luego a la ferretería.",
+        "Yo voy a la peluquería y después a la ferretería.",
+        "Yo voy a la peluquería y luego a la ferretería.",
+        "Yo voy al peluquero y después a la ferretería.",
+        "Yo voy al peluquero y luego a la ferretería.",
+        "Voy donde el peluquero y luego a la ferretería.",
+        "Voy a la peluquería y después a la ferretería.",
+        "Voy a la peluquería y luego a la ferretería.",
+        "Voy al peluquero y después a la ferretería.",
+        "Voy al peluquero y luego a la ferretería."
+      ],
+      "wordIds": ["u09-w01", "u30-w04", "u36-w12", "u36-w18"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vado da il parrucchiere e poi in ferramenta.",
+          "noteEs": "En italiano, da + il se junta: dal."
+        }
+      ]
+    },
+    {
+      "id": "u36-p08",
+      "it": "L'edicola è tra la macelleria e la libreria.",
+      "es": "El quiosco está entre la carnicería y la librería.",
+      "acceptsIt": [
+        "L'edicola è fra la macelleria e la libreria.",
+        "L'edicola si trova tra la macelleria e la libreria.",
+        "L'edicola si trova fra la macelleria e la libreria."
+      ],
+      "acceptsEs": [
+        "El quiosco queda entre la carnicería y la librería.",
+        "El quiosco de diarios está entre la carnicería y la librería.",
+        "El quiosco de diarios queda entre la carnicería y la librería.",
+        "El kiosco está entre la carnicería y la librería.",
+        "El kiosco queda entre la carnicería y la librería.",
+        "El kiosco de diarios está entre la carnicería y la librería.",
+        "El kiosco de diarios queda entre la carnicería y la librería."
+      ],
+      "wordIds": ["u01-w29", "u36-w16", "u36-w17", "u36-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "L'edicola è entre la macelleria e la libreria.",
+          "noteEs": "«Entre» se dice tra o fra."
+        }
+      ]
+    },
+    {
+      "id": "u36-p09",
+      "it": "I biglietti li compro in tabaccheria.",
+      "es": "Los boletos los compro en la tabaquería.",
+      "acceptsIt": [
+        "Io i biglietti li compro in tabaccheria.",
+        "I biglietti io li compro in tabaccheria.",
+        "Io compro i biglietti in tabaccheria.",
+        "Compro i biglietti in tabaccheria.",
+        "I biglietti li compro dal tabaccaio.",
+        "I biglietti li compro alla tabaccheria."
+      ],
+      "acceptsEs": [
+        "Yo los boletos los compro en la tabaquería.",
+        "Yo los pasajes los compro en la tabaquería.",
+        "Los pasajes los compro en la tabaquería.",
+        "Los boletos yo los compro en la tabaquería.",
+        "Los pasajes yo los compro en la tabaquería.",
+        "Yo compro los boletos en la tabaquería.",
+        "Yo compro los pasajes en la tabaquería.",
+        "Compro los boletos en la tabaquería.",
+        "Compro los pasajes en la tabaquería."
+      ],
+      "wordIds": ["u07-w11", "u10-w07", "u36-w15"],
+      "register": "neutral",
+      "noteId": "u36-n1",
+      "traps": [
+        {
+          "it": "I biglietti gli compro in tabaccheria.",
+          "noteEs": "Gli es «a él». Para varias cosas en masculino va li: li compro."
+        }
+      ]
+    },
+    {
+      "id": "u36-p10",
+      "it": "Le scarpe sono dal calzolaio: le ritiro io.",
+      "es": "Los zapatos están donde el zapatero: los retiro yo.",
+      "acceptsIt": ["Le scarpe sono dal calzolaio: io le ritiro.", "Le scarpe sono dal calzolaio: le ritiro."],
+      "acceptsEs": [
+        "Los zapatos están donde el zapatero: yo los retiro.",
+        "Los zapatos están donde el zapatero: los retiro."
+      ],
+      "wordIds": ["u01-w27", "u13-w23", "u18-w27", "u36-w13"],
+      "register": "neutral",
+      "noteId": "u36-n1",
+      "traps": [
+        {
+          "it": "Le scarpe sono al calzolaio: le ritiro io.",
+          "noteEs": "«Donde el zapatero» se dice con da: dal calzolaio."
+        }
+      ]
+    },
+    {
+      "id": "u36-p11",
+      "it": "Dopo la biblioteca devo fare commissioni.",
+      "es": "Después de la biblioteca tengo que hacer trámites.",
+      "acceptsIt": [
+        "Dopo la biblioteca io devo fare commissioni.",
+        "Dopo la biblioteca io devo fare delle commissioni.",
+        "Dopo la biblioteca io devo fare alcune commissioni.",
+        "Dopo la biblioteca devo fare delle commissioni.",
+        "Dopo la biblioteca devo fare alcune commissioni.",
+        "Io devo fare commissioni dopo la biblioteca.",
+        "Io devo fare delle commissioni dopo la biblioteca.",
+        "Devo fare commissioni dopo la biblioteca.",
+        "Devo fare delle commissioni dopo la biblioteca."
+      ],
+      "acceptsEs": [
+        "Después de la biblioteca yo tengo que hacer trámites.",
+        "Después de la biblioteca yo tengo que hacer mandados.",
+        "Después de la biblioteca yo tengo que hacer unos trámites.",
+        "Después de la biblioteca yo tengo que hacer unos mandados.",
+        "Después de la biblioteca yo tengo que hacer encargos.",
+        "Después de la biblioteca yo debo hacer trámites.",
+        "Después de la biblioteca yo debo hacer mandados.",
+        "Después de la biblioteca yo debo hacer unos trámites.",
+        "Después de la biblioteca yo debo hacer encargos.",
+        "Después de la biblioteca tengo que hacer mandados.",
+        "Después de la biblioteca tengo que hacer unos trámites.",
+        "Después de la biblioteca tengo que hacer unos mandados.",
+        "Después de la biblioteca tengo que hacer encargos.",
+        "Después de la biblioteca debo hacer trámites.",
+        "Después de la biblioteca debo hacer mandados.",
+        "Después de la biblioteca debo hacer unos trámites.",
+        "Después de la biblioteca debo hacer encargos."
+      ],
+      "wordIds": ["u03-w40", "u11-w11", "u14-w03", "u36-w11", "u36-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Dopo di la biblioteca devo fare commissioni.",
+          "noteEs": "Ante un sustantivo, dopo va sin «de»: dopo la biblioteca."
+        }
+      ]
+    },
+    {
+      "id": "u36-p12",
+      "it": "Le camicie le portiamo in lavanderia.",
+      "es": "Las camisas las llevamos a la lavandería.",
+      "acceptsIt": [
+        "Le camicie noi le portiamo in lavanderia.",
+        "Le camicie noi le portiamo alla lavanderia.",
+        "Le camicie le portiamo alla lavanderia.",
+        "Noi portiamo le camicie in lavanderia.",
+        "Noi portiamo le camicie alla lavanderia.",
+        "Portiamo le camicie in lavanderia.",
+        "Portiamo le camicie alla lavanderia."
+      ],
+      "acceptsEs": [
+        "Las camisas nosotros las llevamos a la lavandería.",
+        "Las camisas nosotras las llevamos a la lavandería.",
+        "Nosotros llevamos las camisas a la lavandería.",
+        "Nosotras llevamos las camisas a la lavandería.",
+        "Llevamos las camisas a la lavandería."
+      ],
+      "wordIds": ["u04-w25", "u13-w09", "u36-w14"],
+      "register": "neutral",
+      "noteId": "u36-n1"
+    },
+    {
+      "id": "u36-p13",
+      "it": "Marco è a casa: gli telefoniamo?",
+      "es": "Marco está en la casa: ¿lo llamamos?",
+      "acceptsIt": [
+        "Marco è a casa: noi gli telefoniamo?",
+        "Marco è in casa: noi gli telefoniamo?",
+        "Marco è in casa: gli telefoniamo?",
+        "Marco è a casa: lo chiamiamo?"
+      ],
+      "acceptsEs": [
+        "Marco está en la casa: ¿lo llamamos por teléfono?",
+        "Marco está en la casa: ¿le llamamos?",
+        "Marco está en su casa: ¿lo llamamos?",
+        "Marco está en casa: ¿lo llamamos?",
+        "Marco está en casa: ¿lo llamamos por teléfono?",
+        "Marco está en casa: ¿le llamamos?",
+        "Marco está en la casa: ¿lo llamamos nosotros?",
+        "Marco está en la casa: ¿lo llamamos nosotras?",
+        "Marco está en casa: ¿lo llamamos nosotros?",
+        "Marco está en casa: ¿lo llamamos nosotras?",
+        "Marco está en la casa: ¿lo telefoneamos?",
+        "Marco está en casa: ¿lo telefoneamos?"
+      ],
+      "wordIds": ["u01-w29", "u05-w01", "u36-w21"],
+      "register": "neutral",
+      "noteId": "u36-n2",
+      "traps": [
+        {
+          "it": "Marco è a casa: lo telefoniamo?",
+          "noteEs": "Telefonare es «a alguien»: con un hombre va gli, no lo."
+        }
+      ]
+    },
+    {
+      "id": "u36-p14",
+      "it": "Per ringraziare Bruna, le voglio regalare una pianta.",
+      "es": "Para darle las gracias a Bruna, le quiero regalar una planta.",
+      "acceptsIt": [
+        "Per ringraziare Bruna, io le voglio regalare una pianta.",
+        "Per ringraziare Bruna, io voglio regalarle una pianta.",
+        "Per ringraziare Bruna, voglio regalarle una pianta.",
+        "Io le voglio regalare una pianta per ringraziare Bruna.",
+        "Io voglio regalarle una pianta per ringraziare Bruna.",
+        "Le voglio regalare una pianta per ringraziare Bruna.",
+        "Voglio regalarle una pianta per ringraziare Bruna."
+      ],
+      "acceptsEs": [
+        "Para darle las gracias a Bruna, yo le quiero regalar una planta.",
+        "Para darle las gracias a Bruna, yo quiero regalarle una planta.",
+        "Para darle las gracias a Bruna, quiero regalarle una planta.",
+        "Para agradecerle a Bruna, yo le quiero regalar una planta.",
+        "Para agradecerle a Bruna, yo quiero regalarle una planta.",
+        "Para agradecerle a Bruna, le quiero regalar una planta.",
+        "Para agradecerle a Bruna, quiero regalarle una planta.",
+        "Para agradecer a Bruna, yo le quiero regalar una planta.",
+        "Para agradecer a Bruna, yo quiero regalarle una planta.",
+        "Para agradecer a Bruna, le quiero regalar una planta.",
+        "Para agradecer a Bruna, quiero regalarle una planta.",
+        "Yo le quiero regalar una planta a Bruna para agradecerle.",
+        "Le quiero regalar una planta a Bruna para agradecerle.",
+        "Le quiero regalar una planta a Bruna para darle las gracias.",
+        "Yo le quiero regalar una planta a Bruna para darle las gracias."
+      ],
+      "wordIds": ["u14-w02", "u24-w31", "u36-w24", "u36-w29"],
+      "register": "neutral",
+      "noteId": "u36-n2",
+      "traps": [
+        {
+          "it": "Per ringraziare a Bruna, le voglio regalare una pianta.",
+          "noteEs": "Ringraziare va sin a: ringraziare Bruna."
+        }
+      ]
+    },
+    {
+      "id": "u36-p15",
+      "it": "Mostrare è più facile che spiegare.",
+      "es": "Mostrar es más fácil que explicar.",
+      "acceptsIt": ["È più facile mostrare che spiegare."],
+      "acceptsEs": ["Es más fácil mostrar que explicar."],
+      "wordIds": ["u01-w29", "u06-w36", "u26-w37", "u36-w22", "u36-w23"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mostrare è più facile di spiegare.",
+          "noteEs": "Al comparar dos verbos, «que» se dice che, no di."
+        }
+      ]
+    },
+    {
+      "id": "u36-p16",
+      "it": "Giulia vuole imparare: le insegno io.",
+      "es": "Giulia quiere aprender: le enseño yo.",
+      "acceptsIt": ["Giulia vuole imparare: io le insegno.", "Giulia vuole imparare: le insegno."],
+      "acceptsEs": ["Giulia quiere aprender: yo le enseño.", "Giulia quiere aprender: le enseño."],
+      "wordIds": ["u14-w02", "u26-w11", "u36-w26"],
+      "register": "neutral",
+      "noteId": "u36-n2",
+      "traps": [
+        {
+          "it": "Giulia vuole imparare: la insegno io.",
+          "noteEs": "Insegnare es «a alguien»: con una mujer va le, no la."
+        }
+      ]
+    },
+    {
+      "id": "u36-p17",
+      "it": "Ho visto Carlo e gli ho proposto una gita.",
+      "es": "Vi a Carlo y le propuse un paseo.",
+      "acceptsIt": ["Io ho visto Carlo e gli ho proposto una gita."],
+      "acceptsEs": [
+        "Yo vi a Carlo y le propuse un paseo.",
+        "Yo vi a Carlo y le propuse una excursión.",
+        "Vi a Carlo y le propuse una excursión.",
+        "Yo he visto a Carlo y le he propuesto un paseo.",
+        "Yo he visto a Carlo y le he propuesto una excursión.",
+        "He visto a Carlo y le he propuesto un paseo.",
+        "He visto a Carlo y le he propuesto una excursión."
+      ],
+      "wordIds": ["u02-w21", "u26-w24", "u27-w33", "u36-w27"],
+      "register": "neutral",
+      "noteId": "u36-n2",
+      "traps": [
+        {
+          "it": "Ho visto a Carlo e gli ho proposto una gita.",
+          "noteEs": "En italiano se ve a una persona sin a: ho visto Carlo."
+        }
+      ]
+    },
+    {
+      "id": "u36-p18",
+      "it": "Devo far sapere a Marta che arriviamo tardi.",
+      "es": "Tengo que avisarle a Marta que llegamos tarde.",
+      "acceptsIt": [
+        "Io devo far sapere a Marta che noi arriviamo tardi.",
+        "Io devo far sapere a Marta che arriviamo tardi.",
+        "Devo far sapere a Marta che noi arriviamo tardi.",
+        "Io devo fare sapere a Marta che arriviamo tardi.",
+        "Devo fare sapere a Marta che arriviamo tardi.",
+        "Io devo far sapere a Marta che arriviamo in ritardo.",
+        "Io devo far sapere a Marta che arriveremo tardi.",
+        "Devo far sapere a Marta che arriviamo in ritardo.",
+        "Devo far sapere a Marta che arriveremo tardi."
+      ],
+      "acceptsEs": [
+        "Yo tengo que avisarle a Marta que llegamos tarde.",
+        "Yo tengo que avisarle a Marta que vamos a llegar tarde.",
+        "Yo tengo que avisar a Marta que llegamos tarde.",
+        "Yo tengo que hacerle saber a Marta que llegamos tarde.",
+        "Yo tengo que contarle a Marta que llegamos tarde.",
+        "Yo debo avisarle a Marta que llegamos tarde.",
+        "Yo debo avisar a Marta que llegamos tarde.",
+        "Tengo que avisarle a Marta que vamos a llegar tarde.",
+        "Tengo que avisar a Marta que llegamos tarde.",
+        "Tengo que hacerle saber a Marta que llegamos tarde.",
+        "Tengo que contarle a Marta que llegamos tarde.",
+        "Debo avisarle a Marta que llegamos tarde.",
+        "Debo avisar a Marta que llegamos tarde.",
+        "Yo le tengo que avisar a Marta que llegamos tarde.",
+        "Yo le tengo que hacer saber a Marta que llegamos tarde.",
+        "Le tengo que avisar a Marta que llegamos tarde.",
+        "Le tengo que hacer saber a Marta que llegamos tarde."
+      ],
+      "wordIds": ["u10-w22", "u11-w06", "u14-w03", "u15-w01", "u36-w30"],
+      "register": "neutral"
+    },
+    {
+      "id": "u36-p19",
+      "it": "Bruna aspetta la risposta: le scrivo un'email.",
+      "es": "Bruna espera la respuesta: le escribo un correo.",
+      "acceptsIt": [
+        "Bruna aspetta la risposta: io le scrivo un'email.",
+        "Bruna aspetta la risposta: io le scrivo un'e-mail.",
+        "Bruna aspetta la risposta: io le scrivo una mail.",
+        "Bruna aspetta la risposta: le scrivo un'e-mail.",
+        "Bruna aspetta la risposta: le scrivo una mail.",
+        "Bruna aspetta una risposta: io le scrivo un'email.",
+        "Bruna aspetta una risposta: io le scrivo un'e-mail.",
+        "Bruna aspetta una risposta: io le scrivo una mail.",
+        "Bruna aspetta una risposta: le scrivo un'email.",
+        "Bruna aspetta una risposta: le scrivo un'e-mail.",
+        "Bruna aspetta una risposta: le scrivo una mail.",
+        "Bruna sta aspettando la risposta: io le scrivo un'email.",
+        "Bruna sta aspettando la risposta: le scrivo un'email."
+      ],
+      "acceptsEs": [
+        "Bruna espera la respuesta: yo le escribo un correo.",
+        "Bruna espera la respuesta: yo le escribo un correo electrónico.",
+        "Bruna espera la respuesta: yo le escribo un email.",
+        "Bruna espera la respuesta: yo le escribo un mail.",
+        "Bruna espera la respuesta: le escribo un correo electrónico.",
+        "Bruna espera la respuesta: le escribo un email.",
+        "Bruna espera la respuesta: le escribo un mail.",
+        "Bruna está esperando la respuesta: yo le escribo un correo.",
+        "Bruna está esperando la respuesta: yo le escribo un correo electrónico.",
+        "Bruna está esperando la respuesta: yo le escribo un email.",
+        "Bruna está esperando la respuesta: yo le escribo un mail.",
+        "Bruna está esperando la respuesta: le escribo un correo.",
+        "Bruna está esperando la respuesta: le escribo un correo electrónico.",
+        "Bruna está esperando la respuesta: le escribo un email.",
+        "Bruna está esperando la respuesta: le escribo un mail."
+      ],
+      "wordIds": ["u15-w24", "u20-w12", "u36-w31", "u36-w35"],
+      "register": "neutral",
+      "noteId": "u36-n2",
+      "traps": [
+        {
+          "it": "Bruna aspetta la risposta: la scrivo un'email.",
+          "noteEs": "Se le escribe «a ella»: va le, no la."
+        }
+      ]
+    },
+    {
+      "id": "u36-p20",
+      "it": "Devo stampare l'allegato.",
+      "es": "Tengo que imprimir el archivo adjunto.",
+      "acceptsIt": ["Io devo stampare l'allegato."],
+      "acceptsEs": [
+        "Yo tengo que imprimir el archivo adjunto.",
+        "Yo tengo que imprimir el adjunto.",
+        "Yo debo imprimir el archivo adjunto.",
+        "Yo debo imprimir el adjunto.",
+        "Tengo que imprimir el adjunto.",
+        "Debo imprimir el archivo adjunto.",
+        "Debo imprimir el adjunto."
+      ],
+      "wordIds": ["u14-w03", "u36-w32", "u36-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo stampare il allegato.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'allegato."
+        }
+      ]
+    },
+    {
+      "id": "u36-p21",
+      "it": "Puoi inoltrare l'email a Marco?",
+      "es": "¿Puedes reenviarle el correo a Marco?",
+      "acceptsIt": [
+        "Tu puoi inoltrare l'email a Marco?",
+        "Tu puoi inoltrare l'e-mail a Marco?",
+        "Tu puoi inoltrare la mail a Marco?",
+        "Puoi inoltrare l'e-mail a Marco?",
+        "Puoi inoltrare la mail a Marco?",
+        "Puoi inoltrare a Marco l'email?",
+        "Puoi inoltrare tu l'email a Marco?"
+      ],
+      "acceptsEs": [
+        "¿Tú puedes reenviarle el correo a Marco?",
+        "¿Tú puedes reenviarle el correo electrónico a Marco?",
+        "¿Tú puedes reenviarle el email a Marco?",
+        "¿Tú puedes reenviarle el mail a Marco?",
+        "¿Tú le puedes reenviar el correo a Marco?",
+        "¿Tú le puedes reenviar el correo electrónico a Marco?",
+        "¿Puedes reenviarle el correo electrónico a Marco?",
+        "¿Puedes reenviarle el email a Marco?",
+        "¿Puedes reenviarle el mail a Marco?",
+        "¿Le puedes reenviar el correo a Marco?",
+        "¿Le puedes reenviar el correo electrónico a Marco?",
+        "¿Puedes tú reenviar el correo a Marco?",
+        "¿Puedes tú reenviar el email a Marco?",
+        "¿Puedes tú reenviar el mail a Marco?",
+        "¿Puedes reenviar el correo a Marco?",
+        "¿Puedes reenviar el email a Marco?",
+        "¿Puedes reenviar el mail a Marco?"
+      ],
+      "wordIds": ["u14-w01", "u36-w31", "u36-w34"],
+      "register": "tu"
+    },
+    {
+      "id": "u36-p22",
+      "it": "La risposta è scritta a mano.",
+      "es": "La respuesta está escrita a mano.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u15-w24", "u17-w22", "u36-w35", "u36-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La risposta è scritta alla mano.",
+          "noteEs": "«A mano» va sin artículo, igual que en español."
+        }
+      ]
+    },
+    {
+      "id": "u36-p23",
+      "it": "Metto le foto nella cartella e le invio subito.",
+      "es": "Pongo las fotos en la carpeta y las envío enseguida.",
+      "acceptsIt": [
+        "Io metto le foto nella cartella e le invio subito.",
+        "Io metto le foto nella cartella e le mando subito.",
+        "Io metto le foto nella cartella e le spedisco subito.",
+        "Metto le foto nella cartella e le mando subito.",
+        "Metto le foto nella cartella e le spedisco subito."
+      ],
+      "acceptsEs": [
+        "Yo pongo las fotos en la carpeta y las envío enseguida.",
+        "Yo pongo las fotos en la carpeta y las envío de inmediato.",
+        "Yo pongo las fotos en la carpeta y las mando enseguida.",
+        "Yo pongo las fotos en la carpeta y las mando de inmediato.",
+        "Yo meto las fotos en la carpeta y las envío enseguida.",
+        "Yo meto las fotos en la carpeta y las envío de inmediato.",
+        "Yo meto las fotos en la carpeta y las mando enseguida.",
+        "Pongo las fotos en la carpeta y las envío de inmediato.",
+        "Pongo las fotos en la carpeta y las mando enseguida.",
+        "Pongo las fotos en la carpeta y las mando de inmediato.",
+        "Meto las fotos en la carpeta y las envío enseguida.",
+        "Meto las fotos en la carpeta y las envío de inmediato.",
+        "Meto las fotos en la carpeta y las mando enseguida.",
+        "Pongo las fotos en la carpeta y las envío altiro.",
+        "Yo pongo las fotos en la carpeta y las envío altiro.",
+        "Pongo las fotos en la carpeta y las mando altiro.",
+        "Yo pongo las fotos en la carpeta y las mando altiro."
+      ],
+      "wordIds": ["u02-w18", "u07-w08", "u36-w01", "u36-w33", "u36-w39"],
+      "register": "neutral",
+      "noteId": "u36-n1",
+      "traps": [
+        {
+          "it": "Metto le foto nella cartella e invio le subito.",
+          "noteEs": "Aquí el verbo está conjugado, y el pronombre va antes: le invio."
+        }
+      ]
+    },
+    {
+      "id": "u36-p24",
+      "it": "Grazie per la risposta. Cordiali saluti.",
+      "es": "Gracias por la respuesta. Saludos cordiales.",
+      "acceptsIt": [
+        "Grazie della risposta. Cordiali saluti.",
+        "Grazie per la Sua risposta. Cordiali saluti.",
+        "Grazie per la risposta e cordiali saluti."
+      ],
+      "acceptsEs": [
+        "Gracias por la respuesta. Cordiales saludos.",
+        "Gracias por su respuesta. Saludos cordiales.",
+        "Gracias por su respuesta. Cordiales saludos.",
+        "Gracias por la respuesta y saludos cordiales."
+      ],
+      "wordIds": ["u01-w06", "u36-w35", "u36-w37"],
+      "register": "neutral"
+    },
+    {
+      "id": "u36-p25",
+      "it": "Chi è il destinatario di questo pacco?",
+      "es": "¿Quién es el destinatario de este paquete?",
+      "acceptsIt": [],
+      "acceptsEs": ["¿Quién es el destinatario de esta encomienda?", "¿A quién va dirigido este paquete?"],
+      "wordIds": ["u01-w29", "u02-w09", "u08-w21", "u18-w07", "u36-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Che è il destinatario di questo pacco?",
+          "noteEs": "Para preguntar «quién» se usa chi, no che."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u36-d",
+    "titleEs": "Los encargos de Bruna",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Bruna, esco a fare commissioni. Ti serve qualcosa?",
+        "es": "Bruna, salgo a hacer unos trámites. ¿Necesitas algo?"
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Che gentile! Sì: questo libro è della biblioteca. Puoi restituirlo?",
+        "es": "¡Qué amable! Sí: este libro es de la biblioteca. ¿Puedes devolverlo?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Certo, lo riporto subito. E poi?",
+        "es": "Claro, lo devuelvo enseguida. ¿Y después?"
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Poi mi serve una lampadina. La trovi in ferramenta.",
+        "es": "Después necesito una ampolleta. La encuentras en la ferretería."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene, la compro io. E le tue scarpe? Sono pronte?",
+        "es": "Bueno, yo la compro. ¿Y tus zapatos? ¿Están listos?"
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Non lo so. Bisogna telefonare al calzolaio.",
+        "es": "No sé. Hay que llamar al zapatero."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Gli telefono io. Hai il numero?",
+        "es": "Lo llamo yo. ¿Tienes el número?"
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Sì, ce l'ho qui. Come posso ringraziarti?",
+        "es": "Sí, aquí lo tengo. ¿Cómo te lo puedo agradecer?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Figurati! Al ritorno mi offri un caffè.",
+        "es": "¡No es nada! A la vuelta me invitas un café."
+      }
+    ],
+    "questions": [
+      {
+        "id": "u36-q1",
+        "promptEs": "¿Qué hay que devolver?",
+        "options": ["Un par de zapatos", "Un libro", "Una lámpara"],
+        "answer": 1
+      },
+      {
+        "id": "u36-q2",
+        "promptEs": "¿Qué va a comprar Elena?",
+        "options": ["Una ampolleta", "Un café", "Unos zapatos"],
+        "answer": 0
+      },
+      {
+        "id": "u36-q3",
+        "promptEs": "¿A quién va a llamar Elena?",
+        "options": ["A la biblioteca", "A la ferretería", "Al zapatero"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u36-n1",
+      "titleEs": "Lo, la, li, le: para no repetir",
+      "bodyEs": "Lo reemplaza a una persona o cosa en masculino, y la, a una en femenino; en plural van li, masculino, y le, femenino. En general van antes del verbo conjugado, como en español: lo prendo, li compro. Con un infinitivo se pegan al final, y el infinitivo normalmente pierde la e: voglio comprarlo. Si hay volere, potere o dovere, también pueden ir antes de todo: lo voglio comprare. Lo que no se puede es dejarlos en medio. Ante vocal o h, lo y la suelen pasar a l': l'aspetto, l'ho.",
+      "examples": [
+        {
+          "it": "La chiave? La prendo io.",
+          "es": "¿La llave? La tomo yo."
+        },
+        {
+          "it": "Il pane? Puoi comprarlo domani.",
+          "es": "¿El pan? Puedes comprarlo mañana."
+        },
+        {
+          "it": "I biglietti li ha Marta.",
+          "es": "Los boletos los tiene Marta."
+        }
+      ]
+    },
+    {
+      "id": "u36-n2",
+      "titleEs": "Gli y le: a él y a ella",
+      "bodyEs": "Con verbos como scrivere, spiegare o regalare, la persona va con a. Para no repetirla se usa gli, «a él», y le, «a ella»: gli scrivo, le spiego. Telefonare también pide a: gli telefono, aunque en español digamos «lo llamo». Chiamare, en cambio, lleva lo o la: la chiamo. Lo mismo ringraziare: la ringrazio. Para «a ellos» y «a ellas», al hablar normalmente se usa gli. Con un infinitivo, también se pegan al final: voglio scriverle.",
+      "examples": [
+        {
+          "it": "Vedo Marco e gli spiego tutto.",
+          "es": "Veo a Marco y le explico todo."
+        },
+        {
+          "it": "Scrivo a Marta e le propongo una gita.",
+          "es": "Le escribo a Marta y le propongo un paseo."
+        },
+        {
+          "it": "Anna non è qui: la chiamo dopo.",
+          "es": "Anna no está aquí: la llamo después."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u36-l1",
+      "kind": "content",
+      "wordIds": [
+        "u36-w01",
+        "u36-w02",
+        "u36-w03",
+        "u36-w04",
+        "u36-w05",
+        "u36-w06",
+        "u36-w07",
+        "u36-w08",
+        "u36-w09",
+        "u36-w10"
+      ],
+      "phraseIds": ["u36-p01", "u36-p02", "u36-p03", "u36-p04", "u36-p05", "u36-p06"],
+      "noteIds": ["u36-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u36-l2",
+      "kind": "content",
+      "wordIds": [
+        "u36-w11",
+        "u36-w12",
+        "u36-w13",
+        "u36-w14",
+        "u36-w15",
+        "u36-w16",
+        "u36-w17",
+        "u36-w18",
+        "u36-w19",
+        "u36-w20"
+      ],
+      "phraseIds": ["u36-p07", "u36-p08", "u36-p09", "u36-p10", "u36-p11", "u36-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u36-l3",
+      "kind": "content",
+      "wordIds": [
+        "u36-w21",
+        "u36-w22",
+        "u36-w23",
+        "u36-w24",
+        "u36-w25",
+        "u36-w26",
+        "u36-w27",
+        "u36-w28",
+        "u36-w29",
+        "u36-w30"
+      ],
+      "phraseIds": ["u36-p13", "u36-p14", "u36-p15", "u36-p16", "u36-p17", "u36-p18"],
+      "noteIds": ["u36-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u36-l4",
+      "kind": "content",
+      "wordIds": [
+        "u36-w31",
+        "u36-w32",
+        "u36-w33",
+        "u36-w34",
+        "u36-w35",
+        "u36-w36",
+        "u36-w37",
+        "u36-w38",
+        "u36-w39",
+        "u36-w40"
+      ],
+      "phraseIds": ["u36-p19", "u36-p20", "u36-p21", "u36-p22", "u36-p23", "u36-p24", "u36-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u36-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u15-w24": ["scritta"],
+    "u28-w34": ["giocattoli"],
+    "u04-w25": ["portiamo"],
+    "u13-w09": ["camicie"],
+    "u10-w07": ["biglietti"],
+    "u22-w29": ["sono pronte"],
+    "u07-w11": ["comprarlo"],
+    "u18-w27": ["ritiro"],
+    "u07-w10": ["trovi"]
+  }
+}

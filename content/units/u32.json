@@ -1,0 +1,1203 @@
+{
+  "id": "u32",
+  "stage": 7,
+  "order": 32,
+  "titleEs": "Pedir con cortesía",
+  "titleIt": "Con gentilezza",
+  "situationEs": "Pides un favor sin sonar brusca.",
+  "words": [
+    {
+      "id": "u32-w01",
+      "it": "potrei",
+      "es": "podría (yo)",
+      "pos": "verb",
+      "noteId": "u32-n1"
+    },
+    {
+      "id": "u32-w02",
+      "it": "potrebbe",
+      "es": "podría (usted, él o ella)",
+      "pos": "verb",
+      "noteId": "u32-n1"
+    },
+    {
+      "id": "u32-w03",
+      "it": "dovrei",
+      "es": "debería (yo)",
+      "pos": "verb",
+      "noteId": "u32-n1"
+    },
+    {
+      "id": "u32-w04",
+      "it": "mi piacerebbe",
+      "es": "me gustaría",
+      "pos": "expr",
+      "noteId": "u32-n1"
+    },
+    {
+      "id": "u32-w05",
+      "it": "favore",
+      "es": "favor",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u32-w06",
+      "it": "per cortesia",
+      "es": "por favor (más formal)",
+      "pos": "expr"
+    },
+    {
+      "id": "u32-w07",
+      "it": "gentilezza",
+      "es": "amabilidad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u32-w08",
+      "it": "disturbare",
+      "es": "molestar",
+      "pos": "verb"
+    },
+    {
+      "id": "u32-w09",
+      "it": "prestare",
+      "es": "prestar",
+      "pos": "verb"
+    },
+    {
+      "id": "u32-w10",
+      "it": "permesso",
+      "es": "permiso, con permiso",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u32-w11",
+      "it": "imbarazzato",
+      "es": "avergonzado",
+      "pos": "adj",
+      "forms": ["imbarazzata"]
+    },
+    {
+      "id": "u32-w12",
+      "it": "incinta",
+      "es": "embarazada",
+      "pos": "adj"
+    },
+    {
+      "id": "u32-w13",
+      "it": "conservare",
+      "es": "conservar, guardar (para después)",
+      "pos": "verb"
+    },
+    {
+      "id": "u32-w14",
+      "it": "tenere",
+      "es": "tener (en la mano), quedarse con",
+      "pos": "verb"
+    },
+    {
+      "id": "u32-w15",
+      "it": "appoggiare",
+      "es": "apoyar, dejar encima",
+      "pos": "verb"
+    },
+    {
+      "id": "u32-w16",
+      "it": "spingere",
+      "es": "empujar",
+      "pos": "verb"
+    },
+    {
+      "id": "u32-w17",
+      "it": "tirare",
+      "es": "tirar (hacia uno)",
+      "pos": "verb"
+    },
+    {
+      "id": "u32-w18",
+      "it": "scomodo",
+      "es": "incómodo",
+      "pos": "adj"
+    },
+    {
+      "id": "u32-w19",
+      "it": "passaggio",
+      "es": "paso, viaje en el auto de otro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u32-w20",
+      "it": "sedersi",
+      "es": "sentarse",
+      "pos": "verb",
+      "forms": ["mi siedo"]
+    },
+    {
+      "id": "u32-w21",
+      "it": "Le dispiace se",
+      "es": "le molesta si",
+      "pos": "expr",
+      "noteId": "u32-n2"
+    },
+    {
+      "id": "u32-w22",
+      "it": "sarebbe possibile",
+      "es": "sería posible",
+      "pos": "expr",
+      "noteId": "u32-n2"
+    },
+    {
+      "id": "u32-w23",
+      "it": "impossibile",
+      "es": "imposible",
+      "pos": "adj"
+    },
+    {
+      "id": "u32-w24",
+      "it": "permettere",
+      "es": "permitir",
+      "pos": "verb",
+      "forms": ["permette"]
+    },
+    {
+      "id": "u32-w25",
+      "it": "problema",
+      "es": "problema",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u32-w26",
+      "it": "si figuri",
+      "es": "no hay de qué (a usted)",
+      "pos": "expr"
+    },
+    {
+      "id": "u32-w27",
+      "it": "La ringrazio",
+      "es": "le agradezco",
+      "pos": "expr"
+    },
+    {
+      "id": "u32-w28",
+      "it": "fumare",
+      "es": "fumar",
+      "pos": "verb"
+    },
+    {
+      "id": "u32-w29",
+      "it": "finestrino",
+      "es": "ventanilla (del tren o del auto)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u32-w30",
+      "it": "aria condizionata",
+      "es": "aire acondicionado",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u32-w31",
+      "it": "chiedere scusa",
+      "es": "pedir perdón",
+      "pos": "expr"
+    },
+    {
+      "id": "u32-w32",
+      "it": "perdonare",
+      "es": "perdonar",
+      "pos": "verb"
+    },
+    {
+      "id": "u32-w33",
+      "it": "colpa",
+      "es": "culpa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u32-w34",
+      "it": "apposta",
+      "es": "a propósito (con intención)",
+      "pos": "adv"
+    },
+    {
+      "id": "u32-w35",
+      "it": "altrimenti",
+      "es": "si no, de lo contrario",
+      "pos": "adv"
+    },
+    {
+      "id": "u32-w36",
+      "it": "insistere",
+      "es": "insistir",
+      "pos": "verb"
+    },
+    {
+      "id": "u32-w37",
+      "it": "pazienza",
+      "es": "paciencia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u32-w38",
+      "it": "rispetto",
+      "es": "respeto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u32-w39",
+      "it": "modo",
+      "es": "manera, modo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u32-w40",
+      "it": "maleducato",
+      "es": "maleducado",
+      "pos": "adj",
+      "forms": ["maleducata"]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u32-p01",
+      "it": "Le potrei chiedere un favore?",
+      "es": "¿Le podría pedir un favor?",
+      "acceptsIt": [
+        "Io Le potrei chiedere un favore?",
+        "Potrei chiederLe un favore?",
+        "Potrei chiedere un favore?",
+        "Io potrei chiederLe un favore?",
+        "Io potrei chiedere un favore?"
+      ],
+      "acceptsEs": [
+        "¿Yo le podría pedir un favor?",
+        "¿Podría pedirle un favor?",
+        "¿Podría pedir un favor?",
+        "¿Yo podría pedirle un favor?",
+        "¿Yo podría pedir un favor?"
+      ],
+      "wordIds": ["u06-w25", "u32-w01", "u32-w05"],
+      "register": "lei",
+      "noteId": "u32-n1"
+    },
+    {
+      "id": "u32-p02",
+      "it": "Potrebbe chiudere la porta, per cortesia?",
+      "es": "¿Podría cerrar la puerta, por favor?",
+      "acceptsIt": [
+        "Potrebbe chiudere la porta, per favore?",
+        "Potrebbe chiudere la porta, per piacere?",
+        "Lei potrebbe chiudere la porta, per cortesia?",
+        "Lei potrebbe chiudere la porta, per favore?",
+        "Lei potrebbe chiudere la porta, per piacere?",
+        "Per cortesia, potrebbe chiudere la porta?",
+        "Per cortesia, Lei potrebbe chiudere la porta?",
+        "Per favore, potrebbe chiudere la porta?",
+        "Per favore, Lei potrebbe chiudere la porta?",
+        "Per piacere, potrebbe chiudere la porta?",
+        "Per piacere, Lei potrebbe chiudere la porta?"
+      ],
+      "acceptsEs": [
+        "¿Usted podría cerrar la puerta, por favor?",
+        "¿Podría usted cerrar la puerta, por favor?",
+        "Por favor, ¿podría cerrar la puerta?",
+        "Por favor, ¿usted podría cerrar la puerta?",
+        "¿Ud. podría cerrar la puerta, por favor?",
+        "¿Podría Ud. cerrar la puerta, por favor?",
+        "Por favor, ¿Ud. podría cerrar la puerta?"
+      ],
+      "wordIds": ["u05-w11", "u07-w24", "u32-w02", "u32-w06"],
+      "register": "lei",
+      "noteId": "u32-n1",
+      "traps": [
+        {
+          "it": "Podrebbe chiudere la porta, per cortesia?",
+          "noteEs": "Potere va con t, no con la d de «podría»: potrebbe."
+        }
+      ]
+    },
+    {
+      "id": "u32-p03",
+      "it": "Mi piacerebbe visitare il museo.",
+      "es": "Me gustaría visitar el museo.",
+      "acceptsIt": ["A me piacerebbe visitare il museo."],
+      "acceptsEs": [
+        "Me gustaría conocer el museo.",
+        "A mí me gustaría visitar el museo.",
+        "A mí me gustaría conocer el museo."
+      ],
+      "wordIds": ["u09-w28", "u29-w03", "u32-w04"],
+      "register": "neutral",
+      "noteId": "u32-n1",
+      "traps": [
+        {
+          "it": "Mi piaceria visitare il museo.",
+          "noteEs": "El condicional de piacere termina en -ebbe: mi piacerebbe."
+        }
+      ]
+    },
+    {
+      "id": "u32-p04",
+      "it": "Permesso, non vorrei disturbare.",
+      "es": "Permiso, no quisiera molestar.",
+      "acceptsIt": ["Permesso, io non vorrei disturbare."],
+      "acceptsEs": [
+        "Permiso, no quisiera interrumpir.",
+        "Permiso, no querría molestar.",
+        "Permiso, no querría interrumpir.",
+        "Permiso, yo no quisiera molestar.",
+        "Permiso, yo no quisiera interrumpir.",
+        "Permiso, yo no querría molestar.",
+        "Permiso, yo no querría interrumpir.",
+        "Con permiso, no quisiera molestar.",
+        "Con permiso, no quisiera interrumpir.",
+        "Con permiso, no querría molestar.",
+        "Con permiso, no querría interrumpir.",
+        "Con permiso, yo no quisiera molestar.",
+        "Con permiso, yo no quisiera interrumpir.",
+        "Con permiso, yo no querría molestar.",
+        "Con permiso, yo no querría interrumpir."
+      ],
+      "wordIds": ["u01-w36", "u06-w01", "u32-w08", "u32-w10"],
+      "register": "lei",
+      "noteId": "u32-n1"
+    },
+    {
+      "id": "u32-p05",
+      "it": "Dovrei dormire, ma non ho sonno.",
+      "es": "Debería dormir, pero no tengo sueño.",
+      "acceptsIt": [
+        "Dovrei dormire, ma io non ho sonno.",
+        "Dovrei dormire, però non ho sonno.",
+        "Dovrei dormire, però io non ho sonno.",
+        "Io dovrei dormire, ma non ho sonno.",
+        "Io dovrei dormire, ma io non ho sonno.",
+        "Io dovrei dormire, però non ho sonno.",
+        "Io dovrei dormire, però io non ho sonno."
+      ],
+      "acceptsEs": [
+        "Debería dormir, pero yo no tengo sueño.",
+        "Tendría que dormir, pero no tengo sueño.",
+        "Tendría que dormir, pero yo no tengo sueño.",
+        "Yo debería dormir, pero no tengo sueño.",
+        "Yo debería dormir, pero yo no tengo sueño.",
+        "Yo tendría que dormir, pero no tengo sueño.",
+        "Yo tendría que dormir, pero yo no tengo sueño."
+      ],
+      "wordIds": ["u01-w36", "u02-w21", "u11-w29", "u11-w32", "u32-w03"],
+      "register": "neutral",
+      "noteId": "u32-n1",
+      "traps": [
+        {
+          "it": "Doverei dormire, ma non ho sonno.",
+          "noteEs": "El condicional de dovere pierde la e del medio: dovrei."
+        }
+      ]
+    },
+    {
+      "id": "u32-p06",
+      "it": "Mi potrebbe prestare una penna?",
+      "es": "¿Me podría prestar un lápiz pasta?",
+      "acceptsIt": [
+        "Mi potrebbe prestare una penna, per favore?",
+        "Lei mi potrebbe prestare una penna?",
+        "Lei mi potrebbe prestare una penna, per favore?",
+        "Potrebbe prestarmi una penna?",
+        "Potrebbe prestarmi una penna, per favore?",
+        "Lei potrebbe prestarmi una penna?",
+        "Lei potrebbe prestarmi una penna, per favore?"
+      ],
+      "acceptsEs": [
+        "¿Me podría prestar un lápiz?",
+        "¿Me podría prestar un bolígrafo?",
+        "¿Me podría prestar una lapicera?",
+        "¿Usted me podría prestar un lápiz pasta?",
+        "¿Usted me podría prestar un lápiz?",
+        "¿Usted me podría prestar un bolígrafo?",
+        "¿Usted me podría prestar una lapicera?",
+        "¿Podría prestarme un lápiz pasta?",
+        "¿Podría prestarme un lápiz?",
+        "¿Podría prestarme un bolígrafo?",
+        "¿Podría prestarme una lapicera?",
+        "¿Usted podría prestarme un lápiz pasta?",
+        "¿Usted podría prestarme un lápiz?",
+        "¿Usted podría prestarme un bolígrafo?",
+        "¿Usted podría prestarme una lapicera?",
+        "¿Me podría prestar usted un lápiz pasta?",
+        "¿Me podría prestar usted un lápiz?",
+        "¿Ud. me podría prestar un lápiz pasta?",
+        "¿Ud. me podría prestar un lápiz?",
+        "¿Ud. me podría prestar un bolígrafo?",
+        "¿Ud. me podría prestar una lapicera?",
+        "¿Ud. podría prestarme un lápiz pasta?",
+        "¿Ud. podría prestarme un lápiz?",
+        "¿Ud. podría prestarme un bolígrafo?",
+        "¿Ud. podría prestarme una lapicera?",
+        "¿Me podría prestar Ud. un lápiz pasta?",
+        "¿Me podría prestar Ud. un lápiz?"
+      ],
+      "wordIds": ["u28-w15", "u32-w02", "u32-w09"],
+      "register": "lei",
+      "noteId": "u32-n1"
+    },
+    {
+      "id": "u32-p07",
+      "it": "Sono imbarazzata, non trovo il biglietto.",
+      "es": "Estoy avergonzada, no encuentro el boleto.",
+      "acceptsIt": [
+        "Sono imbarazzata, io non trovo il biglietto.",
+        "Io sono imbarazzata, non trovo il biglietto.",
+        "Io sono imbarazzata, io non trovo il biglietto."
+      ],
+      "acceptsEs": [
+        "Estoy avergonzada, no encuentro el pasaje.",
+        "Estoy avergonzada, no encuentro mi boleto.",
+        "Estoy avergonzada, no encuentro mi pasaje.",
+        "Estoy avergonzada, yo no encuentro el boleto.",
+        "Estoy avergonzada, yo no encuentro el pasaje.",
+        "Estoy avergonzada, yo no encuentro mi boleto.",
+        "Estoy avergonzada, yo no encuentro mi pasaje.",
+        "Yo estoy avergonzada, no encuentro el boleto.",
+        "Yo estoy avergonzada, no encuentro el pasaje.",
+        "Yo estoy avergonzada, no encuentro mi boleto.",
+        "Yo estoy avergonzada, no encuentro mi pasaje.",
+        "Yo estoy avergonzada, yo no encuentro el boleto.",
+        "Yo estoy avergonzada, yo no encuentro el pasaje.",
+        "Yo estoy avergonzada, yo no encuentro mi boleto.",
+        "Yo estoy avergonzada, yo no encuentro mi pasaje.",
+        "Me da vergüenza, no encuentro el boleto.",
+        "Me da vergüenza, no encuentro el pasaje.",
+        "Qué vergüenza, no encuentro el boleto.",
+        "Qué vergüenza, no encuentro el pasaje.",
+        "Me da vergüenza, yo no encuentro el boleto.",
+        "Me da vergüenza, yo no encuentro el pasaje."
+      ],
+      "wordIds": ["u01-w27", "u01-w36", "u07-w10", "u10-w07", "u32-w11"],
+      "register": "neutral"
+    },
+    {
+      "id": "u32-p08",
+      "it": "La signora è incinta, può sedersi qui.",
+      "es": "La señora está embarazada, puede sentarse aquí.",
+      "acceptsIt": [
+        "La signora è incinta, può sedersi qua.",
+        "La signora è incinta, si può sedere qui.",
+        "La signora è incinta, si può sedere qua.",
+        "La signora è incinta, lei può sedersi qui.",
+        "La signora è incinta, lei si può sedere qui."
+      ],
+      "acceptsEs": [
+        "La señora está embarazada, se puede sentar aquí.",
+        "La señora está embarazada, ella puede sentarse aquí.",
+        "La señora está embarazada, ella se puede sentar aquí.",
+        "La señora está embarazada, puede sentarse acá.",
+        "La señora está embarazada, se puede sentar acá.",
+        "La señora está embarazada, ella puede sentarse acá.",
+        "La señora está embarazada, ella se puede sentar acá."
+      ],
+      "wordIds": ["u01-w03", "u01-w29", "u05-w16", "u14-w01", "u32-w12", "u32-w20"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "La signora è imbarazzata, può sedersi qui.",
+          "noteEs": "Imbarazzata es «avergonzada». «Embarazada» se dice incinta."
+        }
+      ]
+    },
+    {
+      "id": "u32-p09",
+      "it": "Posso appoggiare qui la borsa?",
+      "es": "¿Puedo dejar aquí la cartera?",
+      "acceptsIt": [
+        "Posso appoggiare la borsa qui?",
+        "Posso appoggiare qua la borsa?",
+        "Io posso appoggiare qui la borsa?",
+        "Io posso appoggiare la borsa qui?",
+        "Io posso appoggiare qua la borsa?"
+      ],
+      "acceptsEs": [
+        "¿Puedo dejar la cartera aquí?",
+        "¿Puedo dejar aquí el bolso?",
+        "¿Puedo dejar el bolso aquí?",
+        "¿Puedo apoyar aquí la cartera?",
+        "¿Puedo apoyar la cartera aquí?",
+        "¿Puedo apoyar aquí el bolso?",
+        "¿Puedo apoyar el bolso aquí?",
+        "¿Puedo poner aquí la cartera?",
+        "¿Puedo poner la cartera aquí?",
+        "¿Puedo poner aquí el bolso?",
+        "¿Puedo poner el bolso aquí?",
+        "¿Yo puedo dejar aquí la cartera?",
+        "¿Yo puedo dejar la cartera aquí?",
+        "¿Yo puedo dejar aquí el bolso?",
+        "¿Yo puedo dejar el bolso aquí?",
+        "¿Yo puedo apoyar aquí la cartera?",
+        "¿Yo puedo apoyar la cartera aquí?",
+        "¿Yo puedo apoyar aquí el bolso?",
+        "¿Yo puedo apoyar el bolso aquí?",
+        "¿Yo puedo poner aquí la cartera?",
+        "¿Yo puedo poner la cartera aquí?",
+        "¿Yo puedo poner aquí el bolso?",
+        "¿Yo puedo poner el bolso aquí?",
+        "¿Puedo dejar acá la cartera?",
+        "¿Puedo dejar la cartera acá?",
+        "¿Puedo dejar acá el bolso?",
+        "¿Puedo dejar el bolso acá?",
+        "¿Puedo apoyar acá la cartera?",
+        "¿Puedo apoyar la cartera acá?",
+        "¿Puedo apoyar acá el bolso?",
+        "¿Puedo apoyar el bolso acá?",
+        "¿Puedo poner acá la cartera?",
+        "¿Puedo poner la cartera acá?",
+        "¿Puedo poner acá el bolso?",
+        "¿Puedo poner el bolso acá?",
+        "¿Yo puedo dejar acá la cartera?",
+        "¿Yo puedo dejar la cartera acá?",
+        "¿Yo puedo dejar acá el bolso?",
+        "¿Yo puedo dejar el bolso acá?",
+        "¿Yo puedo apoyar acá la cartera?",
+        "¿Yo puedo apoyar la cartera acá?",
+        "¿Yo puedo apoyar acá el bolso?",
+        "¿Yo puedo apoyar el bolso acá?",
+        "¿Yo puedo poner acá la cartera?",
+        "¿Yo puedo poner la cartera acá?",
+        "¿Yo puedo poner acá el bolso?",
+        "¿Yo puedo poner el bolso acá?"
+      ],
+      "wordIds": ["u05-w16", "u07-w39", "u14-w01", "u32-w15"],
+      "register": "lei"
+    },
+    {
+      "id": "u32-p10",
+      "it": "Deve tirare, non spingere.",
+      "es": "Tiene que tirar, no empujar.",
+      "acceptsIt": ["Lei deve tirare, non spingere.", "Deve tirare, non deve spingere."],
+      "acceptsEs": [
+        "Debe tirar, no empujar.",
+        "Usted tiene que tirar, no empujar.",
+        "Usted debe tirar, no empujar.",
+        "Tiene que tirar usted, no empujar.",
+        "Debe tirar usted, no empujar.",
+        "Ud. tiene que tirar, no empujar.",
+        "Ud. debe tirar, no empujar.",
+        "Tiene que tirar Ud., no empujar.",
+        "Debe tirar Ud., no empujar."
+      ],
+      "wordIds": ["u01-w36", "u14-w03", "u32-w16", "u32-w17"],
+      "register": "lei"
+    },
+    {
+      "id": "u32-p11",
+      "it": "Bisogna conservare lo scontrino.",
+      "es": "Hay que guardar la boleta.",
+      "acceptsIt": ["Si deve conservare lo scontrino."],
+      "acceptsEs": ["Hay que conservar la boleta.", "Se debe guardar la boleta.", "Se debe conservar la boleta."],
+      "wordIds": ["u04-w10", "u18-w21", "u32-w13"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Bisogna guardare lo scontrino.",
+          "noteEs": "Guardare es «mirar». Guardar algo para después es conservare."
+        }
+      ]
+    },
+    {
+      "id": "u32-p12",
+      "it": "È scomodo tenere la borsa in mano.",
+      "es": "Es incómodo tener la cartera en la mano.",
+      "acceptsIt": ["Tenere la borsa in mano è scomodo."],
+      "acceptsEs": [
+        "Es incómodo tener el bolso en la mano.",
+        "Es incómodo llevar la cartera en la mano.",
+        "Es incómodo llevar el bolso en la mano.",
+        "Tener la cartera en la mano es incómodo.",
+        "Tener el bolso en la mano es incómodo.",
+        "Llevar la cartera en la mano es incómodo.",
+        "Llevar el bolso en la mano es incómodo."
+      ],
+      "wordIds": ["u01-w29", "u07-w39", "u17-w22", "u32-w14", "u32-w18"],
+      "register": "neutral"
+    },
+    {
+      "id": "u32-p13",
+      "it": "Le dispiace se apro il finestrino?",
+      "es": "¿Le molesta si abro la ventanilla?",
+      "acceptsIt": ["Le dispiace se io apro il finestrino?"],
+      "acceptsEs": [
+        "¿Le molesta si abro la ventana?",
+        "¿Le molesta si yo abro la ventanilla?",
+        "¿Le molesta si yo abro la ventana?",
+        "¿Le importa si abro la ventanilla?",
+        "¿Le importa si abro la ventana?",
+        "¿Le importa si yo abro la ventanilla?",
+        "¿Le importa si yo abro la ventana?",
+        "¿Le molesta que abra la ventanilla?",
+        "¿Le molesta que abra la ventana?",
+        "¿Le molesta que yo abra la ventanilla?",
+        "¿Le molesta que yo abra la ventana?",
+        "¿Le importa que abra la ventanilla?",
+        "¿Le importa que abra la ventana?",
+        "¿Le importa que yo abra la ventanilla?",
+        "¿Le importa que yo abra la ventana?"
+      ],
+      "wordIds": ["u07-w21", "u32-w21", "u32-w29"],
+      "register": "lei",
+      "noteId": "u32-n2",
+      "traps": [
+        {
+          "it": "Le dispiace se abro il finestrino?",
+          "noteEs": "Abrir es aprire, con p: apro."
+        }
+      ]
+    },
+    {
+      "id": "u32-p14",
+      "it": "Sarebbe possibile uscire da qui?",
+      "es": "¿Sería posible salir por aquí?",
+      "acceptsIt": ["Sarebbe possibile uscire da qua?"],
+      "acceptsEs": ["¿Sería posible salir por acá?"],
+      "wordIds": ["u05-w16", "u11-w12", "u32-w22"],
+      "register": "lei",
+      "noteId": "u32-n2",
+      "traps": [
+        {
+          "it": "Sarebbe possibile salire da qui?",
+          "noteEs": "Salire es «subir». «Salir» se dice uscire."
+        }
+      ]
+    },
+    {
+      "id": "u32-p15",
+      "it": "Le dispiace se spengo l'aria condizionata?",
+      "es": "¿Le molesta si apago el aire acondicionado?",
+      "acceptsIt": ["Le dispiace se io spengo l'aria condizionata?"],
+      "acceptsEs": [
+        "¿Le molesta si yo apago el aire acondicionado?",
+        "¿Le importa si apago el aire acondicionado?",
+        "¿Le importa si yo apago el aire acondicionado?",
+        "¿Le molesta que apague el aire acondicionado?",
+        "¿Le molesta que yo apague el aire acondicionado?",
+        "¿Le importa que apague el aire acondicionado?",
+        "¿Le importa que yo apague el aire acondicionado?"
+      ],
+      "wordIds": ["u15-w18", "u32-w21", "u32-w30"],
+      "register": "lei",
+      "noteId": "u32-n2",
+      "traps": [
+        {
+          "it": "Le dispiace se spengo l'aria condizionato?",
+          "noteEs": "Aria es femenino: aria condizionata."
+        }
+      ]
+    },
+    {
+      "id": "u32-p16",
+      "it": "Nessun problema, si figuri!",
+      "es": "Ningún problema, ¡no hay de qué!",
+      "acceptsIt": ["Si figuri, nessun problema!"],
+      "acceptsEs": [
+        "Ningún problema, ¡no se preocupe!",
+        "No hay problema, ¡no hay de qué!",
+        "No hay de qué, ¡ningún problema!",
+        "Ningún problema, ¡de nada!",
+        "No hay problema, ¡de nada!"
+      ],
+      "wordIds": ["u20-w35", "u32-w25", "u32-w26"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Nessuna problema, si figuri!",
+          "noteEs": "Problema termina en a, pero es masculino: nessun problema."
+        }
+      ]
+    },
+    {
+      "id": "u32-p17",
+      "it": "La ringrazio per il passaggio e la gentilezza.",
+      "es": "Le agradezco la llevada y la amabilidad.",
+      "acceptsIt": [
+        "La ringrazio per il passaggio e per la gentilezza.",
+        "Io La ringrazio per il passaggio e la gentilezza.",
+        "Io La ringrazio per il passaggio e per la gentilezza."
+      ],
+      "acceptsEs": [
+        "Le agradezco la llevada y su amabilidad.",
+        "Le agradezco el viaje y la amabilidad.",
+        "Le agradezco el viaje y su amabilidad.",
+        "Yo le agradezco la llevada y la amabilidad.",
+        "Yo le agradezco la llevada y su amabilidad.",
+        "Yo le agradezco el viaje y la amabilidad.",
+        "Yo le agradezco el viaje y su amabilidad.",
+        "Le agradezco por la llevada y la amabilidad.",
+        "Le agradezco por la llevada y su amabilidad.",
+        "Le agradezco por la llevada y por la amabilidad.",
+        "Le agradezco por la llevada y por su amabilidad.",
+        "Le agradezco por el viaje y la amabilidad.",
+        "Le agradezco por el viaje y su amabilidad.",
+        "Le agradezco por el viaje y por la amabilidad.",
+        "Le agradezco por el viaje y por su amabilidad.",
+        "Yo le agradezco por la llevada y la amabilidad.",
+        "Yo le agradezco por la llevada y su amabilidad.",
+        "Yo le agradezco por la llevada y por la amabilidad.",
+        "Yo le agradezco por la llevada y por su amabilidad.",
+        "Yo le agradezco por el viaje y la amabilidad.",
+        "Yo le agradezco por el viaje y su amabilidad.",
+        "Yo le agradezco por el viaje y por la amabilidad.",
+        "Yo le agradezco por el viaje y por su amabilidad.",
+        "Le agradezco por traerme y por su amabilidad.",
+        "Le agradezco por llevarme y por su amabilidad.",
+        "Yo le agradezco por traerme y por su amabilidad.",
+        "Yo le agradezco por llevarme y por su amabilidad."
+      ],
+      "wordIds": ["u32-w07", "u32-w19", "u32-w27"],
+      "register": "lei"
+    },
+    {
+      "id": "u32-p18",
+      "it": "Mi dispiace, qui non si può fumare.",
+      "es": "Lo siento, aquí no se puede fumar.",
+      "acceptsIt": [
+        "Mi dispiace, qua non si può fumare.",
+        "Mi dispiace, non si può fumare qui.",
+        "Mi dispiace, non si può fumare qua."
+      ],
+      "acceptsEs": [
+        "Lo siento, no se puede fumar aquí.",
+        "Lo lamento, aquí no se puede fumar.",
+        "Lo siento, acá no se puede fumar.",
+        "Lo siento, no se puede fumar acá.",
+        "Lo lamento, acá no se puede fumar."
+      ],
+      "wordIds": ["u01-w36", "u05-w16", "u14-w01", "u15-w33", "u32-w28"],
+      "register": "lei"
+    },
+    {
+      "id": "u32-p19",
+      "it": "Vorrei chiedere scusa, è colpa mia.",
+      "es": "Quisiera pedir perdón, es culpa mía.",
+      "acceptsIt": ["Io vorrei chiedere scusa, è colpa mia."],
+      "acceptsEs": [
+        "Quisiera pedir perdón, es mi culpa.",
+        "Quisiera pedir disculpas, es culpa mía.",
+        "Quisiera pedir disculpas, es mi culpa.",
+        "Yo quisiera pedir perdón, es culpa mía.",
+        "Yo quisiera pedir perdón, es mi culpa.",
+        "Yo quisiera pedir disculpas, es culpa mía.",
+        "Yo quisiera pedir disculpas, es mi culpa.",
+        "Quiero pedir perdón, es culpa mía.",
+        "Quiero pedir perdón, es mi culpa.",
+        "Quiero pedir disculpas, es culpa mía.",
+        "Quiero pedir disculpas, es mi culpa.",
+        "Yo quiero pedir perdón, es culpa mía.",
+        "Yo quiero pedir perdón, es mi culpa.",
+        "Yo quiero pedir disculpas, es culpa mía.",
+        "Yo quiero pedir disculpas, es mi culpa."
+      ],
+      "wordIds": ["u01-w29", "u02-w03", "u06-w01", "u06-w25", "u22-w20", "u32-w31", "u32-w33"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vorrei chiedere scusa, è culpa mia.",
+          "noteEs": "«Culpa» se escribe con o: colpa."
+        }
+      ]
+    },
+    {
+      "id": "u32-p20",
+      "it": "Mi deve perdonare, non l'ho fatto apposta.",
+      "es": "Me tiene que perdonar, no lo hice a propósito.",
+      "acceptsIt": [
+        "Mi deve perdonare, non ho fatto apposta.",
+        "Mi deve perdonare, io non l'ho fatto apposta.",
+        "Mi deve perdonare, io non ho fatto apposta.",
+        "Lei mi deve perdonare, non l'ho fatto apposta.",
+        "Lei mi deve perdonare, non ho fatto apposta.",
+        "Lei mi deve perdonare, io non l'ho fatto apposta.",
+        "Lei mi deve perdonare, io non ho fatto apposta.",
+        "Deve perdonarmi, non l'ho fatto apposta.",
+        "Deve perdonarmi, non ho fatto apposta.",
+        "Deve perdonarmi, io non l'ho fatto apposta.",
+        "Deve perdonarmi, io non ho fatto apposta.",
+        "Lei deve perdonarmi, non l'ho fatto apposta.",
+        "Lei deve perdonarmi, non ho fatto apposta.",
+        "Lei deve perdonarmi, io non l'ho fatto apposta.",
+        "Lei deve perdonarmi, io non ho fatto apposta."
+      ],
+      "acceptsEs": [
+        "Me tiene que perdonar, no fue a propósito.",
+        "Me debe perdonar, no lo hice a propósito.",
+        "Me debe perdonar, no fue a propósito.",
+        "Usted me tiene que perdonar, no lo hice a propósito.",
+        "Usted me tiene que perdonar, no fue a propósito.",
+        "Usted me debe perdonar, no lo hice a propósito.",
+        "Usted me debe perdonar, no fue a propósito.",
+        "Me tiene que perdonar, yo no lo hice a propósito.",
+        "Me debe perdonar, yo no lo hice a propósito.",
+        "Tiene que perdonarme, no lo hice a propósito.",
+        "Debe perdonarme, no lo hice a propósito.",
+        "Usted tiene que perdonarme, no lo hice a propósito.",
+        "Usted debe perdonarme, no lo hice a propósito.",
+        "Ud. me tiene que perdonar, no lo hice a propósito.",
+        "Ud. me tiene que perdonar, no fue a propósito.",
+        "Ud. me debe perdonar, no lo hice a propósito.",
+        "Ud. me debe perdonar, no fue a propósito.",
+        "Ud. tiene que perdonarme, no lo hice a propósito.",
+        "Ud. debe perdonarme, no lo hice a propósito."
+      ],
+      "wordIds": ["u01-w36", "u02-w21", "u14-w03", "u26-w21", "u32-w32", "u32-w34"],
+      "register": "lei"
+    },
+    {
+      "id": "u32-p21",
+      "it": "Potrei passare? Altrimenti perdo il treno.",
+      "es": "¿Podría pasar? Si no, pierdo el tren.",
+      "acceptsIt": [
+        "Potrei passare? Altrimenti io perdo il treno.",
+        "Potrei passare? Se no perdo il treno.",
+        "Potrei passare? Se no io perdo il treno.",
+        "Potrei passare? Sennò perdo il treno.",
+        "Potrei passare? Sennò io perdo il treno.",
+        "Io potrei passare? Altrimenti perdo il treno.",
+        "Io potrei passare? Altrimenti io perdo il treno.",
+        "Io potrei passare? Se no perdo il treno.",
+        "Io potrei passare? Se no io perdo il treno.",
+        "Io potrei passare? Sennò perdo il treno.",
+        "Io potrei passare? Sennò io perdo il treno."
+      ],
+      "acceptsEs": [
+        "¿Podría pasar? Si no, voy a perder el tren.",
+        "¿Podría pasar? Si no, yo pierdo el tren.",
+        "¿Podría pasar? Si no, yo voy a perder el tren.",
+        "¿Podría pasar? De lo contrario, pierdo el tren.",
+        "¿Podría pasar? De lo contrario, voy a perder el tren.",
+        "¿Podría pasar? De lo contrario, yo pierdo el tren.",
+        "¿Podría pasar? De lo contrario, yo voy a perder el tren.",
+        "¿Yo podría pasar? Si no, pierdo el tren.",
+        "¿Yo podría pasar? Si no, voy a perder el tren.",
+        "¿Yo podría pasar? Si no, yo pierdo el tren.",
+        "¿Yo podría pasar? Si no, yo voy a perder el tren.",
+        "¿Yo podría pasar? De lo contrario, pierdo el tren.",
+        "¿Yo podría pasar? De lo contrario, voy a perder el tren.",
+        "¿Yo podría pasar? De lo contrario, yo pierdo el tren.",
+        "¿Yo podría pasar? De lo contrario, yo voy a perder el tren."
+      ],
+      "wordIds": ["u10-w01", "u22-w24", "u26-w06", "u32-w01", "u32-w35"],
+      "register": "lei",
+      "noteId": "u32-n1"
+    },
+    {
+      "id": "u32-p22",
+      "it": "Non è impossibile, ci vuole pazienza!",
+      "es": "No es imposible, ¡se necesita paciencia!",
+      "acceptsIt": ["Non è impossibile, ci vuole solo pazienza!"],
+      "acceptsEs": [
+        "No es imposible, ¡se necesita solo paciencia!",
+        "No es imposible, ¡se necesita solamente paciencia!",
+        "No es imposible, ¡hace falta paciencia!",
+        "No es imposible, ¡hace falta solo paciencia!",
+        "No es imposible, ¡hace falta solamente paciencia!",
+        "No es imposible, ¡hay que tener paciencia!",
+        "No es imposible, ¡hay que tener solo paciencia!",
+        "No es imposible, ¡hay que tener solamente paciencia!"
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u14-w02", "u29-w23", "u32-w23", "u32-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Non è impossibile, ci vuole pacienza!",
+          "noteEs": "«Paciencia» se escribe con z: pazienza."
+        }
+      ]
+    },
+    {
+      "id": "u32-p23",
+      "it": "Non è il modo giusto, ci vuole più rispetto.",
+      "es": "No es la manera correcta, se necesita más respeto.",
+      "acceptsIt": [
+        "Non è il modo giusto, ci vuole maggiore rispetto.",
+        "Questo non è il modo giusto, ci vuole più rispetto."
+      ],
+      "acceptsEs": [
+        "No es la manera correcta, hace falta más respeto.",
+        "No es el modo correcto, se necesita más respeto.",
+        "No es el modo correcto, hace falta más respeto.",
+        "No es la forma correcta, se necesita más respeto.",
+        "No es la forma correcta, hace falta más respeto.",
+        "No es la manera, se necesita más respeto.",
+        "No es la manera, hace falta más respeto.",
+        "Esa no es la manera correcta, se necesita más respeto.",
+        "Esa no es la manera correcta, hace falta más respeto."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u06-w36", "u14-w02", "u26-w39", "u29-w23", "u32-w38", "u32-w39"],
+      "register": "neutral"
+    },
+    {
+      "id": "u32-p24",
+      "it": "Non vorrei sembrare maleducata, ma devo insistere.",
+      "es": "No quisiera parecer maleducada, pero tengo que insistir.",
+      "acceptsIt": [
+        "Non vorrei sembrare maleducata, ma io devo insistere.",
+        "Non vorrei sembrare maleducata, però devo insistere.",
+        "Non vorrei sembrare maleducata, però io devo insistere.",
+        "Io non vorrei sembrare maleducata, ma devo insistere.",
+        "Io non vorrei sembrare maleducata, ma io devo insistere.",
+        "Io non vorrei sembrare maleducata, però devo insistere.",
+        "Io non vorrei sembrare maleducata, però io devo insistere."
+      ],
+      "acceptsEs": [
+        "No quisiera parecer maleducada, pero debo insistir.",
+        "No quisiera parecer maleducada, pero yo tengo que insistir.",
+        "No quisiera parecer maleducada, pero yo debo insistir.",
+        "No querría parecer maleducada, pero tengo que insistir.",
+        "No querría parecer maleducada, pero debo insistir.",
+        "No querría parecer maleducada, pero yo tengo que insistir.",
+        "No querría parecer maleducada, pero yo debo insistir.",
+        "Yo no quisiera parecer maleducada, pero tengo que insistir.",
+        "Yo no quisiera parecer maleducada, pero debo insistir.",
+        "Yo no quisiera parecer maleducada, pero yo tengo que insistir.",
+        "Yo no quisiera parecer maleducada, pero yo debo insistir.",
+        "Yo no querría parecer maleducada, pero tengo que insistir.",
+        "Yo no querría parecer maleducada, pero debo insistir.",
+        "Yo no querría parecer maleducada, pero yo tengo que insistir.",
+        "Yo no querría parecer maleducada, pero yo debo insistir."
+      ],
+      "wordIds": ["u01-w36", "u06-w01", "u14-w03", "u23-w11", "u32-w36", "u32-w40"],
+      "register": "lei",
+      "noteId": "u32-n1"
+    },
+    {
+      "id": "u32-p25",
+      "it": "Mi permette una domanda?",
+      "es": "¿Me permite una pregunta?",
+      "acceptsIt": ["Lei mi permette una domanda?"],
+      "acceptsEs": [
+        "¿Usted me permite una pregunta?",
+        "¿Me permite usted una pregunta?",
+        "¿Me permite hacerle una pregunta?",
+        "¿Usted me permite hacerle una pregunta?",
+        "¿Ud. me permite una pregunta?",
+        "¿Me permite Ud. una pregunta?",
+        "¿Ud. me permite hacerle una pregunta?"
+      ],
+      "wordIds": ["u19-w24", "u32-w24"],
+      "register": "lei"
+    }
+  ],
+  "dialogue": {
+    "id": "u32-d",
+    "titleEs": "En el tren",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Permesso! Scusi, è libero questo posto?",
+        "es": "¡Permiso! Disculpe, ¿está libre este asiento?"
+      },
+      {
+        "speaker": "passeggero",
+        "it": "Sì, prego!",
+        "es": "¡Sí, adelante!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie. Potrei appoggiare qui la borsa?",
+        "es": "Gracias. ¿Podría dejar aquí el bolso?"
+      },
+      {
+        "speaker": "passeggero",
+        "it": "Certo, nessun problema.",
+        "es": "Claro, ningún problema."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Fa molto caldo… Le dispiace se apro il finestrino?",
+        "es": "Hace mucho calor… ¿Le molesta si abro la ventanilla?"
+      },
+      {
+        "speaker": "passeggero",
+        "it": "No, si figuri! Ma deve tirare forte, è un treno vecchio.",
+        "es": "¡No, para nada! Pero tiene que tirar fuerte, es un tren viejo."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Ecco! La ringrazio, è molto gentile.",
+        "es": "¡Listo! Le agradezco, es muy amable."
+      },
+      {
+        "speaker": "passeggero",
+        "it": "Prego. Va a Milano?",
+        "es": "De nada. ¿Va a Milán?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "No, scendo a Torino: vado a trovare un'amica.",
+        "es": "No, me bajo en Turín: voy a ver a una amiga."
+      },
+      {
+        "speaker": "passeggero",
+        "it": "Che bello! Allora buon viaggio!",
+        "es": "¡Qué bien! ¡Entonces, buen viaje!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u32-q1",
+        "promptEs": "¿Por qué Elena quiere abrir la ventanilla?",
+        "options": ["Porque alguien fuma", "Porque hace calor", "Porque el tren huele mal"],
+        "answer": 1
+      },
+      {
+        "id": "u32-q2",
+        "promptEs": "¿Qué hay que hacer para abrirla?",
+        "options": ["Empujar", "Llamar al controlador", "Tirar fuerte"],
+        "answer": 2
+      },
+      {
+        "id": "u32-q3",
+        "promptEs": "¿Dónde se baja Elena?",
+        "options": ["En Turín", "En Milán", "En Génova"],
+        "answer": 0
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u32-n1",
+      "titleEs": "El condicional: vorrei, potrei, mi piacerebbe",
+      "bodyEs": "El condicional suaviza un pedido, igual que en español: vorrei es «quisiera»; potrei, «podría»; dovrei, «debería». Ojo: en español «podría» sirve para yo y para usted, y en italiano cambia: io potrei, Lei potrebbe; io dovrei, Lei dovrebbe; io vorrei, Lei vorrebbe. «Me gustaría» es mi piacerebbe, y después va el infinitivo sin nada en medio: mi piacerebbe viaggiare.",
+      "examples": [
+        {
+          "it": "Vorrei un'informazione.",
+          "es": "Quisiera información."
+        },
+        {
+          "it": "Potrebbe aspettare un minuto?",
+          "es": "¿Podría esperar un minuto?"
+        },
+        {
+          "it": "Mi piacerebbe viaggiare in treno.",
+          "es": "Me gustaría viajar en tren."
+        }
+      ]
+    },
+    {
+      "id": "u32-n2",
+      "titleEs": "Le dispiace se…, sarebbe possibile",
+      "bodyEs": "Para pedir permiso a alguien a quien tratas de usted: Le dispiace se… y el verbo en presente. Es como «¿le molesta si…?», así que contestar «no» es dar permiso: No, si figuri! Con tu se dice ti dispiace se. Para preguntar si algo se puede hacer sirve sarebbe possibile con el infinitivo: sarebbe possibile pagare qui? Ojo: mi dispiace, solo, es «lo siento». Y cuidado con salire, que es «subir», y guardare, que es «mirar».",
+      "examples": [
+        {
+          "it": "Le dispiace se mi siedo qui?",
+          "es": "¿Le molesta si me siento aquí?"
+        },
+        {
+          "it": "Le dispiace se chiudo la porta?",
+          "es": "¿Le molesta si cierro la puerta?"
+        },
+        {
+          "it": "Sarebbe possibile pagare in contanti?",
+          "es": "¿Sería posible pagar en efectivo?"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u32-l1",
+      "kind": "content",
+      "wordIds": [
+        "u32-w01",
+        "u32-w02",
+        "u32-w03",
+        "u32-w04",
+        "u32-w05",
+        "u32-w06",
+        "u32-w07",
+        "u32-w08",
+        "u32-w09",
+        "u32-w10"
+      ],
+      "phraseIds": ["u32-p01", "u32-p02", "u32-p03", "u32-p04", "u32-p05", "u32-p06"],
+      "noteIds": ["u32-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u32-l2",
+      "kind": "content",
+      "wordIds": [
+        "u32-w11",
+        "u32-w12",
+        "u32-w13",
+        "u32-w14",
+        "u32-w15",
+        "u32-w16",
+        "u32-w17",
+        "u32-w18",
+        "u32-w19",
+        "u32-w20"
+      ],
+      "phraseIds": ["u32-p07", "u32-p08", "u32-p09", "u32-p10", "u32-p11", "u32-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u32-l3",
+      "kind": "content",
+      "wordIds": [
+        "u32-w21",
+        "u32-w22",
+        "u32-w23",
+        "u32-w24",
+        "u32-w25",
+        "u32-w26",
+        "u32-w27",
+        "u32-w28",
+        "u32-w29",
+        "u32-w30"
+      ],
+      "phraseIds": ["u32-p13", "u32-p14", "u32-p15", "u32-p16", "u32-p17", "u32-p18"],
+      "noteIds": ["u32-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u32-l4",
+      "kind": "content",
+      "wordIds": [
+        "u32-w31",
+        "u32-w32",
+        "u32-w33",
+        "u32-w34",
+        "u32-w35",
+        "u32-w36",
+        "u32-w37",
+        "u32-w38",
+        "u32-w39",
+        "u32-w40"
+      ],
+      "phraseIds": ["u32-p19", "u32-p20", "u32-p21", "u32-p22", "u32-p23", "u32-p24", "u32-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u32-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u20-w35": ["nessun"],
+    "u26-w06": ["perdo"]
+  }
+}

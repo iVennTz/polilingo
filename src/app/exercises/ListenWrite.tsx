@@ -16,6 +16,7 @@ export function ListenWrite({
       <TextAnswer
         exercise={exercise}
         accepts={exercise.accepts}
+        traps={exercise.traps}
         answerLang="it"
         label={{ 'aria-label': 'Escucha y escribe en italiano' }}
         lexicon={lexicon}

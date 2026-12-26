@@ -1,0 +1,241 @@
+[
+  {
+    "code": "double-pair",
+    "itemId": "u07-w31",
+    "reason": "Van a contrastarse: «casa» y «cassa» son palabras corrientes y distinguir la ese doble es parte de aprenderlas."
+  },
+  {
+    "code": "gender",
+    "itemId": "u02-w13",
+    "reason": "«nipote» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u07-w30",
+    "reason": "«cliente» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u10-w17",
+    "reason": "«autista» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u16-w03",
+    "reason": "«farmacista» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u22-w25",
+    "reason": "«ospite» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u25-w06",
+    "reason": "«parente» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u26-w12",
+    "reason": "«insegnante» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u29-w04",
+    "reason": "«turista» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u34-w12",
+    "reason": "«elettricista» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u35-w04",
+    "reason": "«artista» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u38-w04",
+    "reason": "«responsabile» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u38-w05",
+    "reason": "«collega» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u39-w14",
+    "reason": "«regista» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u39-w25",
+    "reason": "«giornalista» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u39-w32",
+    "reason": "«cantante» vale para los dos géneros; el diccionario guarda solo uno."
+  },
+  {
+    "code": "gender",
+    "itemId": "u10-w40",
+    "reason": "«informazione» es femenino (it.wiktionary): el diccionario se equivoca."
+  },
+  {
+    "code": "form-lemma",
+    "itemId": "u02-w07",
+    "form": "bella",
+    "reason": "«bella» es el femenino de «bello»: el diccionario de adjetivos no trae «bello»."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u03-p04",
+    "reason": "«sei» es aquí el número seis, dentro de «sono le sei», y no «eres» (u01-w28)."
+  },
+  {
+    "code": "wrong-article",
+    "itemId": "u09-p24",
+    "reason": "«lo» es aquí el pronombre de «non lo so», no un artículo."
+  },
+  {
+    "code": "form-lemma",
+    "itemId": "u06-w29",
+    "form": "qual",
+    "reason": "«qual» es «quale» acortado ante «è»: el diccionario lo trae como palabra aparte."
+  },
+  {
+    "code": "form-lemma",
+    "itemId": "u04-w39",
+    "form": "buon",
+    "reason": "«buon» es «buono» acortado ante un sustantivo («buon viaggio»): el diccionario lo trae como palabra aparte."
+  },
+  {
+    "code": "form-lemma",
+    "itemId": "u02-w07",
+    "form": "belle",
+    "reason": "«belle» es el femenino plural de «bello»: el diccionario de adjetivos no trae «bello»."
+  },
+  {
+    "code": "form-lemma",
+    "itemId": "u17-w12",
+    "form": "dottoressa",
+    "reason": "«dottoressa» es el femenino de «dottore»: el diccionario lo trae como palabra aparte."
+  },
+  {
+    "code": "form-lemma",
+    "itemId": "u02-w07",
+    "form": "bel",
+    "reason": "«bel» es «bello» acortado ante un sustantivo («un bel posto»): el diccionario lo trae como palabra aparte."
+  },
+  {
+    "code": "form-lemma",
+    "itemId": "u02-w27",
+    "form": "bambina",
+    "reason": "«bambina» es el femenino de «bambino»: el diccionario lo trae como palabra aparte."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u31-p23",
+    "reason": "«successo» es aquí el sustantivo «éxito», no el participio de «succedere»."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u33-p01",
+    "reason": "«Secondo me» es «en mi opinión»: no es el «secondo» de orden."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u33-p07",
+    "reason": "En «più pratico che bello», «che» es «que» de la comparación: no es la expresión «che bello!»."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u33-p20",
+    "reason": "«Secondo me» es «en mi opinión»: no es el «secondo» de orden."
+  },
+  {
+    "code": "form-lemma",
+    "itemId": "u20-w35",
+    "form": "nessun",
+    "reason": "«nessun» es «nessuno» acortado ante un sustantivo: el diccionario lo trae como palabra aparte."
+  },
+  {
+    "code": "form-lemma",
+    "itemId": "u02-w07",
+    "form": "bei",
+    "reason": "«bei» es el masculino plural de «bello» ante un sustantivo («bei mobili»): el diccionario lo da como de «beare»."
+  },
+  {
+    "code": "wrong-article",
+    "itemId": "u36-p04",
+    "reason": "«lo» es aquí el pronombre de «lo voglio», no un artículo."
+  },
+  {
+    "code": "wrong-article",
+    "itemId": "u36-p13",
+    "reason": "«lo» es aquí el pronombre de «lo chiamiamo», no un artículo."
+  },
+  {
+    "code": "wrong-article",
+    "itemId": "u36-d",
+    "reason": "«lo» es aquí pronombre («lo riporto», «lo so»), no un artículo."
+  },
+  {
+    "code": "wrong-article",
+    "itemId": "u37-p25",
+    "reason": "«lo» es aquí el pronombre de «lo faccio», no un artículo."
+  },
+  {
+    "code": "wrong-article",
+    "itemId": "u39-d",
+    "reason": "«lo» es aquí el pronombre de «chi lo dice», no un artículo."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u37-p13",
+    "reason": "«consiglio» es aquí el sustantivo «consejo», no una forma de «consigliare»."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u37-p19",
+    "reason": "«prima» es parte de «per prima cosa»: no es el adverbio «antes»."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u37-p24",
+    "reason": "«passo» es aquí el sustantivo «paso», no una forma de «passare»."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u38-p01",
+    "reason": "«Le passo» es la fórmula «le comunico con», que la frase ya declara."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u40-p04",
+    "reason": "«può» es parte de «può darsi», que la frase ya declara."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u40-p09",
+    "reason": "«faccio» es parte de «ce la faccio», que la frase ya declara."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u40-p16",
+    "reason": "«sembra» es parte de «mi sembra», que la frase ya declara."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u40-p17",
+    "reason": "«penso di sì» es «creo que sí», no el «penso di» de tener pensado hacer algo."
+  },
+  {
+    "code": "word-ids",
+    "itemId": "u40-p20",
+    "reason": "«sentiamo» es parte de «ci sentiamo», que la frase ya declara."
+  }
+]

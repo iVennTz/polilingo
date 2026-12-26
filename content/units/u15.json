@@ -1,0 +1,1118 @@
+{
+  "id": "u15",
+  "stage": 3,
+  "order": 15,
+  "titleEs": "El teléfono y los mensajes",
+  "titleIt": "Telefono e messaggi",
+  "situationEs": "Llamas a una amiga y le dejas un mensaje.",
+  "words": [
+    {
+      "id": "u15-w01",
+      "it": "sapere",
+      "es": "saber",
+      "pos": "verb",
+      "noteId": "u15-n1",
+      "forms": ["so", "sai"]
+    },
+    {
+      "id": "u15-w02",
+      "it": "conoscere",
+      "es": "conocer",
+      "pos": "verb",
+      "noteId": "u15-n1",
+      "forms": ["conosco", "conosci"]
+    },
+    {
+      "id": "u15-w03",
+      "it": "telefono",
+      "es": "teléfono",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u15-w04",
+      "it": "cellulare",
+      "es": "celular",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u15-w05",
+      "it": "chiamare",
+      "es": "llamar",
+      "pos": "verb",
+      "forms": ["chiamo"]
+    },
+    {
+      "id": "u15-w06",
+      "it": "rispondere",
+      "es": "contestar, responder",
+      "pos": "verb",
+      "forms": ["rispondi"]
+    },
+    {
+      "id": "u15-w07",
+      "it": "mandare",
+      "es": "mandar",
+      "pos": "verb",
+      "forms": ["mando"]
+    },
+    {
+      "id": "u15-w08",
+      "it": "messaggio",
+      "es": "mensaje",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["messaggi"]
+    },
+    {
+      "id": "u15-w09",
+      "it": "pronto?",
+      "es": "¿aló?",
+      "pos": "expr"
+    },
+    {
+      "id": "u15-w10",
+      "it": "chi parla?",
+      "es": "¿quién habla?",
+      "pos": "expr"
+    },
+    {
+      "id": "u15-w11",
+      "it": "occupato",
+      "es": "ocupado",
+      "pos": "adj",
+      "forms": ["occupata"]
+    },
+    {
+      "id": "u15-w12",
+      "it": "linea",
+      "es": "línea",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u15-w13",
+      "it": "campo",
+      "es": "señal (del celular)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u15-w14",
+      "it": "batteria",
+      "es": "batería",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u15-w15",
+      "it": "scarico",
+      "es": "descargado, sin batería",
+      "pos": "adj",
+      "forms": ["scarica"]
+    },
+    {
+      "id": "u15-w16",
+      "it": "caricatore",
+      "es": "cargador",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u15-w17",
+      "it": "accendere",
+      "es": "encender, prender",
+      "pos": "verb",
+      "forms": ["accendo"]
+    },
+    {
+      "id": "u15-w18",
+      "it": "spegnere",
+      "es": "apagar",
+      "pos": "verb",
+      "forms": ["spengo"]
+    },
+    {
+      "id": "u15-w19",
+      "it": "sentire",
+      "es": "oír, sentir",
+      "pos": "verb",
+      "forms": ["sento", "sentiamo"]
+    },
+    {
+      "id": "u15-w20",
+      "it": "messaggio vocale",
+      "es": "mensaje de voz, audio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u15-w21",
+      "it": "cercare di",
+      "es": "tratar de",
+      "pos": "expr",
+      "noteId": "u15-n2",
+      "forms": ["cerco di"]
+    },
+    {
+      "id": "u15-w22",
+      "it": "dimenticare",
+      "es": "olvidar",
+      "pos": "verb",
+      "noteId": "u15-n2",
+      "forms": ["dimentico"]
+    },
+    {
+      "id": "u15-w23",
+      "it": "dire",
+      "es": "decir",
+      "pos": "verb"
+    },
+    {
+      "id": "u15-w24",
+      "it": "scrivere",
+      "es": "escribir",
+      "pos": "verb"
+    },
+    {
+      "id": "u15-w25",
+      "it": "salvare",
+      "es": "guardar (un archivo), salvar",
+      "pos": "verb"
+    },
+    {
+      "id": "u15-w26",
+      "it": "cancellare",
+      "es": "borrar",
+      "pos": "verb"
+    },
+    {
+      "id": "u15-w27",
+      "it": "contatto",
+      "es": "contacto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u15-w28",
+      "it": "codice",
+      "es": "código",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u15-w29",
+      "it": "video",
+      "es": "video",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u15-w30",
+      "it": "gruppo",
+      "es": "grupo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u15-w31",
+      "it": "lasciare",
+      "es": "dejar",
+      "pos": "verb"
+    },
+    {
+      "id": "u15-w32",
+      "it": "un attimo",
+      "es": "un momento",
+      "pos": "expr"
+    },
+    {
+      "id": "u15-w33",
+      "it": "mi dispiace",
+      "es": "lo siento",
+      "pos": "expr"
+    },
+    {
+      "id": "u15-w34",
+      "it": "più tardi",
+      "es": "más tarde",
+      "pos": "expr"
+    },
+    {
+      "id": "u15-w35",
+      "it": "sbagliare",
+      "es": "equivocarse",
+      "pos": "verb",
+      "forms": ["sbaglio"]
+    },
+    {
+      "id": "u15-w36",
+      "it": "suonare",
+      "es": "sonar, tocar (música)",
+      "pos": "verb",
+      "forms": ["suona"]
+    },
+    {
+      "id": "u15-w37",
+      "it": "importante",
+      "es": "importante",
+      "pos": "adj"
+    },
+    {
+      "id": "u15-w38",
+      "it": "urgente",
+      "es": "urgente",
+      "pos": "adj"
+    },
+    {
+      "id": "u15-w39",
+      "it": "amico",
+      "es": "amigo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u15-w40",
+      "it": "bacio",
+      "es": "beso",
+      "pos": "noun",
+      "gender": "m"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u15-p01",
+      "it": "Pronto? Chi parla?",
+      "es": "¿Aló? ¿Quién habla?",
+      "acceptsIt": ["Pronto? Chi è?", "Pronto? Con chi parlo?"],
+      "acceptsEs": ["¿Aló? ¿Quién es?", "¿Aló? ¿Con quién hablo?"],
+      "wordIds": ["u01-w33", "u02-w09", "u15-w09", "u15-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Aló? Chi parla?",
+          "noteEs": "En Italia, el teléfono se contesta con pronto?"
+        }
+      ]
+    },
+    {
+      "id": "u15-p02",
+      "it": "Conosci la mia amica Marta?",
+      "es": "¿Conoces a mi amiga Marta?",
+      "acceptsIt": ["Tu conosci la mia amica Marta?", "Conosci Marta, la mia amica?"],
+      "acceptsEs": ["¿Tú conoces a mi amiga Marta?", "¿Conoces tú a mi amiga Marta?", "¿Conoces a Marta, mi amiga?"],
+      "wordIds": ["u02-w03", "u02-w40", "u15-w02"],
+      "register": "tu",
+      "noteId": "u15-n1",
+      "traps": [
+        {
+          "it": "Sai la mia amica Marta?",
+          "noteEs": "A las personas se las conoce: conosci, no sai."
+        }
+      ]
+    },
+    {
+      "id": "u15-p03",
+      "it": "Sai il numero di Marco?",
+      "es": "¿Te sabes el número de Marco?",
+      "acceptsIt": [
+        "Tu sai il numero di telefono di Marco?",
+        "Tu sai il numero di Marco?",
+        "Sai il numero di telefono di Marco?"
+      ],
+      "acceptsEs": [
+        "¿Tú te sabes el número de teléfono de Marco?",
+        "¿Tú te sabes el número de Marco?",
+        "¿Tú sabes el número de teléfono de Marco?",
+        "¿Tú sabes el número de Marco?",
+        "¿Te sabes el número de teléfono de Marco?",
+        "¿Sabes el número de teléfono de Marco?",
+        "¿Sabes el número de Marco?",
+        "¿Te sabes tú el número de Marco?",
+        "¿Sabes tú el número de Marco?"
+      ],
+      "wordIds": ["u03-w22", "u15-w01"],
+      "register": "tu",
+      "noteId": "u15-n1",
+      "traps": [
+        {
+          "it": "Sabi il numero di Marco?",
+          "noteEs": "Sapere es irregular: con tu es sai."
+        }
+      ]
+    },
+    {
+      "id": "u15-p04",
+      "it": "Posso chiamare Anna con il tuo cellulare?",
+      "es": "¿Puedo llamar a Anna con tu celular?",
+      "acceptsIt": [
+        "Posso chiamare Anna col tuo cellulare?",
+        "Posso chiamare Anna dal tuo cellulare?",
+        "Con il tuo cellulare posso chiamare Anna?"
+      ],
+      "acceptsEs": [
+        "¿Puedo llamar a Anna con tu teléfono?",
+        "¿Puedo llamar a Anna desde tu celular?",
+        "¿Puedo llamar a Anna desde tu teléfono?",
+        "¿Puedo llamar a Anna de tu celular?",
+        "¿Puedo llamar a Anna de tu teléfono?",
+        "¿Con tu celular puedo llamar a Anna?",
+        "¿Desde tu celular puedo llamar a Anna?"
+      ],
+      "wordIds": ["u02-w29", "u14-w01", "u15-w04", "u15-w05"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Posso chiamare a Anna con il tuo cellulare?",
+          "noteEs": "En italiano, a quien llamas va sin a: chiamare Anna."
+        }
+      ]
+    },
+    {
+      "id": "u15-p05",
+      "it": "Perché non rispondi al telefono?",
+      "es": "¿Por qué no contestas el teléfono?",
+      "acceptsIt": ["Perché tu non rispondi al telefono?", "Tu perché non rispondi al telefono?"],
+      "acceptsEs": [
+        "¿Por qué tú no contestas el teléfono?",
+        "¿Por qué tú no contestas al teléfono?",
+        "¿Por qué tú no respondes el teléfono?",
+        "¿Por qué tú no respondes al teléfono?",
+        "¿Por qué no contestas al teléfono?",
+        "¿Por qué no respondes el teléfono?",
+        "¿Por qué no respondes al teléfono?",
+        "¿Tú por qué no contestas el teléfono?"
+      ],
+      "wordIds": ["u01-w36", "u06-w30", "u15-w03", "u15-w06"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Perché non rispondi il telefono?",
+          "noteEs": "Rispondere lleva a: rispondi al telefono."
+        }
+      ]
+    },
+    {
+      "id": "u15-p06",
+      "it": "Mando un messaggio a mia sorella.",
+      "es": "Le mando un mensaje a mi hermana.",
+      "acceptsIt": [
+        "Io mando un messaggio a mia sorella.",
+        "Io invio un messaggio a mia sorella.",
+        "Invio un messaggio a mia sorella.",
+        "A mia sorella mando un messaggio."
+      ],
+      "acceptsEs": [
+        "Yo le mando un mensaje a mi hermana.",
+        "Yo le envío un mensaje a mi hermana.",
+        "Yo mando un mensaje a mi hermana.",
+        "Yo envío un mensaje a mi hermana.",
+        "Le envío un mensaje a mi hermana.",
+        "Mando un mensaje a mi hermana.",
+        "Envío un mensaje a mi hermana.",
+        "A mi hermana le mando un mensaje."
+      ],
+      "wordIds": ["u02-w03", "u02-w04", "u15-w07", "u15-w08"],
+      "register": "neutral"
+    },
+    {
+      "id": "u15-p07",
+      "it": "La linea è occupata.",
+      "es": "La línea está ocupada.",
+      "acceptsIt": ["È occupata la linea."],
+      "acceptsEs": ["Está ocupada la línea.", "La línea da ocupado."],
+      "wordIds": ["u01-w29", "u15-w11", "u15-w12"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La linea sta occupata.",
+          "noteEs": "Para decir cómo está la línea se usa essere: è occupata."
+        }
+      ]
+    },
+    {
+      "id": "u15-p08",
+      "it": "Non ti sento, non c'è campo!",
+      "es": "No te escucho, ¡no hay señal!",
+      "acceptsIt": [
+        "Io non ti sento, non c'è campo!",
+        "Io non ti sento, non c'è segnale!",
+        "Non ti sento, non c'è segnale!",
+        "Io non ti sento, non ho campo!",
+        "Non ti sento, non ho campo!"
+      ],
+      "acceptsEs": [
+        "Yo no te escucho, ¡no hay señal!",
+        "Yo no te escucho, ¡no tengo señal!",
+        "Yo no te oigo, ¡no hay señal!",
+        "Yo no te oigo, ¡no tengo señal!",
+        "No te escucho, ¡no tengo señal!",
+        "No te oigo, ¡no hay señal!",
+        "No te oigo, ¡no tengo señal!"
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u05-w03", "u15-w13", "u15-w19"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Non te sento, non c'è campo!",
+          "noteEs": "Antes del verbo, «te» se dice ti: non ti sento."
+        }
+      ]
+    },
+    {
+      "id": "u15-p09",
+      "it": "Il cellulare è scarico, hai un caricatore?",
+      "es": "El celular está descargado, ¿tienes un cargador?",
+      "acceptsIt": [
+        "Il cellulare è scarico, tu hai un caricatore?",
+        "Il telefono è scarico, tu hai un caricatore?",
+        "Il telefono è scarico, hai un caricatore?",
+        "Il cellulare è scarico, hai un caricabatterie?",
+        "Il cellulare è scarico, hai il caricatore?"
+      ],
+      "acceptsEs": [
+        "El celular está descargado, ¿tú tienes un cargador?",
+        "El celular está descargado, ¿tú tienes cargador?",
+        "El celular está descargado, ¿tienes cargador?",
+        "El celular está sin batería, ¿tú tienes un cargador?",
+        "El celular está sin batería, ¿tú tienes cargador?",
+        "El celular está sin batería, ¿tienes un cargador?",
+        "El celular está sin batería, ¿tienes cargador?",
+        "El teléfono está descargado, ¿tú tienes un cargador?",
+        "El teléfono está descargado, ¿tú tienes cargador?",
+        "El teléfono está descargado, ¿tienes un cargador?",
+        "El teléfono está descargado, ¿tienes cargador?",
+        "El teléfono está sin batería, ¿tú tienes un cargador?",
+        "El teléfono está sin batería, ¿tú tienes cargador?",
+        "El teléfono está sin batería, ¿tienes un cargador?",
+        "El teléfono está sin batería, ¿tienes cargador?"
+      ],
+      "wordIds": ["u01-w29", "u02-w22", "u15-w04", "u15-w15", "u15-w16"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Il cellulare sta scarico, hai un caricatore?",
+          "noteEs": "Para decir cómo está el celular se usa essere: è scarico."
+        }
+      ]
+    },
+    {
+      "id": "u15-p10",
+      "it": "La batteria è quasi scarica.",
+      "es": "La batería está casi descargada.",
+      "acceptsIt": ["È quasi scarica la batteria.", "La batteria è quasi finita."],
+      "acceptsEs": ["La batería está casi agotada.", "Está casi descargada la batería.", "La batería casi se acaba."],
+      "wordIds": ["u01-w29", "u11-w24", "u15-w14", "u15-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La bateria è quasi scarica.",
+          "noteEs": "Batteria lleva dos t."
+        }
+      ]
+    },
+    {
+      "id": "u15-p11",
+      "it": "La mattina accendo il cellulare e la sera spengo tutto.",
+      "es": "En la mañana prendo el celular y en la noche apago todo.",
+      "acceptsIt": [
+        "Io la mattina accendo il cellulare e la sera spengo tutto.",
+        "Io la mattina accendo il cellulare e di sera spengo tutto.",
+        "Io di mattina accendo il cellulare e la sera spengo tutto.",
+        "Io di mattina accendo il cellulare e di sera spengo tutto.",
+        "La mattina accendo il cellulare e di sera spengo tutto.",
+        "Di mattina accendo il cellulare e la sera spengo tutto.",
+        "Di mattina accendo il cellulare e di sera spengo tutto.",
+        "La mattina io accendo il cellulare e la sera spengo tutto.",
+        "Io accendo il cellulare la mattina e spengo tutto la sera.",
+        "Accendo il cellulare la mattina e spengo tutto la sera."
+      ],
+      "acceptsEs": [
+        "Yo en la mañana prendo el celular y en la noche apago todo.",
+        "Yo en la mañana prendo el celular y por la noche apago todo.",
+        "Yo en la mañana enciendo el celular y en la noche apago todo.",
+        "Yo en la mañana enciendo el celular y por la noche apago todo.",
+        "Yo por la mañana prendo el celular y en la noche apago todo.",
+        "Yo por la mañana prendo el celular y por la noche apago todo.",
+        "Yo por la mañana enciendo el celular y en la noche apago todo.",
+        "Yo por la mañana enciendo el celular y por la noche apago todo.",
+        "En la mañana prendo el celular y por la noche apago todo.",
+        "En la mañana enciendo el celular y en la noche apago todo.",
+        "En la mañana enciendo el celular y por la noche apago todo.",
+        "Por la mañana prendo el celular y en la noche apago todo.",
+        "Por la mañana prendo el celular y por la noche apago todo.",
+        "Por la mañana enciendo el celular y en la noche apago todo.",
+        "Por la mañana enciendo el celular y por la noche apago todo.",
+        "En la mañana yo prendo el celular y en la noche apago todo.",
+        "Yo prendo el celular en la mañana y apago todo en la noche.",
+        "Prendo el celular en la mañana y apago todo en la noche."
+      ],
+      "wordIds": ["u03-w25", "u03-w27", "u06-w38", "u15-w04", "u15-w17", "u15-w18"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La mattina accendo il cellulare e la sera spengo todo.",
+          "noteEs": "«Todo» se dice tutto, con doble t en medio."
+        }
+      ]
+    },
+    {
+      "id": "u15-p12",
+      "it": "Posso mandare un messaggio vocale?",
+      "es": "¿Puedo mandar un mensaje de voz?",
+      "acceptsIt": [
+        "Posso mandare un vocale?",
+        "Posso mandare un audio?",
+        "Posso inviare un messaggio vocale?",
+        "Posso inviare un vocale?",
+        "Posso inviare un audio?"
+      ],
+      "acceptsEs": ["¿Puedo mandar un audio?", "¿Puedo enviar un mensaje de voz?", "¿Puedo enviar un audio?"],
+      "wordIds": ["u14-w01", "u15-w07", "u15-w08", "u15-w20"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Posso di mandare un messaggio vocale?",
+          "noteEs": "Potere va directo con el infinitivo, sin di: posso mandare."
+        }
+      ]
+    },
+    {
+      "id": "u15-p13",
+      "it": "Cerco di scrivere in italiano.",
+      "es": "Trato de escribir en italiano.",
+      "acceptsIt": [
+        "Io cerco di scrivere in italiano.",
+        "Io provo a scrivere in italiano.",
+        "Provo a scrivere in italiano."
+      ],
+      "acceptsEs": [
+        "Yo trato de escribir en italiano.",
+        "Yo intento escribir en italiano.",
+        "Intento escribir en italiano."
+      ],
+      "wordIds": ["u01-w35", "u07-w09", "u15-w21", "u15-w24"],
+      "register": "neutral",
+      "noteId": "u15-n2",
+      "traps": [
+        {
+          "it": "Cerco scrivere in italiano.",
+          "noteEs": "«Tratar de» es cercare di: el di no se quita."
+        }
+      ]
+    },
+    {
+      "id": "u15-p14",
+      "it": "Finisco di cancellare i messaggi vecchi.",
+      "es": "Termino de borrar los mensajes viejos.",
+      "acceptsIt": [
+        "Io finisco di cancellare i messaggi vecchi.",
+        "Io finisco di cancellare i vecchi messaggi.",
+        "Io finisco di eliminare i messaggi vecchi.",
+        "Io finisco di eliminare i vecchi messaggi.",
+        "Finisco di cancellare i vecchi messaggi.",
+        "Finisco di eliminare i messaggi vecchi.",
+        "Finisco di eliminare i vecchi messaggi."
+      ],
+      "acceptsEs": [
+        "Yo termino de borrar los mensajes viejos.",
+        "Yo termino de borrar los mensajes antiguos.",
+        "Yo termino de eliminar los mensajes viejos.",
+        "Yo termino de eliminar los mensajes antiguos.",
+        "Termino de borrar los mensajes antiguos.",
+        "Termino de eliminar los mensajes viejos.",
+        "Termino de eliminar los mensajes antiguos."
+      ],
+      "wordIds": ["u05-w35", "u07-w22", "u15-w08", "u15-w26"],
+      "register": "neutral",
+      "noteId": "u15-n2",
+      "traps": [
+        {
+          "it": "Finisco cancellare i messaggi vecchi.",
+          "noteEs": "Ante un infinitivo, finire lleva di: finisco di cancellare."
+        }
+      ]
+    },
+    {
+      "id": "u15-p15",
+      "it": "A volte dimentico di rispondere.",
+      "es": "A veces se me olvida contestar.",
+      "acceptsIt": [
+        "Io a volte mi dimentico di rispondere.",
+        "Io a volte dimentico di rispondere.",
+        "A volte mi dimentico di rispondere.",
+        "A volte io mi dimentico di rispondere.",
+        "A volte io dimentico di rispondere.",
+        "Io mi dimentico a volte di rispondere.",
+        "Io dimentico a volte di rispondere.",
+        "Mi dimentico a volte di rispondere.",
+        "Dimentico a volte di rispondere."
+      ],
+      "acceptsEs": [
+        "A veces se me olvida responder.",
+        "A veces olvido contestar.",
+        "A veces olvido responder.",
+        "A veces me olvido de contestar.",
+        "A veces me olvido de responder.",
+        "Yo a veces olvido contestar.",
+        "Yo a veces me olvido de contestar.",
+        "A veces yo olvido contestar.",
+        "A veces yo me olvido de contestar.",
+        "Se me olvida a veces contestar."
+      ],
+      "wordIds": ["u11-w22", "u15-w06", "u15-w22"],
+      "register": "neutral",
+      "noteId": "u15-n2",
+      "traps": [
+        {
+          "it": "A volte dimentico rispondere.",
+          "noteEs": "Ante un infinitivo, dimenticare lleva di: dimentico di rispondere."
+        }
+      ]
+    },
+    {
+      "id": "u15-p16",
+      "it": "Mando il video al gruppo.",
+      "es": "Mando el video al grupo.",
+      "acceptsIt": [
+        "Io mando il video al gruppo.",
+        "Io mando il video nel gruppo.",
+        "Io mando il video sul gruppo.",
+        "Io invio il video al gruppo.",
+        "Io invio il video nel gruppo.",
+        "Io invio il video sul gruppo.",
+        "Mando il video nel gruppo.",
+        "Mando il video sul gruppo.",
+        "Invio il video al gruppo.",
+        "Invio il video nel gruppo.",
+        "Invio il video sul gruppo."
+      ],
+      "acceptsEs": [
+        "Yo mando el video al grupo.",
+        "Yo mando el video en el grupo.",
+        "Yo mando el video por el grupo.",
+        "Yo envío el video al grupo.",
+        "Yo envío el video en el grupo.",
+        "Yo envío el video por el grupo.",
+        "Mando el video en el grupo.",
+        "Mando el video por el grupo.",
+        "Envío el video al grupo.",
+        "Envío el video en el grupo.",
+        "Envío el video por el grupo.",
+        "Yo le mando el video al grupo.",
+        "Le mando el video al grupo."
+      ],
+      "wordIds": ["u15-w07", "u15-w29", "u15-w30"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mando il video a il gruppo.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u15-p17",
+      "it": "Devo salvare il contatto di Giulia.",
+      "es": "Tengo que guardar el contacto de Giulia.",
+      "acceptsIt": ["Io devo salvare il contatto di Giulia."],
+      "acceptsEs": [
+        "Yo tengo que guardar el contacto de Giulia.",
+        "Yo debo guardar el contacto de Giulia.",
+        "Debo guardar el contacto de Giulia."
+      ],
+      "wordIds": ["u14-w03", "u15-w25", "u15-w27"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo di salvare il contatto di Giulia.",
+          "noteEs": "Dovere va directo con el infinitivo, sin di: devo salvare."
+        }
+      ]
+    },
+    {
+      "id": "u15-p18",
+      "it": "Mi puoi dire il codice?",
+      "es": "¿Me puedes decir el código?",
+      "acceptsIt": ["Tu mi puoi dire il codice?", "Tu puoi dirmi il codice?", "Puoi dirmi il codice?"],
+      "acceptsEs": [
+        "¿Tú me puedes decir el código?",
+        "¿Tú puedes decirme el código?",
+        "¿Puedes decirme el código?",
+        "¿Me puedes decir tú el código?"
+      ],
+      "wordIds": ["u14-w01", "u15-w23", "u15-w28"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Me puoi dire il codice?",
+          "noteEs": "Antes del verbo, «me» se dice mi: mi puoi dire."
+        }
+      ]
+    },
+    {
+      "id": "u15-p19",
+      "it": "Un attimo, per favore!",
+      "es": "¡Un momento, por favor!",
+      "acceptsIt": ["Un momento, per favore!", "Un secondo, per favore!", "Per favore, un attimo!"],
+      "acceptsEs": [
+        "¡Un momentito, por favor!",
+        "¡Un segundo, por favor!",
+        "¡Un minuto, por favor!",
+        "¡Por favor, un momento!"
+      ],
+      "wordIds": ["u01-w21", "u15-w32"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Una attimo, per favore!",
+          "noteEs": "Attimo es masculino: un attimo."
+        }
+      ]
+    },
+    {
+      "id": "u15-p20",
+      "it": "Mi dispiace, adesso non posso parlare.",
+      "es": "Lo siento, ahora no puedo hablar.",
+      "acceptsIt": [
+        "Mi dispiace, adesso io non posso parlare.",
+        "Mi dispiace, ora io non posso parlare.",
+        "Mi dispiace, ora non posso parlare.",
+        "Mi dispiace, io non posso parlare adesso.",
+        "Mi dispiace, io non posso parlare ora.",
+        "Mi dispiace, non posso parlare adesso.",
+        "Mi dispiace, non posso parlare ora."
+      ],
+      "acceptsEs": [
+        "Lo siento, ahora yo no puedo hablar.",
+        "Lo siento, yo no puedo hablar ahora.",
+        "Lo siento, no puedo hablar ahora."
+      ],
+      "wordIds": ["u01-w33", "u01-w36", "u04-w30", "u14-w01", "u15-w33"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mi dispiace, adesso non posso di parlare.",
+          "noteEs": "Potere va directo con el infinitivo, sin di: non posso parlare."
+        }
+      ]
+    },
+    {
+      "id": "u15-p21",
+      "it": "Ti chiamo più tardi, un bacio!",
+      "es": "Te llamo más tarde, ¡un beso!",
+      "acceptsIt": [
+        "Io ti chiamo più tardi, un bacio!",
+        "Io ti chiamo dopo, un bacio!",
+        "Ti chiamo dopo, un bacio!",
+        "Più tardi ti chiamo, un bacio!"
+      ],
+      "acceptsEs": [
+        "Yo te llamo más tarde, ¡un beso!",
+        "Yo te llamo después, ¡un beso!",
+        "Yo te llamo más rato, ¡un beso!",
+        "Te llamo después, ¡un beso!",
+        "Te llamo más rato, ¡un beso!",
+        "Más tarde te llamo, ¡un beso!"
+      ],
+      "wordIds": ["u06-w36", "u11-w06", "u15-w05", "u15-w34", "u15-w40"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Te chiamo più tardi, un bacio!",
+          "noteEs": "Antes del verbo, «te» se dice ti: ti chiamo."
+        }
+      ]
+    },
+    {
+      "id": "u15-p22",
+      "it": "Posso lasciare un messaggio?",
+      "es": "¿Puedo dejar un mensaje?",
+      "acceptsIt": [],
+      "acceptsEs": ["¿Puedo dejar un recado?"],
+      "wordIds": ["u14-w01", "u15-w08", "u15-w31"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Posso lasciare uno messaggio?",
+          "noteEs": "Uno va solo ante masculinos con z, s más consonante y pocos casos más: un messaggio."
+        }
+      ]
+    },
+    {
+      "id": "u15-p23",
+      "it": "Non so se è urgente, ma è importante.",
+      "es": "No sé si es urgente, pero es importante.",
+      "acceptsIt": [
+        "Io non so se è urgente, ma è importante.",
+        "Io non so se è urgente, però è importante.",
+        "Io non so se sia urgente, ma è importante.",
+        "Io non so se sia urgente, però è importante.",
+        "Non so se è urgente, però è importante.",
+        "Non so se sia urgente, ma è importante.",
+        "Non so se sia urgente, però è importante.",
+        "È importante, ma non so se è urgente."
+      ],
+      "acceptsEs": [
+        "Yo no sé si es urgente, pero es importante.",
+        "Yo no sé si es urgente, pero sí es importante.",
+        "No sé si es urgente, pero sí es importante.",
+        "Es importante, pero no sé si es urgente."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u15-w01", "u15-w37", "u15-w38"],
+      "register": "neutral",
+      "noteId": "u15-n1",
+      "traps": [
+        {
+          "it": "Non so si è urgente, ma è importante.",
+          "noteEs": "El «si» sin tilde se dice se: non so se."
+        }
+      ]
+    },
+    {
+      "id": "u15-p24",
+      "it": "Il telefono suona, è un amico.",
+      "es": "Suena el teléfono, es un amigo.",
+      "acceptsIt": ["Suona il telefono, è un amico.", "Sta suonando il telefono, è un amico."],
+      "acceptsEs": [
+        "El teléfono suena, es un amigo.",
+        "Está sonando el teléfono, es un amigo.",
+        "El teléfono está sonando, es un amigo."
+      ],
+      "wordIds": ["u01-w29", "u15-w03", "u15-w36", "u15-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il telefono suona, è uno amico.",
+          "noteEs": "Ante un masculino que empieza con vocal, «un» se dice un, no uno: un amico."
+        }
+      ]
+    },
+    {
+      "id": "u15-p25",
+      "it": "Sbaglio sempre il numero!",
+      "es": "¡Siempre me equivoco de número!",
+      "acceptsIt": [
+        "Io sbaglio sempre il numero!",
+        "Io sbaglio sempre numero!",
+        "Sbaglio sempre numero!",
+        "Io mi sbaglio sempre di numero!",
+        "Mi sbaglio sempre di numero!"
+      ],
+      "acceptsEs": [
+        "¡Yo siempre me equivoco de número!",
+        "¡Yo me equivoco siempre de número!",
+        "¡Me equivoco siempre de número!",
+        "¡Yo siempre marco mal el número!",
+        "¡Siempre marco mal el número!"
+      ],
+      "wordIds": ["u02-w38", "u03-w22", "u15-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mi sbaglio sempre il numero!",
+          "noteEs": "Ante il numero, sbagliare va sin mi: sbaglio il numero."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u15-d",
+    "titleEs": "Una llamada a Marta",
+    "lines": [
+      {
+        "speaker": "Marta",
+        "it": "Pronto?",
+        "es": "¿Aló?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Ciao, Marta, sono Elena! Puoi parlare?",
+        "es": "¡Hola, Marta, soy Elena! ¿Puedes hablar?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Mi dispiace, adesso no: sono in autobus e non ti sento bene.",
+        "es": "Lo siento, ahora no: voy en la micro y no te escucho bien."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene, non è urgente. Conosci un ristorante vicino al porto, per sabato sera?",
+        "es": "Está bien, no es urgente. ¿Conoces un restaurante cerca del puerto, para el sábado en la noche?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Certo, c'è un ristorante ottimo! Ma dimentico sempre il nome.",
+        "es": "¡Claro, hay un restaurante buenísimo! Pero siempre se me olvida el nombre."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Ci sentiamo più tardi?",
+        "es": "¿Hablamos más tarde?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Sì, ti chiamo io alle otto. Un bacio!",
+        "es": "Sí, te llamo yo a las ocho. ¡Un beso!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Un bacio, a dopo!",
+        "es": "¡Un beso, hasta más rato!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u15-q1",
+        "promptEs": "¿Por qué Marta no puede hablar ahora?",
+        "options": ["Va en la micro", "Está comiendo", "Tiene clases"],
+        "answer": 0
+      },
+      {
+        "id": "u15-q2",
+        "promptEs": "¿Qué busca Elena para el sábado?",
+        "options": ["Un celular", "Un regalo", "Un restaurante"],
+        "answer": 2
+      },
+      {
+        "id": "u15-q3",
+        "promptEs": "¿Cuándo van a hablar de nuevo?",
+        "options": ["El sábado", "A las ocho", "Mañana"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u15-n1",
+      "titleEs": "Sapere y conoscere",
+      "bodyEs": "Sapere es saber un dato o saber hacer algo: so il numero, so cucinare. Conoscere es conocer a una persona, un lugar o una cosa: conosco Marta, conosco Genova. Se reparten casi como nuestros «saber» y «conocer». Ojo: con las personas no va la a: conosco Marta es «conozco a Marta». Sapere es irregular: so, sai, sa, sappiamo, sapete, sanno. «No lo sé» es non lo so.",
+      "examples": [
+        {
+          "it": "Non so il codice.",
+          "es": "No sé el código."
+        },
+        {
+          "it": "Conosco un amico di Marta.",
+          "es": "Conozco a un amigo de Marta."
+        },
+        {
+          "it": "Sai cucinare?",
+          "es": "¿Sabes cocinar?"
+        }
+      ]
+    },
+    {
+      "id": "u15-n2",
+      "titleEs": "Cercare di, finire di, dimenticare di",
+      "bodyEs": "Estos verbos llevan di ante un infinitivo: cerco di chiamare, finisco di scrivere, dimentico di rispondere. En los dos primeros nosotros también decimos «de»: «trato de llamar», «termino de escribir». En cambio, «olvido contestar» puede ir sin nada, y en italiano el di se mantiene. Cercare sin di normalmente es «buscar»: cerco il telefono. Con potere, volere y dovere no va di: devo chiamare.",
+      "examples": [
+        {
+          "it": "Cerco di parlare italiano.",
+          "es": "Trato de hablar italiano."
+        },
+        {
+          "it": "Finisco di mangiare e ti chiamo.",
+          "es": "Termino de comer y te llamo."
+        },
+        {
+          "it": "Dimentico sempre di salvare il numero.",
+          "es": "Siempre se me olvida guardar el número."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u15-l1",
+      "kind": "content",
+      "wordIds": [
+        "u15-w01",
+        "u15-w02",
+        "u15-w03",
+        "u15-w04",
+        "u15-w05",
+        "u15-w06",
+        "u15-w07",
+        "u15-w08",
+        "u15-w09",
+        "u15-w10"
+      ],
+      "phraseIds": ["u15-p01", "u15-p02", "u15-p03", "u15-p04", "u15-p05", "u15-p06"],
+      "noteIds": ["u15-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u15-l2",
+      "kind": "content",
+      "wordIds": [
+        "u15-w11",
+        "u15-w12",
+        "u15-w13",
+        "u15-w14",
+        "u15-w15",
+        "u15-w16",
+        "u15-w17",
+        "u15-w18",
+        "u15-w19",
+        "u15-w20"
+      ],
+      "phraseIds": ["u15-p07", "u15-p08", "u15-p09", "u15-p10", "u15-p11", "u15-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u15-l3",
+      "kind": "content",
+      "wordIds": [
+        "u15-w21",
+        "u15-w22",
+        "u15-w23",
+        "u15-w24",
+        "u15-w25",
+        "u15-w26",
+        "u15-w27",
+        "u15-w28",
+        "u15-w29",
+        "u15-w30"
+      ],
+      "phraseIds": ["u15-p13", "u15-p14", "u15-p15", "u15-p16", "u15-p17", "u15-p18"],
+      "noteIds": ["u15-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u15-l4",
+      "kind": "content",
+      "wordIds": [
+        "u15-w31",
+        "u15-w32",
+        "u15-w33",
+        "u15-w34",
+        "u15-w35",
+        "u15-w36",
+        "u15-w37",
+        "u15-w38",
+        "u15-w39",
+        "u15-w40"
+      ],
+      "phraseIds": ["u15-p19", "u15-p20", "u15-p21", "u15-p22", "u15-p23", "u15-p24", "u15-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u15-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u01-w33": ["parlare"],
+    "u05-w35": ["vecchi"],
+    "u07-w22": ["finisco"],
+    "u14-w01": ["puoi"]
+  }
+}

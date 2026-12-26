@@ -1,0 +1,1179 @@
+{
+  "id": "u40",
+  "stage": 8,
+  "order": 40,
+  "titleEs": "Creo que, espero que",
+  "titleIt": "Credo che, spero che",
+  "situationEs": "Dices lo que crees y lo que deseas.",
+  "words": [
+    {
+      "id": "u40-w01",
+      "it": "credere",
+      "es": "creer",
+      "pos": "verb",
+      "forms": ["credo"]
+    },
+    {
+      "id": "u40-w02",
+      "it": "credo che sia",
+      "es": "creo que es",
+      "pos": "expr",
+      "noteId": "u40-n1"
+    },
+    {
+      "id": "u40-w03",
+      "it": "spero che vada bene",
+      "es": "espero que salga bien",
+      "pos": "expr",
+      "noteId": "u40-n1"
+    },
+    {
+      "id": "u40-w04",
+      "it": "forse",
+      "es": "tal vez",
+      "pos": "adv"
+    },
+    {
+      "id": "u40-w05",
+      "it": "sicuro",
+      "es": "seguro",
+      "pos": "adj"
+    },
+    {
+      "id": "u40-w06",
+      "it": "dubbio",
+      "es": "duda",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u40-w07",
+      "it": "può darsi",
+      "es": "puede ser",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w08",
+      "it": "penso di sì",
+      "es": "creo que sí",
+      "pos": "expr",
+      "noteId": "u40-n2"
+    },
+    {
+      "id": "u40-w09",
+      "it": "speranza",
+      "es": "esperanza",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u40-w10",
+      "it": "ottimista",
+      "es": "optimista",
+      "pos": "adj"
+    },
+    {
+      "id": "u40-w11",
+      "it": "in bocca al lupo!",
+      "es": "¡mucha suerte!",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w12",
+      "it": "crepi!",
+      "es": "¡gracias! (cuando te desean suerte)",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w13",
+      "it": "andrà tutto bene",
+      "es": "todo va a salir bien",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w14",
+      "it": "ce la faccio",
+      "es": "lo logro, soy capaz",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w15",
+      "it": "non importa",
+      "es": "no importa",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w16",
+      "it": "fiducia",
+      "es": "confianza",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u40-w17",
+      "it": "impressione",
+      "es": "impresión",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u40-w18",
+      "it": "sfida",
+      "es": "desafío",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u40-w19",
+      "it": "preoccupato",
+      "es": "preocupado",
+      "pos": "adj",
+      "forms": ["preoccupata"]
+    },
+    {
+      "id": "u40-w20",
+      "it": "orgoglioso",
+      "es": "orgulloso",
+      "pos": "adj"
+    },
+    {
+      "id": "u40-w21",
+      "it": "penso di",
+      "es": "pienso (hacer algo)",
+      "pos": "expr",
+      "noteId": "u40-n2",
+      "forms": ["pensi di"]
+    },
+    {
+      "id": "u40-w22",
+      "it": "spero di",
+      "es": "espero (hacer algo)",
+      "pos": "expr",
+      "noteId": "u40-n2"
+    },
+    {
+      "id": "u40-w23",
+      "it": "ho voglia di",
+      "es": "tengo ganas de",
+      "pos": "expr",
+      "noteId": "u40-n2"
+    },
+    {
+      "id": "u40-w24",
+      "it": "ho intenzione di",
+      "es": "tengo la intención de",
+      "pos": "expr",
+      "noteId": "u40-n2",
+      "forms": ["hai intenzione di"]
+    },
+    {
+      "id": "u40-w25",
+      "it": "mi sembra",
+      "es": "me parece",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w26",
+      "it": "provare a",
+      "es": "intentar",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w27",
+      "it": "decisione",
+      "es": "decisión",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u40-w28",
+      "it": "realizzare",
+      "es": "hacer realidad, realizar",
+      "pos": "verb"
+    },
+    {
+      "id": "u40-w29",
+      "it": "qualsiasi",
+      "es": "cualquier",
+      "pos": "other"
+    },
+    {
+      "id": "u40-w30",
+      "it": "mi sono abituata",
+      "es": "me acostumbré",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w31",
+      "it": "ci sentiamo",
+      "es": "hablamos (después)",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w32",
+      "it": "alla prossima",
+      "es": "hasta la próxima",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w33",
+      "it": "addio",
+      "es": "adiós (para siempre)",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w34",
+      "it": "buon viaggio",
+      "es": "buen viaje",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w35",
+      "it": "stammi bene",
+      "es": "cuídate mucho",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w36",
+      "it": "mi mancherai",
+      "es": "te voy a echar de menos",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w37",
+      "it": "grazie di tutto",
+      "es": "gracias por todo",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w38",
+      "it": "complimenti",
+      "es": "felicitaciones",
+      "pos": "expr"
+    },
+    {
+      "id": "u40-w39",
+      "it": "amicizia",
+      "es": "amistad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u40-w40",
+      "it": "in gamba",
+      "es": "capaz, competente",
+      "pos": "expr"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u40-p01",
+      "it": "Credo che sia una buona idea.",
+      "es": "Creo que es una buena idea.",
+      "acceptsIt": [
+        "Io credo che sia una buona idea.",
+        "Io credo che sia una bella idea.",
+        "Io credo che sia un'ottima idea.",
+        "Io penso che sia una buona idea.",
+        "Io penso che sia una bella idea.",
+        "Io penso che sia un'ottima idea.",
+        "Credo che sia una bella idea.",
+        "Credo che sia un'ottima idea.",
+        "Penso che sia una buona idea.",
+        "Penso che sia una bella idea.",
+        "Penso che sia un'ottima idea."
+      ],
+      "acceptsEs": [
+        "Yo creo que es una buena idea.",
+        "Yo creo que es una gran idea.",
+        "Yo pienso que es una buena idea.",
+        "Yo pienso que es una gran idea.",
+        "Creo que es una gran idea.",
+        "Pienso que es una buena idea.",
+        "Pienso que es una gran idea."
+      ],
+      "wordIds": ["u04-w39", "u22-w10", "u40-w01", "u40-w02"],
+      "register": "neutral",
+      "noteId": "u40-n1",
+      "traps": [
+        {
+          "it": "Credo di che sia una buona idea.",
+          "noteEs": "Ante che no va di: credo che sia."
+        }
+      ]
+    },
+    {
+      "id": "u40-p02",
+      "it": "Domani ho l'esame: spero che vada bene.",
+      "es": "Mañana tengo el examen: espero que salga bien.",
+      "acceptsIt": [
+        "Domani io ho l'esame: spero che vada tutto bene.",
+        "Domani io ho l'esame: spero che vada bene.",
+        "Domani ho l'esame: io spero che vada tutto bene.",
+        "Domani ho l'esame: io spero che vada bene.",
+        "Domani ho l'esame: spero che vada tutto bene."
+      ],
+      "acceptsEs": [
+        "Mañana yo tengo el examen: espero que salga bien.",
+        "Mañana yo tengo el examen: espero que vaya bien.",
+        "Mañana yo tengo el examen: espero que me vaya bien.",
+        "Mañana yo tengo el examen: espero que resulte bien.",
+        "Mañana yo tengo la prueba: espero que me vaya bien.",
+        "Mañana tengo el examen: yo espero que salga bien.",
+        "Mañana tengo el examen: yo espero que vaya bien.",
+        "Mañana tengo el examen: yo espero que me vaya bien.",
+        "Mañana tengo el examen: yo espero que resulte bien.",
+        "Mañana tengo el examen: espero que vaya bien.",
+        "Mañana tengo el examen: espero que me vaya bien.",
+        "Mañana tengo el examen: espero que resulte bien.",
+        "Mañana tengo la prueba: yo espero que me vaya bien.",
+        "Mañana tengo la prueba: espero que me vaya bien.",
+        "Mañana tengo examen: espero que salga bien.",
+        "Mañana yo tengo examen: espero que salga bien.",
+        "Mañana tengo examen: espero que me vaya bien.",
+        "Mañana yo tengo examen: espero que me vaya bien.",
+        "Mañana tengo prueba: espero que me vaya bien.",
+        "Mañana yo tengo prueba: espero que me vaya bien."
+      ],
+      "wordIds": ["u01-w15", "u02-w21", "u03-w29", "u17-w16", "u31-w10", "u40-w03"],
+      "register": "neutral",
+      "noteId": "u40-n1",
+      "traps": [
+        {
+          "it": "Domani ho l'esame: spero di che vada bene.",
+          "noteEs": "Ante che no va di: spero che vada bene."
+        }
+      ]
+    },
+    {
+      "id": "u40-p03",
+      "it": "Marco non è sicuro, ha un dubbio.",
+      "es": "Marco no está seguro, tiene una duda.",
+      "acceptsIt": ["Marco non è sicuro: lui ha un dubbio."],
+      "acceptsEs": ["Marco no está seguro, él tiene una duda."],
+      "wordIds": ["u01-w29", "u01-w36", "u02-w25", "u40-w05", "u40-w06"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Marco non sta sicuro, ha un dubbio.",
+          "noteEs": "Con sicuro se usa essere: non è sicuro."
+        }
+      ]
+    },
+    {
+      "id": "u40-p04",
+      "it": "Forse hai ragione, può darsi.",
+      "es": "Tal vez tienes razón, puede ser.",
+      "acceptsIt": [
+        "Forse tu hai ragione, può darsi.",
+        "Forse tu hai ragione, può essere.",
+        "Forse hai ragione, può essere.",
+        "Può darsi, forse hai ragione."
+      ],
+      "acceptsEs": [
+        "Tal vez tú tienes razón, puede ser.",
+        "Quizás tú tienes razón, puede ser.",
+        "Quizás tienes razón, puede ser.",
+        "A lo mejor tú tienes razón, puede ser.",
+        "A lo mejor tienes razón, puede ser.",
+        "Quizá tú tienes razón, puede ser.",
+        "Quizá tienes razón, puede ser.",
+        "Tal vez tú tengas razón, puede ser.",
+        "Tal vez tengas razón, puede ser.",
+        "Quizás tú tengas razón, puede ser.",
+        "Quizás tengas razón, puede ser.",
+        "Puede ser, tal vez tienes razón."
+      ],
+      "wordIds": ["u02-w22", "u33-w31", "u40-w04", "u40-w07"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Forse tieni ragione, può darsi.",
+          "noteEs": "«Tener razón» se dice con avere: hai ragione."
+        }
+      ]
+    },
+    {
+      "id": "u40-p05",
+      "it": "È vero? Non ci posso credere!",
+      "es": "¿Es verdad? ¡No lo puedo creer!",
+      "acceptsIt": [
+        "È vero? Io non ci posso credere!",
+        "È vero? Io non posso crederci!",
+        "È vero? Non posso crederci!",
+        "Davvero? Non ci posso credere!",
+        "Davvero? Non posso crederci!"
+      ],
+      "acceptsEs": [
+        "¿Es verdad? ¡Yo no lo puedo creer!",
+        "¿Es verdad? ¡Yo no puedo creerlo!",
+        "¿Es verdad? ¡No puedo creerlo!",
+        "¿De verdad? ¡Yo no lo puedo creer!",
+        "¿De verdad? ¡Yo no puedo creerlo!",
+        "¿De verdad? ¡No lo puedo creer!",
+        "¿De verdad? ¡No puedo creerlo!",
+        "¿Es cierto? ¡Yo no lo puedo creer!",
+        "¿Es cierto? ¡Yo no puedo creerlo!",
+        "¿Es cierto? ¡No lo puedo creer!",
+        "¿Es cierto? ¡No puedo creerlo!",
+        "¿En serio? ¡Yo no lo puedo creer!",
+        "¿En serio? ¡Yo no puedo creerlo!",
+        "¿En serio? ¡No lo puedo creer!",
+        "¿En serio? ¡No puedo creerlo!"
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u14-w01", "u30-w31", "u40-w01"],
+      "register": "neutral"
+    },
+    {
+      "id": "u40-p06",
+      "it": "Sono ottimista: c'è ancora speranza.",
+      "es": "Soy optimista: todavía hay esperanza.",
+      "acceptsIt": [
+        "Io sono ottimista: c'è ancora speranza.",
+        "Io sono ottimista: c'è ancora una speranza.",
+        "Sono ottimista: c'è ancora una speranza."
+      ],
+      "acceptsEs": [
+        "Yo soy optimista: todavía hay esperanza.",
+        "Yo soy optimista: todavía hay esperanzas.",
+        "Yo soy optimista: aún hay esperanza.",
+        "Yo soy optimista: aún hay esperanzas.",
+        "Yo estoy optimista: todavía hay esperanza.",
+        "Yo estoy optimista: todavía hay esperanzas.",
+        "Yo estoy optimista: aún hay esperanza.",
+        "Yo estoy optimista: aún hay esperanzas.",
+        "Soy optimista: todavía hay esperanzas.",
+        "Soy optimista: aún hay esperanza.",
+        "Soy optimista: aún hay esperanzas.",
+        "Estoy optimista: todavía hay esperanza.",
+        "Estoy optimista: todavía hay esperanzas.",
+        "Estoy optimista: aún hay esperanza.",
+        "Estoy optimista: aún hay esperanzas."
+      ],
+      "wordIds": ["u01-w27", "u01-w29", "u05-w03", "u27-w09", "u40-w09", "u40-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Sono ottimista: è ancora speranza.",
+          "noteEs": "«Hay», con una sola cosa, se dice c'è."
+        }
+      ]
+    },
+    {
+      "id": "u40-p07",
+      "it": "In bocca al lupo per l'esame!",
+      "es": "¡Mucha suerte en el examen!",
+      "acceptsIt": ["In bocca al lupo per il tuo esame!", "Buona fortuna per l'esame!"],
+      "acceptsEs": [
+        "¡Mucha suerte con el examen!",
+        "¡Suerte en el examen!",
+        "¡Suerte con el examen!",
+        "¡Buena suerte en el examen!",
+        "¡Buena suerte con el examen!",
+        "¡Mucha suerte en tu examen!",
+        "¡Mucha suerte para el examen!"
+      ],
+      "wordIds": ["u17-w16", "u23-w16", "u40-w11"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "In bocca del lupo per l'esame!",
+          "noteEs": "La fórmula es fija y va con al: in bocca al lupo."
+        }
+      ]
+    },
+    {
+      "id": "u40-p08",
+      "it": "Andrà tutto bene, ho fiducia.",
+      "es": "Todo va a salir bien, tengo confianza.",
+      "acceptsIt": [
+        "Andrà tutto bene, io ho fiducia.",
+        "Tutto andrà bene, io ho fiducia.",
+        "Tutto andrà bene, ho fiducia.",
+        "Io ho fiducia, andrà tutto bene.",
+        "Ho fiducia, andrà tutto bene."
+      ],
+      "acceptsEs": [
+        "Todo va a salir bien, yo tengo confianza.",
+        "Todo va a salir bien, yo tengo fe.",
+        "Todo va a salir bien, tengo fe.",
+        "Todo saldrá bien, yo tengo confianza.",
+        "Todo saldrá bien, tengo confianza.",
+        "Todo va a estar bien, yo tengo confianza.",
+        "Todo va a estar bien, yo tengo fe.",
+        "Todo va a estar bien, tengo confianza.",
+        "Todo va a estar bien, tengo fe.",
+        "Todo va a ir bien, yo tengo confianza.",
+        "Todo va a ir bien, yo tengo fe.",
+        "Todo va a ir bien, tengo confianza.",
+        "Todo va a ir bien, tengo fe.",
+        "Todo va a resultar bien, yo tengo confianza.",
+        "Todo va a resultar bien, yo tengo fe.",
+        "Todo va a resultar bien, tengo confianza.",
+        "Todo va a resultar bien, tengo fe."
+      ],
+      "wordIds": ["u01-w15", "u02-w21", "u06-w38", "u40-w13", "u40-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Andrà tutto buono, ho fiducia.",
+          "noteEs": "Para decir cómo sale algo va bene, no buono."
+        }
+      ]
+    },
+    {
+      "id": "u40-p09",
+      "it": "Non sono preoccupato: ce la faccio!",
+      "es": "No estoy preocupado: ¡lo voy a lograr!",
+      "acceptsIt": [
+        "Io non sono preoccupato: ce la faccio!",
+        "Io non sono preoccupata: ce la faccio!",
+        "Non sono preoccupato: io ce la faccio!",
+        "Non sono preoccupata: io ce la faccio!",
+        "Non sono preoccupata: ce la faccio!"
+      ],
+      "acceptsEs": [
+        "No estoy preocupado: ¡soy capaz!",
+        "Yo no estoy preocupado: ¡soy capaz!",
+        "No estoy preocupado: ¡lo logro!",
+        "Yo no estoy preocupado: ¡lo logro!",
+        "No estoy preocupado: ¡me la puedo!",
+        "Yo no estoy preocupado: ¡me la puedo!",
+        "No estoy preocupado: ¡puedo hacerlo!",
+        "Yo no estoy preocupado: ¡puedo hacerlo!",
+        "No estoy preocupada: ¡lo voy a lograr!",
+        "Yo no estoy preocupada: ¡lo voy a lograr!",
+        "No estoy preocupada: ¡soy capaz!",
+        "Yo no estoy preocupada: ¡soy capaz!",
+        "No estoy preocupada: ¡lo logro!",
+        "Yo no estoy preocupada: ¡lo logro!",
+        "No estoy preocupada: ¡me la puedo!",
+        "Yo no estoy preocupada: ¡me la puedo!",
+        "Yo no estoy preocupado: ¡lo voy a lograr!",
+        "No estoy preocupado: ¡yo lo voy a lograr!",
+        "No estoy preocupado: ¡yo soy capaz!",
+        "No estoy preocupada: ¡yo soy capaz!"
+      ],
+      "wordIds": ["u01-w27", "u01-w36", "u40-w14", "u40-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Non sto preoccupato: ce la faccio!",
+          "noteEs": "Con preoccupato se usa essere: non sono preoccupato."
+        }
+      ]
+    },
+    {
+      "id": "u40-p10",
+      "it": "Credo che sia una bella sfida.",
+      "es": "Creo que es un lindo desafío.",
+      "acceptsIt": [
+        "Io credo che sia una bella sfida.",
+        "Io credo che sia una grande sfida.",
+        "Io penso che sia una bella sfida.",
+        "Io penso che sia una grande sfida.",
+        "Credo che sia una grande sfida.",
+        "Penso che sia una bella sfida.",
+        "Penso che sia una grande sfida."
+      ],
+      "acceptsEs": [
+        "Yo creo que es un lindo desafío.",
+        "Yo creo que es un bonito desafío.",
+        "Yo creo que es un buen desafío.",
+        "Yo creo que es un gran desafío.",
+        "Yo pienso que es un lindo desafío.",
+        "Yo pienso que es un bonito desafío.",
+        "Yo pienso que es un buen desafío.",
+        "Yo pienso que es un gran desafío.",
+        "Creo que es un bonito desafío.",
+        "Creo que es un buen desafío.",
+        "Creo que es un gran desafío.",
+        "Pienso que es un lindo desafío.",
+        "Pienso que es un bonito desafío.",
+        "Pienso que es un buen desafío.",
+        "Pienso que es un gran desafío."
+      ],
+      "wordIds": ["u02-w07", "u40-w01", "u40-w02", "u40-w18"],
+      "register": "neutral",
+      "noteId": "u40-n1",
+      "traps": [
+        {
+          "it": "Credo che sia un bella sfida.",
+          "noteEs": "Sfida es femenino: una bella sfida."
+        }
+      ]
+    },
+    {
+      "id": "u40-p11",
+      "it": "È solo un'impressione, non importa.",
+      "es": "Es solo una impresión, no importa.",
+      "acceptsIt": [
+        "È solo una mia impressione, non importa.",
+        "È soltanto un'impressione, non importa.",
+        "È soltanto una mia impressione, non importa.",
+        "È solamente un'impressione, non importa.",
+        "È solamente una mia impressione, non importa.",
+        "Non importa, è solo un'impressione."
+      ],
+      "acceptsEs": [
+        "Es solo una impresión, da lo mismo.",
+        "Es solo una impresión mía, no importa.",
+        "Es solo una impresión mía, da lo mismo.",
+        "Es solamente una impresión, no importa.",
+        "Es solamente una impresión, da lo mismo.",
+        "Es solamente una impresión mía, no importa.",
+        "No importa, es solo una impresión.",
+        "No importa, es solamente una impresión."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u04-w40", "u40-w15", "u40-w17"],
+      "register": "neutral"
+    },
+    {
+      "id": "u40-p12",
+      "it": "Marco è orgoglioso del suo lavoro.",
+      "es": "Marco está orgulloso de su trabajo.",
+      "acceptsIt": ["Marco è fiero del suo lavoro."],
+      "acceptsEs": ["Marco se siente orgulloso de su trabajo."],
+      "wordIds": ["u01-w29", "u11-w35", "u19-w01", "u40-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Marco è orgoglioso di suo lavoro.",
+          "noteEs": "El posesivo normalmente lleva artículo, y di + il se junta: del suo lavoro."
+        }
+      ]
+    },
+    {
+      "id": "u40-p13",
+      "it": "Penso di tornare a Roma.",
+      "es": "Pienso volver a Roma.",
+      "acceptsIt": ["Io penso di tornare a Roma.", "Io penso di ritornare a Roma.", "Penso di ritornare a Roma."],
+      "acceptsEs": [
+        "Yo pienso volver a Roma.",
+        "Yo pienso regresar a Roma.",
+        "Yo estoy pensando en volver a Roma.",
+        "Yo estoy pensando en regresar a Roma.",
+        "Pienso regresar a Roma.",
+        "Estoy pensando en volver a Roma.",
+        "Estoy pensando en regresar a Roma."
+      ],
+      "wordIds": ["u27-w03", "u40-w21"],
+      "register": "neutral",
+      "noteId": "u40-n2",
+      "traps": [
+        {
+          "it": "Penso tornare a Roma.",
+          "noteEs": "Pensare pide di ante otro verbo: penso di tornare."
+        }
+      ]
+    },
+    {
+      "id": "u40-p14",
+      "it": "Spero di realizzare il mio sogno.",
+      "es": "Espero hacer realidad mi sueño.",
+      "acceptsIt": ["Io spero di realizzare il mio sogno."],
+      "acceptsEs": [
+        "Yo espero hacer realidad mi sueño.",
+        "Yo espero cumplir mi sueño.",
+        "Yo espero realizar mi sueño.",
+        "Espero cumplir mi sueño.",
+        "Espero realizar mi sueño."
+      ],
+      "wordIds": ["u02-w01", "u31-w07", "u31-w10", "u40-w22", "u40-w28"],
+      "register": "neutral",
+      "noteId": "u40-n2",
+      "traps": [
+        {
+          "it": "Spero realizzare il mio sogno.",
+          "noteEs": "Sperare pide di ante otro verbo: spero di realizzare."
+        }
+      ]
+    },
+    {
+      "id": "u40-p15",
+      "it": "Ho voglia di provare a dipingere.",
+      "es": "Tengo ganas de intentar pintar.",
+      "acceptsIt": ["Io ho voglia di provare a dipingere."],
+      "acceptsEs": [
+        "Yo tengo ganas de intentar pintar.",
+        "Yo tengo ganas de tratar de pintar.",
+        "Yo tengo ganas de probar a pintar.",
+        "Tengo ganas de tratar de pintar.",
+        "Tengo ganas de probar a pintar.",
+        "Me dan ganas de intentar pintar."
+      ],
+      "wordIds": ["u02-w21", "u13-w11", "u24-w03", "u40-w23", "u40-w26"],
+      "register": "neutral",
+      "noteId": "u40-n2",
+      "traps": [
+        {
+          "it": "Ho voglia di provare dipingere.",
+          "noteEs": "Provare pide a ante otro verbo: provare a dipingere."
+        }
+      ]
+    },
+    {
+      "id": "u40-p16",
+      "it": "Mi sembra la decisione giusta.",
+      "es": "Me parece la decisión correcta.",
+      "acceptsIt": ["Mi sembra una decisione giusta.", "Mi pare la decisione giusta.", "Mi pare una decisione giusta."],
+      "acceptsEs": [
+        "A mí me parece la decisión correcta.",
+        "A mí me parece la decisión justa.",
+        "A mí me parece que es la decisión correcta.",
+        "A mí me parece que es la decisión justa.",
+        "Me parece la decisión justa.",
+        "Me parece que es la decisión correcta.",
+        "Me parece que es la decisión justa.",
+        "Me parece una decisión correcta."
+      ],
+      "wordIds": ["u26-w39", "u40-w25", "u40-w27"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mi sembra la decisione giusto.",
+          "noteEs": "Decisione es femenino: la decisione giusta."
+        }
+      ]
+    },
+    {
+      "id": "u40-p17",
+      "it": "Hai intenzione di partire? Penso di sì.",
+      "es": "¿Tienes la intención de irte? Creo que sí.",
+      "acceptsIt": [
+        "Tu hai intenzione di partire? Io penso di sì.",
+        "Tu hai intenzione di partire? Io credo di sì.",
+        "Tu hai intenzione di partire? Penso di sì.",
+        "Tu hai intenzione di partire? Credo di sì.",
+        "Hai intenzione di partire? Io penso di sì.",
+        "Hai intenzione di partire? Io credo di sì.",
+        "Hai intenzione di partire? Credo di sì."
+      ],
+      "acceptsEs": [
+        "¿Tú tienes la intención de irte? Yo creo que sí.",
+        "¿Tú tienes la intención de irte? Creo que sí.",
+        "¿Tú tienes la intención de partir? Yo creo que sí.",
+        "¿Tú tienes la intención de partir? Creo que sí.",
+        "¿Tú tienes intención de irte? Yo creo que sí.",
+        "¿Tú tienes intención de irte? Creo que sí.",
+        "¿Tú tienes intención de partir? Yo creo que sí.",
+        "¿Tú tienes intención de partir? Creo que sí.",
+        "¿Tú tienes intenciones de irte? Yo creo que sí.",
+        "¿Tú tienes intenciones de irte? Creo que sí.",
+        "¿Tú tienes intenciones de partir? Yo creo que sí.",
+        "¿Tú tienes intenciones de partir? Creo que sí.",
+        "¿Tienes la intención de irte? Yo creo que sí.",
+        "¿Tienes la intención de partir? Yo creo que sí.",
+        "¿Tienes la intención de partir? Creo que sí.",
+        "¿Tienes intención de irte? Yo creo que sí.",
+        "¿Tienes intención de irte? Creo que sí.",
+        "¿Tienes intención de partir? Yo creo que sí.",
+        "¿Tienes intención de partir? Creo que sí.",
+        "¿Tienes intenciones de irte? Yo creo que sí.",
+        "¿Tienes intenciones de irte? Creo que sí.",
+        "¿Tienes intenciones de partir? Yo creo que sí.",
+        "¿Tienes intenciones de partir? Creo que sí.",
+        "¿Tienes la intención de irte? Yo pienso que sí.",
+        "¿Tienes la intención de irte? Pienso que sí."
+      ],
+      "wordIds": ["u01-w20", "u02-w22", "u10-w21", "u40-w08", "u40-w24"],
+      "register": "tu",
+      "noteId": "u40-n2",
+      "traps": [
+        {
+          "it": "Hai intenzione partire? Penso di sì.",
+          "noteEs": "Avere intenzione pide di ante otro verbo: di partire."
+        }
+      ]
+    },
+    {
+      "id": "u40-p18",
+      "it": "Mi sono abituata a qualsiasi rumore.",
+      "es": "Me acostumbré a cualquier ruido.",
+      "acceptsIt": [
+        "Io mi sono abituata a qualsiasi rumore.",
+        "Io mi sono abituata a qualunque rumore.",
+        "Mi sono abituata a qualunque rumore.",
+        "Io mi sono abituato a qualsiasi rumore.",
+        "Mi sono abituato a qualsiasi rumore."
+      ],
+      "acceptsEs": [
+        "Yo me acostumbré a cualquier ruido.",
+        "Yo me he acostumbrado a cualquier ruido.",
+        "Me he acostumbrado a cualquier ruido."
+      ],
+      "wordIds": ["u01-w27", "u21-w11", "u40-w29", "u40-w30"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mi ho abituata a qualsiasi rumore.",
+          "noteEs": "Los reflexivos forman el pasado con essere: mi sono abituata."
+        }
+      ]
+    },
+    {
+      "id": "u40-p19",
+      "it": "Buon viaggio e grazie di tutto!",
+      "es": "¡Buen viaje y gracias por todo!",
+      "acceptsIt": ["Buon viaggio e grazie per tutto!", "Grazie di tutto e buon viaggio!"],
+      "acceptsEs": [
+        "¡Gracias por todo y buen viaje!",
+        "¡Que tengas buen viaje y gracias por todo!",
+        "¡Que tenga buen viaje y gracias por todo!"
+      ],
+      "wordIds": ["u01-w06", "u04-w39", "u06-w38", "u29-w01", "u40-w34", "u40-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Bon viaggio e grazie di tutto!",
+          "noteEs": "Buon lleva u: buon viaggio."
+        }
+      ]
+    },
+    {
+      "id": "u40-p20",
+      "it": "Stammi bene, ci sentiamo presto!",
+      "es": "¡Cuídate mucho, hablamos pronto!",
+      "acceptsIt": ["Ci sentiamo presto, stammi bene!"],
+      "acceptsEs": [
+        "¡Cuídate, hablamos pronto!",
+        "¡Cuídate, nos hablamos pronto!",
+        "¡Cuídate mucho, nos hablamos pronto!",
+        "¡Que estés bien, hablamos pronto!",
+        "¡Que estés bien, nos hablamos pronto!",
+        "¡Hablamos pronto, cuídate!",
+        "¡Hablamos pronto, cuídate mucho!"
+      ],
+      "wordIds": ["u01-w15", "u11-w05", "u40-w31", "u40-w35"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Stammi bene, si sentiamo presto!",
+          "noteEs": "Con noi, el pronombre es ci: ci sentiamo."
+        }
+      ]
+    },
+    {
+      "id": "u40-p21",
+      "it": "Complimenti, sei davvero in gamba!",
+      "es": "¡Felicitaciones, de verdad eres muy capaz!",
+      "acceptsIt": [
+        "Complimenti, tu sei davvero in gamba!",
+        "Complimenti, tu sei proprio in gamba!",
+        "Complimenti, tu sei veramente in gamba!",
+        "Complimenti, tu sei molto in gamba!",
+        "Complimenti, sei proprio in gamba!",
+        "Complimenti, sei veramente in gamba!",
+        "Complimenti, sei molto in gamba!"
+      ],
+      "acceptsEs": [
+        "¡Felicitaciones, de verdad tú eres muy capaz!",
+        "¡Felicitaciones, eres realmente capaz!",
+        "¡Felicitaciones, tú eres realmente capaz!",
+        "¡Felicitaciones, eres muy capaz!",
+        "¡Felicitaciones, tú eres muy capaz!",
+        "¡Felicitaciones, eres muy competente!",
+        "¡Felicitaciones, tú eres muy competente!",
+        "¡Felicitaciones, eres muy seco!",
+        "¡Felicitaciones, tú eres muy seco!",
+        "¡Felicitaciones, eres muy seca!",
+        "¡Felicitaciones, tú eres muy seca!",
+        "¡Felicidades, eres muy capaz!",
+        "¡Felicidades, tú eres muy capaz!",
+        "¡Te felicito, eres muy capaz!",
+        "¡Te felicito, tú eres muy capaz!",
+        "¡Felicidades, de verdad eres muy capaz!",
+        "¡Felicidades, de verdad tú eres muy capaz!"
+      ],
+      "wordIds": ["u01-w28", "u17-w09", "u21-w21", "u40-w38", "u40-w40"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Complimenti, sei davvero di gamba!",
+          "noteEs": "La expresión es fija y va con in: in gamba."
+        }
+      ]
+    },
+    {
+      "id": "u40-p22",
+      "it": "Non è un addio: alla prossima!",
+      "es": "No es un adiós: ¡hasta la próxima!",
+      "acceptsIt": ["Questo non è un addio: alla prossima!", "Non è un addio: alla prossima volta!"],
+      "acceptsEs": ["Esto no es un adiós: ¡hasta la próxima!", "Este no es un adiós: ¡hasta la próxima!"],
+      "wordIds": ["u01-w29", "u01-w36", "u10-w36", "u40-w32", "u40-w33"],
+      "register": "neutral"
+    },
+    {
+      "id": "u40-p23",
+      "it": "La nostra amicizia è importante.",
+      "es": "Nuestra amistad es importante.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u15-w37", "u25-w07", "u40-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Nostra amicizia è importante.",
+          "noteEs": "El posesivo normalmente lleva artículo: la nostra amicizia."
+        }
+      ]
+    },
+    {
+      "id": "u40-p24",
+      "it": "Mi mancherai, amica mia!",
+      "es": "¡Te voy a echar de menos, amiga mía!",
+      "acceptsIt": ["Tu mi mancherai, amica mia!", "Amica mia, mi mancherai!"],
+      "acceptsEs": [
+        "¡Yo te voy a echar de menos, amiga!",
+        "¡Yo te voy a echar de menos, amiga mía!",
+        "¡Yo te echaré de menos, amiga!",
+        "¡Yo te echaré de menos, amiga mía!",
+        "¡Yo te voy a extrañar, amiga!",
+        "¡Yo te voy a extrañar, amiga mía!",
+        "¡Yo te extrañaré, amiga!",
+        "¡Yo te extrañaré, amiga mía!",
+        "¡Te voy a echar de menos, amiga!",
+        "¡Te echaré de menos, amiga!",
+        "¡Te echaré de menos, amiga mía!",
+        "¡Te voy a extrañar, amiga!",
+        "¡Te voy a extrañar, amiga mía!",
+        "¡Te extrañaré, amiga!",
+        "¡Te extrañaré, amiga mía!",
+        "¡Amiga mía, te voy a echar de menos!"
+      ],
+      "wordIds": ["u02-w03", "u02-w40", "u40-w36"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Ti mancherai, amica mia!",
+          "noteEs": "En italiano es «tú me harás falta»: mi mancherai."
+        }
+      ]
+    },
+    {
+      "id": "u40-p25",
+      "it": "Spero di vederti presto.",
+      "es": "Espero verte pronto.",
+      "acceptsIt": ["Io spero di vederti presto.", "Io spero di rivederti presto.", "Spero di rivederti presto."],
+      "acceptsEs": ["Yo espero verte pronto.", "Yo espero volver a verte pronto.", "Espero volver a verte pronto."],
+      "wordIds": ["u06-w26", "u11-w05", "u31-w10", "u40-w22"],
+      "register": "tu",
+      "noteId": "u40-n2",
+      "traps": [
+        {
+          "it": "Spero vederti presto.",
+          "noteEs": "Sperare pide di ante otro verbo: spero di vederti."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u40-d",
+    "titleEs": "Antes del viaje",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Allora parti domani? Non ci posso credere!",
+        "es": "¿Entonces te vas mañana? ¡No lo puedo creer!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Sì, comincio il corso a Torino. Spero che vada bene.",
+        "es": "Sí, empiezo el curso en Turín. Espero que salga bien."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Andrà tutto bene: sei in gamba!",
+        "es": "Todo va a salir bien: ¡eres muy capaz!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Grazie. Sono un po' preoccupata: credo che sia una grande sfida.",
+        "es": "Gracias. Estoy un poco preocupada: creo que es un gran desafío."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Forse sì, ma ce la farai. In bocca al lupo!",
+        "es": "Tal vez sí, pero lo vas a lograr. ¡Mucha suerte!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Crepi! E tu, cosa pensi di fare?",
+        "es": "¡Gracias! Y tú, ¿qué piensas hacer?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Penso di venire a trovarti a maggio. Ho voglia di vedere Torino!",
+        "es": "Pienso ir a verte en mayo. ¡Tengo ganas de conocer Turín!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Che bello! Mi mancherai, Elena.",
+        "es": "¡Qué lindo! Te voy a echar de menos, Elena."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Anche tu! Buon viaggio, e ci sentiamo domenica.",
+        "es": "¡Y yo a ti! Buen viaje, y hablamos el domingo."
+      },
+      {
+        "speaker": "Marta",
+        "it": "Grazie di tutto! Stammi bene!",
+        "es": "¡Gracias por todo! ¡Cuídate mucho!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u40-q1",
+        "promptEs": "¿A qué va Marta a Turín?",
+        "options": ["A un concierto", "A buscar departamento", "A un curso"],
+        "answer": 2
+      },
+      {
+        "id": "u40-q2",
+        "promptEs": "¿Cómo se siente Marta?",
+        "options": ["Un poco preocupada", "Muy aburrida", "Enojada"],
+        "answer": 0
+      },
+      {
+        "id": "u40-q3",
+        "promptEs": "¿Cuándo piensa ir a verla Elena?",
+        "options": ["El domingo", "En mayo", "Mañana"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u40-n1",
+      "titleEs": "Credo che sia, spero che vada bene",
+      "bodyEs": "Después de credo che y de spero che, el italiano cuidado usa una forma especial del verbo, el congiuntivo. Por ahora apréndela en dos frases hechas: credo che sia, «creo que es», y spero che vada bene, «espero que salga bien». Sia viene de essere y vada, de andare. Con «espero que» en español también cambiamos el verbo («que vaya bien»); con «creo que», no. La primera te sirve para muchas cosas: credo che sia tardi, credo che sia vero.",
+      "examples": [
+        {
+          "it": "Credo che sia tardi.",
+          "es": "Creo que es tarde."
+        },
+        {
+          "it": "Credo che sia una scelta difficile.",
+          "es": "Creo que es una elección difícil."
+        },
+        {
+          "it": "Domani c'è la mostra: spero che vada bene.",
+          "es": "Mañana es la exposición: espero que salga bien."
+        }
+      ]
+    },
+    {
+      "id": "u40-n2",
+      "titleEs": "Penso di andare: la misma persona",
+      "bodyEs": "Si quien piensa o espera es quien va a hacer la acción, se usa di más infinitivo: penso di andare, «pienso ir»; spero di venire, «espero venir». En español no ponemos nada en medio. Si son dos personas o cosas distintas, va che, sin di: spero che vada bene. Ho voglia di y ho intenzione di también llevan di. En cambio, voglio, posso y devo van directo: voglio partire. Y «creo que sí» es penso di sì.",
+      "examples": [
+        {
+          "it": "Penso di partire domani.",
+          "es": "Pienso irme mañana."
+        },
+        {
+          "it": "Spero di finire presto.",
+          "es": "Espero terminar pronto."
+        },
+        {
+          "it": "Ho voglia di uscire.",
+          "es": "Tengo ganas de salir."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u40-l1",
+      "kind": "content",
+      "wordIds": [
+        "u40-w01",
+        "u40-w02",
+        "u40-w03",
+        "u40-w04",
+        "u40-w05",
+        "u40-w06",
+        "u40-w07",
+        "u40-w08",
+        "u40-w09",
+        "u40-w10"
+      ],
+      "phraseIds": ["u40-p01", "u40-p02", "u40-p03", "u40-p04", "u40-p05", "u40-p06"],
+      "noteIds": ["u40-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u40-l2",
+      "kind": "content",
+      "wordIds": [
+        "u40-w11",
+        "u40-w12",
+        "u40-w13",
+        "u40-w14",
+        "u40-w15",
+        "u40-w16",
+        "u40-w17",
+        "u40-w18",
+        "u40-w19",
+        "u40-w20"
+      ],
+      "phraseIds": ["u40-p07", "u40-p08", "u40-p09", "u40-p10", "u40-p11", "u40-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u40-l3",
+      "kind": "content",
+      "wordIds": [
+        "u40-w21",
+        "u40-w22",
+        "u40-w23",
+        "u40-w24",
+        "u40-w25",
+        "u40-w26",
+        "u40-w27",
+        "u40-w28",
+        "u40-w29",
+        "u40-w30"
+      ],
+      "phraseIds": ["u40-p13", "u40-p14", "u40-p15", "u40-p16", "u40-p17", "u40-p18"],
+      "noteIds": ["u40-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u40-l4",
+      "kind": "content",
+      "wordIds": [
+        "u40-w31",
+        "u40-w32",
+        "u40-w33",
+        "u40-w34",
+        "u40-w35",
+        "u40-w36",
+        "u40-w37",
+        "u40-w38",
+        "u40-w39",
+        "u40-w40"
+      ],
+      "phraseIds": ["u40-p19", "u40-p20", "u40-p21", "u40-p22", "u40-p23", "u40-p24", "u40-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u40-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u06-w26": ["vederti"],
+    "u07-w10": ["trovarti"],
+    "u31-w02": ["farai"],
+    "u10-w21": ["parti"],
+    "u27-w35": ["comincio"]
+  }
+}

@@ -1,11 +1,13 @@
 // Escuchar, hablar y diálogo, dentro de la lección. Con renderApp y withQueue de 'src/test/render'; la voz y el
-// micrófono son los simulados: speak, ttsReady, listenOnce y sttSupported.
+// micrófono son los simulados: speak, canSpeak, ttsReady, listenOnce, sttSupported y startRecording.
 import { beforeEach, expect, test, vi } from 'vitest';
 import type { Exercise } from '../../engine/exercises';
 import { SPEAK_ATTEMPTS } from '../../engine/spoken';
+import { playClip } from '../../speech/audio';
+import { micPermission, startRecording, type Recording } from '../../speech/recorder';
 import { listenOnce, sttSupported } from '../../speech/stt';
-import { speak, ttsReady, voiceStatus } from '../../speech/tts';
-import type { AppState, Settings } from '../../storage/state';
+import { canSpeak, speak, ttsReady, voiceStatus } from '../../speech/tts';
+import type { AppState } from '../../storage/state';
 import { testContent } from '../../test/helpers';
 import { renderApp, withQueue } from '../../test/render';
 import type { Route } from '../router';
@@ -13,17 +15,20 @@ import type { Route } from '../router';
 vi.mock('../../speech/tts', async (importOriginal) => ({
   ...(await importOriginal<typeof import('../../speech/tts')>()),
   speak: vi.fn(),
+  canSpeak: vi.fn(),
   ttsReady: vi.fn(),
   voiceStatus: vi.fn(),
 }));
+vi.mock('../../speech/audio', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('../../speech/audio')>()),
+  playClip: vi.fn(async () => 'played'),
+}));
 vi.mock('../../speech/stt', () => ({ listenOnce: vi.fn(), sttSupported: vi.fn() }));
+vi.mock('../../speech/recorder', () => ({ micPermission: vi.fn(), startRecording: vi.fn() }));
 
 const LESSON_2: Route = { name: 'lesson', lessonId: 'u01-l2' };
 const NO_VOICE =
   'Este teléfono no tiene voz italiana instalada. Las lecciones siguen sin ejercicios de escuchar. Puedes instalarla en los ajustes de voz del teléfono y activarlos de nuevo en Yo.';
-const NO_STT = 'Este navegador no reconoce la voz. Las lecciones siguen sin ejercicios de hablar.';
-const NO_MIC =
-  'Sin permiso de micrófono. Las lecciones siguen sin ejercicios de hablar. Puedes activarlos de nuevo en Yo. Antes, permite el micrófono en los ajustes de Chrome.';
 const choose = (n: number): Exercise => ({
   kind: 'choose',
   id: `u01-l2#${n}`,
@@ -60,9 +65,11 @@ const firstTry = (state: () => AppState) => state().activeSession!.firstTry;
 beforeEach(() => {
   vi.clearAllMocks();
   vi.mocked(speak).mockResolvedValue(undefined);
+  vi.mocked(canSpeak).mockResolvedValue(true);
   vi.mocked(ttsReady).mockResolvedValue(true);
   vi.mocked(voiceStatus).mockReturnValue('missing'); // vale cuando ttsReady dice que no
   vi.mocked(sttSupported).mockReturnValue(true);
+  vi.mocked(micPermission).mockResolvedValue('granted');
 });
 
 test('hablar: acierta y entrega correct', async () => {
@@ -104,17 +111,18 @@ test('hablar: sin permiso de micrófono entrega skipped', async () => {
   await screen.getByRole('button', { name: 'Continuar' }).click();
   await expect.poll(() => firstTry(state)).toEqual({ 'u01-l2#1': 'skipped' });
 });
-test('hablar: sin permiso de micrófono apaga hablar, lo avisa y lo que queda de hablar se omite solo', async () => {
+test('hablar: con el micrófono negado, el que sigue es «escucha y repite», sin aviso y sin apagar hablar', async () => {
   vi.mocked(listenOnce).mockResolvedValue({ ok: false, reason: 'denied', detail: 'not-allowed' });
   const { screen, state } = await renderApp({ state: withQueue([say(1), say(2), choose(3)]), route: LESSON_2 });
   await screen.getByRole('button', { name: 'Hablar', exact: true }).click();
   await expect.element(screen.getByText('Sigamos. Esto no cuenta como error.')).toBeVisible();
-  expect(state().settings.speak).toBe(true); // todavía no: se apaga al tocar "Continuar"
   await screen.getByRole('button', { name: 'Continuar' }).click();
-  await expect.element(screen.getByText(NO_MIC)).toBeVisible();
-  await expect.element(screen.getByText('3 de 3')).toBeVisible(); // el otro de hablar se resolvió solo
-  expect(state().settings).toMatchObject({ listen: true, speak: false });
-  expect(firstTry(state)).toEqual({ 'u01-l2#1': 'skipped', 'u01-l2#2': 'skipped' });
+  await expect.element(screen.getByText('Escucha y repite')).toBeVisible();
+  await expect.element(screen.getByText('2 de 3')).toBeVisible();
+  expect(document.querySelector('.notice')).toBeNull();
+  await expect.element(screen.getByRole('button', { name: 'Grabarme' })).not.toBeInTheDocument(); // no se vuelve a pedir
+  expect(state().settings.speak).toBe(true);
+  expect(firstTry(state)).toEqual({ 'u01-l2#1': 'skipped' });
   expect(listenOnce).toHaveBeenCalledTimes(1);
 });
 test('ahora no puedo escuchar pausa la voz 15 minutos y omite', async () => {
@@ -173,12 +181,12 @@ test('con la lista de voces sin llegar, lo de escuchar se omite en esa lección 
   const next = await renderApp({ state: lesson, route: LESSON_2 });
   await expect.element(next.screen.getByRole('button', { name: 'Más lento' })).toBeVisible();
 });
-test('sin reconocimiento de voz, el aviso habla de hablar y no de la voz italiana', async () => {
+test('sin reconocimiento de voz no hay aviso, hablar sigue encendido y es «escucha y repite»', async () => {
   vi.mocked(sttSupported).mockReturnValue(false);
-  const { screen, state } = await renderApp({ state: withQueue([choose(1), choose(2)]), route: LESSON_2 });
-  await expect.element(screen.getByText(NO_STT)).toBeVisible();
-  await expect.element(screen.getByText(NO_VOICE)).not.toBeInTheDocument();
-  expect(state().settings).toMatchObject({ listen: true, speak: false });
+  const { screen, state } = await renderApp({ state: withQueue([say(1), choose(2)]), route: LESSON_2 });
+  await expect.element(screen.getByText('Escucha y repite')).toBeVisible();
+  expect(document.querySelector('.notice')).toBeNull();
+  expect(state().settings).toMatchObject({ listen: true, speak: true });
 });
 test('escuchar y escribir: la respuesta correcta da correct', async () => {
   const { screen, state } = await renderApp({ state: withQueue([listenWrite(1), choose(2)]), route: LESSON_2 });
@@ -209,6 +217,15 @@ test('diálogo: oírlo dice cada línea por separado y en orden', async () => {
   await expect
     .poll(() => vi.mocked(speak).mock.calls.map((call) => call[0]))
     .toEqual(dialogue.lines.map((line) => line.it));
+});
+test('diálogo: sin con qué oírlo no hay botón, y la pregunta se responde igual', async () => {
+  vi.mocked(canSpeak).mockResolvedValue(false);
+  const { id: dialogueId, lines, questions } = testContent.units[0].dialogue;
+  const dialogueAsk: Exercise = { kind: 'dialogue', id: 'u01-l2#1', dialogueId, question: questions[0] };
+  const { screen } = await renderApp({ state: withQueue([dialogueAsk, choose(2)]), route: LESSON_2 });
+  await expect.element(screen.getByText(lines[0].it, { exact: true })).toBeVisible();
+  await expect.element(screen.getByRole('button', { name: 'Oír el diálogo' })).not.toBeInTheDocument();
+  await expect.element(screen.getByRole('button', { name: questions[0].options[0], exact: true })).toBeVisible();
 });
 test('el botón "Esto está mal" arma el reporte del ejercicio en pantalla y confirma que quedó copiado', async () => {
   Object.defineProperty(navigator, 'share', { configurable: true, value: undefined }); // sin compartir: el reporte va al portapapeles
@@ -255,7 +272,7 @@ test('"Esto está mal" sigue después de comprobar, con lo que ella escribió', 
   const { screen } = await renderApp({ state: withQueue([listenWrite(1), choose(2)]), route: LESSON_2 });
   await screen.getByRole('textbox').fill('Buonasera');
   await screen.getByRole('button', { name: 'Comprobar' }).click();
-  await expect.element(screen.getByText('La respuesta es: Buongiorno')).toBeVisible();
+  await expect.element(screen.getByText('La respuesta es: BuongiornoEscribiste: Buonasera')).toBeVisible();
   await expect.element(screen.getByRole('button', { name: 'Ahora no puedo escuchar' })).not.toBeInTheDocument();
   await screen.getByRole('button', { name: 'Esto está mal' }).click(); // hay uno solo
   await expect.element(screen.getByText('Copiado. Pégalo en un mensaje para Pablo.')).toBeVisible();
@@ -288,16 +305,22 @@ test('hablar: mientras escucha, el botón queda deshabilitado y lo dice', async 
   await expect.element(screen.getByRole('button', { name: 'Ahora no puedo hablar' })).not.toBeInTheDocument();
 });
 
-test('hablar: otra falla no gasta intentos, omite de inmediato y deja hablar encendido', async () => {
-  vi.mocked(listenOnce).mockResolvedValue({ ok: false, reason: 'offline' });
-  const { screen, state } = await renderApp({ state: withQueue([say(1), choose(2)]), route: LESSON_2 });
-  await screen.getByRole('button', { name: 'Hablar', exact: true }).click();
-  await expect.element(screen.getByText('Sigamos. Esto no cuenta como error.')).toBeVisible();
-  await screen.getByRole('button', { name: 'Continuar' }).click();
-  await expect.element(screen.getByText('2 de 2')).toBeVisible();
-  await expect.element(screen.getByText(NO_MIC)).not.toBeInTheDocument();
-  expect(state().settings.speak).toBe(true);
-});
+test.each(['offline', 'aborted'] as const)(
+  'hablar: con "%s" no se pierde el ejercicio: pasa a «escucha y repite» y hablar sigue encendido',
+  async (reason) => {
+    vi.mocked(listenOnce).mockResolvedValue({ ok: false, reason });
+    const { screen, state } = await renderApp({ state: withQueue([say(1), choose(2)]), route: LESSON_2 });
+    await screen.getByRole('button', { name: 'Hablar', exact: true }).click();
+    await expect.element(screen.getByText('Escucha y repite')).toBeVisible();
+    await expect.element(screen.getByText('1 de 2')).toBeVisible(); // el mismo ejercicio
+    expect(firstTry(state)).toEqual({});
+    expect(document.querySelector('.notice')).toBeNull();
+    expect(state().settings.speak).toBe(true);
+    await screen.getByRole('button', { name: 'Me salió' }).click();
+    await screen.getByRole('button', { name: 'Continuar' }).click();
+    await expect.poll(() => firstTry(state)).toEqual({ 'u01-l2#1': 'correct' });
+  },
+);
 
 test('hablar: el reporte lleva lo que se oyó en el último intento', async () => {
   const writeText = stubClipboard();
@@ -335,18 +358,17 @@ test('cuando la pausa vence, los ejercicios siguientes vuelven a mostrarse', asy
   expect(firstTry(state)).toEqual({ 'u01-l2#1': 'skipped', 'u01-l2#2': 'correct' });
 });
 
-test('sin voz ni reconocimiento salen los dos avisos, y lo que se omite solo no los quita', async () => {
+test('sin voz ni reconocimiento sale solo el aviso de la voz, y lo que se omite solo no lo quita', async () => {
   vi.mocked(ttsReady).mockResolvedValue(false);
   vi.mocked(sttSupported).mockReturnValue(false);
   const { screen, state } = await renderApp({
-    state: withQueue([listenChoose(1), say(2), listenWrite(3), choose(4)]),
+    state: withQueue([listenChoose(1), listenWrite(2), say(3)]),
     route: LESSON_2,
   });
-  await expect.element(screen.getByText('4 de 4')).toBeVisible();
+  await expect.element(screen.getByText('Escucha y repite')).toBeVisible();
   await expect.element(screen.getByText(NO_VOICE)).toBeVisible();
-  await expect.element(screen.getByText(NO_STT)).toBeVisible();
-  await expect.element(screen.getByText(NO_MIC)).not.toBeInTheDocument(); // no fue por el permiso
-  expect(state().settings).toMatchObject({ listen: false, speak: false });
+  expect(document.querySelectorAll('.notice')).toHaveLength(1);
+  expect(state().settings).toMatchObject({ listen: false, speak: true });
 });
 
 test('con escuchar y hablar ya apagados no hay avisos, y sus ejercicios se omiten', async () => {
@@ -358,9 +380,7 @@ test('con escuchar y hablar ya apagados no hay avisos, y sus ejercicios se omite
     route: LESSON_2,
   });
   await expect.element(screen.getByText('3 de 3')).toBeVisible();
-  for (const notice of [NO_VOICE, NO_STT, NO_MIC]) {
-    await expect.element(screen.getByText(notice)).not.toBeInTheDocument();
-  }
+  expect(document.querySelector('.notice')).toBeNull();
 });
 
 test('diálogo: mientras suena el botón queda deshabilitado, y si ella sigue no dice la línea siguiente', async () => {
@@ -398,89 +418,6 @@ test('diálogo: si ya no está en el contenido, la pregunta guardada se puede re
   await expect.poll(() => firstTry(state)).toEqual({ 'u01-l2#1': 'correct' });
 });
 
-// El aviso del micrófono negado se ve siempre, y una sola vez.
-/** Cuenta los avisos con ese texto que llegan a la pantalla, aunque duren un instante. */
-function countNotices(text: string) {
-  const seen = new Set<Element>();
-  const scan = (records: MutationRecord[]) => {
-    const added = records.flatMap((record) => [...record.addedNodes]).filter((node) => node instanceof Element);
-    for (const element of added.flatMap((node) => [node, ...node.querySelectorAll('.notice')])) {
-      if (element.matches('.notice') && element.textContent === text) seen.add(element);
-    }
-  };
-  const observer = new MutationObserver(scan);
-  observer.observe(document.body, { childList: true, subtree: true });
-  return () => {
-    scan(observer.takeRecords());
-    return seen.size;
-  };
-}
-/** Toca "Hablar" con el micrófono negado y queda en la hoja del ejercicio. */
-async function deny(screen: Awaited<ReturnType<typeof renderApp>>['screen']) {
-  vi.mocked(listenOnce).mockResolvedValue({ ok: false, reason: 'denied' });
-  await screen.getByRole('button', { name: 'Hablar', exact: true }).click();
-  await expect.element(screen.getByText('Sigamos. Esto no cuenta como error.')).toBeVisible();
-}
-
-const NOTHING_AFTER: [string, Exercise[], Partial<Settings>][] = [
-  ['solo queda el otro de hablar', [say(1), say(2)], {}],
-  ['no queda ninguno', [say(1)], {}],
-  ['lo que queda es de escuchar, que está apagado', [say(1), listenChoose(2)], { listen: false }],
-];
-test.each(NOTHING_AFTER)(
-  'micrófono negado y %s: el aviso sale en la hoja, antes de "Continuar"',
-  async (_case, queue, settings) => {
-    const times = countNotices(NO_MIC);
-    const base = withQueue(queue);
-    const { screen, state } = await renderApp({
-      state: { ...base, settings: { ...base.settings, ...settings } },
-      route: LESSON_2,
-    });
-    await deny(screen);
-    const notice = screen.getByText(NO_MIC);
-    await expect.element(notice).toBeVisible();
-    const next = screen.getByRole('button', { name: 'Continuar' });
-    expect(notice.element().compareDocumentPosition(next.element())).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
-    await next.click();
-    await expect.poll(() => state().activeSession).toBeNull(); // no quedaba nada: la lección terminó
-    expect(state().settings.speak).toBe(false);
-    await expect.element(screen.getByText(NO_MIC)).not.toBeInTheDocument();
-    expect(times()).toBe(1);
-  },
-);
-
-const SOMETHING_AFTER: [string, Exercise[], string][] = [
-  ['queda uno de leer', [say(1), choose(2)], '2 de 2'],
-  ['queda uno de escuchar', [say(1), say(2), listenChoose(3)], '3 de 3'],
-];
-test.each(SOMETHING_AFTER)(
-  'micrófono negado y %s: el aviso sale con ese, no en la hoja',
-  async (_case, queue, place) => {
-    const times = countNotices(NO_MIC);
-    const { screen } = await renderApp({ state: withQueue(queue), route: LESSON_2 });
-    await deny(screen);
-    await expect.element(screen.getByText(NO_MIC)).not.toBeInTheDocument();
-    await screen.getByRole('button', { name: 'Continuar' }).click();
-    await expect.element(screen.getByText(place)).toBeVisible();
-    await expect.element(screen.getByText(NO_MIC)).toBeVisible();
-    expect(times()).toBe(1);
-  },
-);
-
-test('micrófono negado y solo queda repetir un fallado: el aviso sale con la repetición', async () => {
-  const times = countNotices(NO_MIC);
-  const { screen, state } = await renderApp({ state: withQueue([choose(1), say(2)]), route: LESSON_2 });
-  await screen.getByRole('button', { name: 'pan' }).click();
-  await screen.getByRole('button', { name: 'Comprobar' }).click();
-  await screen.getByRole('button', { name: 'Continuar' }).click();
-  await deny(screen);
-  await expect.element(screen.getByText(NO_MIC)).not.toBeInTheDocument();
-  await screen.getByRole('button', { name: 'Continuar' }).click();
-  await expect.element(screen.getByText(NO_MIC)).toBeVisible();
-  expect(state().activeSession!.phase).toBe('retry');
-  expect(times()).toBe(1);
-});
-
 test('"Ahora no puedo hablar" y salir del ejercicio apagan el micrófono y callan el audio', async () => {
   const signals: AbortSignal[] = [];
   vi.mocked(listenOnce).mockImplementation((signal) => {
@@ -501,4 +438,175 @@ test('"Ahora no puedo hablar" y salir del ejercicio apagan el micrófono y calla
     expect(cancel).toHaveBeenCalled();
     await screen.unmount();
   }
+});
+
+// «Escucha y repite».
+/** Una grabación que termina cuando ella toca «Ya la dije». */
+function stubRecording() {
+  const finish = pending<Blob | null>();
+  const recording: Recording = {
+    finished: finish.promise,
+    stop: vi.fn(() => finish.finish(new Blob(['OggS'], { type: 'audio/webm' }))),
+    cancel: vi.fn(() => finish.finish(null)),
+  };
+  vi.mocked(startRecording).mockResolvedValue({ ok: true, recording });
+  return recording;
+}
+const button = (screen: Awaited<ReturnType<typeof renderApp>>['screen'], name: string) =>
+  screen.getByRole('button', { name, exact: true });
+const repeatFirst = () => {
+  vi.mocked(sttSupported).mockReturnValue(false);
+  return renderApp({ state: withQueue([say(1), choose(2)]), route: LESSON_2 });
+};
+
+test.each([
+  ['sin reconocimiento de voz', () => vi.mocked(sttSupported).mockReturnValue(false)],
+  ['sin conexión', () => vi.spyOn(navigator, 'onLine', 'get').mockReturnValue(false)],
+  ['con el micrófono negado', () => vi.mocked(micPermission).mockResolvedValue('denied')],
+])('%s, hablar es «escucha y repite»', async (_case, arrange) => {
+  arrange();
+  const { screen } = await renderApp({ state: withQueue([say(1), choose(2)]), route: LESSON_2 });
+  await expect.element(screen.getByText('Escucha y repite')).toBeVisible();
+  await expect.element(button(screen, 'Hablar')).not.toBeInTheDocument();
+  vi.restoreAllMocks();
+});
+test('si el reconocimiento no trae el italiano, ese mismo ejercicio y los que siguen son «escucha y repite»', async () => {
+  vi.mocked(listenOnce).mockResolvedValue({ ok: false, reason: 'unsupported' });
+  const { screen, state } = await renderApp({ state: withQueue([say(1), say(2)]), route: LESSON_2 });
+  await button(screen, 'Hablar').click();
+  await expect.element(screen.getByText('Escucha y repite')).toBeVisible();
+  await expect.element(screen.getByText('1 de 2')).toBeVisible();
+  await expect.element(button(screen, 'Grabarme')).toBeVisible(); // el micrófono sí se puede usar
+  await button(screen, 'Me salió').click();
+  await button(screen, 'Continuar').click();
+  await expect.element(screen.getByText('2 de 2')).toBeVisible();
+  await expect.element(screen.getByText('Escucha y repite')).toBeVisible();
+  expect(listenOnce).toHaveBeenCalledTimes(1);
+  expect(firstTry(state)).toEqual({ 'u01-l2#1': 'correct' });
+});
+test.each([
+  ['Me salió', 'Bien', 'correct'],
+  ['Todavía no', 'Sigamos. Esto no cuenta como error.', 'skipped'],
+])('repetir: "%s" entrega %s', async (mark, message, outcome) => {
+  const { screen, state } = await repeatFirst();
+  await button(screen, mark).click();
+  await expect.element(screen.getByText(message, { exact: true })).toBeVisible();
+  await button(screen, 'Continuar').click();
+  await expect.poll(() => firstTry(state)).toEqual({ 'u01-l2#1': outcome });
+  expect(startRecording).not.toHaveBeenCalled(); // marcar no pide grabarse
+});
+test('repetir: suena el modelo al aparecer; tras grabarse se pueden oír los dos', async () => {
+  const recording = stubRecording();
+  const { screen } = await repeatFirst();
+  await expect.poll(() => vi.mocked(speak).mock.calls.map((call) => call[0])).toContain('Buongiorno');
+  await button(screen, 'Grabarme').click();
+  await expect.element(screen.getByText('Te estoy grabando…')).toBeVisible();
+  for (const name of ['Escuchar otra vez', 'Más lento', 'Me salió', 'Todavía no'])
+    await expect.element(button(screen, name)).toBeDisabled();
+  await button(screen, 'Ya la dije').click();
+  expect(recording.stop).toHaveBeenCalled();
+  await button(screen, 'Oírme').click();
+  const mine = vi.mocked(playClip).mock.calls[0][0];
+  expect(mine).toMatch(/^blob:/);
+  vi.mocked(speak).mockClear();
+  await button(screen, 'Escuchar otra vez').click();
+  expect(speak).toHaveBeenCalledExactlyOnceWith('Buongiorno');
+  await expect.element(button(screen, 'Grabarme otra vez')).toBeEnabled();
+
+  // Al pasar al siguiente, la grabación ya no existe.
+  await button(screen, 'Me salió').click();
+  await button(screen, 'Continuar').click();
+  await expect.element(screen.getByText('2 de 2')).toBeVisible();
+  await expect(fetch(mine)).rejects.toThrow();
+});
+test('repetir: con el micrófono negado no graba ni ofrece grabarse, y deja marcar igual', async () => {
+  vi.mocked(micPermission).mockResolvedValue('denied');
+  const { screen } = await repeatFirst();
+  await expect.element(button(screen, 'Me salió')).toBeEnabled();
+  await expect.element(button(screen, 'Grabarme')).not.toBeInTheDocument();
+  expect(startRecording).not.toHaveBeenCalled();
+});
+test.each(['prompt', 'unknown'] as const)(
+  'repetir: con el permiso en "%s" lo pide solo «Grabarme»; tras un no, el botón no vuelve',
+  async (permission) => {
+    vi.mocked(sttSupported).mockReturnValue(false);
+    vi.mocked(micPermission).mockResolvedValue(permission);
+    vi.mocked(startRecording).mockResolvedValue({ ok: false, reason: 'denied' });
+    const { screen } = await renderApp({ state: withQueue([say(1), say(2)]), route: LESSON_2 });
+    await expect.element(button(screen, 'Grabarme')).toBeVisible();
+    expect(startRecording).not.toHaveBeenCalled();
+    await button(screen, 'Grabarme').click();
+    await expect.element(button(screen, 'Grabarme')).not.toBeInTheDocument();
+    await button(screen, 'Todavía no').click();
+    await button(screen, 'Continuar').click();
+    await expect.element(screen.getByText('2 de 2')).toBeVisible();
+    await expect.element(button(screen, 'Me salió')).toBeEnabled();
+    await expect.element(button(screen, 'Grabarme')).not.toBeInTheDocument();
+    expect(startRecording).toHaveBeenCalledTimes(1);
+  },
+);
+test('repetir: si no se pudo grabar lo dice, y deja marcar', async () => {
+  vi.mocked(startRecording).mockResolvedValue({ ok: false, reason: 'failed' });
+  const { screen } = await repeatFirst();
+  await button(screen, 'Grabarme').click();
+  await expect.element(screen.getByText('No se pudo grabar. Repítela igual y sigue.')).toBeVisible();
+  await expect.element(button(screen, 'Me salió')).toBeEnabled();
+  await expect.element(button(screen, 'Grabarme')).toBeEnabled(); // no fue un no: puede probar otra vez
+});
+test('repetir: mientras se da el permiso no se puede pedir otra grabación, oír ni marcar', async () => {
+  const recording = stubRecording();
+  const permission = pending<Awaited<ReturnType<typeof startRecording>>>();
+  vi.mocked(startRecording).mockReturnValue(permission.promise);
+  const { screen } = await repeatFirst();
+  await expect.element(button(screen, 'Grabarme')).toBeVisible();
+  await button(screen, 'Grabarme').dblClick();
+  for (const name of ['Grabarme', 'Escuchar otra vez', 'Más lento', 'Me salió', 'Todavía no'])
+    await expect.element(button(screen, name)).toBeDisabled();
+  expect(startRecording).toHaveBeenCalledTimes(1);
+  permission.finish({ ok: true, recording });
+  await expect.element(button(screen, 'Ya la dije')).toBeEnabled();
+});
+test('repetir: «Grabarme» espera a saber si el modelo puede sonar', async () => {
+  const model = pending<boolean>();
+  vi.mocked(canSpeak).mockReturnValue(model.promise);
+  const { screen } = await repeatFirst();
+  await expect.element(button(screen, 'Me salió')).toBeEnabled();
+  await expect.element(button(screen, 'Grabarme')).not.toBeInTheDocument();
+  model.finish(true);
+  await expect.element(button(screen, 'Grabarme')).toBeVisible();
+  await expect.poll(() => vi.mocked(speak).mock.calls).toEqual([['Buongiorno']]);
+});
+test('repetir: si el modelo no puede sonar, muestra la frase y no ofrece oírlo', async () => {
+  vi.mocked(canSpeak).mockResolvedValue(false);
+  const { screen } = await repeatFirst();
+  await expect.element(screen.getByText('Buongiorno', { exact: true })).toBeVisible();
+  await expect.element(button(screen, 'Grabarme')).toBeVisible();
+  await expect.element(button(screen, 'Escuchar otra vez')).not.toBeInTheDocument();
+  await expect.element(button(screen, 'Más lento')).not.toBeInTheDocument();
+  expect(speak).not.toHaveBeenCalled();
+});
+test('repetir: salir mientras graba, o mientras se da el permiso, apaga el micrófono', async () => {
+  const recording = stubRecording();
+  const first = await repeatFirst();
+  await button(first.screen, 'Grabarme').click();
+  await expect.element(button(first.screen, 'Ya la dije')).toBeVisible();
+  await button(first.screen, 'Ahora no puedo hablar').click();
+  await expect.poll(() => vi.mocked(recording.cancel).mock.calls.length).toBe(1);
+  await first.screen.unmount();
+
+  const late = stubRecording();
+  const permission = pending<Awaited<ReturnType<typeof startRecording>>>();
+  vi.mocked(startRecording).mockReturnValue(permission.promise);
+  const second = await repeatFirst();
+  await button(second.screen, 'Grabarme').click();
+  await button(second.screen, 'Ahora no puedo hablar').click();
+  permission.finish({ ok: true, recording: late });
+  await expect.poll(() => vi.mocked(late.cancel).mock.calls.length).toBe(1);
+});
+
+test('hablar: cuando el mismo ejercicio pasa a repetir, el foco va a la instrucción nueva', async () => {
+  vi.mocked(listenOnce).mockResolvedValue({ ok: false, reason: 'offline' });
+  const { screen } = await renderApp({ state: withQueue([say(1), choose(2)]), route: LESSON_2 });
+  await screen.getByRole('button', { name: 'Hablar', exact: true }).click();
+  await expect.element(screen.getByText('Escucha y repite')).toHaveFocus();
 });

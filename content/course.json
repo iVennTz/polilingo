@@ -3,42 +3,42 @@
     {
       "id": 1,
       "titleEs": "Primeros pasos",
-      "unitIds": ["u01", "u02"]
+      "unitIds": ["u01", "u02", "u03", "u04", "u05"]
     },
     {
       "id": 2,
       "titleEs": "El barrio",
-      "unitIds": []
+      "unitIds": ["u06", "u07", "u08", "u09", "u10"]
     },
     {
       "id": 3,
       "titleEs": "La vida diaria",
-      "unitIds": []
+      "unitIds": ["u11", "u12", "u13", "u14", "u15"]
     },
     {
       "id": 4,
       "titleEs": "Salud y trámites",
-      "unitIds": []
+      "unitIds": ["u16", "u17", "u18", "u19", "u20"]
     },
     {
       "id": 5,
       "titleEs": "Gente",
-      "unitIds": []
+      "unitIds": ["u21", "u22", "u23", "u24", "u25"]
     },
     {
       "id": 6,
       "titleEs": "Contar lo que pasó",
-      "unitIds": []
+      "unitIds": ["u26", "u27", "u28", "u29", "u30"]
     },
     {
       "id": 7,
       "titleEs": "Planes y opiniones",
-      "unitIds": []
+      "unitIds": ["u31", "u32", "u33", "u34", "u35"]
     },
     {
       "id": 8,
       "titleEs": "Soltura",
-      "unitIds": []
+      "unitIds": ["u36", "u37", "u38", "u39", "u40"]
     }
   ]
 }

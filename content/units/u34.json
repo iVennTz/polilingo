@@ -1,0 +1,1039 @@
+{
+  "id": "u34",
+  "stage": 7,
+  "order": 34,
+  "titleEs": "La casa: arreglos y técnicos",
+  "titleIt": "Riparazioni in casa",
+  "situationEs": "Llamas a un técnico y explicas la falla.",
+  "words": [
+    {
+      "id": "u34-w01",
+      "it": "si è rotto",
+      "es": "se rompió, se echó a perder",
+      "pos": "expr",
+      "noteId": "u34-n1",
+      "forms": ["si è rotta"]
+    },
+    {
+      "id": "u34-w02",
+      "it": "funzionare",
+      "es": "funcionar",
+      "pos": "verb",
+      "forms": ["funziona"]
+    },
+    {
+      "id": "u34-w03",
+      "it": "guasto",
+      "es": "averiado, malo",
+      "pos": "adj"
+    },
+    {
+      "id": "u34-w04",
+      "it": "riparare",
+      "es": "arreglar, reparar",
+      "pos": "verb"
+    },
+    {
+      "id": "u34-w05",
+      "it": "tecnico",
+      "es": "técnico",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w06",
+      "it": "rubinetto",
+      "es": "llave (del agua)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w07",
+      "it": "tubo",
+      "es": "tubo, cañería",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w08",
+      "it": "caldaia",
+      "es": "caldera, calefón",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u34-w09",
+      "it": "riscaldamento",
+      "es": "calefacción",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w10",
+      "it": "lavastoviglie",
+      "es": "lavavajillas",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u34-w11",
+      "it": "idraulico",
+      "es": "gásfiter, plomero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w12",
+      "it": "elettricista",
+      "es": "electricista",
+      "pos": "noun"
+    },
+    {
+      "id": "u34-w13",
+      "it": "perdere acqua",
+      "es": "gotear, perder agua",
+      "pos": "expr",
+      "forms": ["perde acqua"]
+    },
+    {
+      "id": "u34-w14",
+      "it": "lavandino",
+      "es": "lavamanos, lavaplatos",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w15",
+      "it": "intasato",
+      "es": "tapado (un desagüe)",
+      "pos": "adj"
+    },
+    {
+      "id": "u34-w16",
+      "it": "umidità",
+      "es": "humedad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u34-w17",
+      "it": "muffa",
+      "es": "moho",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u34-w18",
+      "it": "soffitto",
+      "es": "cielo (de una pieza)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w19",
+      "it": "pavimento",
+      "es": "piso, suelo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w20",
+      "it": "vetro",
+      "es": "vidrio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w21",
+      "it": "serve",
+      "es": "hace falta, sirve",
+      "pos": "verb",
+      "noteId": "u34-n2",
+      "forms": ["servono"]
+    },
+    {
+      "id": "u34-w22",
+      "it": "attrezzo",
+      "es": "herramienta",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w23",
+      "it": "martello",
+      "es": "martillo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w24",
+      "it": "cacciavite",
+      "es": "destornillador",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w25",
+      "it": "vite",
+      "es": "tornillo",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["viti"]
+    },
+    {
+      "id": "u34-w26",
+      "it": "chiodo",
+      "es": "clavo",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["chiodi"]
+    },
+    {
+      "id": "u34-w27",
+      "it": "trapano",
+      "es": "taladro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w28",
+      "it": "lampadina",
+      "es": "ampolleta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u34-w29",
+      "it": "presa",
+      "es": "enchufe",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u34-w30",
+      "it": "pezzo di ricambio",
+      "es": "repuesto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w31",
+      "it": "corrente",
+      "es": "corriente (eléctrica)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u34-w32",
+      "it": "interruttore",
+      "es": "interruptor",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w33",
+      "it": "cavo",
+      "es": "cable",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w34",
+      "it": "gas",
+      "es": "gas",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w35",
+      "it": "odore",
+      "es": "olor",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w36",
+      "it": "serratura",
+      "es": "cerradura, chapa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u34-w37",
+      "it": "preventivo",
+      "es": "presupuesto (de un trabajo)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u34-w38",
+      "it": "garanzia",
+      "es": "garantía",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u34-w39",
+      "it": "sostituire",
+      "es": "reemplazar",
+      "pos": "verb"
+    },
+    {
+      "id": "u34-w40",
+      "it": "montare",
+      "es": "armar, instalar",
+      "pos": "verb"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u34-p01",
+      "it": "Si è rotto il rubinetto della cucina.",
+      "es": "Se rompió la llave de la cocina.",
+      "acceptsIt": ["Il rubinetto della cucina si è rotto."],
+      "acceptsEs": [
+        "Se echó a perder la llave de la cocina.",
+        "La llave de la cocina se rompió.",
+        "La llave de la cocina se echó a perder.",
+        "Se rompió la llave del agua de la cocina.",
+        "Se echó a perder la llave del agua de la cocina."
+      ],
+      "wordIds": ["u01-w29", "u05-w05", "u30-w12", "u34-w01", "u34-w06"],
+      "register": "neutral",
+      "noteId": "u34-n1",
+      "traps": [
+        {
+          "it": "Si ha rotto il rubinetto della cucina.",
+          "noteEs": "Con si, el pasado va con essere: si è rotto."
+        }
+      ]
+    },
+    {
+      "id": "u34-p02",
+      "it": "La caldaia non funziona più.",
+      "es": "El calefón ya no funciona.",
+      "acceptsIt": ["Non funziona più la caldaia."],
+      "acceptsEs": ["La caldera ya no funciona.", "Ya no funciona el calefón.", "Ya no funciona la caldera."],
+      "wordIds": ["u01-w36", "u06-w36", "u34-w02", "u34-w08"],
+      "register": "neutral",
+      "noteId": "u34-n1",
+      "traps": [
+        {
+          "it": "La caldaia già non funziona.",
+          "noteEs": "«Ya no» se dice non… più, con el verbo en medio."
+        }
+      ]
+    },
+    {
+      "id": "u34-p03",
+      "it": "Il riscaldamento è guasto, può venire un tecnico?",
+      "es": "La calefacción está mala, ¿puede venir un técnico?",
+      "acceptsIt": ["Il riscaldamento è rotto, può venire un tecnico?"],
+      "acceptsEs": [
+        "La calefacción está averiada, ¿puede venir un técnico?",
+        "La calefacción está descompuesta, ¿puede venir un técnico?"
+      ],
+      "wordIds": ["u01-w29", "u09-w02", "u14-w01", "u34-w03", "u34-w05", "u34-w09"],
+      "register": "lei",
+      "noteId": "u34-n1",
+      "traps": [
+        {
+          "it": "Il riscaldamento sta guasto, può venire un tecnico?",
+          "noteEs": "Para decir que algo está malo va essere: è guasto."
+        }
+      ]
+    },
+    {
+      "id": "u34-p04",
+      "it": "Può riparare la lavastoviglie?",
+      "es": "¿Puede arreglar el lavavajillas?",
+      "acceptsIt": [
+        "Può aggiustare la lavastoviglie?",
+        "Lei può riparare la lavastoviglie?",
+        "Lei può aggiustare la lavastoviglie?"
+      ],
+      "acceptsEs": [
+        "¿Puede arreglar la lavavajillas?",
+        "¿Puede reparar el lavavajillas?",
+        "¿Puede reparar la lavavajillas?",
+        "¿Usted puede arreglar el lavavajillas?",
+        "¿Usted puede arreglar la lavavajillas?",
+        "¿Usted puede reparar el lavavajillas?",
+        "¿Usted puede reparar la lavavajillas?",
+        "¿Puede usted arreglar el lavavajillas?",
+        "¿Puede usted reparar el lavavajillas?",
+        "¿Ud. puede arreglar el lavavajillas?",
+        "¿Ud. puede arreglar la lavavajillas?",
+        "¿Ud. puede reparar el lavavajillas?",
+        "¿Ud. puede reparar la lavavajillas?",
+        "¿Puede Ud. arreglar el lavavajillas?",
+        "¿Puede Ud. reparar el lavavajillas?"
+      ],
+      "wordIds": ["u14-w01", "u34-w04", "u34-w10"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Può riparare il lavastoviglie?",
+          "noteEs": "Lavastoviglie es femenino: la lavastoviglie."
+        }
+      ]
+    },
+    {
+      "id": "u34-p05",
+      "it": "Il tubo è vecchio e si è rotto.",
+      "es": "El tubo es viejo y se rompió.",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "El tubo es viejo y se echó a perder.",
+        "El tubo está viejo y se rompió.",
+        "El tubo está viejo y se echó a perder.",
+        "La cañería es vieja y se rompió.",
+        "La cañería es vieja y se echó a perder.",
+        "La cañería está vieja y se rompió.",
+        "La cañería está vieja y se echó a perder."
+      ],
+      "wordIds": ["u01-w29", "u05-w35", "u30-w12", "u34-w01", "u34-w07"],
+      "register": "neutral",
+      "noteId": "u34-n1"
+    },
+    {
+      "id": "u34-p06",
+      "it": "La lavatrice si è rotta stamattina.",
+      "es": "La lavadora se echó a perder esta mañana.",
+      "acceptsIt": [
+        "Stamattina si è rotta la lavatrice.",
+        "Si è rotta la lavatrice stamattina.",
+        "Stamattina la lavatrice si è rotta."
+      ],
+      "acceptsEs": [
+        "La lavadora se echó a perder hoy en la mañana.",
+        "La lavadora se rompió esta mañana.",
+        "La lavadora se rompió hoy en la mañana.",
+        "Esta mañana se echó a perder la lavadora.",
+        "Esta mañana se rompió la lavadora.",
+        "Se echó a perder la lavadora esta mañana.",
+        "Se rompió la lavadora esta mañana."
+      ],
+      "wordIds": ["u01-w29", "u11-w18", "u26-w03", "u30-w12", "u34-w01"],
+      "register": "neutral",
+      "noteId": "u34-n1",
+      "traps": [
+        {
+          "it": "La lavatrice si è rotto stamattina.",
+          "noteEs": "Con essere, el participio concuerda: la lavatrice si è rotta."
+        }
+      ]
+    },
+    {
+      "id": "u34-p07",
+      "it": "Chiamo l'idraulico, il rubinetto perde acqua.",
+      "es": "Llamo al gásfiter, la llave gotea.",
+      "acceptsIt": ["Io chiamo l'idraulico, il rubinetto perde acqua."],
+      "acceptsEs": [
+        "Llamo al gásfiter, la llave está goteando.",
+        "Llamo al gásfiter, la llave pierde agua.",
+        "Llamo al plomero, la llave gotea.",
+        "Llamo al plomero, la llave está goteando.",
+        "Llamo al plomero, la llave pierde agua.",
+        "Voy a llamar al gásfiter, la llave gotea.",
+        "Voy a llamar al gásfiter, la llave está goteando.",
+        "Voy a llamar al gásfiter, la llave pierde agua.",
+        "Voy a llamar al plomero, la llave gotea.",
+        "Voy a llamar al plomero, la llave está goteando.",
+        "Voy a llamar al plomero, la llave pierde agua.",
+        "Yo llamo al gásfiter, la llave gotea.",
+        "Yo llamo al gásfiter, la llave está goteando.",
+        "Yo llamo al gásfiter, la llave pierde agua.",
+        "Yo llamo al plomero, la llave gotea.",
+        "Yo llamo al plomero, la llave está goteando.",
+        "Yo llamo al plomero, la llave pierde agua.",
+        "Yo voy a llamar al gásfiter, la llave gotea.",
+        "Yo voy a llamar al gásfiter, la llave está goteando.",
+        "Yo voy a llamar al gásfiter, la llave pierde agua.",
+        "Yo voy a llamar al plomero, la llave gotea.",
+        "Yo voy a llamar al plomero, la llave está goteando.",
+        "Yo voy a llamar al plomero, la llave pierde agua."
+      ],
+      "wordIds": ["u04-w06", "u15-w05", "u34-w06", "u34-w11", "u34-w13"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Chiamo all'idraulico, il rubinetto perde acqua.",
+          "noteEs": "Chiamare va sin a, también con personas: chiamo l'idraulico."
+        }
+      ]
+    },
+    {
+      "id": "u34-p08",
+      "it": "Il lavandino del bagno è intasato.",
+      "es": "El lavamanos del baño está tapado.",
+      "acceptsIt": ["Il lavandino del bagno è otturato."],
+      "acceptsEs": ["El lavatorio del baño está tapado."],
+      "wordIds": ["u01-w29", "u05-w06", "u34-w14", "u34-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il lavandino del bagno è tapato.",
+          "noteEs": "«Tapado», de un desagüe, se dice intasato."
+        }
+      ]
+    },
+    {
+      "id": "u34-p09",
+      "it": "C'è umidità sul soffitto, e anche muffa.",
+      "es": "Hay humedad en el cielo raso, y también moho.",
+      "acceptsIt": [
+        "C'è umidità sul soffitto, e pure muffa.",
+        "C'è umidità sul soffitto, e c'è anche muffa.",
+        "Sul soffitto c'è umidità, e anche muffa."
+      ],
+      "acceptsEs": [
+        "Hay humedad en el cielo raso, y también hongos.",
+        "Hay humedad en el cielo raso, y también hay moho.",
+        "Hay humedad en el cielo raso, y también hay hongos.",
+        "Hay humedad en el techo, y también moho.",
+        "Hay humedad en el techo, y también hongos.",
+        "Hay humedad en el techo, y también hay moho.",
+        "Hay humedad en el techo, y también hay hongos.",
+        "Hay humedad en el cielo, y también moho.",
+        "Hay humedad en el cielo, y también hongos.",
+        "Hay humedad en el cielo, y también hay moho.",
+        "Hay humedad en el cielo, y también hay hongos.",
+        "En el cielo raso hay humedad, y también moho.",
+        "En el cielo raso hay humedad, y también hongos.",
+        "En el techo hay humedad, y también moho.",
+        "En el techo hay humedad, y también hongos.",
+        "En el cielo hay humedad, y también moho.",
+        "En el cielo hay humedad, y también hongos."
+      ],
+      "wordIds": ["u01-w29", "u02-w11", "u05-w03", "u34-w16", "u34-w17", "u34-w18"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è umidità sul cielo, e anche muffa.",
+          "noteEs": "Cielo es el de las nubes; el de una pieza es soffitto."
+        }
+      ]
+    },
+    {
+      "id": "u34-p10",
+      "it": "C'è acqua sul pavimento!",
+      "es": "¡Hay agua en el piso!",
+      "acceptsIt": ["C'è dell'acqua sul pavimento!", "Sul pavimento c'è acqua!"],
+      "acceptsEs": ["¡Hay agua en el suelo!", "¡En el piso hay agua!", "¡En el suelo hay agua!"],
+      "wordIds": ["u01-w29", "u04-w06", "u05-w03", "u34-w19"],
+      "register": "neutral"
+    },
+    {
+      "id": "u34-p11",
+      "it": "Si è rotto un vetro della finestra.",
+      "es": "Se rompió un vidrio de la ventana.",
+      "acceptsIt": ["Un vetro della finestra si è rotto."],
+      "acceptsEs": [
+        "Se quebró un vidrio de la ventana.",
+        "Un vidrio de la ventana se rompió.",
+        "Un vidrio de la ventana se quebró."
+      ],
+      "wordIds": ["u01-w29", "u05-w12", "u30-w12", "u34-w01", "u34-w20"],
+      "register": "neutral",
+      "noteId": "u34-n1"
+    },
+    {
+      "id": "u34-p12",
+      "it": "Ha bisogno di un idraulico o di un elettricista?",
+      "es": "¿Necesita un gásfiter o un electricista?",
+      "acceptsIt": [
+        "Lei ha bisogno di un idraulico o di un elettricista?",
+        "Ha bisogno di un idraulico o un elettricista?",
+        "Lei ha bisogno di un idraulico o un elettricista?"
+      ],
+      "acceptsEs": [
+        "¿Necesita un plomero o un electricista?",
+        "¿Usted necesita un gásfiter o un electricista?",
+        "¿Usted necesita un plomero o un electricista?",
+        "¿Necesita usted un gásfiter o un electricista?",
+        "¿Necesita usted un plomero o un electricista?",
+        "¿Necesita a un gásfiter o a un electricista?",
+        "¿Necesita a un plomero o a un electricista?",
+        "¿Usted necesita a un gásfiter o a un electricista?",
+        "¿Usted necesita a un plomero o a un electricista?",
+        "¿Ud. necesita un gásfiter o un electricista?",
+        "¿Ud. necesita un plomero o un electricista?",
+        "¿Necesita Ud. un gásfiter o un electricista?",
+        "¿Necesita Ud. un plomero o un electricista?",
+        "¿Ud. necesita a un gásfiter o a un electricista?",
+        "¿Ud. necesita a un plomero o a un electricista?"
+      ],
+      "wordIds": ["u02-w25", "u16-w01", "u34-w11", "u34-w12"],
+      "register": "lei"
+    },
+    {
+      "id": "u34-p13",
+      "it": "Mi serve un martello per questo chiodo.",
+      "es": "Necesito un martillo para este clavo.",
+      "acceptsIt": [
+        "Per questo chiodo mi serve un martello.",
+        "A me serve un martello per questo chiodo.",
+        "Ho bisogno di un martello per questo chiodo.",
+        "Io ho bisogno di un martello per questo chiodo.",
+        "Per questo chiodo ho bisogno di un martello.",
+        "Per questo chiodo io ho bisogno di un martello.",
+        "Per questo chiodo mi ci vuole un martello."
+      ],
+      "acceptsEs": [
+        "Yo necesito un martillo para este clavo.",
+        "Me hace falta un martillo para este clavo.",
+        "Para este clavo necesito un martillo.",
+        "Para este clavo yo necesito un martillo.",
+        "Para este clavo me hace falta un martillo."
+      ],
+      "wordIds": ["u08-w21", "u34-w21", "u34-w23", "u34-w26"],
+      "register": "neutral",
+      "noteId": "u34-n2",
+      "traps": [
+        {
+          "it": "Servo un martello per questo chiodo.",
+          "noteEs": "Serve funciona como «me hace falta»: mi serve un martello."
+        }
+      ]
+    },
+    {
+      "id": "u34-p14",
+      "it": "Per il trapano serve una presa.",
+      "es": "Para el taladro hace falta un enchufe.",
+      "acceptsIt": [
+        "Per il trapano ci vuole una presa.",
+        "Serve una presa per il trapano.",
+        "Ci vuole una presa per il trapano."
+      ],
+      "acceptsEs": [
+        "Para el taladro se necesita un enchufe.",
+        "Hace falta un enchufe para el taladro.",
+        "Se necesita un enchufe para el taladro."
+      ],
+      "wordIds": ["u34-w21", "u34-w27", "u34-w29"],
+      "register": "neutral",
+      "noteId": "u34-n2"
+    },
+    {
+      "id": "u34-p15",
+      "it": "Bisogna cambiare la lampadina.",
+      "es": "Hay que cambiar la ampolleta.",
+      "acceptsIt": ["Si deve cambiare la lampadina."],
+      "acceptsEs": ["Se debe cambiar la ampolleta."],
+      "wordIds": ["u13-w34", "u18-w21", "u34-w28"],
+      "register": "neutral",
+      "noteId": "u34-n2",
+      "traps": [
+        {
+          "it": "Bisogna di cambiare la lampadina.",
+          "noteEs": "Bisogna va directo con el infinitivo, sin di."
+        }
+      ]
+    },
+    {
+      "id": "u34-p16",
+      "it": "Servono due viti e un cacciavite.",
+      "es": "Hacen falta dos tornillos y un destornillador.",
+      "acceptsIt": [
+        "Servono 2 viti e un cacciavite.",
+        "Ci vogliono due viti e un cacciavite.",
+        "Ci vogliono 2 viti e un cacciavite.",
+        "Servono un cacciavite e due viti.",
+        "Servono un cacciavite e 2 viti.",
+        "Ci vogliono un cacciavite e due viti.",
+        "Ci vogliono un cacciavite e 2 viti."
+      ],
+      "acceptsEs": [
+        "Hacen falta 2 tornillos y un destornillador.",
+        "Se necesitan dos tornillos y un destornillador.",
+        "Se necesitan 2 tornillos y un destornillador.",
+        "Hacen falta un destornillador y dos tornillos.",
+        "Hacen falta un destornillador y 2 tornillos.",
+        "Se necesitan un destornillador y dos tornillos.",
+        "Se necesitan un destornillador y 2 tornillos."
+      ],
+      "wordIds": ["u03-w03", "u34-w21", "u34-w24", "u34-w25"],
+      "register": "neutral",
+      "noteId": "u34-n2",
+      "traps": [
+        {
+          "it": "Serve due viti e un cacciavite.",
+          "noteEs": "Con varias cosas se dice servono."
+        }
+      ]
+    },
+    {
+      "id": "u34-p17",
+      "it": "Il pezzo di ricambio arriva lunedì.",
+      "es": "El repuesto llega el lunes.",
+      "acceptsIt": ["Lunedì arriva il pezzo di ricambio."],
+      "acceptsEs": ["El lunes llega el repuesto."],
+      "wordIds": ["u03-w31", "u08-w18", "u10-w22", "u34-w30"],
+      "register": "neutral"
+    },
+    {
+      "id": "u34-p18",
+      "it": "Che attrezzo serve?",
+      "es": "¿Qué herramienta hace falta?",
+      "acceptsIt": ["Che attrezzo ci vuole?", "Quale attrezzo serve?", "Quale attrezzo ci vuole?"],
+      "acceptsEs": ["¿Qué herramienta se necesita?"],
+      "wordIds": ["u34-w21", "u34-w22"],
+      "register": "neutral",
+      "noteId": "u34-n2"
+    },
+    {
+      "id": "u34-p19",
+      "it": "C'è odore di gas in cucina!",
+      "es": "¡Hay olor a gas en la cocina!",
+      "acceptsIt": ["In cucina c'è odore di gas!", "C'è odore di gas nella cucina!"],
+      "acceptsEs": ["¡En la cocina hay olor a gas!"],
+      "wordIds": ["u01-w29", "u05-w03", "u05-w05", "u34-w34", "u34-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è odore a gas in cucina!",
+          "noteEs": "«Olor a» se dice odore di."
+        }
+      ]
+    },
+    {
+      "id": "u34-p20",
+      "it": "Non c'è corrente, l'interruttore è guasto.",
+      "es": "No hay corriente, el interruptor está malo.",
+      "acceptsIt": ["Non c'è corrente, l'interruttore è rotto."],
+      "acceptsEs": [
+        "No hay corriente, el interruptor está averiado.",
+        "No hay corriente, el interruptor está descompuesto.",
+        "No hay luz, el interruptor está malo.",
+        "No hay luz, el interruptor está averiado.",
+        "No hay luz, el interruptor está descompuesto."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u05-w03", "u34-w03", "u34-w31", "u34-w32"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Non c'è corrente, l'interruttore è malo.",
+          "noteEs": "«Malo», de un aparato, se dice guasto o rotto."
+        }
+      ]
+    },
+    {
+      "id": "u34-p21",
+      "it": "Può montare lo scaffale?",
+      "es": "¿Puede armar el estante?",
+      "acceptsIt": ["Lei può montare lo scaffale?"],
+      "acceptsEs": [
+        "¿Puede armar la repisa?",
+        "¿Puede instalar el estante?",
+        "¿Puede instalar la repisa?",
+        "¿Puede montar el estante?",
+        "¿Puede montar la repisa?",
+        "¿Usted puede armar el estante?",
+        "¿Usted puede armar la repisa?",
+        "¿Usted puede instalar el estante?",
+        "¿Usted puede instalar la repisa?",
+        "¿Usted puede montar el estante?",
+        "¿Usted puede montar la repisa?",
+        "¿Puede usted armar el estante?",
+        "¿Puede usted instalar el estante?",
+        "¿Puede usted montar el estante?",
+        "¿Ud. puede armar el estante?",
+        "¿Ud. puede armar la repisa?",
+        "¿Ud. puede instalar el estante?",
+        "¿Ud. puede instalar la repisa?",
+        "¿Ud. puede montar el estante?",
+        "¿Ud. puede montar la repisa?",
+        "¿Puede Ud. armar el estante?",
+        "¿Puede Ud. instalar el estante?",
+        "¿Puede Ud. montar el estante?"
+      ],
+      "wordIds": ["u05-w22", "u14-w01", "u34-w40"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Può armare lo scaffale?",
+          "noteEs": "Armare es, sobre todo, dar armas; «armar» un mueble es montare."
+        }
+      ]
+    },
+    {
+      "id": "u34-p22",
+      "it": "Bisogna sostituire il cavo.",
+      "es": "Hay que reemplazar el cable.",
+      "acceptsIt": ["Bisogna cambiare il cavo.", "Si deve sostituire il cavo.", "Si deve cambiare il cavo."],
+      "acceptsEs": ["Hay que cambiar el cable.", "Se debe reemplazar el cable.", "Se debe cambiar el cable."],
+      "wordIds": ["u18-w21", "u34-w33", "u34-w39"],
+      "register": "neutral",
+      "noteId": "u34-n2"
+    },
+    {
+      "id": "u34-p23",
+      "it": "La serratura è nuova, ha la garanzia.",
+      "es": "La cerradura es nueva, tiene garantía.",
+      "acceptsIt": ["La serratura è nuova, è in garanzia."],
+      "acceptsEs": [
+        "La cerradura es nueva, está con garantía.",
+        "La cerradura es nueva, está en garantía.",
+        "La chapa es nueva, tiene garantía.",
+        "La chapa es nueva, está con garantía.",
+        "La chapa es nueva, está en garantía."
+      ],
+      "wordIds": ["u01-w29", "u02-w25", "u05-w34", "u34-w36", "u34-w38"],
+      "register": "neutral"
+    },
+    {
+      "id": "u34-p24",
+      "it": "Vorrei un preventivo, per cortesia.",
+      "es": "Quisiera un presupuesto, por favor.",
+      "acceptsIt": [
+        "Vorrei un preventivo, per favore.",
+        "Vorrei un preventivo, per piacere.",
+        "Io vorrei un preventivo, per cortesia.",
+        "Io vorrei un preventivo, per favore.",
+        "Io vorrei un preventivo, per piacere.",
+        "Per cortesia, vorrei un preventivo.",
+        "Per cortesia, io vorrei un preventivo.",
+        "Per favore, vorrei un preventivo.",
+        "Per favore, io vorrei un preventivo."
+      ],
+      "acceptsEs": [
+        "Querría un presupuesto, por favor.",
+        "Yo quisiera un presupuesto, por favor.",
+        "Yo querría un presupuesto, por favor.",
+        "Por favor, quisiera un presupuesto.",
+        "Por favor, yo quisiera un presupuesto."
+      ],
+      "wordIds": ["u06-w01", "u32-w06", "u34-w37"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Vorrei un presupposto, per cortesia.",
+          "noteEs": "Presupposto es «supuesto». El presupuesto de un trabajo es preventivo."
+        }
+      ]
+    },
+    {
+      "id": "u34-p25",
+      "it": "Da ieri non c'è acqua calda.",
+      "es": "Desde ayer no hay agua caliente.",
+      "acceptsIt": ["Non c'è acqua calda da ieri."],
+      "acceptsEs": ["No hay agua caliente desde ayer."],
+      "wordIds": ["u01-w29", "u01-w36", "u04-w06", "u04-w19", "u05-w03", "u26-w01"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Da ieri non c'è acqua caliente.",
+          "noteEs": "«Caliente» se dice caldo: acqua calda."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u34-d",
+    "titleEs": "Llamar al gásfiter",
+    "lines": [
+      {
+        "speaker": "idraulico",
+        "it": "Pronto?",
+        "es": "¿Aló?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno, parlo con l'idraulico? Si è rotto il rubinetto della cucina.",
+        "es": "Buenos días, ¿hablo con el gásfiter? Se echó a perder la llave de la cocina."
+      },
+      {
+        "speaker": "idraulico",
+        "it": "Perde acqua?",
+        "es": "¿Pierde agua?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, molta! C'è acqua anche sul pavimento.",
+        "es": "¡Sí, mucha! También hay agua en el piso."
+      },
+      {
+        "speaker": "idraulico",
+        "it": "Allora bisogna chiudere l'acqua. Vengo domani mattina alle nove, va bene?",
+        "es": "Entonces hay que cortar el agua. Voy mañana en la mañana a las nueve, ¿está bien?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Mi dispiace, alle nove non posso. Sarebbe possibile nel pomeriggio?",
+        "es": "Lo siento, a las nueve no puedo. ¿Sería posible en la tarde?"
+      },
+      {
+        "speaker": "idraulico",
+        "it": "Sì, alle tre. Il Suo indirizzo?",
+        "es": "Sí, a las tres. ¿Su dirección?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Via Roma, dodici, al primo piano.",
+        "es": "Via Roma, doce, en el segundo piso."
+      },
+      {
+        "speaker": "idraulico",
+        "it": "Va bene, a domani!",
+        "es": "Está bien, ¡hasta mañana!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "La ringrazio, arrivederci!",
+        "es": "Le agradezco, ¡hasta luego!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u34-q1",
+        "promptEs": "¿Qué se echó a perder?",
+        "options": ["El calefón", "La llave de la cocina", "La lavadora"],
+        "answer": 1
+      },
+      {
+        "id": "u34-q2",
+        "promptEs": "¿Qué hay que hacer ahora, según el gásfiter?",
+        "options": ["Cortar el agua", "Comprar un repuesto", "Llamar al electricista"],
+        "answer": 0
+      },
+      {
+        "id": "u34-q3",
+        "promptEs": "¿Cuándo va el gásfiter?",
+        "options": ["Mañana a las nueve", "Hoy en la tarde", "Mañana a las tres"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u34-n1",
+      "titleEs": "Si è rotto, non funziona più",
+      "bodyEs": "Cuando algo se rompe o se echa a perder se dice si è rotto, con essere. El participio concuerda con la cosa: si è rotto il tubo, si è rotta la lavatrice, si sono rotti i bicchieri. «Ya no funciona» es non funziona più: non va antes del verbo y più, después. De un aparato malo se dice è guasto o è rotto, con essere y no con stare. Ojo: guasto no es «gasto»; el gasto es la spesa.",
+      "examples": [
+        {
+          "it": "Si è rotta la lampada.",
+          "es": "Se rompió la lámpara."
+        },
+        {
+          "it": "L'ascensore non funziona più.",
+          "es": "El ascensor ya no funciona."
+        },
+        {
+          "it": "Il telefono è guasto.",
+          "es": "El teléfono está malo."
+        }
+      ]
+    },
+    {
+      "id": "u34-n2",
+      "titleEs": "Bisogna y serve",
+      "bodyEs": "Bisogna es «hay que»: va con un infinitivo, sin preposición, y no cambia: bisogna chiudere il gas. Serve es «hace falta» y normalmente va con una cosa; si son varias, servono: serve una vite, servono due viti. Para decir a quién le hace falta se agrega un pronombre, como mi, ti, Le o ci: mi serve un tecnico, «necesito un técnico». Con una cosa normalmente no se usa bisogna: «hace falta un martillo» es serve un martello.",
+      "examples": [
+        {
+          "it": "Bisogna chiamare un tecnico.",
+          "es": "Hay que llamar a un técnico."
+        },
+        {
+          "it": "Mi serve una scala.",
+          "es": "Necesito una escalera."
+        },
+        {
+          "it": "Servono tre chiodi.",
+          "es": "Hacen falta tres clavos."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u34-l1",
+      "kind": "content",
+      "wordIds": [
+        "u34-w01",
+        "u34-w02",
+        "u34-w03",
+        "u34-w04",
+        "u34-w05",
+        "u34-w06",
+        "u34-w07",
+        "u34-w08",
+        "u34-w09",
+        "u34-w10"
+      ],
+      "phraseIds": ["u34-p01", "u34-p02", "u34-p03", "u34-p04", "u34-p05", "u34-p06"],
+      "noteIds": ["u34-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u34-l2",
+      "kind": "content",
+      "wordIds": [
+        "u34-w11",
+        "u34-w12",
+        "u34-w13",
+        "u34-w14",
+        "u34-w15",
+        "u34-w16",
+        "u34-w17",
+        "u34-w18",
+        "u34-w19",
+        "u34-w20"
+      ],
+      "phraseIds": ["u34-p07", "u34-p08", "u34-p09", "u34-p10", "u34-p11", "u34-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u34-l3",
+      "kind": "content",
+      "wordIds": [
+        "u34-w21",
+        "u34-w22",
+        "u34-w23",
+        "u34-w24",
+        "u34-w25",
+        "u34-w26",
+        "u34-w27",
+        "u34-w28",
+        "u34-w29",
+        "u34-w30"
+      ],
+      "phraseIds": ["u34-p13", "u34-p14", "u34-p15", "u34-p16", "u34-p17", "u34-p18"],
+      "noteIds": ["u34-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u34-l4",
+      "kind": "content",
+      "wordIds": [
+        "u34-w31",
+        "u34-w32",
+        "u34-w33",
+        "u34-w34",
+        "u34-w35",
+        "u34-w36",
+        "u34-w37",
+        "u34-w38",
+        "u34-w39",
+        "u34-w40"
+      ],
+      "phraseIds": ["u34-p19", "u34-p20", "u34-p21", "u34-p22", "u34-p23", "u34-p24", "u34-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u34-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u04-w19": ["calda"],
+    "u16-w01": ["ha bisogno di"],
+    "u30-w12": ["rotta"]
+  }
+}

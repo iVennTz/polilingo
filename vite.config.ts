@@ -28,10 +28,11 @@ export default defineConfig({
       injectManifest: {
         // Con `es`, el plugin usa una opción que Vite 8 da por obsoleta y la compilación avisa.
         rollupFormat: 'iife',
-        // Todo lo estático queda guardado en la instalación, salvo lo que guardará la propia página.
-        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2}'],
-        // Las dos últimas son el script de la prueba 3D y Three.js, que solo ella usa (la retira la tarea 4.4).
-        globIgnores: ['audio/**', 'models/**', 'pruebas/**', '**/prueba3d-*', '**/three-*'],
+        // Todo lo estático queda guardado en la instalación, salvo lo que guardará la propia página: de los audios
+        // entran los de la interfaz, y los de cada etapa del curso los baja la app.
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,opus}'],
+        // Three.js sí entra: la Casa se ve en 3D sin internet. La página de la prueba 3D y su script, no.
+        globIgnores: ['audio/s*/**', 'models/**', 'pruebas/**', '**/prueba3d-*'],
       },
       manifest: {
         name: 'Polilingo',
@@ -41,7 +42,7 @@ export default defineConfig({
         orientation: 'portrait',
         start_url: '/polilingo/',
         scope: '/polilingo/',
-        theme_color: token('color-primary'),
+        theme_color: token('color-bg'),
         background_color: token('color-bg'),
         icons: [
           { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },
@@ -51,6 +52,9 @@ export default defineConfig({
       },
     }),
   ],
+  // La Casa pide Three.js recién al dibujarse: preparado desde el inicio, el servidor de desarrollo (y el de las pruebas)
+  // no recarga la página al descubrirlo.
+  optimizeDeps: { include: ['three'] },
   build: {
     // Three.js minificado pasa los 500 kB del aviso por defecto. Va en su propio trozo y solo lo pide quien lo usa.
     chunkSizeWarningLimit: 600,
@@ -60,7 +64,7 @@ export default defineConfig({
         index: resolve(import.meta.dirname, 'index.html'),
         prueba3d: resolve(import.meta.dirname, 'pruebas/3d.html'),
       },
-      // Three.js en un trozo con nombre propio, para dejarlo fuera de la instalación.
+      // Three.js en un trozo con nombre propio: lo pide la Casa al dibujarse, no la app al abrir.
       output: { codeSplitting: { groups: [{ name: 'three', test: /node_modules[\\/]three[\\/]/ }] } },
     },
   },
@@ -79,7 +83,8 @@ export default defineConfig({
             enabled: true,
             headless: true,
             // El Chrome instalado en el computador: no se descarga ningún navegador.
-            provider: playwright({ launchOptions: { channel: 'chrome' } }),
+            // Sin tarjeta gráfica (el servidor de GitHub) dibuja en 3D por software solo si se le permite.
+            provider: playwright({ launchOptions: { channel: 'chrome', args: ['--enable-unsafe-swiftshader'] } }),
             instances: [{ browser: 'chromium' }],
           },
         },

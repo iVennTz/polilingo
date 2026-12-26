@@ -1,0 +1,1322 @@
+{
+  "id": "u16",
+  "stage": 4,
+  "order": 16,
+  "titleEs": "La farmacia",
+  "titleIt": "In farmacia",
+  "situationEs": "Explicas qué te pasa y pides algo.",
+  "words": [
+    {
+      "id": "u16-w01",
+      "it": "ho bisogno di",
+      "es": "necesito",
+      "pos": "expr",
+      "noteId": "u16-n1",
+      "forms": ["ha bisogno della"]
+    },
+    {
+      "id": "u16-w02",
+      "it": "farmacia",
+      "es": "farmacia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w03",
+      "it": "farmacista",
+      "es": "farmacéutico, farmacéutica",
+      "pos": "noun"
+    },
+    {
+      "id": "u16-w04",
+      "it": "medicina",
+      "es": "remedio",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w05",
+      "it": "pastiglia",
+      "es": "pastilla",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["pastiglie"]
+    },
+    {
+      "id": "u16-w06",
+      "it": "sciroppo",
+      "es": "jarabe",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u16-w07",
+      "it": "cerotto",
+      "es": "parche curita",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u16-w08",
+      "it": "crema",
+      "es": "crema",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w09",
+      "it": "ricetta",
+      "es": "receta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w10",
+      "it": "termometro",
+      "es": "termómetro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u16-w11",
+      "it": "malato",
+      "es": "enfermo",
+      "pos": "adj"
+    },
+    {
+      "id": "u16-w12",
+      "it": "male",
+      "es": "mal",
+      "pos": "adv"
+    },
+    {
+      "id": "u16-w13",
+      "it": "dolore",
+      "es": "dolor",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u16-w14",
+      "it": "tosse",
+      "es": "tos",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w15",
+      "it": "raffreddore",
+      "es": "resfrío",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u16-w16",
+      "it": "influenza",
+      "es": "gripe",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w17",
+      "it": "nausea",
+      "es": "náuseas",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w18",
+      "it": "allergia",
+      "es": "alergia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w19",
+      "it": "debole",
+      "es": "débil",
+      "pos": "adj"
+    },
+    {
+      "id": "u16-w20",
+      "it": "da quanto tempo?",
+      "es": "¿desde hace cuánto?",
+      "pos": "expr"
+    },
+    {
+      "id": "u16-w21",
+      "it": "ho mal di testa",
+      "es": "me duele la cabeza",
+      "pos": "expr",
+      "noteId": "u16-n2"
+    },
+    {
+      "id": "u16-w22",
+      "it": "mal di gola",
+      "es": "dolor de garganta",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u16-n2"
+    },
+    {
+      "id": "u16-w23",
+      "it": "mal di pancia",
+      "es": "dolor de guata, dolor de barriga",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u16-n2"
+    },
+    {
+      "id": "u16-w24",
+      "it": "mal di denti",
+      "es": "dolor de muelas",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u16-n2"
+    },
+    {
+      "id": "u16-w25",
+      "it": "ho la febbre",
+      "es": "tengo fiebre",
+      "pos": "expr",
+      "noteId": "u16-n2",
+      "forms": ["ha la febbre"]
+    },
+    {
+      "id": "u16-w26",
+      "it": "mi gira la testa",
+      "es": "me da vueltas la cabeza",
+      "pos": "expr"
+    },
+    {
+      "id": "u16-w27",
+      "it": "antidolorifico",
+      "es": "analgésico",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u16-w28",
+      "it": "ferita",
+      "es": "herida",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w29",
+      "it": "scottatura",
+      "es": "quemadura",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w30",
+      "it": "zanzara",
+      "es": "mosquito, zancudo",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u16-w31",
+      "it": "volta",
+      "es": "vez",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["volte"]
+    },
+    {
+      "id": "u16-w32",
+      "it": "al giorno",
+      "es": "al día",
+      "pos": "expr"
+    },
+    {
+      "id": "u16-w33",
+      "it": "ogni otto ore",
+      "es": "cada ocho horas",
+      "pos": "expr"
+    },
+    {
+      "id": "u16-w34",
+      "it": "goccia",
+      "es": "gota",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["gocce"]
+    },
+    {
+      "id": "u16-w35",
+      "it": "pasto",
+      "es": "comida (almuerzo o cena)",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["pasti"]
+    },
+    {
+      "id": "u16-w36",
+      "it": "a stomaco vuoto",
+      "es": "en ayunas",
+      "pos": "expr"
+    },
+    {
+      "id": "u16-w37",
+      "it": "durante",
+      "es": "durante",
+      "pos": "other"
+    },
+    {
+      "id": "u16-w38",
+      "it": "riposo",
+      "es": "reposo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u16-w39",
+      "it": "guarire",
+      "es": "mejorarse, sanar",
+      "pos": "verb"
+    },
+    {
+      "id": "u16-w40",
+      "it": "attenzione",
+      "es": "cuidado, atención",
+      "pos": "noun",
+      "gender": "f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u16-p01",
+      "it": "Scusi, c'è una farmacia qui vicino?",
+      "es": "Disculpe, ¿hay una farmacia por aquí cerca?",
+      "acceptsIt": [
+        "Scusi, c'è una farmacia vicino a qui?",
+        "Scusi, c'è una farmacia qua vicino?",
+        "Scusi, c'è una farmacia da queste parti?",
+        "Scusi, qui vicino c'è una farmacia?"
+      ],
+      "acceptsEs": [
+        "Disculpe, ¿hay una farmacia aquí cerca?",
+        "Disculpe, ¿hay una farmacia cerca de aquí?",
+        "Disculpe, ¿hay una farmacia cerca?",
+        "Disculpe, ¿hay alguna farmacia por aquí cerca?",
+        "Disculpe, ¿hay alguna farmacia cerca?",
+        "Perdone, ¿hay una farmacia por aquí cerca?",
+        "Perdone, ¿hay una farmacia cerca?",
+        "Disculpe, ¿por aquí cerca hay una farmacia?",
+        "Disculpe, ¿hay una farmacia por acá cerca?",
+        "Disculpe, ¿hay una farmacia acá cerca?",
+        "Disculpe, ¿hay una farmacia cerca de acá?",
+        "Disculpe, ¿hay alguna farmacia por acá cerca?",
+        "Perdone, ¿hay una farmacia por acá cerca?",
+        "Disculpe, ¿por acá cerca hay una farmacia?"
+      ],
+      "wordIds": ["u01-w22", "u01-w29", "u05-w03", "u05-w16", "u09-w11", "u16-w02"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Scusi, c'è una farmacia cerca di qui?",
+          "noteEs": "«Cerca» se dice vicino: qui vicino."
+        }
+      ]
+    },
+    {
+      "id": "u16-p02",
+      "it": "Ho bisogno di un cerotto e di una crema.",
+      "es": "Necesito un parche curita y una crema.",
+      "acceptsIt": [
+        "Io ho bisogno di un cerotto e di una crema.",
+        "Io ho bisogno di una crema e di un cerotto.",
+        "Io ho bisogno di una crema e un cerotto.",
+        "Io ho bisogno di un cerotto e una crema.",
+        "Ho bisogno di una crema e di un cerotto.",
+        "Ho bisogno di una crema e un cerotto.",
+        "Ho bisogno di un cerotto e una crema.",
+        "Mi servono un cerotto e una crema."
+      ],
+      "acceptsEs": [
+        "Yo necesito un parche curita y una crema.",
+        "Yo necesito un parche y una crema.",
+        "Yo necesito una curita y una crema.",
+        "Necesito un parche y una crema.",
+        "Necesito una curita y una crema.",
+        "Yo necesito una crema y un parche curita.",
+        "Necesito una crema y un parche curita.",
+        "Me hacen falta un parche curita y una crema."
+      ],
+      "wordIds": ["u02-w21", "u16-w01", "u16-w07", "u16-w08"],
+      "register": "neutral",
+      "noteId": "u16-n1",
+      "traps": [
+        {
+          "it": "Ho bisogno un cerotto e una crema.",
+          "noteEs": "Ho bisogno pide di: ho bisogno di un cerotto."
+        }
+      ]
+    },
+    {
+      "id": "u16-p03",
+      "it": "Questa medicina è senza ricetta?",
+      "es": "¿Este remedio es sin receta?",
+      "acceptsIt": [
+        "Questo farmaco è senza ricetta?",
+        "Questo medicinale è senza ricetta?",
+        "È senza ricetta questa medicina?"
+      ],
+      "acceptsEs": [
+        "¿Este remedio se vende sin receta?",
+        "¿Este medicamento es sin receta?",
+        "¿Este medicamento se vende sin receta?",
+        "¿Esta medicina es sin receta?",
+        "¿Esta medicina se vende sin receta?",
+        "¿Es sin receta este remedio?",
+        "¿Es sin receta este medicamento?",
+        "¿Es sin receta esta medicina?"
+      ],
+      "wordIds": ["u01-w29", "u02-w05", "u04-w14", "u16-w04", "u16-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Questo medicina è senza ricetta?",
+          "noteEs": "Medicina es femenino, aunque «remedio» sea masculino: questa medicina."
+        }
+      ]
+    },
+    {
+      "id": "u16-p04",
+      "it": "Ho bisogno di un termometro.",
+      "es": "Necesito un termómetro.",
+      "acceptsIt": ["Io ho bisogno di un termometro.", "Mi serve un termometro.", "Mi occorre un termometro."],
+      "acceptsEs": ["Yo necesito un termómetro.", "Me hace falta un termómetro."],
+      "wordIds": ["u02-w21", "u16-w01", "u16-w10"],
+      "register": "neutral",
+      "noteId": "u16-n1",
+      "traps": [
+        {
+          "it": "Necessito un termometro.",
+          "noteEs": "«Necesito» se dice normalmente ho bisogno di."
+        }
+      ]
+    },
+    {
+      "id": "u16-p05",
+      "it": "Chiedo al farmacista uno sciroppo.",
+      "es": "Le pido un jarabe al farmacéutico.",
+      "acceptsIt": [
+        "Io chiedo al farmacista uno sciroppo.",
+        "Io chiedo uno sciroppo al farmacista.",
+        "Chiedo uno sciroppo al farmacista."
+      ],
+      "acceptsEs": [
+        "Yo le pido un jarabe al farmacéutico.",
+        "Yo le pido al farmacéutico un jarabe.",
+        "Yo pido un jarabe al farmacéutico.",
+        "Yo pido al farmacéutico un jarabe.",
+        "Le pido al farmacéutico un jarabe.",
+        "Pido un jarabe al farmacéutico.",
+        "Pido al farmacéutico un jarabe."
+      ],
+      "wordIds": ["u03-w02", "u06-w25", "u16-w03", "u16-w06"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Chiedo al farmacista un sciroppo.",
+          "noteEs": "Ante un masculino con s más otra consonante va uno: uno sciroppo."
+        }
+      ]
+    },
+    {
+      "id": "u16-p06",
+      "it": "Le pastiglie sono nella scatola.",
+      "es": "Las pastillas están en la caja.",
+      "acceptsIt": [
+        "Le pastiglie sono dentro la scatola.",
+        "Le pastiglie sono dentro alla scatola.",
+        "Le compresse sono nella scatola.",
+        "Le pillole sono nella scatola.",
+        "Nella scatola ci sono le pastiglie."
+      ],
+      "acceptsEs": [
+        "Las pastillas están dentro de la caja.",
+        "Las pastillas están adentro de la caja.",
+        "En la caja están las pastillas."
+      ],
+      "wordIds": ["u01-w27", "u07-w06", "u16-w05"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Le pastiglie sono in la scatola.",
+          "noteEs": "En italiano, in + la se junta: nella."
+        }
+      ]
+    },
+    {
+      "id": "u16-p07",
+      "it": "Carlo è malato, ha l'influenza.",
+      "es": "Carlo está enfermo, tiene gripe.",
+      "acceptsIt": [
+        "Carlo è malato, lui ha l'influenza.",
+        "Carlo è ammalato, lui ha l'influenza.",
+        "Carlo è ammalato, ha l'influenza.",
+        "Carlo sta male, ha l'influenza."
+      ],
+      "acceptsEs": [
+        "Carlo está enfermo, él tiene la gripe.",
+        "Carlo está enfermo, él está con gripe.",
+        "Carlo está enfermo, él tiene influenza.",
+        "Carlo está enfermo, tiene la gripe.",
+        "Carlo está enfermo, está con gripe.",
+        "Carlo está enfermo, tiene influenza.",
+        "Carlo está enfermo, él tiene gripe."
+      ],
+      "wordIds": ["u01-w29", "u02-w25", "u16-w11", "u16-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Carlo sta malato, ha l'influenza.",
+          "noteEs": "Con malato se usa essere: è malato."
+        }
+      ]
+    },
+    {
+      "id": "u16-p08",
+      "it": "Non sto male, è solo un raffreddore.",
+      "es": "No estoy mal, es solo un resfrío.",
+      "acceptsIt": [
+        "Io non sto male, è solo un raffreddore.",
+        "Io non sto male, è soltanto un raffreddore.",
+        "Non sto male, è soltanto un raffreddore.",
+        "Non mi sento male, è solo un raffreddore."
+      ],
+      "acceptsEs": [
+        "Yo no estoy mal, es solo un resfrío.",
+        "Yo no estoy mal, es solo un resfriado.",
+        "Yo no estoy mal, solo es un resfrío.",
+        "Yo no estoy mal, solo es un resfriado.",
+        "Yo no estoy mal, es solamente un resfrío.",
+        "Yo no estoy mal, es solamente un resfriado.",
+        "No estoy mal, es solo un resfriado.",
+        "No estoy mal, solo es un resfrío.",
+        "No estoy mal, solo es un resfriado.",
+        "No estoy mal, es solamente un resfrío.",
+        "No estoy mal, es solamente un resfriado.",
+        "No me siento mal, es solo un resfrío."
+      ],
+      "wordIds": ["u01-w17", "u01-w29", "u01-w36", "u04-w40", "u16-w12", "u16-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Non sto malo, è solo un raffreddore.",
+          "noteEs": "«Mal» se dice male, y no cambia."
+        }
+      ]
+    },
+    {
+      "id": "u16-p09",
+      "it": "Da quanto tempo ha la tosse?",
+      "es": "¿Desde hace cuánto tiene tos?",
+      "acceptsIt": [
+        "Lei da quanto tempo ha la tosse?",
+        "Da quanto tempo Lei ha la tosse?",
+        "Da quanto ha la tosse?",
+        "Da quanto tempo ha tosse?",
+        "Da quando ha la tosse?"
+      ],
+      "acceptsEs": [
+        "¿Usted desde hace cuánto tiempo tiene tos?",
+        "¿Usted desde hace cuánto tiene tos?",
+        "¿Desde hace cuánto tiempo tiene tos?",
+        "¿Desde hace cuánto tiene usted tos?",
+        "¿Desde hace cuánto está con tos?",
+        "¿Usted hace cuánto tiempo que tiene tos?",
+        "¿Usted hace cuánto tiempo tiene tos?",
+        "¿Usted hace cuánto que tiene tos?",
+        "¿Usted hace cuánto tiene tos?",
+        "¿Hace cuánto tiempo que tiene tos?",
+        "¿Hace cuánto tiempo tiene tos?",
+        "¿Hace cuánto que tiene tos?",
+        "¿Hace cuánto tiene tos?",
+        "¿Usted desde cuándo tiene tos?",
+        "¿Desde cuándo tiene tos?",
+        "¿Ud. desde hace cuánto tiempo tiene tos?",
+        "¿Ud. desde hace cuánto tiene tos?",
+        "¿Desde hace cuánto tiene Ud. tos?",
+        "¿Ud. hace cuánto tiempo que tiene tos?",
+        "¿Ud. hace cuánto tiempo tiene tos?",
+        "¿Ud. hace cuánto que tiene tos?",
+        "¿Ud. hace cuánto tiene tos?",
+        "¿Ud. desde cuándo tiene tos?"
+      ],
+      "wordIds": ["u02-w25", "u04-w32", "u16-w14", "u16-w20"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Fa quanto tempo ha la tosse?",
+          "noteEs": "Para algo que todavía sigue se usa da: da quanto tempo."
+        }
+      ]
+    },
+    {
+      "id": "u16-p10",
+      "it": "Ho la nausea e sono debole.",
+      "es": "Tengo náuseas y estoy débil.",
+      "acceptsIt": [
+        "Io ho la nausea e sono debole.",
+        "Io ho la nausea e mi sento debole.",
+        "Io ho nausea e sono debole.",
+        "Io ho nausea e mi sento debole.",
+        "Ho la nausea e mi sento debole.",
+        "Ho nausea e sono debole.",
+        "Ho nausea e mi sento debole.",
+        "Sono debole e ho la nausea."
+      ],
+      "acceptsEs": [
+        "Yo tengo náuseas y estoy débil.",
+        "Yo tengo náuseas y me siento débil.",
+        "Tengo náuseas y me siento débil.",
+        "Estoy débil y tengo náuseas.",
+        "Estoy con náuseas y débil."
+      ],
+      "wordIds": ["u01-w27", "u02-w21", "u16-w17", "u16-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ho la nausea e sto debole.",
+          "noteEs": "Con debole se usa essere: sono debole."
+        }
+      ]
+    },
+    {
+      "id": "u16-p11",
+      "it": "Ho un dolore qui, da due giorni.",
+      "es": "Tengo un dolor aquí, desde hace dos días.",
+      "acceptsIt": [
+        "Io ho un dolore qui, da due giorni.",
+        "Io ho un dolore qui, da 2 giorni.",
+        "Ho un dolore qui, da 2 giorni.",
+        "Ho un dolore qua, da due giorni.",
+        "Ho un dolore qua, da 2 giorni.",
+        "Ho male qui, da due giorni.",
+        "Ho male qui, da 2 giorni.",
+        "Mi fa male qui, da due giorni.",
+        "Mi fa male qui, da 2 giorni.",
+        "Da due giorni ho un dolore qui.",
+        "Da 2 giorni ho un dolore qui."
+      ],
+      "acceptsEs": [
+        "Yo tengo un dolor aquí, desde hace dos días.",
+        "Yo tengo un dolor aquí, desde hace 2 días.",
+        "Yo tengo un dolor aquí, hace dos días.",
+        "Yo tengo un dolor aquí, hace 2 días.",
+        "Tengo un dolor aquí, desde hace 2 días.",
+        "Tengo un dolor aquí, hace dos días.",
+        "Tengo un dolor aquí, hace 2 días.",
+        "Me duele aquí, desde hace dos días.",
+        "Me duele aquí, desde hace 2 días.",
+        "Me duele aquí, hace dos días.",
+        "Me duele aquí, hace 2 días.",
+        "Desde hace dos días tengo un dolor aquí.",
+        "Hace dos días que tengo un dolor aquí.",
+        "Hace 2 días que tengo un dolor aquí.",
+        "Desde hace 2 días tengo un dolor aquí.",
+        "Tengo un dolor acá, desde hace dos días.",
+        "Yo tengo un dolor acá, desde hace dos días.",
+        "Yo tengo un dolor acá, desde hace 2 días.",
+        "Yo tengo un dolor acá, hace dos días.",
+        "Yo tengo un dolor acá, hace 2 días.",
+        "Tengo un dolor acá, desde hace 2 días.",
+        "Tengo un dolor acá, hace dos días.",
+        "Tengo un dolor acá, hace 2 días.",
+        "Me duele acá, desde hace dos días.",
+        "Me duele acá, desde hace 2 días.",
+        "Me duele acá, hace dos días.",
+        "Me duele acá, hace 2 días.",
+        "Desde hace dos días tengo un dolor acá.",
+        "Hace dos días que tengo un dolor acá.",
+        "Hace 2 días que tengo un dolor acá.",
+        "Desde hace 2 días tengo un dolor acá."
+      ],
+      "wordIds": ["u02-w21", "u03-w03", "u03-w23", "u05-w16", "u16-w13"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ho un dolore qui, fa due giorni.",
+          "noteEs": "Para algo que todavía sigue se usa da: da due giorni."
+        }
+      ]
+    },
+    {
+      "id": "u16-p12",
+      "it": "È un raffreddore o un'allergia?",
+      "es": "¿Es un resfrío o una alergia?",
+      "acceptsIt": ["È un'allergia o un raffreddore?", "È raffreddore o allergia?", "È allergia o raffreddore?"],
+      "acceptsEs": [
+        "¿Es una alergia o un resfrío?",
+        "¿Es una alergia o un resfriado?",
+        "¿Es un resfriado o una alergia?",
+        "¿Es resfrío o alergia?",
+        "¿Es alergia o resfrío?"
+      ],
+      "wordIds": ["u01-w29", "u16-w15", "u16-w18"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "È uno raffreddore o un'allergia?",
+          "noteEs": "Uno va solo ante masculinos con z, s más consonante y pocos casos más: un raffreddore."
+        }
+      ]
+    },
+    {
+      "id": "u16-p13",
+      "it": "Ho mal di testa e ho la febbre.",
+      "es": "Me duele la cabeza y tengo fiebre.",
+      "acceptsIt": [
+        "Io ho mal di testa e ho la febbre.",
+        "Io ho mal di testa e ho febbre.",
+        "Io ho mal di testa e la febbre.",
+        "Io ho mal di testa e febbre.",
+        "Ho mal di testa e ho febbre.",
+        "Ho mal di testa e la febbre.",
+        "Ho mal di testa e febbre.",
+        "Ho la febbre e ho mal di testa.",
+        "Ho la febbre e mal di testa.",
+        "Mi fa male la testa e ho la febbre."
+      ],
+      "acceptsEs": [
+        "Me duele la cabeza y estoy con fiebre.",
+        "A mí me duele la cabeza y tengo fiebre.",
+        "Yo tengo dolor de cabeza y tengo fiebre.",
+        "Yo tengo dolor de cabeza y fiebre.",
+        "Tengo dolor de cabeza y tengo fiebre.",
+        "Tengo dolor de cabeza y fiebre.",
+        "Tengo fiebre y me duele la cabeza."
+      ],
+      "wordIds": ["u02-w21", "u16-w21", "u16-w25"],
+      "register": "neutral",
+      "noteId": "u16-n2",
+      "traps": [
+        {
+          "it": "Ho male di testa e ho la febbre.",
+          "noteEs": "En esta expresión, male pierde la e: mal di testa."
+        }
+      ]
+    },
+    {
+      "id": "u16-p14",
+      "it": "Mi gira la testa, ho bisogno di acqua.",
+      "es": "Me da vueltas la cabeza, necesito agua.",
+      "acceptsIt": [
+        "Mi gira la testa, io ho bisogno di acqua.",
+        "Mi gira la testa, io ho bisogno d'acqua.",
+        "Mi gira la testa, io ho bisogno di un po' d'acqua.",
+        "Mi gira la testa, ho bisogno d'acqua.",
+        "Mi gira la testa, ho bisogno di un po' d'acqua.",
+        "La testa mi gira, ho bisogno di acqua."
+      ],
+      "acceptsEs": [
+        "Me da vueltas la cabeza, yo necesito agua.",
+        "Me da vueltas la cabeza, yo necesito un poco de agua.",
+        "Me da vueltas la cabeza, necesito un poco de agua.",
+        "La cabeza me da vueltas, necesito agua.",
+        "Estoy mareada, necesito agua.",
+        "Estoy mareado, necesito agua.",
+        "Ando mareada, necesito agua.",
+        "Ando mareado, necesito agua."
+      ],
+      "wordIds": ["u02-w21", "u04-w06", "u09-w07", "u16-w01", "u16-w26"],
+      "register": "neutral",
+      "noteId": "u16-n1",
+      "traps": [
+        {
+          "it": "Me gira la testa, ho bisogno di acqua.",
+          "noteEs": "«Me», delante del verbo, se dice mi: mi gira la testa."
+        }
+      ]
+    },
+    {
+      "id": "u16-p15",
+      "it": "Per il mal di gola prendo lo sciroppo.",
+      "es": "Para el dolor de garganta tomo jarabe.",
+      "acceptsIt": [
+        "Per il mal di gola io prendo lo sciroppo.",
+        "Per il mal di gola io prendo uno sciroppo.",
+        "Per il mal di gola prendo uno sciroppo.",
+        "Contro il mal di gola io prendo lo sciroppo.",
+        "Contro il mal di gola io prendo uno sciroppo.",
+        "Contro il mal di gola prendo lo sciroppo.",
+        "Contro il mal di gola prendo uno sciroppo.",
+        "Io prendo lo sciroppo per il mal di gola.",
+        "Prendo lo sciroppo per il mal di gola.",
+        "Io per il mal di gola prendo lo sciroppo."
+      ],
+      "acceptsEs": [
+        "Para el dolor de garganta yo tomo jarabe.",
+        "Para el dolor de garganta yo tomo el jarabe.",
+        "Para el dolor de garganta yo tomo un jarabe.",
+        "Para el dolor de garganta yo me tomo jarabe.",
+        "Para el dolor de garganta yo me tomo el jarabe.",
+        "Para el dolor de garganta yo me tomo un jarabe.",
+        "Para el dolor de garganta tomo el jarabe.",
+        "Para el dolor de garganta tomo un jarabe.",
+        "Para el dolor de garganta me tomo jarabe.",
+        "Para el dolor de garganta me tomo el jarabe.",
+        "Para el dolor de garganta me tomo un jarabe.",
+        "Yo tomo jarabe para el dolor de garganta.",
+        "Yo tomo el jarabe para el dolor de garganta.",
+        "Yo tomo un jarabe para el dolor de garganta.",
+        "Tomo jarabe para el dolor de garganta.",
+        "Tomo el jarabe para el dolor de garganta.",
+        "Tomo un jarabe para el dolor de garganta.",
+        "Yo para el dolor de garganta tomo jarabe."
+      ],
+      "wordIds": ["u04-w24", "u16-w06", "u16-w22"],
+      "register": "neutral",
+      "noteId": "u16-n2",
+      "traps": [
+        {
+          "it": "Per il mal di gola prendo il sciroppo.",
+          "noteEs": "Ante un masculino con s más otra consonante, el artículo es lo: lo sciroppo."
+        }
+      ]
+    },
+    {
+      "id": "u16-p16",
+      "it": "Ho mal di denti, vorrei un antidolorifico.",
+      "es": "Me duelen las muelas, quisiera un analgésico.",
+      "acceptsIt": [
+        "Io ho il mal di denti, vorrei un antidolorifico.",
+        "Io ho mal di denti, vorrei un antidolorifico.",
+        "Ho il mal di denti, vorrei un antidolorifico.",
+        "Ho mal di denti, io vorrei un antidolorifico.",
+        "Mi fanno male i denti, vorrei un antidolorifico.",
+        "Mi fa male un dente, vorrei un antidolorifico."
+      ],
+      "acceptsEs": [
+        "Me duelen las muelas, me gustaría un analgésico.",
+        "Me duele una muela, quisiera un analgésico.",
+        "Me duele una muela, me gustaría un analgésico.",
+        "Me duelen los dientes, quisiera un analgésico.",
+        "Me duelen los dientes, me gustaría un analgésico.",
+        "Yo tengo dolor de muelas, quisiera un analgésico.",
+        "Yo tengo dolor de muelas, me gustaría un analgésico.",
+        "Tengo dolor de muelas, quisiera un analgésico.",
+        "Tengo dolor de muelas, me gustaría un analgésico.",
+        "Me duelen las muelas, yo quisiera un analgésico.",
+        "Me duelen las muelas, quisiera un calmante."
+      ],
+      "wordIds": ["u02-w21", "u06-w01", "u16-w24", "u16-w27"],
+      "register": "neutral",
+      "noteId": "u16-n2",
+      "traps": [
+        {
+          "it": "Ho mal dei denti, vorrei un antidolorifico.",
+          "noteEs": "La expresión va con di solo, sin artículo: mal di denti."
+        }
+      ]
+    },
+    {
+      "id": "u16-p17",
+      "it": "Questa crema è per la scottatura o per la ferita?",
+      "es": "¿Esta crema es para la quemadura o para la herida?",
+      "acceptsIt": [
+        "Questa crema è per la ferita o per la scottatura?",
+        "Questa crema è per la ferita o la scottatura?",
+        "Questa crema è per la scottatura o la ferita?",
+        "È per la scottatura o per la ferita questa crema?"
+      ],
+      "acceptsEs": [
+        "¿Esta crema es para la quemadura o la herida?",
+        "¿Esta crema sirve para la quemadura o para la herida?",
+        "¿Esta crema sirve para la quemadura o la herida?",
+        "¿Esta crema es para la herida o para la quemadura?",
+        "¿Esta crema es para la herida o la quemadura?",
+        "¿Es para la quemadura o para la herida esta crema?"
+      ],
+      "wordIds": ["u01-w29", "u02-w05", "u16-w08", "u16-w28", "u16-w29"],
+      "register": "neutral"
+    },
+    {
+      "id": "u16-p18",
+      "it": "C'è una zanzara in camera!",
+      "es": "¡Hay un zancudo en el dormitorio!",
+      "acceptsIt": [
+        "C'è una zanzara nella camera!",
+        "C'è una zanzara in camera da letto!",
+        "C'è una zanzara nella stanza!",
+        "In camera c'è una zanzara!",
+        "Nella camera c'è una zanzara!"
+      ],
+      "acceptsEs": [
+        "¡Hay un mosquito en el dormitorio!",
+        "¡Hay un mosquito en la pieza!",
+        "¡Hay un mosquito en la habitación!",
+        "¡Hay un zancudo en la pieza!",
+        "¡Hay un zancudo en la habitación!",
+        "¡En el dormitorio hay un zancudo!",
+        "¡En la pieza hay un zancudo!",
+        "¡En el dormitorio hay un mosquito!"
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u05-w07", "u16-w30"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è un zanzara in camera!",
+          "noteEs": "Zanzara es femenino: una zanzara."
+        }
+      ]
+    },
+    {
+      "id": "u16-p19",
+      "it": "Deve prendere lo sciroppo due volte al giorno.",
+      "es": "Tiene que tomar el jarabe dos veces al día.",
+      "acceptsIt": [
+        "Lei deve prendere lo sciroppo due volte al giorno.",
+        "Lei deve prendere lo sciroppo 2 volte al giorno.",
+        "Deve prendere lo sciroppo 2 volte al giorno.",
+        "Due volte al giorno deve prendere lo sciroppo.",
+        "2 volte al giorno deve prendere lo sciroppo."
+      ],
+      "acceptsEs": [
+        "Usted tiene que tomar el jarabe dos veces al día.",
+        "Usted tiene que tomar el jarabe 2 veces al día.",
+        "Usted tiene que tomarse el jarabe dos veces al día.",
+        "Usted tiene que tomarse el jarabe 2 veces al día.",
+        "Usted debe tomar el jarabe dos veces al día.",
+        "Usted debe tomar el jarabe 2 veces al día.",
+        "Usted debe tomarse el jarabe dos veces al día.",
+        "Usted debe tomarse el jarabe 2 veces al día.",
+        "Tiene que tomar el jarabe 2 veces al día.",
+        "Tiene que tomarse el jarabe dos veces al día.",
+        "Tiene que tomarse el jarabe 2 veces al día.",
+        "Debe tomar el jarabe dos veces al día.",
+        "Debe tomar el jarabe 2 veces al día.",
+        "Debe tomarse el jarabe dos veces al día.",
+        "Debe tomarse el jarabe 2 veces al día.",
+        "Tiene que tomar el jarabe dos veces por día.",
+        "Tiene que tomar el jarabe 2 veces por día.",
+        "Ud. tiene que tomar el jarabe dos veces al día.",
+        "Ud. tiene que tomar el jarabe 2 veces al día.",
+        "Ud. tiene que tomarse el jarabe dos veces al día.",
+        "Ud. tiene que tomarse el jarabe 2 veces al día.",
+        "Ud. debe tomar el jarabe dos veces al día.",
+        "Ud. debe tomar el jarabe 2 veces al día.",
+        "Ud. debe tomarse el jarabe dos veces al día.",
+        "Ud. debe tomarse el jarabe 2 veces al día."
+      ],
+      "wordIds": ["u03-w03", "u03-w23", "u04-w24", "u14-w03", "u16-w06", "u16-w31", "u16-w32"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Deve prendere lo sciroppo due volta al giorno.",
+          "noteEs": "Son dos, así que va en plural: due volte."
+        }
+      ]
+    },
+    {
+      "id": "u16-p20",
+      "it": "Una volta al giorno, a stomaco vuoto.",
+      "es": "Una vez al día, en ayunas.",
+      "acceptsIt": [
+        "Una volta al giorno, a digiuno.",
+        "1 volta al giorno, a stomaco vuoto.",
+        "1 volta al giorno, a digiuno.",
+        "A stomaco vuoto, una volta al giorno.",
+        "A stomaco vuoto, 1 volta al giorno."
+      ],
+      "acceptsEs": [
+        "Una vez al día, con el estómago vacío.",
+        "1 vez al día, en ayunas.",
+        "1 vez al día, con el estómago vacío.",
+        "Una vez por día, en ayunas.",
+        "1 vez por día, en ayunas.",
+        "En ayunas, una vez al día.",
+        "En ayunas, 1 vez al día."
+      ],
+      "wordIds": ["u03-w23", "u16-w31", "u16-w32", "u16-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Una volta al giorno, in stomaco vuoto.",
+          "noteEs": "La expresión va con a: a stomaco vuoto."
+        }
+      ]
+    },
+    {
+      "id": "u16-p21",
+      "it": "Quindici gocce ogni otto ore.",
+      "es": "Quince gotas cada ocho horas.",
+      "acceptsIt": [
+        "Quindici gocce ogni 8 ore.",
+        "15 gocce ogni otto ore.",
+        "15 gocce ogni 8 ore.",
+        "Ogni otto ore, quindici gocce.",
+        "Ogni otto ore, 15 gocce.",
+        "Ogni 8 ore, quindici gocce.",
+        "Ogni 8 ore, 15 gocce."
+      ],
+      "acceptsEs": [
+        "Quince gotas cada 8 horas.",
+        "15 gotas cada ocho horas.",
+        "15 gotas cada 8 horas.",
+        "Cada ocho horas, quince gotas.",
+        "Cada ocho horas, 15 gotas.",
+        "Cada 8 horas, quince gotas.",
+        "Cada 8 horas, 15 gotas."
+      ],
+      "wordIds": ["u03-w09", "u10-w28", "u10-w29", "u16-w33", "u16-w34"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Quindici goccia ogni otto ore.",
+          "noteEs": "Son varias, así que va en plural: gocce."
+        }
+      ]
+    },
+    {
+      "id": "u16-p22",
+      "it": "Prendo la medicina durante il pasto.",
+      "es": "Tomo el remedio durante la comida.",
+      "acceptsIt": [
+        "Io prendo la medicina durante il pasto.",
+        "Io prendo la medicina durante i pasti.",
+        "Prendo la medicina durante i pasti.",
+        "Durante il pasto io prendo la medicina.",
+        "Durante il pasto prendo la medicina.",
+        "Prendo il farmaco durante il pasto.",
+        "Io prendo il farmaco durante il pasto.",
+        "Prendo il medicinale durante il pasto.",
+        "Io prendo il medicinale durante il pasto."
+      ],
+      "acceptsEs": [
+        "Yo tomo el remedio durante la comida.",
+        "Yo tomo el medicamento durante la comida.",
+        "Yo tomo la medicina durante la comida.",
+        "Tomo el medicamento durante la comida.",
+        "Tomo la medicina durante la comida.",
+        "Yo me tomo el remedio durante la comida.",
+        "Me tomo el remedio durante la comida.",
+        "Yo tomo el remedio con la comida.",
+        "Tomo el remedio con la comida.",
+        "Yo tomo el remedio durante las comidas.",
+        "Tomo el remedio durante las comidas.",
+        "Durante la comida yo tomo el remedio.",
+        "Durante la comida tomo el remedio."
+      ],
+      "wordIds": ["u04-w24", "u16-w04", "u16-w35", "u16-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Prendo la medicina durante del pasto.",
+          "noteEs": "Durante va directo, sin di: durante il pasto."
+        }
+      ]
+    },
+    {
+      "id": "u16-p23",
+      "it": "Per guarire ho bisogno di riposo.",
+      "es": "Para mejorarme necesito reposo.",
+      "acceptsIt": [
+        "Per guarire io ho bisogno di riposo.",
+        "Per guarire io ho bisogno di riposare.",
+        "Per guarire ho bisogno di riposare.",
+        "Io ho bisogno di riposo per guarire.",
+        "Ho bisogno di riposo per guarire.",
+        "Io per guarire ho bisogno di riposo."
+      ],
+      "acceptsEs": [
+        "Para sanar necesito reposo.",
+        "Para recuperarme necesito reposo.",
+        "Para mejorar necesito reposo.",
+        "Para mejorarme necesito descanso.",
+        "Para mejorarme necesito descansar.",
+        "Para mejorarme yo necesito reposo.",
+        "Yo necesito reposo para mejorarme.",
+        "Yo necesito reposo para sanar.",
+        "Necesito reposo para mejorarme.",
+        "Necesito reposo para sanar.",
+        "Yo para mejorarme necesito reposo."
+      ],
+      "wordIds": ["u02-w21", "u16-w01", "u16-w38", "u16-w39"],
+      "register": "neutral",
+      "noteId": "u16-n1",
+      "traps": [
+        {
+          "it": "Per guarire ho bisogno riposo.",
+          "noteEs": "Ho bisogno pide di: ho bisogno di riposo."
+        }
+      ]
+    },
+    {
+      "id": "u16-p24",
+      "it": "Attenzione, solo una goccia!",
+      "es": "¡Cuidado, solo una gota!",
+      "acceptsIt": [
+        "Attenzione, solo 1 goccia!",
+        "Attenzione, soltanto una goccia!",
+        "Attenzione, soltanto 1 goccia!",
+        "Attenzione, una sola goccia!",
+        "Attenzione, una goccia sola!"
+      ],
+      "acceptsEs": [
+        "¡Cuidado, solo 1 gota!",
+        "¡Atención, solo una gota!",
+        "¡Atención, solo 1 gota!",
+        "¡Ojo, solo una gota!",
+        "¡Ojo, solo 1 gota!",
+        "¡Cuidado, solamente una gota!",
+        "¡Cuidado, una sola gota!",
+        "¡Cuidado, solamente 1 gota!",
+        "¡Atención, solamente una gota!",
+        "¡Atención, una sola gota!",
+        "¡Atención, solamente 1 gota!"
+      ],
+      "wordIds": ["u04-w40", "u16-w34", "u16-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Attenzione, solo una gocia!",
+          "noteEs": "Goccia lleva dos c."
+        }
+      ]
+    },
+    {
+      "id": "u16-p25",
+      "it": "Devo prendere le gocce anche domani?",
+      "es": "¿Tengo que tomar las gotas también mañana?",
+      "acceptsIt": [
+        "Io devo prendere le gocce anche domani?",
+        "Io devo prendere le gocce pure domani?",
+        "Devo prendere le gocce pure domani?",
+        "Anche domani io devo prendere le gocce?",
+        "Anche domani devo prendere le gocce?"
+      ],
+      "acceptsEs": [
+        "¿Yo tengo que tomar las gotas también mañana?",
+        "¿Yo debo tomar las gotas también mañana?",
+        "¿Debo tomar las gotas también mañana?",
+        "¿Yo tengo que tomarme las gotas también mañana?",
+        "¿Tengo que tomarme las gotas también mañana?",
+        "¿También mañana tengo que tomar las gotas?",
+        "¿También mañana debo tomar las gotas?",
+        "¿Mañana también tengo que tomar las gotas?",
+        "¿Mañana también debo tomar las gotas?",
+        "¿Tengo que tomar las gotas mañana también?"
+      ],
+      "wordIds": ["u02-w11", "u03-w29", "u04-w24", "u14-w03", "u16-w34"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo prendere le goccie anche domani?",
+          "noteEs": "En plural, goccia pierde la i: gocce."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u16-d",
+    "titleEs": "Tos y dolor de garganta",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno. Ho la tosse e mal di gola.",
+        "es": "Buenos días. Tengo tos y dolor de garganta."
+      },
+      {
+        "speaker": "farmacista",
+        "it": "Da quanto tempo, signora?",
+        "es": "¿Desde hace cuánto, señora?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Da tre giorni.",
+        "es": "Desde hace tres días."
+      },
+      {
+        "speaker": "farmacista",
+        "it": "Ha anche la febbre?",
+        "es": "¿También tiene fiebre?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "No, ma sono molto stanca.",
+        "es": "No, pero estoy muy cansada."
+      },
+      {
+        "speaker": "farmacista",
+        "it": "Ecco uno sciroppo. Deve prendere un cucchiaio tre volte al giorno, dopo i pasti.",
+        "es": "Aquí tiene un jarabe. Tiene que tomar una cucharada tres veces al día, después de las comidas."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene. Per quanto tempo?",
+        "es": "Está bien. ¿Por cuánto tiempo?"
+      },
+      {
+        "speaker": "farmacista",
+        "it": "Per cinque giorni. Ma se Le viene la febbre, deve chiamare il medico.",
+        "es": "Por cinco días. Pero si le da fiebre, tiene que llamar al médico."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Certo. Quanto costa?",
+        "es": "Por supuesto. ¿Cuánto cuesta?"
+      },
+      {
+        "speaker": "farmacista",
+        "it": "Nove euro. E molto riposo, signora!",
+        "es": "Nueve euros. ¡Y mucho reposo, señora!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u16-q1",
+        "promptEs": "¿Desde hace cuánto tiene tos Elena?",
+        "options": ["Desde hace dos días", "Desde hace tres días", "Desde hace cinco días"],
+        "answer": 1
+      },
+      {
+        "id": "u16-q2",
+        "promptEs": "¿Cuándo tiene que tomar el jarabe?",
+        "options": ["En ayunas", "Antes de dormir", "Después de las comidas"],
+        "answer": 2
+      },
+      {
+        "id": "u16-q3",
+        "promptEs": "¿Qué tiene que hacer si le da fiebre?",
+        "options": ["Llamar al médico", "Tomar más jarabe", "Volver a la farmacia"],
+        "answer": 0
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u16-n1",
+      "titleEs": "Ho bisogno di",
+      "bodyEs": "«Necesito» se dice ho bisogno di: es como decir «tengo necesidad de». El verbo avere cambia con la persona, y bisogno queda igual: ho bisogno, hai bisogno, ha bisogno. El di no se quita: ho bisogno di un cerotto. Si después viene un artículo como il o la, di se junta con él: ho bisogno della ricetta. También sirve ante un infinitivo: ho bisogno di dormire.",
+      "examples": [
+        {
+          "it": "Ho bisogno di un antidolorifico.",
+          "es": "Necesito un analgésico."
+        },
+        {
+          "it": "Ha bisogno della ricetta?",
+          "es": "¿Necesita la receta?"
+        },
+        {
+          "it": "Ho bisogno di dormire.",
+          "es": "Necesito dormir."
+        }
+      ]
+    },
+    {
+      "id": "u16-n2",
+      "titleEs": "Ho mal di testa, ho la febbre",
+      "bodyEs": "Para decir qué te pasa se usa muchas veces avere, como nuestro «tener». Tras mal di va directo la parte del cuerpo, sin artículo: ho mal di testa, ho mal di gola, ho mal di denti. En cambio, la fiebre, la tos y la gripe llevan normalmente artículo: ho la febbre, ho la tosse, ho l'influenza, aunque en español digamos «tengo fiebre». Con Lei: ha la febbre?, «¿tiene fiebre?».",
+      "examples": [
+        {
+          "it": "Ho mal di pancia.",
+          "es": "Me duele la guata."
+        },
+        {
+          "it": "Ha la febbre?",
+          "es": "¿Tiene fiebre?"
+        },
+        {
+          "it": "Ho la tosse e il raffreddore.",
+          "es": "Tengo tos y estoy con resfrío."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u16-l1",
+      "kind": "content",
+      "wordIds": [
+        "u16-w01",
+        "u16-w02",
+        "u16-w03",
+        "u16-w04",
+        "u16-w05",
+        "u16-w06",
+        "u16-w07",
+        "u16-w08",
+        "u16-w09",
+        "u16-w10"
+      ],
+      "phraseIds": ["u16-p01", "u16-p02", "u16-p03", "u16-p04", "u16-p05", "u16-p06"],
+      "noteIds": ["u16-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u16-l2",
+      "kind": "content",
+      "wordIds": [
+        "u16-w11",
+        "u16-w12",
+        "u16-w13",
+        "u16-w14",
+        "u16-w15",
+        "u16-w16",
+        "u16-w17",
+        "u16-w18",
+        "u16-w19",
+        "u16-w20"
+      ],
+      "phraseIds": ["u16-p07", "u16-p08", "u16-p09", "u16-p10", "u16-p11", "u16-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u16-l3",
+      "kind": "content",
+      "wordIds": [
+        "u16-w21",
+        "u16-w22",
+        "u16-w23",
+        "u16-w24",
+        "u16-w25",
+        "u16-w26",
+        "u16-w27",
+        "u16-w28",
+        "u16-w29",
+        "u16-w30"
+      ],
+      "phraseIds": ["u16-p13", "u16-p14", "u16-p15", "u16-p16", "u16-p17", "u16-p18"],
+      "noteIds": ["u16-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u16-l4",
+      "kind": "content",
+      "wordIds": [
+        "u16-w31",
+        "u16-w32",
+        "u16-w33",
+        "u16-w34",
+        "u16-w35",
+        "u16-w36",
+        "u16-w37",
+        "u16-w38",
+        "u16-w39",
+        "u16-w40"
+      ],
+      "phraseIds": ["u16-p19", "u16-p20", "u16-p21", "u16-p22", "u16-p23", "u16-p24", "u16-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u16-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u03-w23": ["giorni"],
+    "u14-w03": ["deve"]
+  }
+}

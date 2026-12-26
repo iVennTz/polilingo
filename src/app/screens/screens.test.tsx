@@ -8,7 +8,7 @@ import { current, startSession } from '../../engine/session';
 import type { ItemMemory } from '../../engine/srs';
 import { BACKUP_MIME, backupFileName, exportBackup, importBackup } from '../../storage/backup';
 import { memoryStore, openStore, type Store } from '../../storage/db';
-import { initialState, type AppState } from '../../storage/state';
+import { CURRENT_SCHEMA_VERSION, initialState, type AppState } from '../../storage/state';
 import { play, playFirstLesson, testContent } from '../../test/helpers';
 import { fakeStore, onboarded, renderApp } from '../../test/render';
 import { reduce, REVIEW_ID } from '../reducer';
@@ -19,6 +19,7 @@ const today = dayKey(new Date());
 const ME: Route = { name: 'me' };
 const REMINDER = 'Guarda un respaldo de tu avance.';
 const done = (): AppState => onboarded(playFirstLesson()); // una lección hecha el 2026-12-21, sin respaldo
+const version = (n: number) => `"schemaVersion":${n}`; // como va escrita en un respaldo
 
 // Memoria con ítems que vencen hoy. Sin escuchar ni hablar, para que el repaso traiga solo leer y escribir
 const due = (itemId: string): ItemMemory => ({
@@ -114,9 +115,9 @@ test('si todo quedó omitido, el resultado no muestra aciertos', async () => {
   await expect.element(screen.getByText('Lección terminada')).toBeVisible();
   await expect.element(screen.getByText(/^\d+ de \d+$/)).not.toBeInTheDocument();
 });
-test('sin un resultado guardado, la ruta de resultado lleva a Aprender', async () => {
+test('sin un resultado guardado, la ruta de resultado lleva a la Casa', async () => {
   const { screen } = await renderApp({ route: { name: 'result' } }); // el estado por defecto trae lastResult: null
-  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'home' });
   await expect.element(screen.getByText('Lección terminada')).not.toBeInTheDocument();
 });
 test('el repaso no aparece con menos de cuatro vencidos', async () => {
@@ -382,7 +383,10 @@ test('los interruptores de escuchar y de hablar apagan y vuelven a encender, y s
   }
 });
 test('un archivo ajeno o de una versión más nueva dice por qué y no cambia nada', async () => {
-  const newer = exportBackup(done(), new Date()).replace('"schemaVersion":1', '"schemaVersion":2');
+  const newer = exportBackup(done(), new Date()).replace(
+    version(CURRENT_SCHEMA_VERSION),
+    version(CURRENT_SCHEMA_VERSION + 1),
+  );
   const { screen, state } = await renderApp({ route: ME });
   const before = state();
   for (const [text, message] of [
@@ -449,7 +453,7 @@ test('entrar al repaso sin vencidos o con una lección guardada lleva a Aprender
   }
 });
 test('terminado un repaso, ni "Seguir" ni "atrás" dejan una entrada que empiece otro', async () => {
-  for (let i = 0; i < 3; i++) history.pushState(null, '', '#/'); // para que los "atrás" no salgan del historial propio
+  for (let i = 0; i < 3; i++) history.pushState(null, '', '#/aprender'); // para que los "atrás" no salgan del historial propio
   // Siete vencidos y un repaso de un ejercicio: al terminarlo quedan de sobra para que una entrada vieja arme otro.
   const choose: Exercise = {
     kind: 'choose',
@@ -470,7 +474,7 @@ test('terminado un repaso, ni "Seguir" ni "atrás" dejan una entrada que empiece
   await screen.getByRole('button', { name: 'Continuar' }).click();
   await expect.element(screen.getByRole('button', { name: 'Otro repaso' })).toBeVisible();
   await screen.getByRole('button', { name: 'Seguir' }).click();
-  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'home' });
   // Con las salidas reemplazando la entrada, ni el resultado ni el repaso quedan atrás.
   for (let i = 0; i < 2; i++) {
     const moved = new Promise((resolve) => window.addEventListener('popstate', resolve, { once: true }));
@@ -707,4 +711,10 @@ test('recuperar lo apartado dice lo mismo antes de reemplazar', async () => {
   const { screen } = await renderApp({ store, state: withLessons(5), route: ME });
   await button(screen, 'Recuperarlo').click();
   await expect.element(screen.getByText(replaces('Trae 3 lecciones y ahora tienes 5.'), { exact: true })).toBeVisible();
+});
+
+test('con una etapa saltada y ninguna lección también se puede guardar un respaldo', async () => {
+  const state = onboarded({ ...initialState(), progress: { lessons: {}, skippedStages: [1] } });
+  const { screen } = await renderApp({ state, route: ME });
+  await expect.element(screen.getByRole('button', { name: 'Guardar respaldo' })).toBeEnabled();
 });

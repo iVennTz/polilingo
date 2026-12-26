@@ -412,3 +412,63 @@ test('cada ejercicio entrena una habilidad, y el diálogo no tiene ítems', () =
   });
   expect(itemIdsOf(xs.at(-1)!)).toEqual([]);
 });
+
+const TRAPS = [{ it: 'Ho andata al mercato.', noteEs: 'Andare va con essere.' }];
+/** Una unidad cuya primera frase trae trampas, con la palabra 1 como la que se completa. */
+const trapped = (traps = TRAPS, word = 'sono', it = 'Sono andata al mercato.') => {
+  const u = makeUnit();
+  u.words[0].it = word;
+  u.phrases[0] = { ...u.phrases[0], it, traps };
+  return { u, context: ctx({ unit: u, pool: u.words }) };
+};
+const fillOf = ({ context }: ReturnType<typeof trapped>) => {
+  const ex = buildOne('fill', 'u01-w01', context, 'a')!;
+  if (ex.kind !== 'fill') throw new Error();
+  return ex;
+};
+
+test('completar ofrece la trampa que calza en el espacio, y la correcta sigue estando', () => {
+  const ex = fillOf(trapped([...TRAPS, { it: 'Sono andata a il mercato.', noteEs: 'x' }]));
+  expect(ex.options).toHaveLength(4);
+  expect(ex.options).toEqual(expect.arrayContaining(['sono', 'ho']));
+  expect(ex.traps).toEqual([{ it: 'ho', noteEs: 'Andare va con essere.' }]);
+});
+test('completar: a lo más tres trampas, sin repetir, y nunca la respuesta ni un espacio vacío', () => {
+  const wrong = ['Sono', 'Ho', 'Ho', 'Sei', 'È', 'Siamo'].map((w) => ({ it: `${w} andata al mercato.`, noteEs: w }));
+  const ex = fillOf(trapped([{ it: 'Andata al mercato.', noteEs: 'vacío' }, ...wrong]));
+  expect(ex.traps).toEqual([
+    { it: 'ho', noteEs: 'Ho' },
+    { it: 'sei', noteEs: 'Sei' },
+    { it: 'è', noteEs: 'È' },
+  ]);
+  expect(ex.options.toSorted()).toEqual(['ho', 'sei', 'sono', 'è'].toSorted());
+});
+test('completar: una trampa que ya era alternativa no queda repetida', () => {
+  const ex = fillOf(trapped([{ it: 'U01parola02 andata al mercato.', noteEs: 'x' }]));
+  expect(new Set(ex.options).size).toBe(ex.options.length);
+  expect(ex.traps).toEqual([{ it: 'u01parola02', noteEs: 'x' }]);
+  expect(ex.options).toContain('u01parola02');
+});
+test('completar: una trampa en medio de la frase se corta por los dos lados', () => {
+  const ex = fillOf(trapped([{ it: 'Domani io ho al mare.', noteEs: 'x' }], 'vado', 'Domani io vado al mare.'));
+  expect(ex.traps).toEqual([{ it: 'ho', noteEs: 'x' }]);
+});
+test('escribir en italiano y escuchar y escribir traen las trampas de la frase; escribir en español, no', () => {
+  const { context } = trapped();
+  const of = (kind: 'write' | 'listenWrite', direction?: 'it-es' | 'es-it') =>
+    buildOne(kind, 'u01-p01', context, 'a', direction)!;
+  expect(of('write', 'es-it')).toMatchObject({ traps: TRAPS });
+  expect(of('listenWrite')).toMatchObject({ traps: TRAPS });
+  expect(of('write', 'it-es')).not.toHaveProperty('traps');
+});
+test('sin trampas que sirvan, la clave no va', () => {
+  for (const [kind, id] of [
+    ['write', 'u01-p01'],
+    ['listenWrite', 'u01-p01'],
+    ['fill', 'u01-w01'],
+  ] as const) {
+    expect(buildOne(kind, id, ctx(), 'a')).not.toHaveProperty('traps');
+    expect(buildOne(kind, id, trapped([]).context, 'a')).not.toHaveProperty('traps');
+  }
+  expect(fillOf(trapped([{ it: 'Sono andata a il mercato.', noteEs: 'x' }]))).not.toHaveProperty('traps');
+});

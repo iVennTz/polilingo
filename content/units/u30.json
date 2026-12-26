@@ -1,0 +1,1187 @@
+{
+  "id": "u30",
+  "stage": 6,
+  "order": 30,
+  "titleEs": "Contar una anécdota",
+  "titleIt": "Ti racconto una cosa",
+  "situationEs": "Cuentas algo divertido que pasó.",
+  "words": [
+    {
+      "id": "u30-w01",
+      "it": "raccontare",
+      "es": "contar (una historia)",
+      "pos": "verb",
+      "forms": ["racconto"]
+    },
+    {
+      "id": "u30-w02",
+      "it": "succedere",
+      "es": "ocurrir, pasar (un hecho)",
+      "pos": "verb",
+      "forms": ["successo"]
+    },
+    {
+      "id": "u30-w03",
+      "it": "all'inizio",
+      "es": "al principio",
+      "pos": "expr",
+      "noteId": "u30-n1"
+    },
+    {
+      "id": "u30-w04",
+      "it": "poi",
+      "es": "luego",
+      "pos": "adv",
+      "noteId": "u30-n1"
+    },
+    {
+      "id": "u30-w05",
+      "it": "mentre",
+      "es": "mientras",
+      "pos": "other",
+      "noteId": "u30-n1"
+    },
+    {
+      "id": "u30-w06",
+      "it": "all'improvviso",
+      "es": "de repente",
+      "pos": "expr",
+      "noteId": "u30-n1"
+    },
+    {
+      "id": "u30-w07",
+      "it": "alla fine",
+      "es": "al final",
+      "pos": "expr",
+      "noteId": "u30-n1"
+    },
+    {
+      "id": "u30-w08",
+      "it": "quindi",
+      "es": "así que, por lo tanto",
+      "pos": "adv",
+      "noteId": "u30-n1"
+    },
+    {
+      "id": "u30-w09",
+      "it": "però",
+      "es": "pero, sin embargo",
+      "pos": "other"
+    },
+    {
+      "id": "u30-w10",
+      "it": "sorpresa",
+      "es": "sorpresa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u30-w11",
+      "it": "cadere",
+      "es": "caerse",
+      "pos": "verb",
+      "forms": ["caduta", "caduto"]
+    },
+    {
+      "id": "u30-w12",
+      "it": "rompere",
+      "es": "romper",
+      "pos": "verb",
+      "forms": ["rotto"]
+    },
+    {
+      "id": "u30-w13",
+      "it": "scivolare",
+      "es": "resbalar",
+      "pos": "verb",
+      "forms": ["scivolata"]
+    },
+    {
+      "id": "u30-w14",
+      "it": "confondere",
+      "es": "confundir",
+      "pos": "verb",
+      "forms": ["confuso"]
+    },
+    {
+      "id": "u30-w15",
+      "it": "nascondere",
+      "es": "esconder",
+      "pos": "verb",
+      "forms": ["nascosto"]
+    },
+    {
+      "id": "u30-w16",
+      "it": "rovesciare",
+      "es": "derramar, volcar",
+      "pos": "verb",
+      "forms": ["rovesciato"]
+    },
+    {
+      "id": "u30-w17",
+      "it": "per sbaglio",
+      "es": "por error, sin querer",
+      "pos": "expr"
+    },
+    {
+      "id": "u30-w18",
+      "it": "macchia",
+      "es": "mancha",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u30-w19",
+      "it": "bagnato",
+      "es": "mojado",
+      "pos": "adj",
+      "forms": ["bagnata"]
+    },
+    {
+      "id": "u30-w20",
+      "it": "scherzo",
+      "es": "broma",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u30-w21",
+      "it": "mi sono accorta",
+      "es": "me di cuenta",
+      "pos": "expr",
+      "noteId": "u30-n2"
+    },
+    {
+      "id": "u30-w22",
+      "it": "mi sono spaventata",
+      "es": "me asusté",
+      "pos": "expr",
+      "noteId": "u30-n2"
+    },
+    {
+      "id": "u30-w23",
+      "it": "stavo per",
+      "es": "estaba a punto de",
+      "pos": "expr",
+      "noteId": "u30-n2"
+    },
+    {
+      "id": "u30-w24",
+      "it": "mi vergogno",
+      "es": "me da vergüenza",
+      "pos": "expr"
+    },
+    {
+      "id": "u30-w25",
+      "it": "ridere",
+      "es": "reír",
+      "pos": "verb",
+      "forms": ["rideva"]
+    },
+    {
+      "id": "u30-w26",
+      "it": "piangere",
+      "es": "llorar",
+      "pos": "verb"
+    },
+    {
+      "id": "u30-w27",
+      "it": "gridare",
+      "es": "gritar",
+      "pos": "verb",
+      "forms": ["gridato"]
+    },
+    {
+      "id": "u30-w28",
+      "it": "scappare",
+      "es": "arrancar, escaparse",
+      "pos": "verb",
+      "forms": ["scappato"]
+    },
+    {
+      "id": "u30-w29",
+      "it": "arrabbiato",
+      "es": "enojado",
+      "pos": "adj",
+      "forms": ["arrabbiata"]
+    },
+    {
+      "id": "u30-w30",
+      "it": "meno male",
+      "es": "menos mal",
+      "pos": "expr"
+    },
+    {
+      "id": "u30-w31",
+      "it": "vero",
+      "es": "cierto, verdadero",
+      "pos": "adj",
+      "forms": ["vera"]
+    },
+    {
+      "id": "u30-w32",
+      "it": "incredibile",
+      "es": "increíble",
+      "pos": "adj"
+    },
+    {
+      "id": "u30-w33",
+      "it": "assurdo",
+      "es": "absurdo",
+      "pos": "adj",
+      "forms": ["assurda"]
+    },
+    {
+      "id": "u30-w34",
+      "it": "buffo",
+      "es": "chistoso",
+      "pos": "adj"
+    },
+    {
+      "id": "u30-w35",
+      "it": "pazzo",
+      "es": "loco",
+      "pos": "adj"
+    },
+    {
+      "id": "u30-w36",
+      "it": "bugia",
+      "es": "mentira",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u30-w37",
+      "it": "segreto",
+      "es": "secreto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u30-w38",
+      "it": "guaio",
+      "es": "lío",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u30-w39",
+      "it": "immaginare",
+      "es": "imaginar",
+      "pos": "verb"
+    },
+    {
+      "id": "u30-w40",
+      "it": "figuraccia",
+      "es": "papelón, plancha",
+      "pos": "noun",
+      "gender": "f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u30-p01",
+      "it": "Ti racconto una cosa.",
+      "es": "Te cuento una cosa.",
+      "acceptsIt": ["Io ti racconto una cosa.", "Ti racconto qualcosa.", "Io ti racconto qualcosa."],
+      "acceptsEs": [
+        "Yo te cuento una cosa.",
+        "Te cuento algo.",
+        "Yo te cuento algo.",
+        "Te voy a contar una cosa.",
+        "Te voy a contar algo.",
+        "Yo te voy a contar una cosa.",
+        "Yo te voy a contar algo."
+      ],
+      "wordIds": ["u06-w24", "u30-w01"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Te racconto una cosa.",
+          "noteEs": "Antes del verbo, «te» se dice ti: ti racconto."
+        }
+      ]
+    },
+    {
+      "id": "u30-p02",
+      "it": "Cosa è successo?",
+      "es": "¿Qué pasó?",
+      "acceptsIt": ["Cos'è successo?", "Che cosa è successo?", "Che cos'è successo?", "Che è successo?"],
+      "acceptsEs": ["¿Qué ocurrió?", "¿Qué sucedió?", "¿Qué ha pasado?", "¿Qué ha ocurrido?", "¿Qué ha sucedido?"],
+      "wordIds": ["u01-w29", "u06-w24", "u30-w02"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "Cosa ha successo?",
+          "noteEs": "Succedere forma el pasado con essere: è successo."
+        }
+      ]
+    },
+    {
+      "id": "u30-p03",
+      "it": "Mentre cucinavo, è arrivata Marta.",
+      "es": "Mientras cocinaba, llegó Marta.",
+      "acceptsIt": [
+        "Mentre io cucinavo, è arrivata Marta.",
+        "Mentre cucinavo, Marta è arrivata.",
+        "Mentre io cucinavo, Marta è arrivata.",
+        "È arrivata Marta mentre cucinavo.",
+        "È arrivata Marta mentre io cucinavo.",
+        "Marta è arrivata mentre cucinavo.",
+        "Marta è arrivata mentre io cucinavo.",
+        "Mentre stavo cucinando, è arrivata Marta.",
+        "Mentre io stavo cucinando, è arrivata Marta."
+      ],
+      "acceptsEs": [
+        "Mientras yo cocinaba, llegó Marta.",
+        "Mientras cocinaba, Marta llegó.",
+        "Mientras yo cocinaba, Marta llegó.",
+        "Marta llegó mientras cocinaba.",
+        "Marta llegó mientras yo cocinaba.",
+        "Llegó Marta mientras cocinaba.",
+        "Llegó Marta mientras yo cocinaba.",
+        "Mientras estaba cocinando, llegó Marta.",
+        "Mientras yo estaba cocinando, llegó Marta."
+      ],
+      "wordIds": ["u01-w29", "u10-w22", "u11-w14", "u30-w05"],
+      "register": "neutral",
+      "noteId": "u30-n1",
+      "traps": [
+        {
+          "it": "Mentre ho cucinato, è arrivata Marta.",
+          "noteEs": "Lo que estaba en curso va en imperfetto: mentre cucinavo."
+        }
+      ]
+    },
+    {
+      "id": "u30-p04",
+      "it": "All'inizio ero stanca, poi però mi sono divertita.",
+      "es": "Al principio estaba cansada, pero luego lo pasé bien.",
+      "acceptsIt": [
+        "All'inizio ero stanca, poi però io mi sono divertita.",
+        "All'inizio ero stanca, ma poi mi sono divertita.",
+        "All'inizio ero stanca, ma poi io mi sono divertita.",
+        "All'inizio ero stanca, però poi mi sono divertita.",
+        "All'inizio ero stanca, però poi io mi sono divertita.",
+        "All'inizio io ero stanca, poi però mi sono divertita.",
+        "All'inizio io ero stanca, poi però io mi sono divertita.",
+        "All'inizio io ero stanca, ma poi mi sono divertita.",
+        "All'inizio io ero stanca, ma poi io mi sono divertita.",
+        "All'inizio io ero stanca, però poi mi sono divertita.",
+        "All'inizio io ero stanca, però poi io mi sono divertita.",
+        "Io all'inizio ero stanca, poi però mi sono divertita."
+      ],
+      "acceptsEs": [
+        "Al principio estaba cansada, pero después lo pasé bien.",
+        "Al principio yo estaba cansada, pero luego lo pasé bien.",
+        "Al principio yo estaba cansada, pero después lo pasé bien.",
+        "Al principio estaba cansada, luego, sin embargo, lo pasé bien.",
+        "Al principio estaba cansada, después, sin embargo, lo pasé bien.",
+        "Al comienzo estaba cansada, pero luego lo pasé bien.",
+        "Al comienzo estaba cansada, pero después lo pasé bien.",
+        "Al inicio estaba cansada, pero luego lo pasé bien.",
+        "Al inicio estaba cansada, pero después lo pasé bien.",
+        "Al principio estaba cansada, pero luego me divertí.",
+        "Al principio estaba cansada, pero después me divertí.",
+        "Yo al principio estaba cansada, pero luego lo pasé bien."
+      ],
+      "wordIds": ["u01-w27", "u11-w31", "u27-w23", "u28-w01", "u30-w03", "u30-w04", "u30-w09"],
+      "register": "neutral",
+      "noteId": "u30-n1",
+      "traps": [
+        {
+          "it": "All'inizio stavo stanca, poi però mi sono divertita.",
+          "noteEs": "«Estar cansada» va con essere: ero stanca."
+        }
+      ]
+    },
+    {
+      "id": "u30-p05",
+      "it": "All'improvviso è arrivato un temporale.",
+      "es": "De repente llegó una tormenta.",
+      "acceptsIt": [
+        "È arrivato un temporale all'improvviso.",
+        "È arrivato all'improvviso un temporale.",
+        "Improvvisamente è arrivato un temporale.",
+        "D'improvviso è arrivato un temporale."
+      ],
+      "acceptsEs": [
+        "De pronto llegó una tormenta.",
+        "Llegó una tormenta de repente.",
+        "Llegó una tormenta de pronto.",
+        "De repente vino una tormenta.",
+        "De repente llegó un temporal.",
+        "Llegó de repente una tormenta."
+      ],
+      "wordIds": ["u01-w29", "u10-w22", "u12-w17", "u30-w06"],
+      "register": "neutral",
+      "noteId": "u30-n1",
+      "traps": [
+        {
+          "it": "All'improvviso ha arrivato un temporale.",
+          "noteEs": "Arrivare forma el pasado con essere: è arrivato."
+        }
+      ]
+    },
+    {
+      "id": "u30-p06",
+      "it": "Alla fine è stata una bella sorpresa.",
+      "es": "Al final fue una linda sorpresa.",
+      "acceptsIt": ["È stata una bella sorpresa, alla fine."],
+      "acceptsEs": [
+        "Al final fue una bonita sorpresa.",
+        "Al final fue una bella sorpresa.",
+        "Al final fue una buena sorpresa.",
+        "Fue una linda sorpresa al final.",
+        "Al final fue una sorpresa linda.",
+        "Al final fue una sorpresa bonita."
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u27-w02", "u30-w07", "u30-w10"],
+      "register": "neutral",
+      "noteId": "u30-n1",
+      "traps": [
+        {
+          "it": "Alla fine ha stata una bella sorpresa.",
+          "noteEs": "Essere forma el pasado con essere: è stata."
+        }
+      ]
+    },
+    {
+      "id": "u30-p07",
+      "it": "Sono scivolata e sono caduta.",
+      "es": "Me resbalé y me caí.",
+      "acceptsIt": ["Io sono scivolata e sono caduta.", "Sono scivolata e caduta.", "Io sono scivolata e caduta."],
+      "acceptsEs": [
+        "Yo me resbalé y me caí.",
+        "Resbalé y me caí.",
+        "Resbalé y caí.",
+        "Yo resbalé y me caí.",
+        "Yo resbalé y caí.",
+        "Me resbalé y caí.",
+        "Yo me resbalé y caí."
+      ],
+      "wordIds": ["u01-w27", "u30-w11", "u30-w13"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "Sono scivolata e ho caduta.",
+          "noteEs": "Cadere forma el pasado con essere: sono caduta."
+        }
+      ]
+    },
+    {
+      "id": "u30-p08",
+      "it": "Ho rotto un bicchiere per sbaglio.",
+      "es": "Rompí un vaso sin querer.",
+      "acceptsIt": [
+        "Io ho rotto un bicchiere per sbaglio.",
+        "Per sbaglio ho rotto un bicchiere.",
+        "Io per sbaglio ho rotto un bicchiere.",
+        "Ho rotto per sbaglio un bicchiere.",
+        "Io ho rotto per sbaglio un bicchiere.",
+        "Ho rotto un bicchiere senza volere.",
+        "Io ho rotto un bicchiere senza volere."
+      ],
+      "acceptsEs": [
+        "Yo rompí un vaso sin querer.",
+        "Rompí un vaso por error.",
+        "Quebré un vaso por error.",
+        "Yo rompí un vaso por error.",
+        "Yo quebré un vaso por error.",
+        "Quebré un vaso sin querer.",
+        "Yo quebré un vaso sin querer.",
+        "Sin querer rompí un vaso.",
+        "Sin querer quebré un vaso.",
+        "Sin querer yo rompí un vaso.",
+        "Sin querer yo quebré un vaso.",
+        "Por error rompí un vaso.",
+        "Por error yo rompí un vaso."
+      ],
+      "wordIds": ["u02-w21", "u04-w08", "u15-w35", "u30-w12", "u30-w17"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "Ho romputo un bicchiere per sbaglio.",
+          "noteEs": "El participio de rompere es irregular: rotto."
+        }
+      ]
+    },
+    {
+      "id": "u30-p09",
+      "it": "Ho rovesciato il caffè sulla gonna.",
+      "es": "Derramé el café en la falda.",
+      "acceptsIt": [
+        "Io ho rovesciato il caffè sulla gonna.",
+        "Mi sono rovesciata il caffè sulla gonna.",
+        "Io mi sono rovesciata il caffè sulla gonna.",
+        "Ho versato il caffè sulla gonna.",
+        "Io ho versato il caffè sulla gonna."
+      ],
+      "acceptsEs": [
+        "Yo derramé el café en la falda.",
+        "Derramé el café sobre la falda.",
+        "Yo derramé el café sobre la falda.",
+        "Volqué el café en la falda.",
+        "Volqué el café sobre la falda.",
+        "Yo volqué el café en la falda.",
+        "Yo volqué el café sobre la falda.",
+        "Di vuelta el café en la falda.",
+        "Di vuelta el café sobre la falda.",
+        "Yo di vuelta el café en la falda.",
+        "Yo di vuelta el café sobre la falda.",
+        "Se me derramó el café en la falda.",
+        "Se me dio vuelta el café en la falda."
+      ],
+      "wordIds": ["u02-w21", "u04-w02", "u13-w08", "u30-w16"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "Ho rovesciato il caffè su la gonna.",
+          "noteEs": "En italiano, su + la se junta: sulla."
+        }
+      ]
+    },
+    {
+      "id": "u30-p10",
+      "it": "C'era una macchia sul vestito nuovo.",
+      "es": "Había una mancha en el vestido nuevo.",
+      "acceptsIt": ["Sul vestito nuovo c'era una macchia."],
+      "acceptsEs": ["En el vestido nuevo había una mancha.", "El vestido nuevo tenía una mancha."],
+      "wordIds": ["u05-w34", "u13-w35", "u28-w02", "u28-w03", "u30-w18"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "C'era una macchia su il vestito nuovo.",
+          "noteEs": "En italiano, su + il se junta: sul."
+        }
+      ]
+    },
+    {
+      "id": "u30-p11",
+      "it": "Pioveva, quindi ero tutta bagnata.",
+      "es": "Llovía, así que yo estaba toda mojada.",
+      "acceptsIt": [
+        "Pioveva, quindi io ero tutta bagnata.",
+        "Pioveva, perciò ero tutta bagnata.",
+        "Pioveva, perciò io ero tutta bagnata.",
+        "Pioveva, così ero tutta bagnata.",
+        "Pioveva, così io ero tutta bagnata.",
+        "Pioveva e quindi ero tutta bagnata.",
+        "Pioveva e quindi io ero tutta bagnata."
+      ],
+      "acceptsEs": [
+        "Llovía, así que estaba toda mojada.",
+        "Llovía, por lo tanto estaba toda mojada.",
+        "Llovía, por lo tanto yo estaba toda mojada.",
+        "Llovía, entonces estaba toda mojada.",
+        "Llovía, entonces yo estaba toda mojada.",
+        "Llovía, por eso estaba toda mojada.",
+        "Llovía, por eso yo estaba toda mojada.",
+        "Llovía, así que estaba entera mojada.",
+        "Llovía, así que estaba completamente mojada.",
+        "Llovía, así que yo estaba entera mojada.",
+        "Llovía, así que yo estaba completamente mojada.",
+        "Llovía, así que estaba empapada.",
+        "Llovía, así que yo estaba empapada."
+      ],
+      "wordIds": ["u06-w38", "u12-w05", "u28-w01", "u30-w08", "u30-w19"],
+      "register": "neutral",
+      "noteId": "u30-n1",
+      "traps": [
+        {
+          "it": "Pioveva, quindi stavo tutta bagnata.",
+          "noteEs": "«Estar mojada» va con essere: ero bagnata."
+        }
+      ]
+    },
+    {
+      "id": "u30-p12",
+      "it": "Marco ha nascosto le chiavi per scherzo.",
+      "es": "Marco escondió las llaves en broma.",
+      "acceptsIt": [
+        "Per scherzo Marco ha nascosto le chiavi.",
+        "Marco per scherzo ha nascosto le chiavi.",
+        "Marco ha nascosto per scherzo le chiavi."
+      ],
+      "acceptsEs": [
+        "Marco escondió las llaves de broma.",
+        "Marco escondió las llaves por broma.",
+        "En broma Marco escondió las llaves.",
+        "Marco escondió las llaves para hacer una broma.",
+        "Marco en broma escondió las llaves."
+      ],
+      "wordIds": ["u02-w25", "u05-w30", "u30-w15", "u30-w20"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "Marco ha nasconduto le chiavi per scherzo.",
+          "noteEs": "El participio de nascondere es irregular: nascosto."
+        }
+      ]
+    },
+    {
+      "id": "u30-p13",
+      "it": "Mi sono accorta dell'errore in treno.",
+      "es": "Me di cuenta del error en el tren.",
+      "acceptsIt": [
+        "Io mi sono accorta dell'errore in treno.",
+        "Mi sono accorta dell'errore sul treno.",
+        "Io mi sono accorta dell'errore sul treno.",
+        "In treno mi sono accorta dell'errore.",
+        "In treno io mi sono accorta dell'errore."
+      ],
+      "acceptsEs": [
+        "Yo me di cuenta del error en el tren.",
+        "En el tren me di cuenta del error.",
+        "En el tren yo me di cuenta del error.",
+        "Me di cuenta en el tren del error.",
+        "Yo me di cuenta en el tren del error."
+      ],
+      "wordIds": ["u01-w27", "u10-w01", "u26-w40", "u30-w21"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "Mi ho accorta dell'errore in treno.",
+          "noteEs": "Accorgersi es reflexivo, y los reflexivos forman el pasado con essere: mi sono accorta."
+        }
+      ]
+    },
+    {
+      "id": "u30-p14",
+      "it": "Stavo per uscire quando ha suonato il telefono.",
+      "es": "Estaba a punto de salir cuando sonó el teléfono.",
+      "acceptsIt": [
+        "Io stavo per uscire quando ha suonato il telefono.",
+        "Stavo per uscire quando è suonato il telefono.",
+        "Io stavo per uscire quando è suonato il telefono.",
+        "Stavo per uscire quando il telefono ha suonato.",
+        "Stavo per uscire quando il telefono è suonato.",
+        "Io stavo per uscire quando il telefono ha suonato.",
+        "Io stavo per uscire quando il telefono è suonato.",
+        "Stavo per uscire quando ha squillato il telefono.",
+        "Stavo per uscire quando è squillato il telefono.",
+        "Io stavo per uscire quando ha squillato il telefono.",
+        "Io stavo per uscire quando è squillato il telefono.",
+        "Ero sul punto di uscire quando ha suonato il telefono.",
+        "Io ero sul punto di uscire quando ha suonato il telefono."
+      ],
+      "acceptsEs": [
+        "Yo estaba a punto de salir cuando sonó el teléfono.",
+        "Iba a salir cuando sonó el teléfono.",
+        "Yo iba a salir cuando sonó el teléfono.",
+        "Estaba por salir cuando sonó el teléfono.",
+        "Yo estaba por salir cuando sonó el teléfono.",
+        "Estaba a punto de salir cuando el teléfono sonó.",
+        "Yo estaba a punto de salir cuando el teléfono sonó.",
+        "Cuando sonó el teléfono estaba a punto de salir.",
+        "Cuando sonó el teléfono yo estaba a punto de salir."
+      ],
+      "wordIds": ["u02-w25", "u03-w38", "u11-w12", "u15-w03", "u15-w36", "u30-w23"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "Stavo a punto di uscire quando ha suonato il telefono.",
+          "noteEs": "«Estar a punto de» se dice stare per: stavo per uscire."
+        }
+      ]
+    },
+    {
+      "id": "u30-p15",
+      "it": "Mi sono spaventata e ho gridato.",
+      "es": "Me asusté y grité.",
+      "acceptsIt": [
+        "Io mi sono spaventata e ho gridato.",
+        "Mi sono spaventata e ho urlato.",
+        "Io mi sono spaventata e ho urlato."
+      ],
+      "acceptsEs": [
+        "Yo me asusté y grité.",
+        "Me asusté y di un grito.",
+        "Me asusté y pegué un grito.",
+        "Yo me asusté y di un grito.",
+        "Yo me asusté y pegué un grito."
+      ],
+      "wordIds": ["u01-w27", "u02-w21", "u30-w22", "u30-w27"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "Mi ho spaventata e ho gridato.",
+          "noteEs": "Spaventarsi es reflexivo, y los reflexivos forman el pasado con essere: mi sono spaventata."
+        }
+      ]
+    },
+    {
+      "id": "u30-p16",
+      "it": "Non so se ridere o piangere.",
+      "es": "No sé si reír o llorar.",
+      "acceptsIt": [
+        "Io non so se ridere o piangere.",
+        "Non so se piangere o ridere.",
+        "Io non so se piangere o ridere."
+      ],
+      "acceptsEs": [
+        "Yo no sé si reír o llorar.",
+        "No sé si reírme o llorar.",
+        "No sé si reírme o ponerme a llorar.",
+        "Yo no sé si reírme o llorar.",
+        "Yo no sé si reírme o ponerme a llorar.",
+        "No sé si llorar o reír.",
+        "No sé si llorar o reírme.",
+        "Yo no sé si llorar o reír.",
+        "Yo no sé si llorar o reírme."
+      ],
+      "wordIds": ["u01-w36", "u15-w01", "u30-w25", "u30-w26"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Non so si ridere o piangere.",
+          "noteEs": "El «si» sin tilde se dice se: non so se."
+        }
+      ]
+    },
+    {
+      "id": "u30-p17",
+      "it": "Il gatto è scappato, ma per fortuna è tornato.",
+      "es": "El gato se arrancó, pero por suerte volvió.",
+      "acceptsIt": [
+        "Il gatto è scappato, però per fortuna è tornato.",
+        "Il gatto è scappato, ma è tornato, per fortuna.",
+        "Il gatto è scappato ma, per fortuna, è ritornato."
+      ],
+      "acceptsEs": [
+        "El gato arrancó, pero por suerte volvió.",
+        "El gato arrancó, pero por suerte regresó.",
+        "El gato se arrancó, pero por suerte regresó.",
+        "El gato se escapó, pero por suerte volvió.",
+        "El gato se escapó, pero por suerte regresó.",
+        "El gato se arrancó, pero volvió, por suerte.",
+        "El gato huyó, pero por suerte volvió."
+      ],
+      "wordIds": ["u01-w29", "u02-w24", "u25-w37", "u27-w03", "u27-w40", "u30-w28"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "Il gatto ha scappato, ma per fortuna è tornato.",
+          "noteEs": "Scappare forma el pasado con essere: è scappato."
+        }
+      ]
+    },
+    {
+      "id": "u30-p18",
+      "it": "Meno male, Marta non era arrabbiata.",
+      "es": "Menos mal, Marta no estaba enojada.",
+      "acceptsIt": ["Meno male che Marta non era arrabbiata.", "Marta non era arrabbiata, meno male."],
+      "acceptsEs": [
+        "Menos mal que Marta no estaba enojada.",
+        "Marta no estaba enojada, menos mal.",
+        "Menos mal Marta no estaba enfadada.",
+        "Menos mal que Marta no estaba enfadada."
+      ],
+      "wordIds": ["u01-w36", "u06-w37", "u16-w12", "u28-w02", "u30-w29", "u30-w30"],
+      "register": "neutral",
+      "noteId": "u30-n2",
+      "traps": [
+        {
+          "it": "Meno male, Marta non stava arrabbiata.",
+          "noteEs": "«Estar enojada» va con essere: non era arrabbiata."
+        }
+      ]
+    },
+    {
+      "id": "u30-p19",
+      "it": "È una storia vera, non è una bugia!",
+      "es": "Es una historia verdadera, ¡no es una mentira!",
+      "acceptsIt": ["È una storia vera, non una bugia!", "La storia è vera, non è una bugia!"],
+      "acceptsEs": [
+        "Es una historia verdadera, ¡no es mentira!",
+        "Es una historia real, ¡no es una mentira!",
+        "Es una historia real, ¡no es mentira!",
+        "La historia es verdadera, ¡no es una mentira!",
+        "La historia es verdadera, ¡no es mentira!",
+        "La historia es cierta, ¡no es una mentira!",
+        "La historia es cierta, ¡no es mentira!",
+        "Es una historia cierta, ¡no es una mentira!",
+        "Es una historia cierta, ¡no es mentira!"
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u28-w18", "u30-w31", "u30-w36"],
+      "register": "neutral"
+    },
+    {
+      "id": "u30-p20",
+      "it": "Che figuraccia, mi vergogno ancora!",
+      "es": "¡Qué papelón, todavía me da vergüenza!",
+      "acceptsIt": ["Che figuraccia, ancora mi vergogno!", "Che figuraccia, io mi vergogno ancora!"],
+      "acceptsEs": [
+        "¡Qué plancha, todavía me da vergüenza!",
+        "¡Qué papelón, aún me da vergüenza!",
+        "¡Qué plancha, aún me da vergüenza!",
+        "¡Qué papelón, me da vergüenza todavía!",
+        "¡Qué plancha, me da vergüenza todavía!",
+        "¡Qué papelón, a mí todavía me da vergüenza!",
+        "¡Qué papelón, todavía me avergüenzo!"
+      ],
+      "wordIds": ["u27-w09", "u30-w24", "u30-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Che figuraccia, me vergogno ancora!",
+          "noteEs": "Antes del verbo, «me» se dice mi: mi vergogno."
+        }
+      ]
+    },
+    {
+      "id": "u30-p21",
+      "it": "È incredibile, ma è vero.",
+      "es": "Es increíble, pero es cierto.",
+      "acceptsIt": ["È incredibile, però è vero.", "Incredibile, ma vero.", "È incredibile ma vero."],
+      "acceptsEs": [
+        "Es increíble, pero es verdad.",
+        "Es increíble, pero es verdadero.",
+        "Increíble, pero cierto.",
+        "Es increíble, pero cierto."
+      ],
+      "wordIds": ["u01-w29", "u30-w31", "u30-w32"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "È increibile, ma è vero.",
+          "noteEs": "Incredibile lleva una d que en español no está."
+        }
+      ]
+    },
+    {
+      "id": "u30-p22",
+      "it": "Non puoi immaginare che guaio!",
+      "es": "¡No te puedes imaginar qué lío!",
+      "acceptsIt": [
+        "Tu non puoi immaginare che guaio!",
+        "Non ti puoi immaginare che guaio!",
+        "Non immagini che guaio!",
+        "Non puoi immaginarti che guaio!"
+      ],
+      "acceptsEs": [
+        "¡Tú no puedes imaginarte qué lío!",
+        "¡No puedes imaginarte qué lío!",
+        "¡Tú no te puedes imaginar qué lío!",
+        "¡Tú no puedes imaginar qué lío!",
+        "¡No puedes imaginar qué lío!",
+        "¡Tú no te imaginas qué lío!",
+        "¡No te imaginas qué lío!",
+        "¡Tú no te puedes imaginar el lío!",
+        "¡Tú no te imaginas el lío!",
+        "¡No te puedes imaginar el lío!",
+        "¡No te imaginas el lío!"
+      ],
+      "wordIds": ["u01-w36", "u14-w01", "u30-w38", "u30-w39"],
+      "register": "tu"
+    },
+    {
+      "id": "u30-p23",
+      "it": "È un segreto fra me e Marta.",
+      "es": "Es un secreto entre Marta y yo.",
+      "acceptsIt": ["È un segreto tra me e Marta.", "È un segreto tra Marta e me.", "È un segreto fra Marta e me."],
+      "acceptsEs": ["Es un secreto mío y de Marta."],
+      "wordIds": ["u01-w29", "u30-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "È un segreto fra io e Marta.",
+          "noteEs": "Después de fra va me, no io: fra me e Marta."
+        }
+      ]
+    },
+    {
+      "id": "u30-p24",
+      "it": "Marco è pazzo, ma è molto buffo.",
+      "es": "Marco está loco, pero es muy chistoso.",
+      "acceptsIt": [
+        "Marco è pazzo, però è molto buffo.",
+        "Marco è pazzo, ma molto buffo.",
+        "Marco è pazzo, però molto buffo.",
+        "Marco è matto, ma è molto buffo.",
+        "Marco è matto, però è molto buffo."
+      ],
+      "acceptsEs": [
+        "Marco está loco, pero es muy divertido.",
+        "Marco está loco, pero es muy gracioso.",
+        "Marco está loco, pero es muy cómico.",
+        "Marco es loco, pero es muy divertido.",
+        "Marco es loco, pero es muy gracioso.",
+        "Marco es loco, pero es muy cómico.",
+        "Marco es loco, pero es muy chistoso.",
+        "Marco está loco, pero muy chistoso."
+      ],
+      "wordIds": ["u01-w14", "u01-w29", "u30-w34", "u30-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Marco sta pazzo, ma è molto buffo.",
+          "noteEs": "«Estar loco» se dice con essere: è pazzo."
+        }
+      ]
+    },
+    {
+      "id": "u30-p25",
+      "it": "Mentre dormivo è caduto un quadro: assurdo!",
+      "es": "Mientras dormía se cayó un cuadro: ¡absurdo!",
+      "acceptsIt": [
+        "Mentre io dormivo è caduto un quadro: assurdo!",
+        "Mentre dormivo un quadro è caduto: assurdo!",
+        "Mentre io dormivo un quadro è caduto: assurdo!",
+        "Un quadro è caduto mentre dormivo: assurdo!",
+        "Un quadro è caduto mentre io dormivo: assurdo!",
+        "È caduto un quadro mentre dormivo: assurdo!",
+        "È caduto un quadro mentre io dormivo: assurdo!",
+        "Mentre stavo dormendo è caduto un quadro: assurdo!",
+        "Mentre io stavo dormendo è caduto un quadro: assurdo!"
+      ],
+      "acceptsEs": [
+        "Mientras yo dormía se cayó un cuadro: ¡absurdo!",
+        "Mientras dormía un cuadro se cayó: ¡absurdo!",
+        "Mientras yo dormía un cuadro se cayó: ¡absurdo!",
+        "Se cayó un cuadro mientras dormía: ¡absurdo!",
+        "Se cayó un cuadro mientras yo dormía: ¡absurdo!",
+        "Un cuadro se cayó mientras dormía: ¡absurdo!",
+        "Un cuadro se cayó mientras yo dormía: ¡absurdo!",
+        "Mientras estaba durmiendo se cayó un cuadro: ¡absurdo!",
+        "Mientras yo estaba durmiendo se cayó un cuadro: ¡absurdo!",
+        "Mientras dormía se cayó un cuadro: ¡qué absurdo!",
+        "Mientras yo dormía se cayó un cuadro: ¡qué absurdo!"
+      ],
+      "wordIds": ["u01-w29", "u05-w24", "u11-w29", "u30-w05", "u30-w11", "u30-w33"],
+      "register": "neutral",
+      "noteId": "u30-n1",
+      "traps": [
+        {
+          "it": "Mentre ho dormito è caduto un quadro: assurdo!",
+          "noteEs": "Lo que estaba en curso va en imperfetto: mentre dormivo."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u30-d",
+    "titleEs": "La maleta equivocada",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Marta, ti racconto una cosa incredibile!",
+        "es": "Marta, ¡te cuento una cosa increíble!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Cosa è successo?",
+        "es": "¿Qué pasó?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Dormivo in treno e, all'improvviso, ecco la mia fermata! Ho preso la valigia e sono scesa di corsa.",
+        "es": "Iba durmiendo en el tren y, de repente, ¡mi estación! Tomé la maleta y me bajé corriendo."
+      },
+      {
+        "speaker": "Marta",
+        "it": "E poi?",
+        "es": "¿Y luego?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "A casa ho aperto la valigia, e dentro c'erano scarpe da uomo!",
+        "es": "En la casa abrí la maleta, ¡y adentro había zapatos de hombre!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Ma dai! Era la valigia di un altro!",
+        "es": "¡No me digas! ¡Era la maleta de otro!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, ho confuso le valigie. Che figuraccia!",
+        "es": "Sí, confundí las maletas. ¡Qué papelón!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "E lui era arrabbiato?",
+        "es": "¿Y él estaba enojado?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "No, meno male! Mi ha chiamato: aveva la mia valigia, piena di vestiti da donna, e rideva!",
+        "es": "No, ¡menos mal! Me llamó: tenía mi maleta, llena de ropa de mujer, ¡y se reía!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Che storia assurda! Non so se ridere o piangere!",
+        "es": "¡Qué historia más absurda! ¡No sé si reír o llorar!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u30-q1",
+        "promptEs": "¿Dónde estaba Elena cuando se confundió de maleta?",
+        "options": ["En un avión", "En un hotel", "En un tren"],
+        "answer": 2
+      },
+      {
+        "id": "u30-q2",
+        "promptEs": "¿Qué había adentro de la maleta que abrió?",
+        "options": ["Zapatos de hombre", "Ropa de mujer", "Libros"],
+        "answer": 0
+      },
+      {
+        "id": "u30-q3",
+        "promptEs": "¿Cómo reaccionó el dueño de la maleta?",
+        "options": ["Se enojó", "Se rio", "Se asustó"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u30-n1",
+      "titleEs": "Para ordenar una historia",
+      "bodyEs": "All'inizio es «al principio»; prima, «primero» o «antes»; poi, «luego»; all'improvviso, «de repente»; quindi, «así que», y alla fine, «al final». Mentre, «mientras», va con el imperfetto cuando cuenta lo que estaba en curso, y lo que ocurre en medio va en passato prossimo: mentre cucinavo, è arrivata Marta. Si las dos cosas seguían a la vez, las dos van en imperfetto: mentre cucinavo, Marta leggeva.",
+      "examples": [
+        {
+          "it": "Prima ho mangiato, poi ho dormito.",
+          "es": "Primero comí, luego dormí."
+        },
+        {
+          "it": "Mentre leggevo, è arrivato un messaggio.",
+          "es": "Mientras leía, llegó un mensaje."
+        },
+        {
+          "it": "All'inizio avevo paura, alla fine no.",
+          "es": "Al principio tenía miedo, al final no."
+        }
+      ]
+    },
+    {
+      "id": "u30-n2",
+      "titleEs": "Los dos pasados en una historia",
+      "bodyEs": "Al contar algo, el imperfetto pinta la escena, lo que ya estaba pasando: pioveva, ero in treno. El passato prossimo hace avanzar la historia, un hecho tras otro: sono scivolata, sono caduta. Recuerda el auxiliar: cadere, scappare y succedere van con essere; rompere, gridare y ridere, con avere. Stavo per, con un infinitivo, dice que algo estuvo a punto de ocurrir: stavo per uscire.",
+      "examples": [
+        {
+          "it": "Ero in cucina e ho rotto un piatto.",
+          "es": "Estaba en la cocina y rompí un plato."
+        },
+        {
+          "it": "Pioveva e sono caduta.",
+          "es": "Llovía y me caí."
+        },
+        {
+          "it": "Stavo per gridare, ma non ho detto niente.",
+          "es": "Estaba a punto de gritar, pero no dije nada."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u30-l1",
+      "kind": "content",
+      "wordIds": [
+        "u30-w01",
+        "u30-w02",
+        "u30-w03",
+        "u30-w04",
+        "u30-w05",
+        "u30-w06",
+        "u30-w07",
+        "u30-w08",
+        "u30-w09",
+        "u30-w10"
+      ],
+      "phraseIds": ["u30-p01", "u30-p02", "u30-p03", "u30-p04", "u30-p05", "u30-p06"],
+      "noteIds": ["u30-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u30-l2",
+      "kind": "content",
+      "wordIds": [
+        "u30-w11",
+        "u30-w12",
+        "u30-w13",
+        "u30-w14",
+        "u30-w15",
+        "u30-w16",
+        "u30-w17",
+        "u30-w18",
+        "u30-w19",
+        "u30-w20"
+      ],
+      "phraseIds": ["u30-p07", "u30-p08", "u30-p09", "u30-p10", "u30-p11", "u30-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u30-l3",
+      "kind": "content",
+      "wordIds": [
+        "u30-w21",
+        "u30-w22",
+        "u30-w23",
+        "u30-w24",
+        "u30-w25",
+        "u30-w26",
+        "u30-w27",
+        "u30-w28",
+        "u30-w29",
+        "u30-w30"
+      ],
+      "phraseIds": ["u30-p13", "u30-p14", "u30-p15", "u30-p16", "u30-p17", "u30-p18"],
+      "noteIds": ["u30-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u30-l4",
+      "kind": "content",
+      "wordIds": [
+        "u30-w31",
+        "u30-w32",
+        "u30-w33",
+        "u30-w34",
+        "u30-w35",
+        "u30-w36",
+        "u30-w37",
+        "u30-w38",
+        "u30-w39",
+        "u30-w40"
+      ],
+      "phraseIds": ["u30-p19", "u30-p20", "u30-p21", "u30-p22", "u30-p23", "u30-p24", "u30-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u30-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u01-w27": ["erano"],
+    "u11-w14": ["cucinavo"],
+    "u11-w26": ["leggevo"],
+    "u13-w35": ["vestiti"],
+    "u15-w36": ["suonato"],
+    "u10-w12": ["scesa"],
+    "u10-w22": ["arrivato"],
+    "u27-w03": ["tornato"],
+    "u15-w05": ["chiamato"],
+    "u29-w15": ["valigie"],
+    "u06-w38": ["tutta"]
+  }
+}

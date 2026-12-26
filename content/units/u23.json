@@ -1,0 +1,1181 @@
+{
+  "id": "u23",
+  "stage": 5,
+  "order": 23,
+  "titleEs": "Describir personas",
+  "titleIt": "Com'è?",
+  "situationEs": "Describes a alguien que esperas en la estación.",
+  "words": [
+    {
+      "id": "u23-w01",
+      "it": "alto",
+      "es": "alto",
+      "pos": "adj",
+      "forms": ["alta"]
+    },
+    {
+      "id": "u23-w02",
+      "it": "basso",
+      "es": "bajo",
+      "pos": "adj",
+      "forms": ["bassa"]
+    },
+    {
+      "id": "u23-w03",
+      "it": "magro",
+      "es": "delgado, flaco (una persona)",
+      "pos": "adj",
+      "forms": ["magra"]
+    },
+    {
+      "id": "u23-w04",
+      "it": "capelli",
+      "es": "pelo",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u23-n1"
+    },
+    {
+      "id": "u23-w05",
+      "it": "riccio",
+      "es": "crespo",
+      "pos": "adj",
+      "forms": ["ricci"]
+    },
+    {
+      "id": "u23-w06",
+      "it": "liscio",
+      "es": "liso",
+      "pos": "adj",
+      "forms": ["lisci"]
+    },
+    {
+      "id": "u23-w07",
+      "it": "biondo",
+      "es": "rubio",
+      "pos": "adj",
+      "forms": ["bionda", "biondi"]
+    },
+    {
+      "id": "u23-w08",
+      "it": "castano",
+      "es": "castaño",
+      "pos": "adj",
+      "forms": ["castani"]
+    },
+    {
+      "id": "u23-w09",
+      "it": "barba",
+      "es": "barba",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u23-n1"
+    },
+    {
+      "id": "u23-w10",
+      "it": "occhiali",
+      "es": "lentes, anteojos",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u23-n1"
+    },
+    {
+      "id": "u23-w11",
+      "it": "sembrare",
+      "es": "parecer",
+      "pos": "verb",
+      "forms": ["sembra"]
+    },
+    {
+      "id": "u23-w12",
+      "it": "assomigliare",
+      "es": "parecerse",
+      "pos": "verb",
+      "forms": ["assomiglia"]
+    },
+    {
+      "id": "u23-w13",
+      "it": "riconoscere",
+      "es": "reconocer",
+      "pos": "verb",
+      "forms": ["riconosco"]
+    },
+    {
+      "id": "u23-w14",
+      "it": "viso",
+      "es": "cara",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u23-w15",
+      "it": "naso",
+      "es": "nariz",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u23-w16",
+      "it": "bocca",
+      "es": "boca",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u23-w17",
+      "it": "baffi",
+      "es": "bigote",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u23-w18",
+      "it": "sorriso",
+      "es": "sonrisa",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u23-w19",
+      "it": "carino",
+      "es": "bonito, tierno",
+      "pos": "adj"
+    },
+    {
+      "id": "u23-w20",
+      "it": "brutto",
+      "es": "feo",
+      "pos": "adj"
+    },
+    {
+      "id": "u23-w21",
+      "it": "poco",
+      "es": "poco",
+      "pos": "other",
+      "noteId": "u23-n2",
+      "forms": ["poca", "pochi"]
+    },
+    {
+      "id": "u23-w22",
+      "it": "tanto",
+      "es": "tanto",
+      "pos": "other",
+      "noteId": "u23-n2"
+    },
+    {
+      "id": "u23-w23",
+      "it": "allegro",
+      "es": "alegre",
+      "pos": "adj"
+    },
+    {
+      "id": "u23-w24",
+      "it": "divertente",
+      "es": "divertido",
+      "pos": "adj"
+    },
+    {
+      "id": "u23-w25",
+      "it": "generoso",
+      "es": "generoso",
+      "pos": "adj",
+      "forms": ["generosa"]
+    },
+    {
+      "id": "u23-w26",
+      "it": "paziente",
+      "es": "paciente",
+      "pos": "adj"
+    },
+    {
+      "id": "u23-w27",
+      "it": "serio",
+      "es": "serio",
+      "pos": "adj"
+    },
+    {
+      "id": "u23-w28",
+      "it": "timido",
+      "es": "tímido",
+      "pos": "adj",
+      "forms": ["timida"]
+    },
+    {
+      "id": "u23-w29",
+      "it": "pigro",
+      "es": "flojo, perezoso",
+      "pos": "adj"
+    },
+    {
+      "id": "u23-w30",
+      "it": "carattere",
+      "es": "carácter",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u23-w31",
+      "it": "ragazzo",
+      "es": "chico, muchacho",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u23-w32",
+      "it": "ragazza",
+      "es": "chica, muchacha",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u23-w33",
+      "it": "gente",
+      "es": "gente",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u23-w34",
+      "it": "stesso",
+      "es": "mismo",
+      "pos": "adj"
+    },
+    {
+      "id": "u23-w35",
+      "it": "indossare",
+      "es": "llevar puesto",
+      "pos": "verb",
+      "forms": ["indossa"]
+    },
+    {
+      "id": "u23-w36",
+      "it": "zaino",
+      "es": "mochila",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u23-w37",
+      "it": "scuro",
+      "es": "oscuro",
+      "pos": "adj"
+    },
+    {
+      "id": "u23-w38",
+      "it": "a righe",
+      "es": "a rayas",
+      "pos": "expr"
+    },
+    {
+      "id": "u23-w39",
+      "it": "in piedi",
+      "es": "de pie",
+      "pos": "expr"
+    },
+    {
+      "id": "u23-w40",
+      "it": "seduto",
+      "es": "sentado",
+      "pos": "adj",
+      "forms": ["seduta"]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u23-p01",
+      "it": "Marco è alto e magro.",
+      "es": "Marco es alto y delgado.",
+      "acceptsIt": ["Marco è magro e alto.", "Marco è alto ed è magro."],
+      "acceptsEs": [
+        "Marco es alto y flaco.",
+        "Marco es delgado y alto.",
+        "Marco es flaco y alto.",
+        "Marco es alto y es delgado."
+      ],
+      "wordIds": ["u01-w29", "u23-w01", "u23-w03"],
+      "register": "neutral",
+      "noteId": "u23-n1"
+    },
+    {
+      "id": "u23-p02",
+      "it": "Giulia ha i capelli ricci.",
+      "es": "Giulia tiene el pelo crespo.",
+      "acceptsIt": ["Giulia ha capelli ricci.", "I capelli di Giulia sono ricci.", "Giulia è riccia."],
+      "acceptsEs": [
+        "Giulia tiene el pelo rizado.",
+        "Giulia tiene pelo crespo.",
+        "Giulia tiene pelo rizado.",
+        "Giulia tiene el cabello crespo.",
+        "Giulia tiene el cabello rizado.",
+        "Giulia es crespa.",
+        "El pelo de Giulia es crespo.",
+        "El pelo de Giulia es rizado."
+      ],
+      "wordIds": ["u02-w25", "u23-w04", "u23-w05"],
+      "register": "neutral",
+      "noteId": "u23-n1",
+      "traps": [
+        {
+          "it": "Giulia ha i capelli riccio.",
+          "noteEs": "Capelli va en plural y el adjetivo también: ricci."
+        }
+      ]
+    },
+    {
+      "id": "u23-p03",
+      "it": "Anna ha i capelli lisci e castani.",
+      "es": "Anna tiene el pelo liso y castaño.",
+      "acceptsIt": [
+        "Anna ha i capelli castani e lisci.",
+        "Anna ha capelli lisci e castani.",
+        "Anna ha capelli castani e lisci.",
+        "I capelli di Anna sono lisci e castani."
+      ],
+      "acceptsEs": [
+        "Anna tiene el pelo castaño y liso.",
+        "Anna tiene pelo liso y castaño.",
+        "Anna tiene pelo castaño y liso.",
+        "Anna tiene el cabello liso y castaño.",
+        "Anna tiene el cabello castaño y liso.",
+        "El pelo de Anna es liso y castaño."
+      ],
+      "wordIds": ["u02-w25", "u23-w04", "u23-w06", "u23-w08"],
+      "register": "neutral",
+      "noteId": "u23-n1",
+      "traps": [
+        {
+          "it": "Anna ha il pelo liscio e castano.",
+          "noteEs": "Il pelo es el de los animales o el del cuerpo; el de la cabeza se dice i capelli."
+        }
+      ]
+    },
+    {
+      "id": "u23-p04",
+      "it": "Carlo ha la barba e gli occhiali.",
+      "es": "Carlo tiene barba y lentes.",
+      "acceptsIt": [
+        "Carlo ha gli occhiali e la barba.",
+        "Carlo porta la barba e gli occhiali.",
+        "Carlo porta gli occhiali e la barba.",
+        "Carlo ha la barba e porta gli occhiali."
+      ],
+      "acceptsEs": [
+        "Carlo tiene barba y anteojos.",
+        "Carlo tiene barba y usa lentes.",
+        "Carlo tiene barba y usa anteojos.",
+        "Carlo tiene barba y lleva lentes.",
+        "Carlo tiene barba y lleva anteojos.",
+        "Carlo usa barba y lentes.",
+        "Carlo usa barba y anteojos.",
+        "Carlo usa lentes y barba.",
+        "Carlo usa lentes y tiene barba.",
+        "Carlo lleva lentes y barba.",
+        "Carlo lleva lentes y tiene barba."
+      ],
+      "wordIds": ["u02-w25", "u23-w09", "u23-w10"],
+      "register": "neutral",
+      "noteId": "u23-n1",
+      "traps": [
+        {
+          "it": "Carlo ha la barba e i occhiali.",
+          "noteEs": "Ante un masculino plural que empieza con vocal, el artículo es gli: gli occhiali."
+        }
+      ]
+    },
+    {
+      "id": "u23-p05",
+      "it": "La signora bionda è bassa.",
+      "es": "La señora rubia es baja.",
+      "acceptsIt": [
+        "La signora bionda è piccola.",
+        "La signora bionda è di bassa statura.",
+        "La donna bionda è bassa.",
+        "La donna bionda è piccola.",
+        "La donna bionda è di bassa statura."
+      ],
+      "acceptsEs": [
+        "La señora rubia es bajita.",
+        "La señora rubia es de baja estatura.",
+        "La mujer rubia es baja.",
+        "La mujer rubia es bajita.",
+        "La mujer rubia es de baja estatura."
+      ],
+      "wordIds": ["u01-w03", "u01-w29", "u23-w02", "u23-w07"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La signora rubia è bassa.",
+          "noteEs": "«Rubia» se dice bionda."
+        }
+      ]
+    },
+    {
+      "id": "u23-p06",
+      "it": "Cerco un uomo alto con la barba.",
+      "es": "Busco a un hombre alto con barba.",
+      "acceptsIt": [
+        "Io cerco un uomo alto con la barba.",
+        "Io cerco un uomo alto con barba.",
+        "Io sto cercando un uomo alto con la barba.",
+        "Io sto cercando un uomo alto con barba.",
+        "Cerco un uomo alto con barba.",
+        "Sto cercando un uomo alto con la barba.",
+        "Sto cercando un uomo alto con barba."
+      ],
+      "acceptsEs": [
+        "Yo busco a un hombre alto con barba.",
+        "Yo busco a un hombre alto de barba.",
+        "Yo busco a un hombre alto que tiene barba.",
+        "Yo busco un hombre alto con barba.",
+        "Yo busco un hombre alto de barba.",
+        "Yo busco un hombre alto que tiene barba.",
+        "Yo estoy buscando a un hombre alto con barba.",
+        "Yo estoy buscando a un hombre alto de barba.",
+        "Yo estoy buscando a un hombre alto que tiene barba.",
+        "Yo estoy buscando un hombre alto con barba.",
+        "Yo estoy buscando un hombre alto de barba.",
+        "Yo estoy buscando un hombre alto que tiene barba.",
+        "Busco a un hombre alto de barba.",
+        "Busco a un hombre alto que tiene barba.",
+        "Busco un hombre alto con barba.",
+        "Busco un hombre alto de barba.",
+        "Busco un hombre alto que tiene barba.",
+        "Estoy buscando a un hombre alto con barba.",
+        "Estoy buscando a un hombre alto de barba.",
+        "Estoy buscando a un hombre alto que tiene barba.",
+        "Estoy buscando un hombre alto con barba.",
+        "Estoy buscando un hombre alto de barba.",
+        "Estoy buscando un hombre alto que tiene barba.",
+        "Yo ando buscando a un hombre alto con barba.",
+        "Ando buscando a un hombre alto con barba."
+      ],
+      "wordIds": ["u07-w09", "u13-w26", "u23-w01", "u23-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Cerco a un uomo alto con la barba.",
+          "noteEs": "En italiano, a quien buscas va sin a: cerco un uomo."
+        }
+      ]
+    },
+    {
+      "id": "u23-p07",
+      "it": "Marco sembra simpatico.",
+      "es": "Marco parece simpático.",
+      "acceptsIt": ["Marco pare simpatico.", "Sembra simpatico Marco.", "Marco sembra essere simpatico."],
+      "acceptsEs": ["Marco se ve simpático.", "Marco parece ser simpático.", "Parece simpático Marco."],
+      "wordIds": ["u02-w31", "u23-w11"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Marco se vede simpatico.",
+          "noteEs": "«Se ve», con el sentido de «parece», se dice sembra."
+        }
+      ]
+    },
+    {
+      "id": "u23-p08",
+      "it": "Anna assomiglia a Marta.",
+      "es": "Anna se parece a Marta.",
+      "acceptsIt": ["Anna somiglia a Marta."],
+      "acceptsEs": ["Anna es parecida a Marta."],
+      "wordIds": ["u23-w12"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Anna si pare a Marta.",
+          "noteEs": "«Parecerse a» no se traduce palabra por palabra: es assomigliare a."
+        }
+      ]
+    },
+    {
+      "id": "u23-p09",
+      "it": "Non riconosco quella signora.",
+      "es": "No reconozco a esa señora.",
+      "acceptsIt": [
+        "Io non riconosco quella signora.",
+        "Io non riconosco quella donna.",
+        "Non riconosco quella donna.",
+        "Quella signora non la riconosco."
+      ],
+      "acceptsEs": [
+        "Yo no reconozco a esa señora.",
+        "Yo no reconozco a esa mujer.",
+        "Yo no reconozco a aquella señora.",
+        "Yo no reconozco a aquella mujer.",
+        "No reconozco a esa mujer.",
+        "No reconozco a aquella señora.",
+        "No reconozco a aquella mujer.",
+        "Yo a esa señora no la reconozco.",
+        "A esa señora no la reconozco."
+      ],
+      "wordIds": ["u01-w03", "u01-w36", "u08-w22", "u23-w13"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Non riconosco a quella signora.",
+          "noteEs": "En italiano, a quien reconoces va sin a: riconosco quella signora."
+        }
+      ]
+    },
+    {
+      "id": "u23-p10",
+      "it": "Che viso carino, e che sorriso!",
+      "es": "¡Qué cara más bonita, y qué sonrisa!",
+      "acceptsIt": [
+        "Che faccia carina, e che sorriso!",
+        "Che bel viso, e che sorriso!",
+        "Che volto carino, e che sorriso!",
+        "Che viso carino, e che bel sorriso!"
+      ],
+      "acceptsEs": [
+        "¡Qué cara más tierna, y qué sonrisa!",
+        "¡Qué cara más linda, y qué sonrisa!",
+        "¡Qué cara tan bonita, y qué sonrisa!",
+        "¡Qué cara tan tierna, y qué sonrisa!",
+        "¡Qué cara tan linda, y qué sonrisa!",
+        "¡Qué linda cara, y qué sonrisa!",
+        "¡Qué bonita cara, y qué sonrisa!",
+        "¡Qué tierna cara, y qué sonrisa!",
+        "¡Qué rostro más bonito, y qué sonrisa!",
+        "¡Qué rostro más lindo, y qué sonrisa!",
+        "¡Qué rostro tan bonito, y qué sonrisa!",
+        "¡Qué rostro tan lindo, y qué sonrisa!"
+      ],
+      "wordIds": ["u23-w14", "u23-w18", "u23-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Che cara carina, e che sorriso!",
+          "noteEs": "En italiano, cara es «querida»; la cara es il viso."
+        }
+      ]
+    },
+    {
+      "id": "u23-p11",
+      "it": "Ha i baffi e il naso grande.",
+      "es": "Tiene bigote y la nariz grande.",
+      "acceptsIt": [
+        "Lui ha i baffi e il naso grande.",
+        "Lui ha i baffi e un naso grande.",
+        "Ha i baffi e un naso grande.",
+        "Lui ha il naso grande e i baffi.",
+        "Lui ha un naso grande e i baffi.",
+        "Ha il naso grande e i baffi.",
+        "Ha un naso grande e i baffi.",
+        "Lui ha i baffi e un grande naso.",
+        "Ha i baffi e un grande naso."
+      ],
+      "acceptsEs": [
+        "Él tiene bigote y la nariz grande.",
+        "Él tiene bigote y una nariz grande.",
+        "Él tiene bigotes y la nariz grande.",
+        "Él tiene bigotes y una nariz grande.",
+        "Tiene bigote y una nariz grande.",
+        "Tiene bigotes y la nariz grande.",
+        "Tiene bigotes y una nariz grande.",
+        "Él tiene la nariz grande y bigote.",
+        "Él tiene la nariz grande y bigotes.",
+        "Él tiene una nariz grande y bigote.",
+        "Él tiene una nariz grande y bigotes.",
+        "Tiene la nariz grande y bigote.",
+        "Tiene la nariz grande y bigotes.",
+        "Tiene una nariz grande y bigote.",
+        "Tiene una nariz grande y bigotes.",
+        "Él tiene bigote y nariz grande.",
+        "Él tiene bigotes y nariz grande.",
+        "Tiene bigote y nariz grande.",
+        "Tiene bigotes y nariz grande."
+      ],
+      "wordIds": ["u02-w25", "u02-w26", "u23-w15", "u23-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ha i baffi e la naso grande.",
+          "noteEs": "Naso es masculino: il naso."
+        }
+      ]
+    },
+    {
+      "id": "u23-p12",
+      "it": "Il cappello è brutto, ma comodo.",
+      "es": "El sombrero es feo, pero cómodo.",
+      "acceptsIt": [
+        "Il cappello è brutto, ma è comodo.",
+        "Il cappello è brutto, però è comodo.",
+        "Il cappello è brutto, però comodo."
+      ],
+      "acceptsEs": [
+        "El sombrero es feo, pero es cómodo.",
+        "El gorro es feo, pero es cómodo.",
+        "El gorro es feo, pero cómodo."
+      ],
+      "wordIds": ["u01-w29", "u05-w33", "u13-w36", "u23-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il cappello è bruto, ma comodo.",
+          "noteEs": "Brutto lleva dos t."
+        }
+      ]
+    },
+    {
+      "id": "u23-p13",
+      "it": "Marta è molto simpatica e divertente.",
+      "es": "Marta es muy simpática y divertida.",
+      "acceptsIt": [
+        "Marta è molto divertente e simpatica.",
+        "Marta è molto simpatica e molto divertente.",
+        "Marta è simpaticissima e divertente.",
+        "Marta è tanto simpatica e divertente."
+      ],
+      "acceptsEs": [
+        "Marta es muy divertida y simpática.",
+        "Marta es muy simpática y muy divertida.",
+        "Marta es muy simpática y entretenida."
+      ],
+      "wordIds": ["u01-w14", "u01-w29", "u02-w31", "u23-w24"],
+      "register": "neutral",
+      "noteId": "u23-n2",
+      "traps": [
+        {
+          "it": "Marta è molta simpatica e divertente.",
+          "noteEs": "Molto no cambia ante un adjetivo: molto simpatica."
+        }
+      ]
+    },
+    {
+      "id": "u23-p14",
+      "it": "Marco ha molti amici.",
+      "es": "Marco tiene muchos amigos.",
+      "acceptsIt": ["Marco ha tanti amici."],
+      "acceptsEs": ["Marco tiene hartos amigos.", "Marco tiene harto amigo.", "Marco tiene muchas amistades."],
+      "wordIds": ["u01-w14", "u02-w25", "u15-w39"],
+      "register": "neutral",
+      "noteId": "u23-n2",
+      "traps": [
+        {
+          "it": "Marco ha molto amici.",
+          "noteEs": "Ante un sustantivo, molto concuerda: molti amici."
+        }
+      ]
+    },
+    {
+      "id": "u23-p15",
+      "it": "Carlo è serio e parla poco.",
+      "es": "Carlo es serio y habla poco.",
+      "acceptsIt": [
+        "Carlo è una persona seria e parla poco.",
+        "Carlo è serio e non parla molto.",
+        "Carlo parla poco ed è serio."
+      ],
+      "acceptsEs": [
+        "Carlo es una persona seria y habla poco.",
+        "Carlo es serio y no habla mucho.",
+        "Carlo habla poco y es serio."
+      ],
+      "wordIds": ["u01-w29", "u01-w33", "u23-w21", "u23-w27"],
+      "register": "neutral",
+      "noteId": "u23-n2"
+    },
+    {
+      "id": "u23-p16",
+      "it": "C'è poca luce e tanto rumore.",
+      "es": "Hay poca luz y mucho ruido.",
+      "acceptsIt": [
+        "C'è poca luce e molto rumore.",
+        "C'è poca luce e c'è tanto rumore.",
+        "C'è tanto rumore e poca luce.",
+        "C'è molto rumore e poca luce."
+      ],
+      "acceptsEs": [
+        "Hay poca luz y tanto ruido.",
+        "Hay poca luz y harto ruido.",
+        "Hay poca luz y mucha bulla.",
+        "Hay poca luz y harta bulla.",
+        "Hay mucho ruido y poca luz.",
+        "Hay tanto ruido y poca luz.",
+        "Hay harto ruido y poca luz."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u05-w37", "u21-w11", "u23-w21", "u23-w22"],
+      "register": "neutral",
+      "noteId": "u23-n2",
+      "traps": [
+        {
+          "it": "C'è poco luce e tanto rumore.",
+          "noteEs": "Ante un sustantivo, poco concuerda, y luce es femenino: poca luce."
+        }
+      ]
+    },
+    {
+      "id": "u23-p17",
+      "it": "Anna ha un carattere allegro.",
+      "es": "Anna tiene un carácter alegre.",
+      "acceptsIt": ["Anna è di carattere allegro."],
+      "acceptsEs": ["Anna tiene carácter alegre.", "Anna es de carácter alegre.", "Anna tiene un genio alegre."],
+      "wordIds": ["u02-w25", "u23-w23", "u23-w30"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Anna ha un caratere allegro.",
+          "noteEs": "Carattere lleva dos t."
+        }
+      ]
+    },
+    {
+      "id": "u23-p18",
+      "it": "Giulia è timida, ma molto generosa.",
+      "es": "Giulia es tímida, pero muy generosa.",
+      "acceptsIt": [
+        "Giulia è timida, ma è molto generosa.",
+        "Giulia è timida, ma è tanto generosa.",
+        "Giulia è timida, ma tanto generosa.",
+        "Giulia è timida, però è molto generosa.",
+        "Giulia è timida, però è tanto generosa.",
+        "Giulia è timida, però molto generosa.",
+        "Giulia è timida, però tanto generosa."
+      ],
+      "acceptsEs": ["Giulia es tímida, pero es muy generosa."],
+      "wordIds": ["u01-w14", "u01-w29", "u23-w25", "u23-w28"],
+      "register": "neutral",
+      "noteId": "u23-n2",
+      "traps": [
+        {
+          "it": "Giulia è timida, ma molta generosa.",
+          "noteEs": "Molto no cambia ante un adjetivo: molto generosa."
+        }
+      ]
+    },
+    {
+      "id": "u23-p19",
+      "it": "Vedo una ragazza con lo zaino.",
+      "es": "Veo a una chica con mochila.",
+      "acceptsIt": [
+        "Io vedo una ragazza con lo zaino.",
+        "Io vedo una ragazza con uno zaino.",
+        "Vedo una ragazza con uno zaino."
+      ],
+      "acceptsEs": [
+        "Yo veo a una chica con mochila.",
+        "Yo veo a una chica con una mochila.",
+        "Yo veo a una chica con la mochila.",
+        "Yo veo a una joven con mochila.",
+        "Yo veo a una joven con una mochila.",
+        "Yo veo a una joven con la mochila.",
+        "Yo veo a una muchacha con mochila.",
+        "Yo veo a una muchacha con una mochila.",
+        "Yo veo a una muchacha con la mochila.",
+        "Yo veo a una niña con mochila.",
+        "Yo veo a una niña con una mochila.",
+        "Yo veo a una niña con la mochila.",
+        "Veo a una chica con una mochila.",
+        "Veo a una chica con la mochila.",
+        "Veo a una joven con mochila.",
+        "Veo a una joven con una mochila.",
+        "Veo a una joven con la mochila.",
+        "Veo a una muchacha con mochila.",
+        "Veo a una muchacha con una mochila.",
+        "Veo a una muchacha con la mochila.",
+        "Veo a una niña con mochila.",
+        "Veo a una niña con una mochila.",
+        "Veo a una niña con la mochila.",
+        "Yo veo una chica con mochila.",
+        "Yo veo una joven con mochila.",
+        "Yo veo una muchacha con mochila.",
+        "Veo una chica con mochila.",
+        "Veo una joven con mochila.",
+        "Veo una muchacha con mochila."
+      ],
+      "wordIds": ["u06-w26", "u23-w32", "u23-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vedo a una ragazza con lo zaino.",
+          "noteEs": "En italiano, a quien ves va sin a: vedo una ragazza."
+        },
+        {
+          "it": "Vedo una ragazza con il zaino.",
+          "noteEs": "Ante un masculino con z, el artículo es lo: lo zaino."
+        }
+      ]
+    },
+    {
+      "id": "u23-p20",
+      "it": "C'è molta gente alla stazione.",
+      "es": "Hay mucha gente en la estación.",
+      "acceptsIt": [
+        "C'è molta gente in stazione.",
+        "C'è tanta gente alla stazione.",
+        "C'è tanta gente in stazione.",
+        "Alla stazione c'è molta gente.",
+        "Alla stazione c'è tanta gente.",
+        "In stazione c'è molta gente.",
+        "In stazione c'è tanta gente."
+      ],
+      "acceptsEs": [
+        "Hay harta gente en la estación.",
+        "En la estación hay mucha gente.",
+        "En la estación hay harta gente."
+      ],
+      "wordIds": ["u01-w14", "u01-w29", "u05-w03", "u09-w30", "u23-w33"],
+      "register": "neutral",
+      "noteId": "u23-n2",
+      "traps": [
+        {
+          "it": "C'è molto gente alla stazione.",
+          "noteEs": "Ante un sustantivo, molto concuerda, y gente es femenino: molta gente."
+        }
+      ]
+    },
+    {
+      "id": "u23-p21",
+      "it": "Il ragazzo indossa una maglietta a righe.",
+      "es": "El chico lleva una polera a rayas.",
+      "acceptsIt": ["Il ragazzo porta una maglietta a righe.", "Il ragazzo ha una maglietta a righe."],
+      "acceptsEs": [
+        "El chico lleva una polera rayada.",
+        "El chico usa una polera a rayas.",
+        "El chico usa una polera rayada.",
+        "El joven lleva una polera a rayas.",
+        "El joven lleva una polera rayada.",
+        "El joven usa una polera a rayas.",
+        "El joven usa una polera rayada.",
+        "El muchacho lleva una polera a rayas.",
+        "El muchacho lleva una polera rayada.",
+        "El muchacho usa una polera a rayas.",
+        "El muchacho usa una polera rayada.",
+        "El chico lleva puesta una polera a rayas.",
+        "El chico lleva puesta una polera rayada.",
+        "El chico tiene puesta una polera a rayas.",
+        "El chico tiene puesta una polera rayada.",
+        "El chico anda con una polera a rayas.",
+        "El chico anda con una polera rayada.",
+        "El muchacho lleva puesta una polera a rayas.",
+        "El chico lleva una polera de rayas."
+      ],
+      "wordIds": ["u13-w07", "u23-w31", "u23-w35", "u23-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il ragazzo indossa una maglietta di righe.",
+          "noteEs": "«A rayas» se dice a righe."
+        }
+      ]
+    },
+    {
+      "id": "u23-p22",
+      "it": "La signora è in piedi, il ragazzo è seduto.",
+      "es": "La señora está de pie, el chico está sentado.",
+      "acceptsIt": [
+        "La signora è in piedi, il ragazzo seduto.",
+        "La signora è in piedi, e il ragazzo è seduto.",
+        "La signora è in piedi, e il ragazzo seduto.",
+        "La signora è in piedi, ma il ragazzo è seduto.",
+        "La signora è in piedi, ma il ragazzo seduto.",
+        "La signora sta in piedi, il ragazzo è seduto.",
+        "La signora sta in piedi, il ragazzo seduto.",
+        "La signora sta in piedi, e il ragazzo è seduto.",
+        "La signora sta in piedi, e il ragazzo seduto.",
+        "La signora sta in piedi, ma il ragazzo è seduto.",
+        "La signora sta in piedi, ma il ragazzo seduto."
+      ],
+      "acceptsEs": [
+        "La señora está de pie, el joven está sentado.",
+        "La señora está de pie, el muchacho está sentado.",
+        "La señora está de pie, y el chico está sentado.",
+        "La señora está de pie, y el joven está sentado.",
+        "La señora está de pie, y el muchacho está sentado.",
+        "La señora está parada, el chico está sentado.",
+        "La señora está parada, el joven está sentado.",
+        "La señora está parada, el muchacho está sentado.",
+        "La señora está parada, y el chico está sentado.",
+        "La señora está parada, y el joven está sentado.",
+        "La señora está parada, y el muchacho está sentado.",
+        "La señora está de pie, el chico sentado.",
+        "La señora está parada, el chico sentado."
+      ],
+      "wordIds": ["u01-w03", "u01-w29", "u17-w10", "u23-w31", "u23-w39", "u23-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La signora è in piedi, il ragazzo è sentato.",
+          "noteEs": "«Sentado» se dice seduto."
+        }
+      ]
+    },
+    {
+      "id": "u23-p23",
+      "it": "Abbiamo lo stesso zaino!",
+      "es": "¡Tenemos la misma mochila!",
+      "acceptsIt": ["Noi abbiamo lo stesso zaino!"],
+      "acceptsEs": [
+        "¡Nosotras tenemos la misma mochila!",
+        "¡Nosotras tenemos la mochila igual!",
+        "¡Nosotras tenemos mochilas iguales!",
+        "¡Nosotros tenemos la misma mochila!",
+        "¡Nosotros tenemos la mochila igual!",
+        "¡Nosotros tenemos mochilas iguales!",
+        "¡Tenemos la mochila igual!",
+        "¡Tenemos mochilas iguales!"
+      ],
+      "wordIds": ["u02-w21", "u23-w34", "u23-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Abbiamo il stesso zaino!",
+          "noteEs": "Ante un masculino con s más otra consonante, el artículo es lo: lo stesso."
+        }
+      ]
+    },
+    {
+      "id": "u23-p24",
+      "it": "Il cappotto è scuro, non nero.",
+      "es": "El abrigo es oscuro, no negro.",
+      "acceptsIt": [
+        "Il cappotto è scuro, ma non nero.",
+        "Il cappotto è scuro, non è nero.",
+        "Il cappotto è scuro, ma non è nero."
+      ],
+      "acceptsEs": [
+        "El abrigo es oscuro, pero no negro.",
+        "El abrigo es oscuro, no es negro.",
+        "El abrigo es oscuro, pero no es negro."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u13-w03", "u13-w10", "u23-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il cappotto è scuro, no nero.",
+          "noteEs": "Para negar una palabra se dice non: non nero."
+        }
+      ]
+    },
+    {
+      "id": "u23-p25",
+      "it": "Come sono i suoi capelli?",
+      "es": "¿Cómo es su pelo?",
+      "acceptsIt": ["I suoi capelli come sono?", "Come ha i capelli?", "Che capelli ha?"],
+      "acceptsEs": [
+        "¿Cómo es su cabello?",
+        "¿Cómo tiene el pelo?",
+        "¿Su pelo cómo es?",
+        "¿Cómo es el pelo de ella?",
+        "¿Cómo es el pelo de él?",
+        "¿Qué pelo tiene?"
+      ],
+      "wordIds": ["u01-w27", "u19-w01", "u23-w04"],
+      "register": "neutral",
+      "noteId": "u23-n1",
+      "traps": [
+        {
+          "it": "Come sono i suoi capeli?",
+          "noteEs": "Capelli lleva dos l."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u23-d",
+    "titleEs": "En la estación",
+    "lines": [
+      {
+        "speaker": "Giulia",
+        "it": "Pronto, Elena? Sei alla stazione?",
+        "es": "¿Aló, Elena? ¿Estás en la estación?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, sono al binario quattro, ma c'è molta gente! Com'è la tua amica?",
+        "es": "Sí, estoy en el andén cuatro, ¡pero hay mucha gente! ¿Cómo es tu amiga?"
+      },
+      {
+        "speaker": "Giulia",
+        "it": "È alta e magra, e ha i capelli biondi e ricci.",
+        "es": "Es alta y delgada, y tiene el pelo rubio y crespo."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Porta gli occhiali?",
+        "es": "¿Usa lentes?"
+      },
+      {
+        "speaker": "Giulia",
+        "it": "No, ma ha sempre un cappello rosso.",
+        "es": "No, pero siempre lleva un sombrero rojo."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Vedo una ragazza con un cappello rosso, seduta vicino al bar!",
+        "es": "¡Veo a una chica con un sombrero rojo, sentada cerca del bar!"
+      },
+      {
+        "speaker": "Giulia",
+        "it": "È lei! È un po' timida, ma molto simpatica.",
+        "es": "¡Es ella! Es un poco tímida, pero muy simpática."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene, vado a salutare. A dopo!",
+        "es": "Bueno, voy a saludar. ¡Hasta más rato!"
+      },
+      {
+        "speaker": "Giulia",
+        "it": "Grazie mille, Elena! Ci vediamo stasera.",
+        "es": "¡Muchas gracias, Elena! Nos vemos esta noche."
+      }
+    ],
+    "questions": [
+      {
+        "id": "u23-q1",
+        "promptEs": "¿Cómo es el pelo de la amiga de Giulia?",
+        "options": ["Liso y castaño", "Negro y corto", "Rubio y crespo"],
+        "answer": 2
+      },
+      {
+        "id": "u23-q2",
+        "promptEs": "¿Qué lleva siempre la amiga de Giulia?",
+        "options": ["Un sombrero rojo", "Un abrigo verde", "Lentes"],
+        "answer": 0
+      },
+      {
+        "id": "u23-q3",
+        "promptEs": "¿Dónde está cuando Elena la ve?",
+        "options": ["De pie en el andén", "Sentada cerca del bar", "En la salida"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u23-n1",
+      "titleEs": "Describir: è alto, ha i capelli corti, porta gli occhiali",
+      "bodyEs": "Cómo es alguien se dice con essere: è alta, è magro. El pelo, los ojos y la barba van con avere, normalmente con artículo: ha i capelli corti, ha la barba. Lo que alguien usa puede ir con portare: porta gli occhiali. Capelli, occhiali y baffi van casi siempre en plural, y el adjetivo también: i capelli lisci.",
+      "examples": [
+        {
+          "it": "Marco porta gli occhiali.",
+          "es": "Marco usa lentes."
+        },
+        {
+          "it": "Giulia ha i capelli corti.",
+          "es": "Giulia tiene el pelo corto."
+        },
+        {
+          "it": "Carlo è alto e ha i baffi.",
+          "es": "Carlo es alto y tiene bigote."
+        }
+      ]
+    },
+    {
+      "id": "u23-n2",
+      "titleEs": "Molto y molti, poco y pochi",
+      "bodyEs": "Ante un adjetivo o junto a un verbo, molto no cambia: molto simpatica, parla molto. Ante un sustantivo concuerda con él: molto rumore, molta gente, molti amici, molte amiche. Poco y tanto hacen lo mismo: poca luce, tanti amici. En plural, poco lleva h para que suene igual: pochi, poche. Y con gente todo va en singular: c'è molta gente.",
+      "examples": [
+        {
+          "it": "Anna è molto alta.",
+          "es": "Anna es muy alta."
+        },
+        {
+          "it": "Ci sono molte persone.",
+          "es": "Hay muchas personas."
+        },
+        {
+          "it": "Ho pochi amici qui.",
+          "es": "Tengo pocos amigos aquí."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u23-l1",
+      "kind": "content",
+      "wordIds": [
+        "u23-w01",
+        "u23-w02",
+        "u23-w03",
+        "u23-w04",
+        "u23-w05",
+        "u23-w06",
+        "u23-w07",
+        "u23-w08",
+        "u23-w09",
+        "u23-w10"
+      ],
+      "phraseIds": ["u23-p01", "u23-p02", "u23-p03", "u23-p04", "u23-p05", "u23-p06"],
+      "noteIds": ["u23-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u23-l2",
+      "kind": "content",
+      "wordIds": [
+        "u23-w11",
+        "u23-w12",
+        "u23-w13",
+        "u23-w14",
+        "u23-w15",
+        "u23-w16",
+        "u23-w17",
+        "u23-w18",
+        "u23-w19",
+        "u23-w20"
+      ],
+      "phraseIds": ["u23-p07", "u23-p08", "u23-p09", "u23-p10", "u23-p11", "u23-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u23-l3",
+      "kind": "content",
+      "wordIds": [
+        "u23-w21",
+        "u23-w22",
+        "u23-w23",
+        "u23-w24",
+        "u23-w25",
+        "u23-w26",
+        "u23-w27",
+        "u23-w28",
+        "u23-w29",
+        "u23-w30"
+      ],
+      "phraseIds": ["u23-p13", "u23-p14", "u23-p15", "u23-p16", "u23-p17", "u23-p18"],
+      "noteIds": ["u23-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u23-l4",
+      "kind": "content",
+      "wordIds": [
+        "u23-w31",
+        "u23-w32",
+        "u23-w33",
+        "u23-w34",
+        "u23-w35",
+        "u23-w36",
+        "u23-w37",
+        "u23-w38",
+        "u23-w39",
+        "u23-w40"
+      ],
+      "phraseIds": ["u23-p19", "u23-p20", "u23-p21", "u23-p22", "u23-p23", "u23-p24", "u23-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u23-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u01-w14": ["molti", "molta", "molte"],
+    "u02-w21": ["abbiamo"],
+    "u06-w26": ["vedo"],
+    "u15-w39": ["amici"],
+    "u19-w01": ["suoi"]
+  }
+}

@@ -1,10 +1,13 @@
+import { paragraphs } from '../../content/paragraphs';
 import type { GrammarNote } from '../../content/schema';
 
 export function NoteCard({ note }: { note: GrammarNote }) {
   return (
     <article className="note">
       <h2>{note.titleEs}</h2>
-      <p>{note.bodyEs}</p>
+      {paragraphs(note.bodyEs).map((paragraph) => (
+        <p key={paragraph}>{paragraph}</p>
+      ))}
       <ul>
         {note.examples.map((example) => (
           <li key={example.it}>

@@ -48,3 +48,20 @@ function wordDistance(got: string[], want: string[]): number {
   }
   return row[want.length];
 }
+
+// El reconocimiento de voz se puede apagar en toda la app, si en el teléfono no resulta. El tipo va escrito: sin él,
+// TypeScript da por muertas las otras ramas.
+export const USE_RECOGNITION: boolean = true;
+
+/** Cómo se hace hablar: el navegador reconoce lo dicho, o ella repite y se marca sola. */
+export type SpeakMode = 'recognize' | 'repeat';
+
+/** Se reconoce la voz solo con reconocimiento, conexión y micrófono. */
+export function speakMode(
+  sttOk: boolean,
+  online: boolean,
+  micDenied: boolean,
+  useRecognition: boolean = USE_RECOGNITION,
+): SpeakMode {
+  return useRecognition && sttOk && online && !micDenied ? 'recognize' : 'repeat';
+}

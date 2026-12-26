@@ -3,19 +3,26 @@ import { useEffect } from 'react';
 import { speak } from '../../speech/tts';
 import { now } from '../clock';
 import { Button } from '../components/Button';
+import { Icon } from '../components/Icon';
 import { VOICE_PAUSE_MS } from '../reducer';
 import { useApp } from '../store';
 
 /** Reproduce el texto al aparecer y deja oírlo otra vez, también más lento. */
-export function AudioButtons({ text }: { text: string }) {
+export function AudioButtons({ text, disabled }: { text: string; disabled?: boolean }) {
   useEffect(() => {
     void speak(text);
   }, [text]);
 
   return (
     <div className="audio">
-      <Button onClick={() => void speak(text)}>Escuchar otra vez</Button>
-      <Button onClick={() => void speak(text, { slow: true })}>Más lento</Button>
+      <Button className="listen" disabled={disabled} onClick={() => void speak(text)}>
+        <Icon name="speaker" />
+        Escuchar otra vez
+      </Button>
+      <Button disabled={disabled} onClick={() => void speak(text, { slow: true })}>
+        <Icon name="slow" />
+        Más lento
+      </Button>
     </div>
   );
 }

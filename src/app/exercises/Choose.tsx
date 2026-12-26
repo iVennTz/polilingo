@@ -1,33 +1,54 @@
 import { useState } from 'react';
 import type { Exercise } from '../../engine/exercises';
 import { Button } from '../components/Button';
+import { Icon } from '../components/Icon';
 import type { Graded } from '../components/FeedbackSheet';
 import { CheckBar } from './CheckBar';
 import type { ExerciseProps } from './ExerciseView';
+
+// Ya corregido, cómo queda marcada una alternativa: con su signo y lo que oye el lector, además del color.
+const MARKS = {
+  right: { icon: 'check', heard: 'Respuesta correcta' },
+  wrong: { icon: 'cross', heard: 'Tu respuesta, equivocada' },
+} as const;
 
 /** Las alternativas de elegir y de completar. */
 export function Options({
   options,
   picked,
+  answer,
   locked,
   lang,
   onPick,
 }: {
   options: string[];
   picked: number | null;
+  answer: number; // la correcta: se marca recién al quedar corregido
   locked: boolean;
   lang?: 'it';
   onPick: (index: number) => void;
 }) {
   return (
-    <ul className="choices">
-      {options.map((option, i) => (
-        <li key={option}>
-          <Button lang={lang} aria-pressed={picked === i} disabled={locked} onClick={() => onPick(i)}>
-            {option}
-          </Button>
-        </li>
-      ))}
+    <ul className="choices options">
+      {options.map((option, i) => {
+        const how = !locked ? undefined : i === answer ? 'right' : i === picked ? 'wrong' : undefined;
+        const mark = how && MARKS[how];
+        return (
+          <li key={option}>
+            <Button
+              className={how && `option-${how}`}
+              lang={lang}
+              aria-pressed={picked === i}
+              disabled={locked}
+              onClick={() => onPick(i)}
+            >
+              {option}
+              {mark && <Icon name={mark.icon} />}
+            </Button>
+            {mark && <span className="sr-only">{mark.heard}</span>}
+          </li>
+        );
+      })}
     </ul>
   );
 }
@@ -55,7 +76,14 @@ export function ChoiceAnswer({
 
   return (
     <>
-      <Options options={options} picked={picked} locked={graded !== null} lang={lang} onPick={setPicked} />
+      <Options
+        options={options}
+        picked={picked}
+        answer={answer}
+        locked={graded !== null}
+        lang={lang}
+        onPick={setPicked}
+      />
       <CheckBar
         exercise={exercise}
         userAnswer={picked === null ? '' : options[picked]}

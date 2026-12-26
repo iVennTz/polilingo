@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { Exercise } from '../../engine/exercises';
 import { Button } from '../components/Button';
 import type { Graded } from '../components/FeedbackSheet';
@@ -84,11 +84,10 @@ export function Match({ exercise, note, gender, onDone }: ExerciseProps<Extract<
         onCheck={() =>
           setGraded({
             result: misses >= WRONG_FROM ? 'wrong' : 'correct',
-            expected: pairs.map((pair, i) => (
-              <Fragment key={pair.itemId}>
-                {i > 0 && '; '}
-                <span lang="it">{pair.it}</span> = {pair.es}
-              </Fragment>
+            expected: pairs.map((pair) => (
+              <span key={pair.itemId} className="pair">
+                <strong lang="it">{pair.it}</strong> = {pair.es}
+              </span>
             )),
           })
         }

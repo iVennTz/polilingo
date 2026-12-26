@@ -1,0 +1,1191 @@
+{
+  "id": "u08",
+  "stage": 2,
+  "order": 8,
+  "titleEs": "La panadería y la comida ligur",
+  "titleIt": "In panetteria",
+  "situationEs": "Pruebas y compras especialidades de Liguria.",
+  "words": [
+    {
+      "id": "u08-w01",
+      "it": "panetteria",
+      "es": "panadería",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u08-w02",
+      "it": "pane",
+      "es": "pan",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u08-n1"
+    },
+    {
+      "id": "u08-w03",
+      "it": "focaccia",
+      "es": "focaccia",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u08-n1"
+    },
+    {
+      "id": "u08-w04",
+      "it": "farinata",
+      "es": "tortilla de garbanzos al horno",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u08-w05",
+      "it": "pesto",
+      "es": "pesto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u08-w06",
+      "it": "pansoti",
+      "es": "pasta rellena de verduras",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u08-w07",
+      "it": "formaggio",
+      "es": "queso",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u08-w08",
+      "it": "oliva",
+      "es": "aceituna",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["olive"]
+    },
+    {
+      "id": "u08-w09",
+      "it": "noce",
+      "es": "nuez",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["noci"]
+    },
+    {
+      "id": "u08-w10",
+      "it": "olio",
+      "es": "aceite",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u08-n1"
+    },
+    {
+      "id": "u08-w11",
+      "it": "salsa",
+      "es": "salsa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u08-w12",
+      "it": "salato",
+      "es": "salado",
+      "pos": "adj",
+      "forms": ["salata"]
+    },
+    {
+      "id": "u08-w13",
+      "it": "croccante",
+      "es": "crujiente",
+      "pos": "adj"
+    },
+    {
+      "id": "u08-w14",
+      "it": "morbido",
+      "es": "blando, suave",
+      "pos": "adj",
+      "forms": ["morbida"]
+    },
+    {
+      "id": "u08-w15",
+      "it": "sapore",
+      "es": "sabor",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u08-w16",
+      "it": "forno",
+      "es": "horno",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u08-w17",
+      "it": "fetta",
+      "es": "tajada, rebanada",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["fette"]
+    },
+    {
+      "id": "u08-w18",
+      "it": "pezzo",
+      "es": "pedazo",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["pezzi"]
+    },
+    {
+      "id": "u08-w19",
+      "it": "prosciutto",
+      "es": "jamón",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u08-w20",
+      "it": "trofie",
+      "es": "pasta corta para el pesto",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u08-w21",
+      "it": "questo",
+      "es": "este, esto",
+      "pos": "other",
+      "noteId": "u08-n2",
+      "forms": ["questi"]
+    },
+    {
+      "id": "u08-w22",
+      "it": "quello",
+      "es": "ese, aquel",
+      "pos": "other",
+      "noteId": "u08-n2",
+      "forms": ["quel", "quella"]
+    },
+    {
+      "id": "u08-w23",
+      "it": "dare",
+      "es": "dar",
+      "pos": "verb",
+      "forms": ["dà"]
+    },
+    {
+      "id": "u08-w24",
+      "it": "assaggiare",
+      "es": "probar (una comida)",
+      "pos": "verb"
+    },
+    {
+      "id": "u08-w25",
+      "it": "tagliare",
+      "es": "cortar",
+      "pos": "verb"
+    },
+    {
+      "id": "u08-w26",
+      "it": "vetrina",
+      "es": "vitrina",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u08-w27",
+      "it": "specialità",
+      "es": "especialidad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u08-w28",
+      "it": "tipico",
+      "es": "típico",
+      "pos": "adj"
+    },
+    {
+      "id": "u08-w29",
+      "it": "ligure",
+      "es": "ligur, de Liguria",
+      "pos": "adj"
+    },
+    {
+      "id": "u08-w30",
+      "it": "dentro",
+      "es": "adentro",
+      "pos": "adv"
+    },
+    {
+      "id": "u08-w31",
+      "it": "dolce",
+      "es": "dulce",
+      "pos": "adj"
+    },
+    {
+      "id": "u08-w32",
+      "it": "ottimo",
+      "es": "excelente, muy rico",
+      "pos": "adj",
+      "forms": ["ottimi", "ottima"]
+    },
+    {
+      "id": "u08-w33",
+      "it": "ho fame",
+      "es": "tengo hambre",
+      "pos": "expr"
+    },
+    {
+      "id": "u08-w34",
+      "it": "ho sete",
+      "es": "tengo sed",
+      "pos": "expr"
+    },
+    {
+      "id": "u08-w35",
+      "it": "intero",
+      "es": "entero",
+      "pos": "adj"
+    },
+    {
+      "id": "u08-w36",
+      "it": "sottile",
+      "es": "fino, delgado (una cosa)",
+      "pos": "adj"
+    },
+    {
+      "id": "u08-w37",
+      "it": "integrale",
+      "es": "integral",
+      "pos": "adj"
+    },
+    {
+      "id": "u08-w38",
+      "it": "scaldare",
+      "es": "calentar",
+      "pos": "verb"
+    },
+    {
+      "id": "u08-w39",
+      "it": "canestrello",
+      "es": "galleta ligur con forma de flor",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["canestrelli"]
+    },
+    {
+      "id": "u08-w40",
+      "it": "tocca a me",
+      "es": "me toca a mí",
+      "pos": "expr",
+      "forms": ["tocca"]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u08-p01",
+      "it": "Vorrei del pane, per favore.",
+      "es": "Quisiera pan, por favor.",
+      "acceptsIt": [
+        "Vorrei un po' di pane, per favore.",
+        "Io vorrei del pane, per favore.",
+        "Io vorrei un po' di pane, per favore.",
+        "Per favore, vorrei del pane.",
+        "Per favore, io vorrei del pane."
+      ],
+      "acceptsEs": [
+        "Quisiera un poco de pan, por favor.",
+        "Quisiera algo de pan, por favor.",
+        "Yo quisiera pan, por favor.",
+        "Yo quisiera un poco de pan, por favor.",
+        "Yo quisiera algo de pan, por favor.",
+        "Querría pan, por favor.",
+        "Yo querría pan, por favor.",
+        "Por favor, quisiera pan.",
+        "Por favor, yo quisiera pan."
+      ],
+      "wordIds": ["u01-w21", "u06-w01", "u08-w02"],
+      "register": "lei",
+      "noteId": "u08-n1",
+      "traps": [
+        {
+          "it": "Vorrei di pane, per favore.",
+          "noteEs": "Para pedir pan sin decir cuánto, di se junta con el artículo: del pane."
+        }
+      ]
+    },
+    {
+      "id": "u08-p02",
+      "it": "C'è della focaccia con le olive?",
+      "es": "¿Hay focaccia con aceitunas?",
+      "acceptsIt": [
+        "C'è la focaccia con le olive?",
+        "C'è la focaccia alle olive?",
+        "C'è focaccia con le olive?",
+        "C'è focaccia alle olive?",
+        "C'è della focaccia alle olive?",
+        "C'è una focaccia con le olive?",
+        "C'è una focaccia alle olive?"
+      ],
+      "acceptsEs": [
+        "¿Hay focaccia de aceitunas?",
+        "¿Hay un poco de focaccia con aceitunas?",
+        "¿Hay una focaccia con aceitunas?"
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u08-w03", "u08-w08"],
+      "register": "neutral",
+      "noteId": "u08-n1",
+      "traps": [
+        {
+          "it": "C'è di focaccia con le olive?",
+          "noteEs": "Aquí di va junto con el artículo: della focaccia."
+        }
+      ]
+    },
+    {
+      "id": "u08-p03",
+      "it": "In panetteria c'è la farinata.",
+      "es": "En la panadería hay farinata.",
+      "acceptsIt": [
+        "In panetteria c'è della farinata.",
+        "Nella panetteria c'è la farinata.",
+        "Nella panetteria c'è della farinata.",
+        "C'è la farinata in panetteria.",
+        "C'è la farinata nella panetteria."
+      ],
+      "acceptsEs": [
+        "En la panadería está la farinata.",
+        "En la panadería hay tortilla de garbanzos.",
+        "En la panadería hay tortilla de garbanzos al horno.",
+        "En la panadería hay fainá.",
+        "Hay farinata en la panadería."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u08-w01", "u08-w04"],
+      "register": "neutral"
+    },
+    {
+      "id": "u08-p04",
+      "it": "Nel pesto ci sono olio e formaggio.",
+      "es": "El pesto lleva aceite y queso.",
+      "acceptsIt": [
+        "Nel pesto c'è olio e formaggio.",
+        "Nel pesto ci sono l'olio e il formaggio.",
+        "Nel pesto c'è l'olio e il formaggio.",
+        "Nel pesto ci sono formaggio e olio.",
+        "Il pesto ha olio e formaggio.",
+        "Il pesto è con olio e formaggio."
+      ],
+      "acceptsEs": [
+        "El pesto lleva queso y aceite.",
+        "El pesto tiene aceite y queso.",
+        "El pesto tiene queso y aceite.",
+        "En el pesto hay aceite y queso.",
+        "En el pesto hay queso y aceite."
+      ],
+      "wordIds": ["u01-w27", "u05-w04", "u08-w05", "u08-w07", "u08-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Nel pesto ci sono olio e formagio.",
+          "noteEs": "Formaggio lleva dos g."
+        }
+      ]
+    },
+    {
+      "id": "u08-p05",
+      "it": "Vorrei dei pansoti e del formaggio.",
+      "es": "Quisiera pansoti y queso.",
+      "acceptsIt": [
+        "Vorrei dei pansotti e del formaggio.",
+        "Io vorrei dei pansoti e del formaggio.",
+        "Io vorrei dei pansotti e del formaggio.",
+        "Vorrei del formaggio e dei pansoti.",
+        "Io vorrei del formaggio e dei pansoti.",
+        "Vorrei dei pansoti e un po' di formaggio.",
+        "Io vorrei dei pansoti e un po' di formaggio."
+      ],
+      "acceptsEs": [
+        "Yo quisiera pansoti y queso.",
+        "Querría pansoti y queso.",
+        "Yo querría pansoti y queso.",
+        "Quisiera unos pansoti y queso.",
+        "Quisiera unos pansoti y un poco de queso.",
+        "Quisiera algunos pansoti y queso.",
+        "Quisiera algunos pansoti y un poco de queso.",
+        "Yo quisiera unos pansoti y queso.",
+        "Yo quisiera unos pansoti y un poco de queso.",
+        "Yo quisiera algunos pansoti y queso.",
+        "Yo quisiera algunos pansoti y un poco de queso.",
+        "Quisiera pansoti y un poco de queso.",
+        "Quisiera queso y pansoti.",
+        "Yo quisiera pansoti y un poco de queso.",
+        "Yo quisiera queso y pansoti."
+      ],
+      "wordIds": ["u06-w01", "u08-w06", "u08-w07"],
+      "register": "lei",
+      "noteId": "u08-n1",
+      "traps": [
+        {
+          "it": "Vorrei dei pansoti e di formaggio.",
+          "noteEs": "Para pedir queso sin decir cuánto, di se junta con el artículo: del formaggio."
+        }
+      ]
+    },
+    {
+      "id": "u08-p06",
+      "it": "Compro delle noci e dell'olio.",
+      "es": "Compro nueces y aceite.",
+      "acceptsIt": [
+        "Compro noci e olio.",
+        "Compro dell'olio e delle noci.",
+        "Io compro delle noci e dell'olio.",
+        "Io compro noci e olio.",
+        "Io compro dell'olio e delle noci.",
+        "Compro delle noci e un po' d'olio.",
+        "Io compro delle noci e un po' d'olio."
+      ],
+      "acceptsEs": [
+        "Compro unas nueces y aceite.",
+        "Compro unas nueces y un poco de aceite.",
+        "Compro nueces y un poco de aceite.",
+        "Compro aceite y nueces.",
+        "Yo compro nueces y aceite.",
+        "Yo compro unas nueces y aceite.",
+        "Yo compro unas nueces y un poco de aceite.",
+        "Yo compro nueces y un poco de aceite.",
+        "Yo compro aceite y nueces."
+      ],
+      "wordIds": ["u07-w11", "u08-w09", "u08-w10"],
+      "register": "neutral",
+      "noteId": "u08-n1",
+      "traps": [
+        {
+          "it": "Compro delle noci e del olio.",
+          "noteEs": "En singular, ante vocal, del pasa a dell': dell'olio."
+        }
+      ]
+    },
+    {
+      "id": "u08-p07",
+      "it": "La focaccia è croccante sopra e morbida sotto.",
+      "es": "La focaccia es crujiente arriba y blanda abajo.",
+      "acceptsIt": [
+        "La focaccia sopra è croccante e sotto è morbida.",
+        "La focaccia è croccante sopra e sotto è morbida.",
+        "La focaccia è morbida sotto e croccante sopra."
+      ],
+      "acceptsEs": [
+        "La focaccia es crujiente arriba y suave abajo.",
+        "La focaccia está crujiente arriba y blanda abajo.",
+        "La focaccia está crujiente arriba y suave abajo.",
+        "La focaccia es crujiente por arriba y blanda por abajo.",
+        "La focaccia es crujiente por arriba y suave por abajo.",
+        "La focaccia está crujiente por arriba y blanda por abajo.",
+        "La focaccia está crujiente por arriba y suave por abajo.",
+        "La focaccia es blanda abajo y crujiente arriba."
+      ],
+      "wordIds": ["u01-w29", "u05-w18", "u05-w19", "u08-w03", "u08-w13", "u08-w14"],
+      "register": "neutral"
+    },
+    {
+      "id": "u08-p08",
+      "it": "Vorrei due fette di prosciutto.",
+      "es": "Quisiera dos tajadas de jamón.",
+      "acceptsIt": [
+        "Vorrei 2 fette di prosciutto.",
+        "Io vorrei due fette di prosciutto.",
+        "Io vorrei 2 fette di prosciutto."
+      ],
+      "acceptsEs": [
+        "Quisiera dos rebanadas de jamón.",
+        "Quisiera dos láminas de jamón.",
+        "Quisiera dos lonjas de jamón.",
+        "Quisiera 2 tajadas de jamón.",
+        "Quisiera 2 rebanadas de jamón.",
+        "Quisiera 2 láminas de jamón.",
+        "Quisiera 2 lonjas de jamón.",
+        "Yo quisiera dos tajadas de jamón.",
+        "Yo quisiera dos rebanadas de jamón.",
+        "Yo quisiera dos láminas de jamón.",
+        "Yo quisiera dos lonjas de jamón.",
+        "Yo quisiera 2 tajadas de jamón.",
+        "Yo quisiera 2 rebanadas de jamón.",
+        "Yo quisiera 2 láminas de jamón.",
+        "Yo quisiera 2 lonjas de jamón.",
+        "Querría dos tajadas de jamón.",
+        "Querría 2 tajadas de jamón.",
+        "Yo querría dos tajadas de jamón.",
+        "Yo querría 2 tajadas de jamón."
+      ],
+      "wordIds": ["u03-w03", "u06-w01", "u08-w17", "u08-w19"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Vorrei due fette prosciutto.",
+          "noteEs": "Entre la cantidad y el producto va di: due fette di prosciutto."
+        }
+      ]
+    },
+    {
+      "id": "u08-p09",
+      "it": "Un pezzo di focaccia e una fetta di pane.",
+      "es": "Un pedazo de focaccia y una rebanada de pan.",
+      "acceptsIt": [
+        "Una fetta di pane e un pezzo di focaccia.",
+        "Un pezzetto di focaccia e una fetta di pane.",
+        "Un trancio di focaccia e una fetta di pane."
+      ],
+      "acceptsEs": [
+        "Un pedazo de focaccia y una tajada de pan.",
+        "Un trozo de focaccia y una rebanada de pan.",
+        "Un trozo de focaccia y una tajada de pan.",
+        "Una rebanada de pan y un pedazo de focaccia.",
+        "Una rebanada de pan y un trozo de focaccia.",
+        "Una tajada de pan y un pedazo de focaccia.",
+        "Una tajada de pan y un trozo de focaccia."
+      ],
+      "wordIds": ["u08-w02", "u08-w03", "u08-w17", "u08-w18"],
+      "register": "neutral"
+    },
+    {
+      "id": "u08-p10",
+      "it": "Trofie al pesto o con la salsa di noci?",
+      "es": "¿Trofie con pesto o con salsa de nueces?",
+      "acceptsIt": [
+        "Trofie con il pesto o con la salsa di noci?",
+        "Le trofie al pesto o con la salsa di noci?",
+        "Le trofie con il pesto o con la salsa di noci?",
+        "Trofie al pesto o con salsa di noci?",
+        "Trofie col pesto o con la salsa di noci?",
+        "Trofie con la salsa di noci o al pesto?"
+      ],
+      "acceptsEs": [
+        "¿Trofie con pesto o con la salsa de nueces?",
+        "¿Trofie al pesto o con salsa de nueces?",
+        "¿Trofie al pesto o con la salsa de nueces?",
+        "¿Trofie con salsa de nueces o con pesto?",
+        "¿Las trofie con pesto o con salsa de nueces?"
+      ],
+      "wordIds": ["u08-w05", "u08-w09", "u08-w11", "u08-w20"],
+      "register": "neutral"
+    },
+    {
+      "id": "u08-p11",
+      "it": "Il pane è nel forno.",
+      "es": "El pan está en el horno.",
+      "acceptsIt": [
+        "Il pane è in forno.",
+        "Il pane è dentro il forno.",
+        "Il pane è dentro al forno.",
+        "Nel forno c'è il pane."
+      ],
+      "acceptsEs": ["El pan está dentro del horno.", "El pan está adentro del horno.", "En el horno está el pan."],
+      "wordIds": ["u01-w29", "u08-w02", "u08-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il pane è in il forno.",
+          "noteEs": "En italiano, in + il se junta: nel."
+        }
+      ]
+    },
+    {
+      "id": "u08-p12",
+      "it": "Il pesto ha un sapore un po' salato.",
+      "es": "El pesto tiene un sabor un poco salado.",
+      "acceptsIt": [
+        "Il pesto ha un sapore leggermente salato.",
+        "Il pesto ha un sapore un poco salato.",
+        "Il sapore del pesto è un po' salato."
+      ],
+      "acceptsEs": [
+        "El pesto tiene un sabor algo salado.",
+        "El pesto tiene un sabor un poquito salado.",
+        "El pesto tiene sabor un poco salado.",
+        "El pesto tiene sabor algo salado.",
+        "El pesto tiene sabor un poquito salado.",
+        "El sabor del pesto es un poco salado."
+      ],
+      "wordIds": ["u01-w34", "u02-w25", "u08-w05", "u08-w12", "u08-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il pesto ha una sapore un po' salato.",
+          "noteEs": "Sapore es masculino: un sapore."
+        }
+      ]
+    },
+    {
+      "id": "u08-p13",
+      "it": "Questo è un prodotto tipico ligure.",
+      "es": "Este es un producto típico ligur.",
+      "acceptsIt": [
+        "Questo è un tipico prodotto ligure.",
+        "Questo è un prodotto ligure tipico.",
+        "Questo è un prodotto tipico della Liguria."
+      ],
+      "acceptsEs": [
+        "Este es un producto típico de Liguria.",
+        "Esto es un producto típico ligur.",
+        "Esto es un producto típico de Liguria.",
+        "Este es un típico producto ligur.",
+        "Este es un típico producto de Liguria."
+      ],
+      "wordIds": ["u01-w29", "u07-w14", "u08-w21", "u08-w28", "u08-w29"],
+      "register": "neutral",
+      "noteId": "u08-n2"
+    },
+    {
+      "id": "u08-p14",
+      "it": "Cosa c'è dentro questa focaccia?",
+      "es": "¿Qué hay adentro de esta focaccia?",
+      "acceptsIt": [
+        "Cosa c'è dentro a questa focaccia?",
+        "Cosa c'è in questa focaccia?",
+        "Che cosa c'è dentro questa focaccia?",
+        "Che cosa c'è dentro a questa focaccia?",
+        "Che cosa c'è in questa focaccia?",
+        "Dentro questa focaccia cosa c'è?"
+      ],
+      "acceptsEs": [
+        "¿Qué hay dentro de esta focaccia?",
+        "¿Qué tiene adentro esta focaccia?",
+        "¿Qué tiene dentro esta focaccia?",
+        "¿Qué lleva esta focaccia?",
+        "¿Qué tiene esta focaccia?",
+        "¿Qué trae esta focaccia?",
+        "¿Esta focaccia qué lleva?",
+        "¿Esta focaccia qué trae?"
+      ],
+      "wordIds": ["u01-w29", "u02-w05", "u05-w03", "u06-w24", "u08-w03", "u08-w30"],
+      "register": "neutral",
+      "noteId": "u08-n2",
+      "traps": [
+        {
+          "it": "Cosa c'è dentro questo focaccia?",
+          "noteEs": "Focaccia es femenino: questa focaccia."
+        }
+      ]
+    },
+    {
+      "id": "u08-p15",
+      "it": "Vorrei assaggiare quello in vetrina.",
+      "es": "Quisiera probar ese que está en la vitrina.",
+      "acceptsIt": [
+        "Vorrei assaggiare quello nella vetrina.",
+        "Vorrei provare quello in vetrina.",
+        "Vorrei provare quello nella vetrina.",
+        "Io vorrei assaggiare quello in vetrina.",
+        "Io vorrei assaggiare quello nella vetrina.",
+        "Io vorrei provare quello in vetrina.",
+        "Io vorrei provare quello nella vetrina.",
+        "Vorrei assaggiare quello che è in vetrina.",
+        "Io vorrei assaggiare quello che è in vetrina."
+      ],
+      "acceptsEs": [
+        "Quisiera probar aquel que está en la vitrina.",
+        "Quisiera probar el que está en la vitrina.",
+        "Yo quisiera probar ese que está en la vitrina.",
+        "Yo quisiera probar aquel que está en la vitrina.",
+        "Yo quisiera probar el que está en la vitrina.",
+        "Me gustaría probar ese que está en la vitrina.",
+        "Me gustaría probar aquel que está en la vitrina.",
+        "Me gustaría probar el que está en la vitrina.",
+        "Quisiera probar ese de la vitrina.",
+        "Quisiera probar el de la vitrina.",
+        "Yo quisiera probar ese de la vitrina.",
+        "Yo quisiera probar el de la vitrina.",
+        "Querría probar ese que está en la vitrina.",
+        "Yo querría probar ese que está en la vitrina."
+      ],
+      "wordIds": ["u06-w01", "u08-w22", "u08-w24", "u08-w26"],
+      "register": "lei",
+      "noteId": "u08-n2",
+      "traps": [
+        {
+          "it": "Vorrei assagiare quello in vetrina.",
+          "noteEs": "Assaggiare lleva dos g."
+        }
+      ]
+    },
+    {
+      "id": "u08-p16",
+      "it": "Mi dà quella focaccia, per favore?",
+      "es": "¿Me da esa focaccia, por favor?",
+      "acceptsIt": [
+        "Lei mi dà quella focaccia, per favore?",
+        "Per favore, mi dà quella focaccia?",
+        "Mi può dare quella focaccia, per favore?",
+        "Lei mi può dare quella focaccia, per favore?",
+        "Può darmi quella focaccia, per favore?",
+        "Lei può darmi quella focaccia, per favore?"
+      ],
+      "acceptsEs": [
+        "¿Me da aquella focaccia, por favor?",
+        "¿Usted me da esa focaccia, por favor?",
+        "¿Usted me da aquella focaccia, por favor?",
+        "¿Por favor, me da esa focaccia?",
+        "¿Me puede dar esa focaccia, por favor?",
+        "¿Usted me puede dar esa focaccia, por favor?",
+        "¿Ud. me da esa focaccia, por favor?",
+        "¿Ud. me da aquella focaccia, por favor?",
+        "¿Ud. me puede dar esa focaccia, por favor?"
+      ],
+      "wordIds": ["u01-w21", "u08-w03", "u08-w22", "u08-w23"],
+      "register": "lei",
+      "noteId": "u08-n2",
+      "traps": [
+        {
+          "it": "Mi dà quello focaccia, per favore?",
+          "noteEs": "Focaccia es femenino: quella focaccia."
+        }
+      ]
+    },
+    {
+      "id": "u08-p17",
+      "it": "Può tagliare la focaccia, per favore?",
+      "es": "¿Puede cortar la focaccia, por favor?",
+      "acceptsIt": [
+        "Lei può tagliare la focaccia, per favore?",
+        "Mi può tagliare la focaccia, per favore?",
+        "Lei mi può tagliare la focaccia, per favore?",
+        "Per favore, può tagliare la focaccia?",
+        "Può tagliarmi la focaccia, per favore?"
+      ],
+      "acceptsEs": [
+        "¿Usted puede cortar la focaccia, por favor?",
+        "¿Puede usted cortar la focaccia, por favor?",
+        "¿Me puede cortar la focaccia, por favor?",
+        "¿Usted me puede cortar la focaccia, por favor?",
+        "¿Podría cortar la focaccia, por favor?",
+        "¿Usted podría cortar la focaccia, por favor?",
+        "Por favor, ¿puede cortar la focaccia?",
+        "¿Puede cortarme la focaccia, por favor?",
+        "¿Ud. puede cortar la focaccia, por favor?",
+        "¿Puede Ud. cortar la focaccia, por favor?",
+        "¿Ud. me puede cortar la focaccia, por favor?",
+        "¿Ud. podría cortar la focaccia, por favor?"
+      ],
+      "wordIds": ["u01-w21", "u08-w03", "u08-w25"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Può cortare la focaccia, per favore?",
+          "noteEs": "«Cortar» se dice tagliare."
+        }
+      ]
+    },
+    {
+      "id": "u08-p18",
+      "it": "La focaccia è una specialità ligure.",
+      "es": "La focaccia es una especialidad ligur.",
+      "acceptsIt": ["La focaccia è una specialità della Liguria.", "È una specialità ligure, la focaccia."],
+      "acceptsEs": ["La focaccia es una especialidad de Liguria.", "La focaccia es una especialidad de la Liguria."],
+      "wordIds": ["u01-w29", "u08-w03", "u08-w27", "u08-w29"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La focaccia è una specialità liguria.",
+          "noteEs": "Liguria es la región; el adjetivo es ligure."
+        }
+      ]
+    },
+    {
+      "id": "u08-p19",
+      "it": "Ho fame e ho sete!",
+      "es": "¡Tengo hambre y tengo sed!",
+      "acceptsIt": [
+        "Ho fame e sete!",
+        "Ho sete e fame!",
+        "Ho sete e ho fame!",
+        "Io ho fame e sete!",
+        "Io ho sete e fame!",
+        "Io ho sete e ho fame!",
+        "Io ho fame e ho sete!"
+      ],
+      "acceptsEs": [
+        "¡Tengo hambre y sed!",
+        "¡Tengo sed y hambre!",
+        "¡Tengo sed y tengo hambre!",
+        "¡Yo tengo hambre y sed!",
+        "¡Yo tengo sed y hambre!",
+        "¡Yo tengo sed y tengo hambre!",
+        "¡Yo tengo hambre y tengo sed!"
+      ],
+      "wordIds": ["u02-w21", "u08-w33", "u08-w34"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Sono fame e ho sete!",
+          "noteEs": "«Tener hambre» se dice con avere: ho fame."
+        }
+      ]
+    },
+    {
+      "id": "u08-p20",
+      "it": "Adesso tocca a me?",
+      "es": "¿Ahora me toca a mí?",
+      "acceptsIt": ["Tocca a me adesso?", "Ora tocca a me?", "Tocca a me ora?", "Adesso è il mio turno?"],
+      "acceptsEs": [
+        "¿Ahora me toca?",
+        "¿Ahora es mi turno?",
+        "¿Me toca a mí ahora?",
+        "¿Me toca ahora?",
+        "¿Ahora a mí me toca?",
+        "¿Es mi turno ahora?"
+      ],
+      "wordIds": ["u04-w30", "u08-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Adesso tocca a io?",
+          "noteEs": "Tras una preposición, io pasa a me: tocca a me."
+        }
+      ]
+    },
+    {
+      "id": "u08-p21",
+      "it": "Vorrei quel pane integrale intero, per favore.",
+      "es": "Quisiera ese pan integral entero, por favor.",
+      "acceptsIt": [
+        "Io vorrei quel pane integrale intero, per favore.",
+        "Per favore, vorrei quel pane integrale intero.",
+        "Per favore, io vorrei quel pane integrale intero.",
+        "Vorrei quel pane intero integrale, per favore.",
+        "Io vorrei quel pane intero integrale, per favore."
+      ],
+      "acceptsEs": [
+        "Quisiera aquel pan integral entero, por favor.",
+        "Yo quisiera ese pan integral entero, por favor.",
+        "Yo quisiera aquel pan integral entero, por favor.",
+        "Querría ese pan integral entero, por favor.",
+        "Querría aquel pan integral entero, por favor.",
+        "Yo querría ese pan integral entero, por favor.",
+        "Yo querría aquel pan integral entero, por favor.",
+        "Por favor, quisiera ese pan integral entero.",
+        "Por favor, yo quisiera ese pan integral entero."
+      ],
+      "wordIds": ["u01-w21", "u06-w01", "u08-w02", "u08-w22", "u08-w35", "u08-w37"],
+      "register": "lei",
+      "noteId": "u08-n2",
+      "traps": [
+        {
+          "it": "Vorrei quello pane integrale intero, per favore.",
+          "noteEs": "Ante pane, quello se acorta: quel pane."
+        }
+      ]
+    },
+    {
+      "id": "u08-p22",
+      "it": "Può scaldare la focaccia?",
+      "es": "¿Puede calentar la focaccia?",
+      "acceptsIt": [
+        "Può riscaldare la focaccia?",
+        "Lei può scaldare la focaccia?",
+        "Lei può riscaldare la focaccia?",
+        "Mi può scaldare la focaccia?",
+        "Mi può riscaldare la focaccia?",
+        "Lei mi può scaldare la focaccia?",
+        "Lei mi può riscaldare la focaccia?",
+        "Può scaldarmi la focaccia?"
+      ],
+      "acceptsEs": [
+        "¿Usted puede calentar la focaccia?",
+        "¿Puede usted calentar la focaccia?",
+        "¿Me puede calentar la focaccia?",
+        "¿Usted me puede calentar la focaccia?",
+        "¿Podría calentar la focaccia?",
+        "¿Usted podría calentar la focaccia?",
+        "¿Puede calentarme la focaccia?",
+        "¿Ud. puede calentar la focaccia?",
+        "¿Puede Ud. calentar la focaccia?",
+        "¿Ud. me puede calentar la focaccia?",
+        "¿Ud. podría calentar la focaccia?"
+      ],
+      "wordIds": ["u08-w03", "u08-w38"],
+      "register": "lei"
+    },
+    {
+      "id": "u08-p23",
+      "it": "Il canestrello è ottimo!",
+      "es": "¡El canestrello está muy rico!",
+      "acceptsIt": ["Il canestrello è buonissimo!", "Il canestrello è squisito!", "È ottimo il canestrello!"],
+      "acceptsEs": [
+        "¡El canestrello está excelente!",
+        "¡El canestrello está riquísimo!",
+        "¡El canestrello está buenísimo!",
+        "¡El canestrello es muy rico!",
+        "¡El canestrello es excelente!",
+        "¡El canestrello es riquísimo!",
+        "¡El canestrello es buenísimo!",
+        "¡Está muy rico el canestrello!"
+      ],
+      "wordIds": ["u01-w29", "u08-w32", "u08-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il canestrello è molto ottimo!",
+          "noteEs": "Ottimo ya significa «muy bueno»: no lleva molto."
+        }
+      ]
+    },
+    {
+      "id": "u08-p24",
+      "it": "La farinata è sottile e non è dolce.",
+      "es": "La farinata es delgada y no es dulce.",
+      "acceptsIt": [
+        "La farinata è sottile ma non è dolce.",
+        "La farinata è sottile e non dolce.",
+        "La farinata non è dolce ed è sottile."
+      ],
+      "acceptsEs": [
+        "La farinata es fina y no es dulce.",
+        "La farinata es delgada pero no es dulce.",
+        "La farinata es delgada y no dulce.",
+        "La farinata no es dulce y es delgada."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u08-w04", "u08-w31", "u08-w36"],
+      "register": "neutral"
+    },
+    {
+      "id": "u08-p25",
+      "it": "Vorrei dei canestrelli per i bambini.",
+      "es": "Quisiera canestrelli para los niños.",
+      "acceptsIt": [
+        "Vorrei canestrelli per i bambini.",
+        "Io vorrei dei canestrelli per i bambini.",
+        "Io vorrei canestrelli per i bambini."
+      ],
+      "acceptsEs": [
+        "Quisiera unos canestrelli para los niños.",
+        "Yo quisiera canestrelli para los niños.",
+        "Yo quisiera unos canestrelli para los niños.",
+        "Querría canestrelli para los niños.",
+        "Querría unos canestrelli para los niños.",
+        "Yo querría canestrelli para los niños.",
+        "Yo querría unos canestrelli para los niños.",
+        "Quisiera algunos canestrelli para los niños.",
+        "Yo quisiera algunos canestrelli para los niños."
+      ],
+      "wordIds": ["u02-w27", "u06-w01", "u08-w39"],
+      "register": "lei",
+      "noteId": "u08-n1",
+      "traps": [
+        {
+          "it": "Vorrei di canestrelli per i bambini.",
+          "noteEs": "«Unos» o «algunos» se dice con di y el artículo juntos: dei canestrelli."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u08-d",
+    "titleEs": "Dos especialidades para probar",
+    "lines": [
+      {
+        "speaker": "panettiera",
+        "it": "Buongiorno! A chi tocca?",
+        "es": "¡Buenos días! ¿A quién le toca?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Tocca a me. Cos'è quello in vetrina?",
+        "es": "Me toca a mí. ¿Qué es eso que está en la vitrina?"
+      },
+      {
+        "speaker": "panettiera",
+        "it": "È la farinata, una specialità ligure. Vuole assaggiare?",
+        "es": "Es la farinata, una especialidad ligur. ¿Quiere probar?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, grazie! È ottima! Cosa c'è dentro?",
+        "es": "¡Sí, gracias! ¡Está muy rica! ¿Qué lleva?"
+      },
+      {
+        "speaker": "panettiera",
+        "it": "Farina di ceci, acqua, olio e sale. E questa è la focaccia con le cipolle.",
+        "es": "Harina de garbanzos, agua, aceite y sal. Y esta es la focaccia con cebolla."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Che buona! È morbida e un po' dolce.",
+        "es": "¡Qué rica! Está blandita y un poco dulce."
+      },
+      {
+        "speaker": "panettiera",
+        "it": "Cosa prende, signora?",
+        "es": "¿Qué va a llevar, señora?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Della farinata e quattro pezzi di focaccia, da portare a casa.",
+        "es": "Farinata y cuatro pedazos de focaccia, para llevar a la casa."
+      },
+      {
+        "speaker": "panettiera",
+        "it": "Ecco a Lei. Sono nove euro.",
+        "es": "Aquí tiene. Son nueve euros."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie, buona giornata!",
+        "es": "¡Gracias, que tenga un buen día!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u08-q1",
+        "promptEs": "¿Qué prueba primero Elena?",
+        "options": ["La focaccia", "La farinata", "El pan integral"],
+        "answer": 1
+      },
+      {
+        "id": "u08-q2",
+        "promptEs": "¿Qué lleva la farinata?",
+        "options": ["Harina de garbanzos", "Cebolla", "Queso"],
+        "answer": 0
+      },
+      {
+        "id": "u08-q3",
+        "promptEs": "¿Cuántos pedazos de focaccia compra Elena?",
+        "options": ["Dos", "Nueve", "Cuatro"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u08-n1",
+      "titleEs": "Un poco de: del, della, dei, delle",
+      "bodyEs": "Para nombrar algo sin decir cuánto, se usa di junto con el artículo: del pane, della focaccia, dell'olio, dei pansoti, delle olive. En español muchas veces no va nada: «quisiera pan». Ante un masculino con z o con s más consonante, y en unos pocos casos más, va dello, y en plural, degli: dello zucchero, degli scaffali. También va degli ante un plural masculino con vocal. Con un po', di va solo: un po' di pane. En las frases con «no», normalmente se omite: non ho pane.",
+      "examples": [
+        {
+          "it": "Vorrei della focaccia.",
+          "es": "Quisiera focaccia."
+        },
+        {
+          "it": "Ci sono delle olive.",
+          "es": "Hay aceitunas."
+        },
+        {
+          "it": "Non ho pane.",
+          "es": "No tengo pan."
+        }
+      ]
+    },
+    {
+      "id": "u08-n2",
+      "titleEs": "Questo y quello para señalar",
+      "bodyEs": "Questo es lo que está cerca de quien habla; quello, lo que está más lejos: «ese» o «aquel». Los dos concuerdan: questo, questa, questi, queste; quello, quella, quelli, quelle. Pero ante un sustantivo, quello cambia como el artículo. Así, donde va il pane, se dice quel pane; l'olio, quell'olio; i biscotti, quei biscotti; gli specchi, quegli specchi.",
+      "examples": [
+        {
+          "it": "Vorrei quel formaggio.",
+          "es": "Quisiera ese queso."
+        },
+        {
+          "it": "Questi pansoti sono ottimi.",
+          "es": "Estos pansoti están muy ricos."
+        },
+        {
+          "it": "Quella focaccia è salata.",
+          "es": "Esa focaccia está salada."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u08-l1",
+      "kind": "content",
+      "wordIds": [
+        "u08-w01",
+        "u08-w02",
+        "u08-w03",
+        "u08-w04",
+        "u08-w05",
+        "u08-w06",
+        "u08-w07",
+        "u08-w08",
+        "u08-w09",
+        "u08-w10"
+      ],
+      "phraseIds": ["u08-p01", "u08-p02", "u08-p03", "u08-p04", "u08-p05", "u08-p06"],
+      "noteIds": ["u08-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u08-l2",
+      "kind": "content",
+      "wordIds": [
+        "u08-w11",
+        "u08-w12",
+        "u08-w13",
+        "u08-w14",
+        "u08-w15",
+        "u08-w16",
+        "u08-w17",
+        "u08-w18",
+        "u08-w19",
+        "u08-w20"
+      ],
+      "phraseIds": ["u08-p07", "u08-p08", "u08-p09", "u08-p10", "u08-p11", "u08-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u08-l3",
+      "kind": "content",
+      "wordIds": [
+        "u08-w21",
+        "u08-w22",
+        "u08-w23",
+        "u08-w24",
+        "u08-w25",
+        "u08-w26",
+        "u08-w27",
+        "u08-w28",
+        "u08-w29",
+        "u08-w30"
+      ],
+      "phraseIds": ["u08-p13", "u08-p14", "u08-p15", "u08-p16", "u08-p17", "u08-p18"],
+      "noteIds": ["u08-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u08-l4",
+      "kind": "content",
+      "wordIds": [
+        "u08-w31",
+        "u08-w32",
+        "u08-w33",
+        "u08-w34",
+        "u08-w35",
+        "u08-w36",
+        "u08-w37",
+        "u08-w38",
+        "u08-w39",
+        "u08-w40"
+      ],
+      "phraseIds": ["u08-p19", "u08-p20", "u08-p21", "u08-p22", "u08-p23", "u08-p24", "u08-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u08-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u02-w27": ["bambini"],
+    "u06-w15": ["cipolle"],
+    "u06-w24": ["cos'"]
+  }
+}

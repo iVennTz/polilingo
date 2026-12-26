@@ -1,0 +1,1096 @@
+{
+  "id": "u13",
+  "stage": 3,
+  "order": 13,
+  "titleEs": "La ropa y las compras",
+  "titleIt": "Vestiti e acquisti",
+  "situationEs": "Te pruebas algo y pides otra talla.",
+  "words": [
+    {
+      "id": "u13-w01",
+      "it": "colore",
+      "es": "color",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u13-w02",
+      "it": "rosso",
+      "es": "rojo",
+      "pos": "adj",
+      "noteId": "u13-n1",
+      "forms": ["rossa"]
+    },
+    {
+      "id": "u13-w03",
+      "it": "nero",
+      "es": "negro",
+      "pos": "adj",
+      "noteId": "u13-n1",
+      "forms": ["nera", "neri"]
+    },
+    {
+      "id": "u13-w04",
+      "it": "bianco",
+      "es": "blanco",
+      "pos": "adj",
+      "noteId": "u13-n1",
+      "forms": ["bianca"]
+    },
+    {
+      "id": "u13-w05",
+      "it": "verde",
+      "es": "verde",
+      "pos": "adj",
+      "noteId": "u13-n1",
+      "forms": ["verdi"]
+    },
+    {
+      "id": "u13-w06",
+      "it": "blu",
+      "es": "azul",
+      "pos": "adj",
+      "noteId": "u13-n1"
+    },
+    {
+      "id": "u13-w07",
+      "it": "maglietta",
+      "es": "polera",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u13-w08",
+      "it": "gonna",
+      "es": "falda",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["gonne"]
+    },
+    {
+      "id": "u13-w09",
+      "it": "camicia",
+      "es": "camisa, blusa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u13-w10",
+      "it": "cappotto",
+      "es": "abrigo",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["cappotti"]
+    },
+    {
+      "id": "u13-w11",
+      "it": "provare",
+      "es": "probar, probarse (ropa)",
+      "pos": "verb"
+    },
+    {
+      "id": "u13-w12",
+      "it": "taglia",
+      "es": "talla",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u13-w13",
+      "it": "camerino",
+      "es": "probador",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u13-w14",
+      "it": "mi sta bene",
+      "es": "me queda bien",
+      "pos": "expr"
+    },
+    {
+      "id": "u13-w15",
+      "it": "largo",
+      "es": "ancho",
+      "pos": "adj"
+    },
+    {
+      "id": "u13-w16",
+      "it": "stretto",
+      "es": "angosto, apretado",
+      "pos": "adj",
+      "forms": ["stretta", "stretti"]
+    },
+    {
+      "id": "u13-w17",
+      "it": "lungo",
+      "es": "largo",
+      "pos": "adj"
+    },
+    {
+      "id": "u13-w18",
+      "it": "corto",
+      "es": "corto",
+      "pos": "adj",
+      "forms": ["corti"]
+    },
+    {
+      "id": "u13-w19",
+      "it": "pantaloni",
+      "es": "pantalones",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u13-w20",
+      "it": "posso provare?",
+      "es": "¿me lo puedo probar?",
+      "pos": "expr"
+    },
+    {
+      "id": "u13-w21",
+      "it": "lana",
+      "es": "lana",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u13-n2"
+    },
+    {
+      "id": "u13-w22",
+      "it": "cotone",
+      "es": "algodón",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u13-n2"
+    },
+    {
+      "id": "u13-w23",
+      "it": "scarpa",
+      "es": "zapato",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["scarpe"]
+    },
+    {
+      "id": "u13-w24",
+      "it": "pelle",
+      "es": "cuero, piel",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u13-n2"
+    },
+    {
+      "id": "u13-w25",
+      "it": "donna",
+      "es": "mujer",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u13-w26",
+      "it": "uomo",
+      "es": "hombre",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u13-w27",
+      "it": "costume da bagno",
+      "es": "traje de baño",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u13-n2"
+    },
+    {
+      "id": "u13-w28",
+      "it": "maglia",
+      "es": "suéter, chaleco de lana",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u13-w29",
+      "it": "giacca",
+      "es": "chaqueta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u13-w30",
+      "it": "sciarpa",
+      "es": "bufanda",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u13-w31",
+      "it": "negozio",
+      "es": "tienda",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u13-w32",
+      "it": "commessa",
+      "es": "vendedora",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u13-w33",
+      "it": "saldi",
+      "es": "liquidación, rebajas",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u13-w34",
+      "it": "cambiare",
+      "es": "cambiar",
+      "pos": "verb"
+    },
+    {
+      "id": "u13-w35",
+      "it": "vestito",
+      "es": "vestido",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u13-w36",
+      "it": "cappello",
+      "es": "sombrero, gorro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u13-w37",
+      "it": "stivale",
+      "es": "bota",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["stivali"]
+    },
+    {
+      "id": "u13-w38",
+      "it": "calzino",
+      "es": "calcetín",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["calzini"]
+    },
+    {
+      "id": "u13-w39",
+      "it": "elegante",
+      "es": "elegante",
+      "pos": "adj",
+      "forms": ["eleganti"]
+    },
+    {
+      "id": "u13-w40",
+      "it": "economico",
+      "es": "barato, económico",
+      "pos": "adj",
+      "forms": ["economici"]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u13-p01",
+      "it": "Vorrei una gonna rossa.",
+      "es": "Quisiera una falda roja.",
+      "acceptsIt": ["Io vorrei una gonna rossa."],
+      "acceptsEs": ["Yo quisiera una falda roja.", "Me gustaría una falda roja.", "A mí me gustaría una falda roja."],
+      "wordIds": ["u06-w01", "u13-w02", "u13-w08"],
+      "register": "lei",
+      "noteId": "u13-n1",
+      "traps": [
+        {
+          "it": "Vorrei una gonna rosso.",
+          "noteEs": "Gonna es femenino, y el color concuerda: rossa."
+        }
+      ]
+    },
+    {
+      "id": "u13-p02",
+      "it": "Ha questa maglietta in bianco?",
+      "es": "¿Tiene esta polera en blanco?",
+      "acceptsIt": [
+        "Lei ha questa maglietta in bianco?",
+        "Avete questa maglietta in bianco?",
+        "C'è questa maglietta in bianco?"
+      ],
+      "acceptsEs": [
+        "¿Usted tiene esta polera en blanco?",
+        "¿Usted tiene esta camiseta en blanco?",
+        "¿Tiene esta camiseta en blanco?",
+        "¿Tiene usted esta polera en blanco?",
+        "¿Ustedes tienen esta polera en blanco?",
+        "¿Ustedes tienen esta camiseta en blanco?",
+        "¿Tienen esta polera en blanco?",
+        "¿Tienen esta camiseta en blanco?",
+        "¿Hay esta polera en blanco?",
+        "¿Ud. tiene esta polera en blanco?",
+        "¿Ud. tiene esta camiseta en blanco?",
+        "¿Tiene Ud. esta polera en blanco?"
+      ],
+      "wordIds": ["u02-w05", "u02-w25", "u13-w04", "u13-w07"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Ha questa maglietta in bianca?",
+          "noteEs": "«En blanco» nombra el color y no concuerda: in bianco."
+        }
+      ]
+    },
+    {
+      "id": "u13-p03",
+      "it": "Una camicia bianca e una blu, per favore.",
+      "es": "Una camisa blanca y una azul, por favor.",
+      "acceptsIt": [
+        "Una camicia bianca e una camicia blu, per favore.",
+        "Una camicia blu e una bianca, per favore.",
+        "Per favore, una camicia bianca e una blu."
+      ],
+      "acceptsEs": [
+        "Una camisa blanca y otra azul, por favor.",
+        "Una blusa blanca y una azul, por favor.",
+        "Una blusa blanca y otra azul, por favor.",
+        "Por favor, una camisa blanca y una azul.",
+        "Por favor, una blusa blanca y una azul."
+      ],
+      "wordIds": ["u01-w21", "u13-w04", "u13-w06", "u13-w09"],
+      "register": "neutral",
+      "noteId": "u13-n1",
+      "traps": [
+        {
+          "it": "Una camicia bianca e una blua, per favore.",
+          "noteEs": "Blu no cambia: una camicia blu."
+        }
+      ]
+    },
+    {
+      "id": "u13-p04",
+      "it": "I cappotti neri sono belli.",
+      "es": "Los abrigos negros son lindos.",
+      "acceptsIt": ["Sono belli i cappotti neri."],
+      "acceptsEs": [
+        "Los abrigos negros son bonitos.",
+        "Son lindos los abrigos negros.",
+        "Son bonitos los abrigos negros."
+      ],
+      "wordIds": ["u01-w27", "u02-w07", "u13-w03", "u13-w10"],
+      "register": "neutral",
+      "noteId": "u13-n1",
+      "traps": [
+        {
+          "it": "I cappotti nero sono belli.",
+          "noteEs": "El color concuerda con el plural: neri."
+        }
+      ]
+    },
+    {
+      "id": "u13-p05",
+      "it": "Di che colore è il cappotto?",
+      "es": "¿De qué color es el abrigo?",
+      "acceptsIt": ["Il cappotto di che colore è?"],
+      "acceptsEs": ["¿El abrigo de qué color es?"],
+      "wordIds": ["u01-w29", "u13-w01", "u13-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "De che colore è il cappotto?",
+          "noteEs": "«De» se dice di en italiano: di che colore."
+        }
+      ]
+    },
+    {
+      "id": "u13-p06",
+      "it": "Le gonne verdi sono in vetrina.",
+      "es": "Las faldas verdes están en la vitrina.",
+      "acceptsIt": ["Le gonne verdi sono nella vetrina.", "In vetrina ci sono le gonne verdi."],
+      "acceptsEs": ["En la vitrina están las faldas verdes.", "Las faldas verdes están en vitrina."],
+      "wordIds": ["u01-w27", "u08-w26", "u13-w05", "u13-w08"],
+      "register": "neutral",
+      "noteId": "u13-n1",
+      "traps": [
+        {
+          "it": "Le gonne verde sono in vetrina.",
+          "noteEs": "Los adjetivos en -e hacen el plural en -i: verdi."
+        }
+      ]
+    },
+    {
+      "id": "u13-p07",
+      "it": "Posso provare questa gonna?",
+      "es": "¿Me puedo probar esta falda?",
+      "acceptsIt": ["Posso provarmi questa gonna?", "Mi posso provare questa gonna?"],
+      "acceptsEs": ["¿Puedo probarme esta falda?", "¿Puedo probar esta falda?", "¿Esta falda me la puedo probar?"],
+      "wordIds": ["u02-w05", "u13-w08", "u13-w11", "u13-w20"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Posso di provare questa gonna?",
+          "noteEs": "Posso va directo con el infinitivo, sin di: posso provare."
+        }
+      ]
+    },
+    {
+      "id": "u13-p08",
+      "it": "Il camerino è qui a destra, signora.",
+      "es": "El probador está aquí a la derecha, señora.",
+      "acceptsIt": ["Signora, il camerino è qui a destra.", "Il camerino è qua a destra, signora."],
+      "acceptsEs": [
+        "Señora, el probador está aquí a la derecha.",
+        "El probador queda aquí a la derecha, señora.",
+        "El probador está acá a la derecha, señora.",
+        "Señora, el probador está acá a la derecha.",
+        "El probador queda acá a la derecha, señora."
+      ],
+      "wordIds": ["u01-w03", "u01-w29", "u05-w16", "u09-w05", "u13-w13"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Il camerino è qui alla destra, signora.",
+          "noteEs": "«A la derecha» se dice a destra, sin artículo."
+        }
+      ]
+    },
+    {
+      "id": "u13-p09",
+      "it": "Vorrei una taglia più grande.",
+      "es": "Quisiera una talla más grande.",
+      "acceptsIt": ["Io vorrei una taglia più grande.", "Vorrei una taglia in più."],
+      "acceptsEs": [
+        "Yo quisiera una talla más grande.",
+        "Yo quisiera una talla más.",
+        "Quisiera una talla más.",
+        "Me gustaría una talla más grande.",
+        "A mí me gustaría una talla más grande."
+      ],
+      "wordIds": ["u02-w26", "u06-w01", "u06-w36", "u13-w12"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Vorrei una talia più grande.",
+          "noteEs": "Taglia se escribe con gli."
+        }
+      ]
+    },
+    {
+      "id": "u13-p10",
+      "it": "I pantaloni sono stretti e corti.",
+      "es": "Los pantalones están apretados y cortos.",
+      "acceptsIt": ["I pantaloni sono corti e stretti."],
+      "acceptsEs": [
+        "Los pantalones están angostos y cortos.",
+        "Los pantalones están estrechos y cortos.",
+        "Los pantalones quedan apretados y cortos.",
+        "Los pantalones quedan angostos y cortos.",
+        "Los pantalones quedan estrechos y cortos.",
+        "Los pantalones son apretados y cortos.",
+        "Los pantalones son angostos y cortos.",
+        "Los pantalones son estrechos y cortos.",
+        "Los pantalones están cortos y apretados."
+      ],
+      "wordIds": ["u01-w27", "u13-w16", "u13-w18", "u13-w19"],
+      "register": "neutral",
+      "noteId": "u13-n1",
+      "traps": [
+        {
+          "it": "I pantaloni sono stretto e corti.",
+          "noteEs": "Pantaloni es plural, y el adjetivo también: stretti."
+        }
+      ]
+    },
+    {
+      "id": "u13-p11",
+      "it": "Questa maglietta mi sta bene!",
+      "es": "¡Esta polera me queda bien!",
+      "acceptsIt": ["Mi sta bene questa maglietta!"],
+      "acceptsEs": ["¡Esta camiseta me queda bien!", "¡Me queda bien esta polera!", "¡Me queda bien esta camiseta!"],
+      "wordIds": ["u01-w15", "u02-w05", "u13-w07", "u13-w14"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Questa maglietta me sta bene!",
+          "noteEs": "Antes del verbo, «me» se dice mi: mi sta bene."
+        }
+      ]
+    },
+    {
+      "id": "u13-p12",
+      "it": "Il cappotto è un po' largo, ma non lungo.",
+      "es": "El abrigo está un poco ancho, pero no largo.",
+      "acceptsIt": [
+        "Il cappotto è un po' largo, ma non è lungo.",
+        "Il cappotto è un po' largo, però non è lungo.",
+        "Il cappotto è un po' largo, però non lungo."
+      ],
+      "acceptsEs": [
+        "El abrigo es un poco ancho, pero no largo.",
+        "El abrigo queda un poco ancho, pero no largo.",
+        "El abrigo está un poco ancho, pero no está largo.",
+        "El abrigo es un poco ancho, pero no es largo."
+      ],
+      "wordIds": ["u01-w29", "u01-w34", "u01-w36", "u13-w10", "u13-w15", "u13-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il cappotto è un po' ancho, ma non lungo.",
+          "noteEs": "«Ancho» se dice largo; «largo» se dice lungo."
+        }
+      ]
+    },
+    {
+      "id": "u13-p13",
+      "it": "Vorrei una maglia di lana.",
+      "es": "Quisiera un suéter de lana.",
+      "acceptsIt": [
+        "Io vorrei una maglia di lana.",
+        "Io vorrei una maglia in lana.",
+        "Vorrei una maglia in lana.",
+        "Vorrei un maglione di lana."
+      ],
+      "acceptsEs": [
+        "Yo quisiera un suéter de lana.",
+        "Yo quisiera un chaleco de lana.",
+        "Quisiera un chaleco de lana.",
+        "Me gustaría un suéter de lana.",
+        "Me gustaría un chaleco de lana.",
+        "A mí me gustaría un suéter de lana.",
+        "A mí me gustaría un chaleco de lana."
+      ],
+      "wordIds": ["u06-w01", "u13-w21", "u13-w28"],
+      "register": "lei",
+      "noteId": "u13-n2",
+      "traps": [
+        {
+          "it": "Vorrei una maglia da lana.",
+          "noteEs": "El material va con di: di lana."
+        }
+      ]
+    },
+    {
+      "id": "u13-p14",
+      "it": "La sciarpa è di lana o di cotone?",
+      "es": "¿La bufanda es de lana o de algodón?",
+      "acceptsIt": [
+        "È di lana o di cotone la sciarpa?",
+        "La sciarpa è in lana o in cotone?",
+        "La sciarpa è di lana o cotone?",
+        "La sciarpa è di cotone o di lana?"
+      ],
+      "acceptsEs": [
+        "¿Es de lana o de algodón la bufanda?",
+        "¿La bufanda es de lana o algodón?",
+        "¿La bufanda es de algodón o de lana?"
+      ],
+      "wordIds": ["u01-w29", "u13-w21", "u13-w22", "u13-w30"],
+      "register": "neutral",
+      "noteId": "u13-n2",
+      "traps": [
+        {
+          "it": "La sciarpa è da lana o di cotone?",
+          "noteEs": "El material va con di: di lana."
+        }
+      ]
+    },
+    {
+      "id": "u13-p15",
+      "it": "Sono scarpe da donna o da uomo?",
+      "es": "¿Son zapatos de mujer o de hombre?",
+      "acceptsIt": [
+        "Sono scarpe da donna o uomo?",
+        "Sono scarpe da uomo o da donna?",
+        "Le scarpe sono da donna o da uomo?"
+      ],
+      "acceptsEs": [
+        "¿Son zapatos para mujer o para hombre?",
+        "¿Son zapatos de mujer o hombre?",
+        "¿Son zapatos para mujer o hombre?",
+        "¿Son zapatos de hombre o de mujer?",
+        "¿Los zapatos son de mujer o de hombre?"
+      ],
+      "wordIds": ["u01-w27", "u13-w23", "u13-w25", "u13-w26"],
+      "register": "neutral",
+      "noteId": "u13-n2",
+      "traps": [
+        {
+          "it": "Sono scarpe di donna o da uomo?",
+          "noteEs": "Para quién es una prenda se dice con da: da donna."
+        }
+      ]
+    },
+    {
+      "id": "u13-p16",
+      "it": "Per il mare ho un costume da bagno nuovo.",
+      "es": "Para la playa tengo un traje de baño nuevo.",
+      "acceptsIt": [
+        "Per la spiaggia io ho un costume da bagno nuovo.",
+        "Per la spiaggia ho un costume da bagno nuovo.",
+        "Per il mare io ho un costume da bagno nuovo.",
+        "Per il mare io ho un nuovo costume da bagno.",
+        "Per il mare io ho un costume nuovo.",
+        "Per il mare ho un nuovo costume da bagno.",
+        "Per il mare ho un costume nuovo.",
+        "Io ho un costume da bagno nuovo per il mare.",
+        "Ho un costume da bagno nuovo per il mare."
+      ],
+      "acceptsEs": [
+        "Para la playa yo tengo un traje de baño nuevo.",
+        "Para la playa yo tengo un nuevo traje de baño.",
+        "Para la playa tengo un nuevo traje de baño.",
+        "Para el mar yo tengo un traje de baño nuevo.",
+        "Para el mar yo tengo un nuevo traje de baño.",
+        "Para el mar tengo un traje de baño nuevo.",
+        "Para el mar tengo un nuevo traje de baño.",
+        "Yo tengo un traje de baño nuevo para la playa.",
+        "Yo tengo un traje de baño nuevo para el mar.",
+        "Tengo un traje de baño nuevo para la playa.",
+        "Tengo un traje de baño nuevo para el mar."
+      ],
+      "wordIds": ["u02-w21", "u05-w06", "u05-w34", "u12-w12", "u13-w27"],
+      "register": "neutral",
+      "noteId": "u13-n2",
+      "traps": [
+        {
+          "it": "Per il mare ho un costume di bagno nuovo.",
+          "noteEs": "Para qué sirve se dice con da: costume da bagno."
+        }
+      ]
+    },
+    {
+      "id": "u13-p17",
+      "it": "Quanto costa la giacca di pelle?",
+      "es": "¿Cuánto cuesta la chaqueta de cuero?",
+      "acceptsIt": [
+        "Quanto costa la giacca in pelle?",
+        "Quanto viene la giacca di pelle?",
+        "Quanto viene la giacca in pelle?",
+        "La giacca di pelle quanto costa?"
+      ],
+      "acceptsEs": [
+        "¿Cuánto cuesta la chaqueta de piel?",
+        "¿Cuánto vale la chaqueta de cuero?",
+        "¿Cuánto vale la chaqueta de piel?",
+        "¿La chaqueta de cuero cuánto cuesta?",
+        "¿La chaqueta de cuero cuánto vale?",
+        "¿A cuánto está la chaqueta de cuero?"
+      ],
+      "wordIds": ["u04-w32", "u06-w31", "u13-w24", "u13-w29"],
+      "register": "lei",
+      "noteId": "u13-n2",
+      "traps": [
+        {
+          "it": "Quanto costa la giacca da pelle?",
+          "noteEs": "El material va con di: di pelle."
+        }
+      ]
+    },
+    {
+      "id": "u13-p18",
+      "it": "Questa scarpa è troppo stretta.",
+      "es": "Este zapato está demasiado apretado.",
+      "acceptsIt": ["È troppo stretta questa scarpa."],
+      "acceptsEs": [
+        "Este zapato está demasiado angosto.",
+        "Este zapato está demasiado estrecho.",
+        "Este zapato está muy apretado.",
+        "Este zapato está muy angosto.",
+        "Este zapato está muy estrecho.",
+        "Este zapato es demasiado apretado.",
+        "Este zapato es demasiado angosto.",
+        "Este zapato es demasiado estrecho.",
+        "Este zapato es muy apretado.",
+        "Este zapato es muy angosto.",
+        "Este zapato es muy estrecho.",
+        "Este zapato queda demasiado apretado.",
+        "Este zapato queda demasiado angosto.",
+        "Este zapato queda demasiado estrecho.",
+        "Este zapato queda muy apretado.",
+        "Este zapato queda muy angosto.",
+        "Este zapato queda muy estrecho.",
+        "Este zapato me queda demasiado apretado.",
+        "Este zapato me queda demasiado angosto.",
+        "Este zapato me queda demasiado estrecho.",
+        "Este zapato me queda muy apretado.",
+        "Este zapato me queda muy angosto.",
+        "Este zapato me queda muy estrecho."
+      ],
+      "wordIds": ["u01-w29", "u02-w05", "u06-w35", "u13-w16", "u13-w23"],
+      "register": "neutral",
+      "noteId": "u13-n1",
+      "traps": [
+        {
+          "it": "Questa scarpa è troppa stretta.",
+          "noteEs": "Ante un adjetivo, troppo no cambia: troppo stretta."
+        }
+      ]
+    },
+    {
+      "id": "u13-p19",
+      "it": "Posso cambiare il vestito?",
+      "es": "¿Puedo cambiar el vestido?",
+      "acceptsIt": ["Il vestito, posso cambiarlo?"],
+      "acceptsEs": ["¿El vestido lo puedo cambiar?"],
+      "wordIds": ["u13-w34", "u13-w35"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Posso cambiare la vestito?",
+          "noteEs": "Vestito es masculino: il vestito."
+        }
+      ]
+    },
+    {
+      "id": "u13-p20",
+      "it": "La commessa è molto gentile.",
+      "es": "La vendedora es muy amable.",
+      "acceptsIt": ["È molto gentile la commessa."],
+      "acceptsEs": ["Es muy amable la vendedora.", "La vendedora es muy gentil."],
+      "wordIds": ["u01-w14", "u01-w29", "u01-w30", "u13-w32"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La comessa è molto gentile.",
+          "noteEs": "Commessa lleva dos m."
+        }
+      ]
+    },
+    {
+      "id": "u13-p21",
+      "it": "In negozio ci sono i saldi!",
+      "es": "¡En la tienda hay liquidación!",
+      "acceptsIt": ["Nel negozio ci sono i saldi!", "Ci sono i saldi in negozio!", "Ci sono i saldi nel negozio!"],
+      "acceptsEs": [
+        "¡En la tienda hay rebajas!",
+        "¡Hay liquidación en la tienda!",
+        "¡Hay rebajas en la tienda!",
+        "¡La tienda está en liquidación!",
+        "¡La tienda está de liquidación!"
+      ],
+      "wordIds": ["u01-w27", "u05-w04", "u13-w31", "u13-w33"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "In negozio c'è i saldi!",
+          "noteEs": "Saldi es plural: ci sono i saldi."
+        }
+      ]
+    },
+    {
+      "id": "u13-p22",
+      "it": "Questi stivali sono eleganti ma cari.",
+      "es": "Estas botas son elegantes pero caras.",
+      "acceptsIt": [
+        "Questi stivali sono eleganti ma sono cari.",
+        "Questi stivali sono eleganti però sono cari.",
+        "Questi stivali sono eleganti però cari."
+      ],
+      "acceptsEs": ["Estas botas son elegantes pero son caras."],
+      "wordIds": ["u01-w27", "u06-w34", "u08-w21", "u13-w37", "u13-w39"],
+      "register": "neutral",
+      "noteId": "u13-n1",
+      "traps": [
+        {
+          "it": "Questi stivali sono elegante ma cari.",
+          "noteEs": "Los adjetivos en -e hacen el plural en -i: eleganti."
+        }
+      ]
+    },
+    {
+      "id": "u13-p23",
+      "it": "I calzini di cotone sono economici.",
+      "es": "Los calcetines de algodón son baratos.",
+      "acceptsIt": ["I calzini in cotone sono economici.", "Sono economici i calzini di cotone."],
+      "acceptsEs": ["Los calcetines de algodón son económicos.", "Son baratos los calcetines de algodón."],
+      "wordIds": ["u01-w27", "u13-w22", "u13-w38", "u13-w40"],
+      "register": "neutral",
+      "noteId": "u13-n2",
+      "traps": [
+        {
+          "it": "I calzini da cotone sono economici.",
+          "noteEs": "El material va con di: di cotone."
+        }
+      ]
+    },
+    {
+      "id": "u13-p24",
+      "it": "Che cappello elegante, signora!",
+      "es": "¡Qué sombrero más elegante, señora!",
+      "acceptsIt": [
+        "Signora, che cappello elegante!",
+        "Che elegante cappello, signora!",
+        "Che cappello più elegante, signora!"
+      ],
+      "acceptsEs": [
+        "¡Qué sombrero tan elegante, señora!",
+        "¡Qué sombrero elegante, señora!",
+        "¡Qué gorro más elegante, señora!",
+        "¡Qué gorro tan elegante, señora!",
+        "¡Qué gorro elegante, señora!",
+        "¡Señora, qué sombrero más elegante!",
+        "¡Señora, qué sombrero tan elegante!",
+        "¡Señora, qué sombrero elegante!",
+        "¡Qué elegante sombrero, señora!"
+      ],
+      "wordIds": ["u01-w03", "u13-w36", "u13-w39"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Que cappello elegante, signora!",
+          "noteEs": "«Qué» se dice che: che cappello."
+        }
+      ]
+    },
+    {
+      "id": "u13-p25",
+      "it": "Scusi, c'è un vestito più economico?",
+      "es": "Disculpe, ¿hay un vestido más barato?",
+      "acceptsIt": [
+        "Scusi, Lei ha un vestito più economico?",
+        "Scusi, ha un vestito più economico?",
+        "Scusi, avete un vestito più economico?",
+        "Scusi, c'è un vestito meno caro?"
+      ],
+      "acceptsEs": [
+        "Disculpe, ¿hay un vestido más económico?",
+        "Disculpe, ¿hay algún vestido más barato?",
+        "Disculpe, ¿hay algún vestido más económico?",
+        "Disculpe, ¿tiene un vestido más barato?",
+        "Disculpe, ¿tiene un vestido más económico?",
+        "Disculpe, ¿tiene algún vestido más barato?",
+        "Disculpe, ¿tiene algún vestido más económico?",
+        "Perdone, ¿hay un vestido más barato?",
+        "Perdone, ¿hay un vestido más económico?",
+        "Perdone, ¿hay algún vestido más barato?",
+        "Perdone, ¿hay algún vestido más económico?",
+        "Perdone, ¿tiene un vestido más barato?",
+        "Perdone, ¿tiene un vestido más económico?",
+        "Perdone, ¿tiene algún vestido más barato?",
+        "Perdone, ¿tiene algún vestido más económico?",
+        "Disculpe, ¿usted tiene un vestido más barato?",
+        "Disculpe, ¿tienen un vestido más barato?",
+        "Disculpe, ¿tienen un vestido más económico?",
+        "Disculpe, ¿tienen algún vestido más barato?",
+        "Disculpe, ¿tienen algún vestido más económico?",
+        "Disculpe, ¿Ud. tiene un vestido más barato?"
+      ],
+      "wordIds": ["u01-w22", "u01-w29", "u05-w03", "u06-w36", "u13-w35", "u13-w40"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Scusi, c'è un vestito più barato?",
+          "noteEs": "«Barato» se dice economico."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u13-d",
+    "titleEs": "En la tienda",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno! Posso provare questa gonna?",
+        "es": "¡Buenos días! ¿Me puedo probar esta falda?"
+      },
+      {
+        "speaker": "commessa",
+        "it": "Certo, signora. Il camerino è a sinistra, dietro la cassa.",
+        "es": "Por supuesto, señora. El probador está a la izquierda, detrás de la caja."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie!",
+        "es": "¡Gracias!"
+      },
+      {
+        "speaker": "commessa",
+        "it": "Le sta bene?",
+        "es": "¿Le queda bien?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "No, è un po' stretta. C'è una taglia più grande?",
+        "es": "No, está un poco apretada. ¿Hay una talla más grande?"
+      },
+      {
+        "speaker": "commessa",
+        "it": "Sì, ma solo in verde. Ecco!",
+        "es": "Sí, pero solo en verde. ¡Aquí tiene!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Che bella! È di lana?",
+        "es": "¡Qué linda! ¿Es de lana?"
+      },
+      {
+        "speaker": "commessa",
+        "it": "Sì, e con i saldi non costa molto.",
+        "es": "Sí, y con la liquidación no cuesta mucho."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Mi sta bene: prendo questa!",
+        "es": "Me queda bien: ¡me llevo esta!"
+      },
+      {
+        "speaker": "commessa",
+        "it": "Ottimo, signora! In contanti o con la carta?",
+        "es": "¡Excelente, señora! ¿En efectivo o con tarjeta?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u13-q1",
+        "promptEs": "¿Por qué la primera falda no le sirve a Elena?",
+        "options": ["Es muy larga", "Es muy cara", "Le queda apretada"],
+        "answer": 2
+      },
+      {
+        "id": "u13-q2",
+        "promptEs": "¿De qué color es la falda que se lleva?",
+        "options": ["Roja", "Verde", "Negra"],
+        "answer": 1
+      },
+      {
+        "id": "u13-q3",
+        "promptEs": "¿Dónde está el probador?",
+        "options": ["Detrás de la caja", "A la derecha", "Al lado de la puerta"],
+        "answer": 0
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u13-n1",
+      "titleEs": "El adjetivo concuerda: rosso, rossa, rossi, rosse",
+      "bodyEs": "Un adjetivo en -o normalmente tiene cuatro formas: il vestito rosso, la gonna rossa, i vestiti rossi, le gonne rosse. Uno en -e tiene dos, y sirven para masculino y femenino: verde en singular, verdi en plural. Blu no cambia nunca: le scarpe blu. El color normalmente va después del sustantivo. Algunos agregan una h en el plural para mantener el sonido: bianchi, lunghe. Ojo: largo es «ancho», y «largo» se dice lungo.",
+      "examples": [
+        {
+          "it": "La camicia è nera.",
+          "es": "La camisa es negra."
+        },
+        {
+          "it": "Vorrei due gonne verdi.",
+          "es": "Quisiera dos faldas verdes."
+        },
+        {
+          "it": "Le scarpe blu sono belle.",
+          "es": "Los zapatos azules son lindos."
+        }
+      ]
+    },
+    {
+      "id": "u13-n2",
+      "titleEs": "Di lana, da donna, da bagno",
+      "bodyEs": "El material va con di: una maglia di lana, una giacca di pelle. También se oye in: in lana, in pelle. Para quién es o para qué sirve una prenda se dice con da: scarpe da donna, costume da bagno. Nosotros usamos «de» en los dos casos, así que hay que elegir. Un truco: si en vez de «de» puedes decir «para», normalmente va da.",
+      "examples": [
+        {
+          "it": "Una sciarpa di lana, per favore.",
+          "es": "Una bufanda de lana, por favor."
+        },
+        {
+          "it": "Le scarpe da uomo sono qui.",
+          "es": "Los zapatos de hombre están aquí."
+        },
+        {
+          "it": "Ho un costume da bagno blu.",
+          "es": "Tengo un traje de baño azul."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u13-l1",
+      "kind": "content",
+      "wordIds": [
+        "u13-w01",
+        "u13-w02",
+        "u13-w03",
+        "u13-w04",
+        "u13-w05",
+        "u13-w06",
+        "u13-w07",
+        "u13-w08",
+        "u13-w09",
+        "u13-w10"
+      ],
+      "phraseIds": ["u13-p01", "u13-p02", "u13-p03", "u13-p04", "u13-p05", "u13-p06"],
+      "noteIds": ["u13-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u13-l2",
+      "kind": "content",
+      "wordIds": [
+        "u13-w11",
+        "u13-w12",
+        "u13-w13",
+        "u13-w14",
+        "u13-w15",
+        "u13-w16",
+        "u13-w17",
+        "u13-w18",
+        "u13-w19",
+        "u13-w20"
+      ],
+      "phraseIds": ["u13-p07", "u13-p08", "u13-p09", "u13-p10", "u13-p11", "u13-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u13-l3",
+      "kind": "content",
+      "wordIds": [
+        "u13-w21",
+        "u13-w22",
+        "u13-w23",
+        "u13-w24",
+        "u13-w25",
+        "u13-w26",
+        "u13-w27",
+        "u13-w28",
+        "u13-w29",
+        "u13-w30"
+      ],
+      "phraseIds": ["u13-p13", "u13-p14", "u13-p15", "u13-p16", "u13-p17", "u13-p18"],
+      "noteIds": ["u13-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u13-l4",
+      "kind": "content",
+      "wordIds": [
+        "u13-w31",
+        "u13-w32",
+        "u13-w33",
+        "u13-w34",
+        "u13-w35",
+        "u13-w36",
+        "u13-w37",
+        "u13-w38",
+        "u13-w39",
+        "u13-w40"
+      ],
+      "phraseIds": ["u13-p19", "u13-p20", "u13-p21", "u13-p22", "u13-p23", "u13-p24", "u13-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u13-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u02-w07": ["belli", "belle"],
+    "u06-w34": ["cari"]
+  }
+}

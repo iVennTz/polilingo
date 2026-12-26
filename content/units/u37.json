@@ -1,0 +1,1099 @@
+{
+  "id": "u37",
+  "stage": 8,
+  "order": 37,
+  "titleEs": "Consejos e instrucciones",
+  "titleIt": "Consigli e istruzioni",
+  "situationEs": "Das una receta y consejos a una amiga.",
+  "words": [
+    {
+      "id": "u37-w01",
+      "it": "ingrediente",
+      "es": "ingrediente",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w02",
+      "it": "basilico",
+      "es": "albahaca",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w03",
+      "it": "farina",
+      "es": "harina",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u37-w04",
+      "it": "burro",
+      "es": "mantequilla",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w05",
+      "it": "sale",
+      "es": "sal",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w06",
+      "it": "pepe",
+      "es": "pimienta",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w07",
+      "it": "pentola",
+      "es": "olla",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u37-w08",
+      "it": "padella",
+      "es": "sartén",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u37-w09",
+      "it": "mescolare",
+      "es": "mezclar, revolver",
+      "pos": "verb",
+      "forms": ["mescola"]
+    },
+    {
+      "id": "u37-w10",
+      "it": "aggiungere",
+      "es": "agregar",
+      "pos": "verb",
+      "forms": ["aggiungi", "aggiunga"]
+    },
+    {
+      "id": "u37-w11",
+      "it": "grammo",
+      "es": "gramo",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["grammi"]
+    },
+    {
+      "id": "u37-w12",
+      "it": "cucchiaino",
+      "es": "cucharadita, cucharita",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w13",
+      "it": "pizzico",
+      "es": "pizca",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w14",
+      "it": "a fuoco basso",
+      "es": "a fuego lento",
+      "pos": "expr"
+    },
+    {
+      "id": "u37-w15",
+      "it": "bollire",
+      "es": "hervir",
+      "pos": "verb"
+    },
+    {
+      "id": "u37-w16",
+      "it": "friggere",
+      "es": "freír",
+      "pos": "verb"
+    },
+    {
+      "id": "u37-w17",
+      "it": "sbucciare",
+      "es": "pelar",
+      "pos": "verb"
+    },
+    {
+      "id": "u37-w18",
+      "it": "tritare",
+      "es": "picar, moler",
+      "pos": "verb"
+    },
+    {
+      "id": "u37-w19",
+      "it": "scolare",
+      "es": "colar, escurrir",
+      "pos": "verb",
+      "forms": ["scoli", "scola"]
+    },
+    {
+      "id": "u37-w20",
+      "it": "coprire",
+      "es": "tapar, cubrir",
+      "pos": "verb",
+      "forms": ["copra"]
+    },
+    {
+      "id": "u37-w21",
+      "it": "dimmi",
+      "es": "dime",
+      "pos": "expr",
+      "noteId": "u37-n2"
+    },
+    {
+      "id": "u37-w22",
+      "it": "mi dica",
+      "es": "dígame",
+      "pos": "expr",
+      "noteId": "u37-n2"
+    },
+    {
+      "id": "u37-w23",
+      "it": "dammi",
+      "es": "dame",
+      "pos": "expr",
+      "noteId": "u37-n2"
+    },
+    {
+      "id": "u37-w24",
+      "it": "non ti preoccupare",
+      "es": "no te preocupes",
+      "pos": "expr",
+      "noteId": "u37-n2"
+    },
+    {
+      "id": "u37-w25",
+      "it": "lascia stare",
+      "es": "déjalo así",
+      "pos": "expr"
+    },
+    {
+      "id": "u37-w26",
+      "it": "mi raccomando",
+      "es": "no lo olvides, te lo encargo",
+      "pos": "expr"
+    },
+    {
+      "id": "u37-w27",
+      "it": "fidati",
+      "es": "confía en mí",
+      "pos": "expr",
+      "noteId": "u37-n2"
+    },
+    {
+      "id": "u37-w28",
+      "it": "attento",
+      "es": "atento, con cuidado",
+      "pos": "adj"
+    },
+    {
+      "id": "u37-w29",
+      "it": "evitare",
+      "es": "evitar",
+      "pos": "verb"
+    },
+    {
+      "id": "u37-w30",
+      "it": "consiglio",
+      "es": "consejo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w31",
+      "it": "piano piano",
+      "es": "de a poco, despacito",
+      "pos": "expr"
+    },
+    {
+      "id": "u37-w32",
+      "it": "con calma",
+      "es": "con calma",
+      "pos": "expr"
+    },
+    {
+      "id": "u37-w33",
+      "it": "per prima cosa",
+      "es": "lo primero, antes que nada",
+      "pos": "expr"
+    },
+    {
+      "id": "u37-w34",
+      "it": "infine",
+      "es": "por último",
+      "pos": "adv"
+    },
+    {
+      "id": "u37-w35",
+      "it": "passo",
+      "es": "paso (de una lista)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w36",
+      "it": "istruzione",
+      "es": "instrucción",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["istruzioni"]
+    },
+    {
+      "id": "u37-w37",
+      "it": "trucco",
+      "es": "truco, maquillaje",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w38",
+      "it": "tagliere",
+      "es": "tabla de cortar",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w39",
+      "it": "avanzi",
+      "es": "sobras",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u37-w40",
+      "it": "congelare",
+      "es": "congelar",
+      "pos": "verb"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u37-p01",
+      "it": "Aggiungi un po' di sale e di pepe.",
+      "es": "Agrega un poco de sal y de pimienta.",
+      "acceptsIt": [
+        "Aggiungi un po' di sale e pepe.",
+        "Metti un po' di sale e di pepe.",
+        "Metti un po' di sale e pepe."
+      ],
+      "acceptsEs": [
+        "Agrega un poco de sal y pimienta.",
+        "Añade un poco de sal y de pimienta.",
+        "Añade un poco de sal y pimienta.",
+        "Agrégale un poco de sal y de pimienta.",
+        "Agrégale un poco de sal y pimienta.",
+        "Échale un poco de sal y de pimienta.",
+        "Échale un poco de sal y pimienta.",
+        "Ponle un poco de sal y de pimienta."
+      ],
+      "wordIds": ["u01-w34", "u37-w05", "u37-w06", "u37-w10"],
+      "register": "tu",
+      "noteId": "u37-n1",
+      "traps": [
+        {
+          "it": "Aggiungi un po' di sal e di pepe.",
+          "noteEs": "Sale lleva e al final y es masculino: il sale."
+        }
+      ]
+    },
+    {
+      "id": "u37-p02",
+      "it": "Signora, aggiunga la farina e il burro.",
+      "es": "Señora, agregue la harina y la mantequilla.",
+      "acceptsIt": ["Signora, aggiunga il burro e la farina."],
+      "acceptsEs": [
+        "Señora, añada la harina y la mantequilla.",
+        "Señora, agréguele la harina y la mantequilla.",
+        "Señora, agregue la mantequilla y la harina."
+      ],
+      "wordIds": ["u01-w03", "u37-w03", "u37-w04", "u37-w10"],
+      "register": "lei",
+      "noteId": "u37-n1",
+      "traps": [
+        {
+          "it": "Signora, aggiungi la farina e il burro.",
+          "noteEs": "A una señora se le habla de Lei: aggiunga. Aggiungi es de tu."
+        }
+      ]
+    },
+    {
+      "id": "u37-p03",
+      "it": "Prendi la pentola, non la padella.",
+      "es": "Toma la olla, no la sartén.",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "Toma la olla, no el sartén.",
+        "Agarra la olla, no la sartén.",
+        "Agarra la olla, no el sartén.",
+        "Saca la olla, no la sartén.",
+        "Saca la olla, no el sartén."
+      ],
+      "wordIds": ["u01-w36", "u04-w24", "u37-w07", "u37-w08"],
+      "register": "tu",
+      "noteId": "u37-n1",
+      "traps": [
+        {
+          "it": "Prendi la pentola, no la padella.",
+          "noteEs": "Para negar una palabra va non: non la padella. «No» se usa sobre todo para responder."
+        }
+      ]
+    },
+    {
+      "id": "u37-p04",
+      "it": "Nel pesto l'ingrediente più importante è il basilico.",
+      "es": "En el pesto, el ingrediente más importante es la albahaca.",
+      "acceptsIt": [
+        "L'ingrediente più importante del pesto è il basilico.",
+        "L'ingrediente più importante nel pesto è il basilico.",
+        "Nel pesto il basilico è l'ingrediente più importante.",
+        "Il basilico è l'ingrediente più importante del pesto.",
+        "Il basilico è l'ingrediente più importante nel pesto."
+      ],
+      "acceptsEs": [
+        "El ingrediente más importante del pesto es la albahaca.",
+        "El ingrediente más importante en el pesto es la albahaca.",
+        "En el pesto, la albahaca es el ingrediente más importante.",
+        "La albahaca es el ingrediente más importante del pesto.",
+        "La albahaca es el ingrediente más importante en el pesto."
+      ],
+      "wordIds": ["u01-w29", "u06-w36", "u08-w05", "u15-w37", "u37-w01", "u37-w02"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Nel pesto l'ingrediente più importante è la basilico.",
+          "noteEs": "En italiano la albahaca es masculina: il basilico."
+        }
+      ]
+    },
+    {
+      "id": "u37-p05",
+      "it": "Prima di mescolare, devi aggiungere il burro.",
+      "es": "Antes de mezclar, tienes que agregar la mantequilla.",
+      "acceptsIt": [
+        "Prima di mescolare, tu devi aggiungere il burro.",
+        "Tu devi aggiungere il burro prima di mescolare.",
+        "Devi aggiungere il burro prima di mescolare."
+      ],
+      "acceptsEs": [
+        "Antes de mezclar, tú tienes que agregar la mantequilla.",
+        "Antes de mezclar, tú tienes que añadir la mantequilla.",
+        "Antes de mezclar, tú debes agregar la mantequilla.",
+        "Antes de mezclar, tú debes añadir la mantequilla.",
+        "Antes de mezclar, tienes que añadir la mantequilla.",
+        "Antes de mezclar, debes agregar la mantequilla.",
+        "Antes de mezclar, debes añadir la mantequilla.",
+        "Antes de revolver, tú tienes que agregar la mantequilla.",
+        "Antes de revolver, tú tienes que añadir la mantequilla.",
+        "Antes de revolver, tú debes agregar la mantequilla.",
+        "Antes de revolver, tienes que agregar la mantequilla.",
+        "Antes de revolver, tienes que añadir la mantequilla.",
+        "Antes de revolver, debes agregar la mantequilla.",
+        "Tú tienes que agregar la mantequilla antes de mezclar.",
+        "Tú tienes que agregar la mantequilla antes de revolver.",
+        "Tienes que agregar la mantequilla antes de mezclar.",
+        "Tienes que agregar la mantequilla antes de revolver."
+      ],
+      "wordIds": ["u03-w39", "u14-w03", "u37-w04", "u37-w09", "u37-w10"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Prima mescolare, devi aggiungere il burro.",
+          "noteEs": "Ante un infinitivo, prima lleva di: prima di mescolare."
+        }
+      ]
+    },
+    {
+      "id": "u37-p06",
+      "it": "Mescola bene la farina con l'acqua.",
+      "es": "Mezcla bien la harina con el agua.",
+      "acceptsIt": ["Mescola bene la farina e l'acqua.", "Mescola bene farina e acqua."],
+      "acceptsEs": [
+        "Mezcla bien la harina y el agua.",
+        "Revuelve bien la harina con el agua.",
+        "Revuelve bien la harina y el agua."
+      ],
+      "wordIds": ["u01-w15", "u04-w06", "u37-w03", "u37-w09"],
+      "register": "tu",
+      "noteId": "u37-n1",
+      "traps": [
+        {
+          "it": "Mescola bene la farina con il acqua.",
+          "noteEs": "Acqua es femenino y empieza con vocal: l'acqua."
+        }
+      ]
+    },
+    {
+      "id": "u37-p07",
+      "it": "Aggiungi un cucchiaino di zucchero e un pizzico di sale.",
+      "es": "Agrega una cucharadita de azúcar y una pizca de sal.",
+      "acceptsIt": [
+        "Aggiungi un pizzico di sale e un cucchiaino di zucchero.",
+        "Metti un cucchiaino di zucchero e un pizzico di sale."
+      ],
+      "acceptsEs": [
+        "Agrega una cucharita de azúcar y una pizca de sal.",
+        "Añade una cucharadita de azúcar y una pizca de sal.",
+        "Añade una cucharita de azúcar y una pizca de sal.",
+        "Agrégale una cucharadita de azúcar y una pizca de sal.",
+        "Agrégale una cucharita de azúcar y una pizca de sal.",
+        "Échale una cucharadita de azúcar y una pizca de sal.",
+        "Échale una cucharita de azúcar y una pizca de sal.",
+        "Ponle una cucharadita de azúcar y una pizca de sal."
+      ],
+      "wordIds": ["u04-w13", "u37-w05", "u37-w10", "u37-w12", "u37-w13"],
+      "register": "tu",
+      "noteId": "u37-n1",
+      "traps": [
+        {
+          "it": "Aggiungi una cucchiaino di zucchero e un pizzico di sale.",
+          "noteEs": "Cucchiaino es masculino: un cucchiaino."
+        }
+      ]
+    },
+    {
+      "id": "u37-p08",
+      "it": "Fai bollire cento grammi di riso.",
+      "es": "Hierve cien gramos de arroz.",
+      "acceptsIt": [
+        "Fai bollire 100 grammi di riso.",
+        "Fa' bollire cento grammi di riso.",
+        "Fa' bollire 100 grammi di riso.",
+        "Fai bollire un etto di riso.",
+        "Fa' bollire un etto di riso."
+      ],
+      "acceptsEs": [
+        "Hierve 100 gramos de arroz.",
+        "Pon a hervir cien gramos de arroz.",
+        "Pon a hervir 100 gramos de arroz.",
+        "Haz hervir cien gramos de arroz.",
+        "Haz hervir 100 gramos de arroz."
+      ],
+      "wordIds": ["u07-w40", "u11-w11", "u14-w17", "u37-w11", "u37-w15"],
+      "register": "tu",
+      "noteId": "u37-n1",
+      "traps": [
+        {
+          "it": "Fai bollire cento grammi del riso.",
+          "noteEs": "Con una medida va di sin artículo: cento grammi di riso."
+        }
+      ]
+    },
+    {
+      "id": "u37-p09",
+      "it": "Devi sbucciare e tritare l'aglio.",
+      "es": "Tienes que pelar y picar el ajo.",
+      "acceptsIt": ["Tu devi sbucciare e tritare l'aglio."],
+      "acceptsEs": [
+        "Tú tienes que pelar y picar el ajo.",
+        "Tú tienes que pelar y moler el ajo.",
+        "Tú debes pelar y picar el ajo.",
+        "Tú debes pelar y moler el ajo.",
+        "Tienes que pelar y moler el ajo.",
+        "Debes pelar y picar el ajo.",
+        "Debes pelar y moler el ajo."
+      ],
+      "wordIds": ["u06-w16", "u14-w03", "u37-w17", "u37-w18"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Devi sbucciare e tritare il aglio.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'aglio."
+        }
+      ]
+    },
+    {
+      "id": "u37-p10",
+      "it": "Signora, copra la pentola e poi scoli la pasta.",
+      "es": "Señora, tape la olla y después cuele la pasta.",
+      "acceptsIt": [
+        "Signora, copra la pentola e dopo scoli la pasta.",
+        "Signora, copra la pentola, poi scoli la pasta."
+      ],
+      "acceptsEs": [
+        "Señora, tape la olla y luego cuele la pasta.",
+        "Señora, tape la olla y después escurra la pasta.",
+        "Señora, tape la olla y luego escurra la pasta.",
+        "Señora, cubra la olla y después cuele la pasta.",
+        "Señora, cubra la olla y luego cuele la pasta.",
+        "Señora, cubra la olla y después escurra la pasta.",
+        "Señora, tape la olla y después cuele los fideos.",
+        "Señora, tape la olla y luego cuele los fideos."
+      ],
+      "wordIds": ["u01-w03", "u14-w16", "u30-w04", "u37-w07", "u37-w19", "u37-w20"],
+      "register": "lei",
+      "noteId": "u37-n1",
+      "traps": [
+        {
+          "it": "Signora, copra la pentola e poi scola la pasta.",
+          "noteEs": "Con Lei, la orden de scolare termina en i: scoli."
+        }
+      ]
+    },
+    {
+      "id": "u37-p11",
+      "it": "Lascia la salsa a fuoco basso.",
+      "es": "Deja la salsa a fuego lento.",
+      "acceptsIt": ["Lascia la salsa a fuoco lento.", "Lascia il sugo a fuoco basso.", "Lascia il sugo a fuoco lento."],
+      "acceptsEs": ["Deja la salsa a fuego bajo.", "Deja la salsa a fuego suave."],
+      "wordIds": ["u08-w11", "u15-w31", "u20-w18", "u23-w02", "u37-w14"],
+      "register": "tu",
+      "noteId": "u37-n1",
+      "traps": [
+        {
+          "it": "Lascia la salsa a fuego basso.",
+          "noteEs": "Fuego se dice fuoco."
+        }
+      ]
+    },
+    {
+      "id": "u37-p12",
+      "it": "Per friggere le patate ci vuole l'olio.",
+      "es": "Para freír las papas se necesita aceite.",
+      "acceptsIt": [
+        "Per friggere le patate ci vuole olio.",
+        "Per friggere le patate ci vuole dell'olio.",
+        "Per friggere le patate serve olio.",
+        "Per friggere le patate serve l'olio.",
+        "Per friggere le patate serve dell'olio.",
+        "Ci vuole l'olio per friggere le patate.",
+        "Serve l'olio per friggere le patate."
+      ],
+      "acceptsEs": [
+        "Para freír las papas hace falta aceite.",
+        "Para freír papas se necesita aceite.",
+        "Para freír papas hace falta aceite.",
+        "Se necesita aceite para freír las papas.",
+        "Se necesita aceite para freír papas.",
+        "Hace falta aceite para freír las papas.",
+        "Hace falta aceite para freír papas."
+      ],
+      "wordIds": ["u06-w14", "u08-w10", "u14-w02", "u29-w23", "u37-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Per frigere le patate ci vuole l'olio.",
+          "noteEs": "Friggere lleva dos g."
+        }
+      ]
+    },
+    {
+      "id": "u37-p13",
+      "it": "Dammi un consiglio, per favore.",
+      "es": "Dame un consejo, por favor.",
+      "acceptsIt": [
+        "Per favore, dammi un consiglio.",
+        "Dammi un consiglio, per piacere.",
+        "Dammi un consiglio, per cortesia."
+      ],
+      "acceptsEs": ["Por favor, dame un consejo."],
+      "wordIds": ["u01-w21", "u32-w05", "u37-w23", "u37-w30"],
+      "register": "tu",
+      "noteId": "u37-n2",
+      "traps": [
+        {
+          "it": "Da mi un consiglio, per favore.",
+          "noteEs": "Se escribe todo junto y con doble m: dammi."
+        }
+      ]
+    },
+    {
+      "id": "u37-p14",
+      "it": "Mi dica, signora: cosa desidera?",
+      "es": "Dígame, señora: ¿qué desea?",
+      "acceptsIt": [
+        "Mi dica, signora: che cosa desidera?",
+        "Mi dica, signora: che desidera?",
+        "Signora, mi dica: cosa desidera?"
+      ],
+      "acceptsEs": [
+        "Dígame, señora: ¿qué desea usted?",
+        "Dígame, señora: ¿qué quiere?",
+        "Dígame, señora: ¿qué quiere usted?",
+        "Señora, dígame: ¿qué desea?",
+        "Dígame, señora: ¿qué desea Ud.?",
+        "Dígame, señora: ¿qué quiere Ud.?"
+      ],
+      "wordIds": ["u01-w03", "u04-w26", "u06-w24", "u37-w22"],
+      "register": "lei",
+      "noteId": "u37-n2",
+      "traps": [
+        {
+          "it": "Dimmi, signora: cosa desidera?",
+          "noteEs": "Con Lei el pronombre va antes: mi dica. Dimmi es de tu."
+        }
+      ]
+    },
+    {
+      "id": "u37-p15",
+      "it": "Dimmi tutto, non ti preoccupare.",
+      "es": "Dime todo, no te preocupes.",
+      "acceptsIt": [
+        "Dimmi tutto, non preoccuparti.",
+        "Non ti preoccupare, dimmi tutto.",
+        "Non preoccuparti, dimmi tutto."
+      ],
+      "acceptsEs": [
+        "Dímelo todo, no te preocupes.",
+        "Cuéntame todo, no te preocupes.",
+        "Cuéntamelo todo, no te preocupes.",
+        "No te preocupes, dime todo.",
+        "No te preocupes, dímelo todo.",
+        "No te preocupes, cuéntame todo."
+      ],
+      "wordIds": ["u01-w36", "u06-w38", "u37-w21", "u37-w24"],
+      "register": "tu",
+      "noteId": "u37-n2",
+      "traps": [
+        {
+          "it": "Mi di' tutto, non ti preoccupare.",
+          "noteEs": "En la orden con tu, mi va pegado al final, con doble m: dimmi."
+        }
+      ]
+    },
+    {
+      "id": "u37-p16",
+      "it": "Attento, Marco: la padella è calda!",
+      "es": "¡Cuidado, Marco: la sartén está caliente!",
+      "acceptsIt": [
+        "Attenzione, Marco: la padella è calda!",
+        "Stai attento, Marco: la padella è calda!",
+        "Sta' attento, Marco: la padella è calda!",
+        "Marco, attento: la padella è calda!"
+      ],
+      "acceptsEs": [
+        "¡Cuidado, Marco: el sartén está caliente!",
+        "¡Ojo, Marco: la sartén está caliente!",
+        "¡Ojo, Marco: el sartén está caliente!",
+        "¡Ten cuidado, Marco: la sartén está caliente!",
+        "¡Ten cuidado, Marco: el sartén está caliente!",
+        "¡Con cuidado, Marco: la sartén está caliente!",
+        "¡Con cuidado, Marco: el sartén está caliente!",
+        "¡Marco, cuidado: la sartén está caliente!"
+      ],
+      "wordIds": ["u01-w29", "u04-w19", "u37-w08", "u37-w28"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Attento, Marco: la padella sta calda!",
+          "noteEs": "Para decir cómo está una cosa se usa essere: è calda."
+        }
+      ]
+    },
+    {
+      "id": "u37-p17",
+      "it": "Marco, non aggiungere altro sale!",
+      "es": "¡Marco, no agregues más sal!",
+      "acceptsIt": [
+        "Marco, non aggiungere più sale!",
+        "Non aggiungere altro sale, Marco!",
+        "Marco, non mettere altro sale!"
+      ],
+      "acceptsEs": [
+        "¡Marco, no añadas más sal!",
+        "¡Marco, no le agregues más sal!",
+        "¡Marco, no le eches más sal!",
+        "¡Marco, no le pongas más sal!",
+        "¡No agregues más sal, Marco!",
+        "¡No le agregues más sal, Marco!"
+      ],
+      "wordIds": ["u01-w36", "u04-w37", "u37-w05", "u37-w10"],
+      "register": "tu",
+      "noteId": "u37-n2",
+      "traps": [
+        {
+          "it": "Marco, non aggiungi altro sale!",
+          "noteEs": "Con tu, la orden negativa va con el infinitivo: non aggiungere."
+        }
+      ]
+    },
+    {
+      "id": "u37-p18",
+      "it": "Fidati, è meglio evitare il burro.",
+      "es": "Confía en mí, es mejor evitar la mantequilla.",
+      "acceptsIt": ["Fidati di me, è meglio evitare il burro."],
+      "acceptsEs": [
+        "Confía, es mejor evitar la mantequilla.",
+        "Créeme, es mejor evitar la mantequilla.",
+        "Hazme caso, es mejor evitar la mantequilla.",
+        "Confía en mí, mejor evitar la mantequilla."
+      ],
+      "wordIds": ["u01-w29", "u17-w35", "u37-w04", "u37-w27", "u37-w29"],
+      "register": "tu",
+      "noteId": "u37-n2",
+      "traps": [
+        {
+          "it": "Ti fida, è meglio evitare il burro.",
+          "noteEs": "En la orden con tu, el pronombre va pegado al final: fidati."
+        }
+      ]
+    },
+    {
+      "id": "u37-p19",
+      "it": "Per prima cosa, prendi il tagliere.",
+      "es": "Lo primero: toma la tabla de cortar.",
+      "acceptsIt": [
+        "Prima di tutto, prendi il tagliere.",
+        "Come prima cosa, prendi il tagliere.",
+        "Innanzitutto, prendi il tagliere."
+      ],
+      "acceptsEs": [
+        "Lo primero, toma la tabla de picar.",
+        "Lo primero, saca la tabla de cortar.",
+        "Lo primero, saca la tabla de picar.",
+        "Antes que nada, toma la tabla de cortar.",
+        "Primero que nada, toma la tabla de cortar.",
+        "Primero, toma la tabla de cortar.",
+        "Primero, toma la tabla de picar.",
+        "Primero, saca la tabla de cortar."
+      ],
+      "wordIds": ["u04-w24", "u06-w24", "u37-w33", "u37-w38"],
+      "register": "tu",
+      "noteId": "u37-n1"
+    },
+    {
+      "id": "u37-p20",
+      "it": "Infine, aggiungi l'olio piano piano.",
+      "es": "Por último, agrega el aceite de a poco.",
+      "acceptsIt": [
+        "Infine, aggiungi piano piano l'olio.",
+        "Infine, aggiungi l'olio pian piano.",
+        "Infine, aggiungi l'olio a poco a poco.",
+        "Alla fine, aggiungi piano piano l'olio.",
+        "Alla fine, aggiungi l'olio piano piano.",
+        "Alla fine, aggiungi l'olio pian piano.",
+        "Alla fine, aggiungi l'olio a poco a poco."
+      ],
+      "acceptsEs": [
+        "Por último, agrega el aceite despacito.",
+        "Por último, agrega el aceite poco a poco.",
+        "Por último, añade el aceite de a poco.",
+        "Por último, añade el aceite poco a poco.",
+        "Al final, agrega el aceite de a poco.",
+        "Finalmente, agrega el aceite de a poco.",
+        "Finalmente, agrega el aceite poco a poco.",
+        "Finalmente, añade el aceite de a poco."
+      ],
+      "wordIds": ["u08-w10", "u37-w10", "u37-w31", "u37-w34"],
+      "register": "tu",
+      "noteId": "u37-n1",
+      "traps": [
+        {
+          "it": "Infine, aggiungi l'olio di a poco.",
+          "noteEs": "«De a poco» no se traduce palabra por palabra: se dice piano piano."
+        }
+      ]
+    },
+    {
+      "id": "u37-p21",
+      "it": "Leggi le istruzioni con calma.",
+      "es": "Lee las instrucciones con calma.",
+      "acceptsIt": ["Leggi con calma le istruzioni."],
+      "acceptsEs": ["Lee con calma las instrucciones."],
+      "wordIds": ["u11-w26", "u37-w32", "u37-w36"],
+      "register": "tu",
+      "noteId": "u37-n1"
+    },
+    {
+      "id": "u37-p22",
+      "it": "Gli avanzi si possono congelare.",
+      "es": "Las sobras se pueden congelar.",
+      "acceptsIt": ["Si possono congelare gli avanzi.", "Gli avanzi possono essere congelati."],
+      "acceptsEs": [
+        "Se pueden congelar las sobras.",
+        "Los restos se pueden congelar.",
+        "Las sobras pueden congelarse."
+      ],
+      "wordIds": ["u14-w01", "u37-w39", "u37-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "I avanzi si possono congelare.",
+          "noteEs": "Ante un masculino plural que empieza con vocal va gli: gli avanzi."
+        }
+      ]
+    },
+    {
+      "id": "u37-p23",
+      "it": "Qual è il trucco per un buon pesto?",
+      "es": "¿Cuál es el truco para un buen pesto?",
+      "acceptsIt": [
+        "Qual è il trucco per fare un buon pesto?",
+        "Qual è il segreto per fare un buon pesto?",
+        "Qual è il trucco di un buon pesto?"
+      ],
+      "acceptsEs": [
+        "¿Cuál es el truco para hacer un buen pesto?",
+        "¿Cuál es el secreto para un buen pesto?",
+        "¿Cuál es el secreto para hacer un buen pesto?",
+        "¿Cuál es el truco de un buen pesto?"
+      ],
+      "wordIds": ["u01-w29", "u04-w39", "u06-w29", "u08-w05", "u37-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Qual è il truco per un buon pesto?",
+          "noteEs": "Trucco lleva dos c."
+        }
+      ]
+    },
+    {
+      "id": "u37-p24",
+      "it": "Un passo alla volta, mi raccomando!",
+      "es": "¡Un paso a la vez, no lo olvides!",
+      "acceptsIt": ["Mi raccomando, un passo alla volta!", "Un passo per volta, mi raccomando!"],
+      "acceptsEs": [
+        "¡Un paso a la vez, te lo encargo!",
+        "¡Un paso a la vez, no te olvides!",
+        "¡No lo olvides, un paso a la vez!",
+        "¡Paso a paso, no lo olvides!"
+      ],
+      "wordIds": ["u16-w31", "u37-w26", "u37-w35"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Un passo a la volta, mi raccomando!",
+          "noteEs": "En italiano, a + la se junta: alla."
+        }
+      ]
+    },
+    {
+      "id": "u37-p25",
+      "it": "Lascia stare, lo faccio io con calma.",
+      "es": "Déjalo así, lo hago yo con calma.",
+      "acceptsIt": [
+        "Lascia stare, io lo faccio con calma.",
+        "Lascia stare, lo faccio con calma.",
+        "Lascia stare, lo faccio con calma io."
+      ],
+      "acceptsEs": [
+        "Déjalo así, yo lo hago con calma.",
+        "Déjalo así, lo hago con calma.",
+        "Déjalo, lo hago yo con calma.",
+        "Déjalo, yo lo hago con calma.",
+        "Déjalo, lo hago con calma."
+      ],
+      "wordIds": ["u11-w11", "u15-w31", "u37-w25", "u37-w32"],
+      "register": "tu"
+    }
+  ],
+  "dialogue": {
+    "id": "u37-d",
+    "titleEs": "La receta del pesto",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Marta, dimmi: come si fa il pesto?",
+        "es": "Marta, dime: ¿cómo se hace el pesto?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "È facile! Per prima cosa, prendi il basilico fresco.",
+        "es": "¡Es fácil! Lo primero: toma albahaca fresca."
+      },
+      {
+        "speaker": "venditrice",
+        "it": "Signora, prenda questo: è di oggi.",
+        "es": "Señora, lleve esta: es de hoy."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie! E poi, Marta?",
+        "es": "¡Gracias! ¿Y después, Marta?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Metti l'aglio, i pinoli e un pizzico di sale. Infine, aggiungi il formaggio e l'olio, piano piano.",
+        "es": "Pon el ajo, los piñones y una pizca de sal. Por último, agrega el queso y el aceite, de a poco."
+      },
+      {
+        "speaker": "venditrice",
+        "it": "Le posso dare un consiglio, signora? Non scaldi mai il pesto!",
+        "es": "¿Le puedo dar un consejo, señora? ¡Nunca caliente el pesto!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Davvero? E con la pasta, come faccio?",
+        "es": "¿De verdad? ¿Y con la pasta, cómo lo hago?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Non ti preoccupare: scola la pasta e aggiungi il pesto lontano dal fuoco.",
+        "es": "No te preocupes: cuela la pasta y agrega el pesto fuera del fuego."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Perfetto! Allora prendo il basilico e l'aglio.",
+        "es": "¡Perfecto! Entonces llevo la albahaca y el ajo."
+      },
+      {
+        "speaker": "venditrice",
+        "it": "Ecco, signora. E mi raccomando: non scaldi il pesto!",
+        "es": "Aquí tiene, señora. Y que no se le olvide: ¡no caliente el pesto!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u37-q1",
+        "promptEs": "¿Qué hay que tomar primero para el pesto?",
+        "options": ["El queso", "El aceite", "La albahaca"],
+        "answer": 2
+      },
+      {
+        "id": "u37-q2",
+        "promptEs": "¿Qué consejo da la vendedora?",
+        "options": ["No calentar nunca el pesto", "No ponerle ajo", "Congelar las sobras"],
+        "answer": 0
+      },
+      {
+        "id": "u37-q3",
+        "promptEs": "¿Qué va a llevar Elena?",
+        "options": ["Queso y aceite", "Albahaca y ajo", "Pasta y piñones"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u37-n1",
+      "titleEs": "Dar instrucciones: prendi, prenda",
+      "bodyEs": "Para una orden o una instrucción, la terminación cambia según el trato. Con tu, los verbos en -are normalmente terminan en a (mescola), y los en -ere e -ire, en i (prendi, apri). Con Lei es al revés: los en -are terminan en i (mescoli), y los otros, en a (prenda, apra). Algunos verbos son irregulares: fare hace fai o fa' con tu, y faccia con Lei.",
+      "examples": [
+        {
+          "it": "Elena, taglia il pane.",
+          "es": "Elena, corta el pan."
+        },
+        {
+          "it": "Signora, tagli il pane.",
+          "es": "Señora, corte el pan."
+        },
+        {
+          "it": "Signora, prenda il basilico.",
+          "es": "Señora, tome la albahaca."
+        }
+      ]
+    },
+    {
+      "id": "u37-n2",
+      "titleEs": "Non parlare; dimmi, mi dica",
+      "bodyEs": "Con tu, para decir que no, va non más el infinitivo: non parlare. Con Lei basta agregar non: non parli. En la orden con tu, los pronombres se pegan al final: fidati, prendilo. Con dire, dare y fare, la consonante se dobla: dimmi, dammi, fammi; con gli, no: digli. Con Lei van antes: mi dica, si fidi. Con non y tu sirven los dos lugares: non ti preoccupare y non preoccuparti.",
+      "examples": [
+        {
+          "it": "Elena, non mangiare tutto!",
+          "es": "¡Elena, no te comas todo!"
+        },
+        {
+          "it": "Dammi il sale, per favore.",
+          "es": "Dame la sal, por favor."
+        },
+        {
+          "it": "Signora, mi dica.",
+          "es": "Señora, dígame."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u37-l1",
+      "kind": "content",
+      "wordIds": [
+        "u37-w01",
+        "u37-w02",
+        "u37-w03",
+        "u37-w04",
+        "u37-w05",
+        "u37-w06",
+        "u37-w07",
+        "u37-w08",
+        "u37-w09",
+        "u37-w10"
+      ],
+      "phraseIds": ["u37-p01", "u37-p02", "u37-p03", "u37-p04", "u37-p05", "u37-p06"],
+      "noteIds": ["u37-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u37-l2",
+      "kind": "content",
+      "wordIds": [
+        "u37-w11",
+        "u37-w12",
+        "u37-w13",
+        "u37-w14",
+        "u37-w15",
+        "u37-w16",
+        "u37-w17",
+        "u37-w18",
+        "u37-w19",
+        "u37-w20"
+      ],
+      "phraseIds": ["u37-p07", "u37-p08", "u37-p09", "u37-p10", "u37-p11", "u37-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u37-l3",
+      "kind": "content",
+      "wordIds": [
+        "u37-w21",
+        "u37-w22",
+        "u37-w23",
+        "u37-w24",
+        "u37-w25",
+        "u37-w26",
+        "u37-w27",
+        "u37-w28",
+        "u37-w29",
+        "u37-w30"
+      ],
+      "phraseIds": ["u37-p13", "u37-p14", "u37-p15", "u37-p16", "u37-p17", "u37-p18"],
+      "noteIds": ["u37-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u37-l4",
+      "kind": "content",
+      "wordIds": [
+        "u37-w31",
+        "u37-w32",
+        "u37-w33",
+        "u37-w34",
+        "u37-w35",
+        "u37-w36",
+        "u37-w37",
+        "u37-w38",
+        "u37-w39",
+        "u37-w40"
+      ],
+      "phraseIds": ["u37-p19", "u37-p20", "u37-p21", "u37-p22", "u37-p23", "u37-p24", "u37-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u37-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u04-w24": ["prendi", "prenda"],
+    "u15-w31": ["lascia"],
+    "u14-w01": ["possono"],
+    "u11-w11": ["fa"],
+    "u08-w25": ["taglia", "tagli"],
+    "u08-w38": ["scaldi"],
+    "u07-w08": ["metti"]
+  }
+}

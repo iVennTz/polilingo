@@ -1,0 +1,1170 @@
+{
+  "id": "u20",
+  "stage": 4,
+  "order": 20,
+  "titleEs": "Emergencias y pedir ayuda",
+  "titleIt": "Emergenze e aiuto",
+  "situationEs": "Pides ayuda en la calle y por teléfono.",
+  "words": [
+    {
+      "id": "u20-w01",
+      "it": "aiuto!",
+      "es": "¡ayuda!, ¡socorro!",
+      "pos": "expr"
+    },
+    {
+      "id": "u20-w02",
+      "it": "mi aiuti",
+      "es": "ayúdeme",
+      "pos": "expr",
+      "noteId": "u20-n1"
+    },
+    {
+      "id": "u20-w03",
+      "it": "chiami",
+      "es": "llame (usted)",
+      "pos": "verb",
+      "noteId": "u20-n1"
+    },
+    {
+      "id": "u20-w04",
+      "it": "venga",
+      "es": "venga (usted)",
+      "pos": "verb",
+      "noteId": "u20-n1"
+    },
+    {
+      "id": "u20-w05",
+      "it": "emergenza",
+      "es": "emergencia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u20-w06",
+      "it": "ambulanza",
+      "es": "ambulancia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u20-w07",
+      "it": "polizia",
+      "es": "policía",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u20-w08",
+      "it": "vigili del fuoco",
+      "es": "bomberos",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w09",
+      "it": "pronto soccorso",
+      "es": "urgencia, urgencias (del hospital)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w10",
+      "it": "incidente",
+      "es": "accidente",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w11",
+      "it": "aiutare",
+      "es": "ayudar",
+      "pos": "verb"
+    },
+    {
+      "id": "u20-w12",
+      "it": "aspettare",
+      "es": "esperar",
+      "pos": "verb"
+    },
+    {
+      "id": "u20-w13",
+      "it": "fermare",
+      "es": "detener, parar",
+      "pos": "verb"
+    },
+    {
+      "id": "u20-w14",
+      "it": "correre",
+      "es": "correr",
+      "pos": "verb"
+    },
+    {
+      "id": "u20-w15",
+      "it": "svenire",
+      "es": "desmayarse",
+      "pos": "verb"
+    },
+    {
+      "id": "u20-w16",
+      "it": "ospedale",
+      "es": "hospital",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w17",
+      "it": "pericolo",
+      "es": "peligro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w18",
+      "it": "fuoco",
+      "es": "fuego",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w19",
+      "it": "fumo",
+      "es": "humo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w20",
+      "it": "bloccato",
+      "es": "atascado, bloqueado",
+      "pos": "adj",
+      "forms": ["bloccata"]
+    },
+    {
+      "id": "u20-w21",
+      "it": "ho perso",
+      "es": "perdí, se me perdió",
+      "pos": "expr",
+      "noteId": "u20-n2"
+    },
+    {
+      "id": "u20-w22",
+      "it": "mi hanno rubato",
+      "es": "me robaron",
+      "pos": "expr",
+      "noteId": "u20-n2"
+    },
+    {
+      "id": "u20-w23",
+      "it": "portafoglio",
+      "es": "billetera",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w24",
+      "it": "ladro",
+      "es": "ladrón",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w25",
+      "it": "furto",
+      "es": "robo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w26",
+      "it": "denuncia",
+      "es": "denuncia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u20-w27",
+      "it": "carabinieri",
+      "es": "carabineros",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w28",
+      "it": "oggetti smarriti",
+      "es": "objetos perdidos",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w29",
+      "it": "consolato",
+      "es": "consulado",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u20-w30",
+      "it": "descrivere",
+      "es": "describir",
+      "pos": "verb"
+    },
+    {
+      "id": "u20-w31",
+      "it": "non si preoccupi",
+      "es": "no se preocupe",
+      "pos": "expr",
+      "noteId": "u20-n1"
+    },
+    {
+      "id": "u20-w32",
+      "it": "ho paura",
+      "es": "tengo miedo",
+      "pos": "expr"
+    },
+    {
+      "id": "u20-w33",
+      "it": "mi sono persa",
+      "es": "me perdí (en el camino)",
+      "pos": "expr",
+      "noteId": "u20-n2"
+    },
+    {
+      "id": "u20-w34",
+      "it": "qualcuno",
+      "es": "alguien",
+      "pos": "other"
+    },
+    {
+      "id": "u20-w35",
+      "it": "nessuno",
+      "es": "nadie, ninguno",
+      "pos": "other"
+    },
+    {
+      "id": "u20-w36",
+      "it": "lentamente",
+      "es": "lentamente",
+      "pos": "adv"
+    },
+    {
+      "id": "u20-w37",
+      "it": "sicurezza",
+      "es": "seguridad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u20-w38",
+      "it": "assicurazione",
+      "es": "seguro (el que se paga)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u20-w39",
+      "it": "allerta",
+      "es": "alerta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u20-w40",
+      "it": "alluvione",
+      "es": "inundación",
+      "pos": "noun",
+      "gender": "f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u20-p01",
+      "it": "Aiuto! Chiami la polizia!",
+      "es": "¡Ayuda! ¡Llame a la policía!",
+      "acceptsIt": [],
+      "acceptsEs": ["¡Socorro! ¡Llame a la policía!", "¡Auxilio! ¡Llame a la policía!"],
+      "wordIds": ["u20-w01", "u20-w03", "u20-w07"],
+      "register": "lei",
+      "noteId": "u20-n1",
+      "traps": [
+        {
+          "it": "Aiuto! Chiami alla polizia!",
+          "noteEs": "Chiamare va sin a, también con las personas: chiami la polizia."
+        }
+      ]
+    },
+    {
+      "id": "u20-p02",
+      "it": "Mi aiuti, per favore!",
+      "es": "¡Ayúdeme, por favor!",
+      "acceptsIt": ["Per favore, mi aiuti!", "Mi aiuti, per cortesia!"],
+      "acceptsEs": ["¡Por favor, ayúdeme!"],
+      "wordIds": ["u01-w21", "u20-w02"],
+      "register": "lei",
+      "noteId": "u20-n1",
+      "traps": [
+        {
+          "it": "Me aiuti, per favore!",
+          "noteEs": "«Me», delante del verbo, se dice mi: mi aiuti."
+        }
+      ]
+    },
+    {
+      "id": "u20-p03",
+      "it": "Chiami un'ambulanza, è un'emergenza!",
+      "es": "¡Llame una ambulancia, es una emergencia!",
+      "acceptsIt": ["È un'emergenza, chiami un'ambulanza!"],
+      "acceptsEs": [
+        "¡Llame a una ambulancia, es una emergencia!",
+        "¡Llame a una ambulancia, es una urgencia!",
+        "¡Llame una ambulancia, es una urgencia!",
+        "¡Es una emergencia, llame a una ambulancia!",
+        "¡Es una emergencia, llame una ambulancia!"
+      ],
+      "wordIds": ["u01-w29", "u20-w03", "u20-w05", "u20-w06"],
+      "register": "lei",
+      "noteId": "u20-n1",
+      "traps": [
+        {
+          "it": "Chiami un'ambulancia, è un'emergenza!",
+          "noteEs": "«Ambulancia» se dice ambulanza, con z."
+        }
+      ]
+    },
+    {
+      "id": "u20-p04",
+      "it": "Venga, c'è un incidente!",
+      "es": "¡Venga, hay un accidente!",
+      "acceptsIt": ["Venga qui, c'è un incidente!", "Venga qua, c'è un incidente!", "Venga, c'è stato un incidente!"],
+      "acceptsEs": [
+        "¡Venga, hubo un accidente!",
+        "¡Venga aquí, hay un accidente!",
+        "¡Venga para acá, hay un accidente!",
+        "¡Venga acá, hay un accidente!"
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u20-w04", "u20-w10"],
+      "register": "lei",
+      "noteId": "u20-n1",
+      "traps": [
+        {
+          "it": "Venga, c'è un accidente!",
+          "noteEs": "«Accidente», el de la calle, se dice incidente."
+        }
+      ]
+    },
+    {
+      "id": "u20-p05",
+      "it": "Dov'è il pronto soccorso?",
+      "es": "¿Dónde está la urgencia?",
+      "acceptsIt": ["Dove si trova il pronto soccorso?", "Il pronto soccorso dov'è?"],
+      "acceptsEs": [
+        "¿Dónde está urgencias?",
+        "¿Dónde queda urgencias?",
+        "¿Dónde está urgencia?",
+        "¿Dónde queda urgencia?",
+        "¿Dónde queda la urgencia?",
+        "¿Dónde están las urgencias?",
+        "¿Dónde quedan las urgencias?",
+        "¿Urgencias dónde está?",
+        "¿La urgencia dónde está?"
+      ],
+      "wordIds": ["u01-w29", "u01-w31", "u15-w09", "u20-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Dov'è il pronto socorso?",
+          "noteEs": "Soccorso lleva dos c."
+        }
+      ]
+    },
+    {
+      "id": "u20-p06",
+      "it": "Chiami un medico, per favore!",
+      "es": "¡Llame a un médico, por favor!",
+      "acceptsIt": [
+        "Chiami un dottore, per favore!",
+        "Per favore, chiami un medico!",
+        "Per favore, chiami un dottore!"
+      ],
+      "acceptsEs": [
+        "¡Llame a un doctor, por favor!",
+        "¡Llame un médico, por favor!",
+        "¡Llame un doctor, por favor!",
+        "¡Por favor, llame a un médico!",
+        "¡Por favor, llame a un doctor!"
+      ],
+      "wordIds": ["u01-w21", "u17-w11", "u20-w03"],
+      "register": "lei",
+      "noteId": "u20-n1",
+      "traps": [
+        {
+          "it": "Chiami a un medico, per favore!",
+          "noteEs": "Chiamare va sin a, también con las personas: chiami un medico."
+        }
+      ]
+    },
+    {
+      "id": "u20-p07",
+      "it": "C'è molto fumo, chiami i vigili del fuoco!",
+      "es": "¡Hay mucho humo, llame a los bomberos!",
+      "acceptsIt": [
+        "C'è molto fumo, chiami i pompieri!",
+        "C'è tanto fumo, chiami i vigili del fuoco!",
+        "C'è tanto fumo, chiami i pompieri!",
+        "Chiami i vigili del fuoco, c'è molto fumo!"
+      ],
+      "acceptsEs": ["¡Hay harto humo, llame a los bomberos!", "¡Llame a los bomberos, hay mucho humo!"],
+      "wordIds": ["u01-w14", "u01-w29", "u05-w03", "u20-w03", "u20-w08", "u20-w18", "u20-w19"],
+      "register": "lei",
+      "noteId": "u20-n1",
+      "traps": [
+        {
+          "it": "C'è molto fumo, chiami gli vigili del fuoco!",
+          "noteEs": "Gli va ante masculinos en plural que empiezan con vocal, z, s más consonante y pocos casos más; aquí va i: i vigili."
+        }
+      ]
+    },
+    {
+      "id": "u20-p08",
+      "it": "Con il fuoco c'è sempre pericolo.",
+      "es": "Con el fuego siempre hay peligro.",
+      "acceptsIt": [
+        "Col fuoco c'è sempre pericolo.",
+        "C'è sempre pericolo con il fuoco.",
+        "Il fuoco è sempre un pericolo.",
+        "Il fuoco è sempre pericoloso."
+      ],
+      "acceptsEs": [
+        "Siempre hay peligro con el fuego.",
+        "Con el fuego hay siempre peligro.",
+        "El fuego siempre es un peligro.",
+        "El fuego siempre es peligroso."
+      ],
+      "wordIds": ["u01-w29", "u02-w38", "u05-w03", "u20-w17", "u20-w18"],
+      "register": "neutral"
+    },
+    {
+      "id": "u20-p09",
+      "it": "Devo aspettare in ospedale?",
+      "es": "¿Tengo que esperar en el hospital?",
+      "acceptsIt": [
+        "Io devo aspettare in ospedale?",
+        "Io devo aspettare all'ospedale?",
+        "Io devo aspettare nell'ospedale?",
+        "Devo aspettare all'ospedale?",
+        "Devo aspettare nell'ospedale?"
+      ],
+      "acceptsEs": [
+        "¿Yo tengo que esperar en el hospital?",
+        "¿Yo debo esperar en el hospital?",
+        "¿Debo esperar en el hospital?",
+        "¿En el hospital tengo que esperar?",
+        "¿En el hospital debo esperar?"
+      ],
+      "wordIds": ["u14-w03", "u20-w12", "u20-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo aspettare in hospedale?",
+          "noteEs": "Ospedale se escribe sin h."
+        }
+      ]
+    },
+    {
+      "id": "u20-p10",
+      "it": "Può aiutare la mia amica, per favore?",
+      "es": "¿Puede ayudar a mi amiga, por favor?",
+      "acceptsIt": [
+        "Lei può aiutare la mia amica, per favore?",
+        "Per favore, Lei può aiutare la mia amica?",
+        "Per favore, può aiutare la mia amica?",
+        "Può Lei aiutare la mia amica, per favore?"
+      ],
+      "acceptsEs": [
+        "¿Usted puede ayudar a mi amiga, por favor?",
+        "¿Puede usted ayudar a mi amiga, por favor?",
+        "Por favor, ¿usted puede ayudar a mi amiga?",
+        "Por favor, ¿puede ayudar a mi amiga?",
+        "¿Ud. puede ayudar a mi amiga, por favor?",
+        "¿Puede Ud. ayudar a mi amiga, por favor?",
+        "Por favor, ¿Ud. puede ayudar a mi amiga?"
+      ],
+      "wordIds": ["u01-w21", "u02-w03", "u02-w40", "u14-w01", "u20-w11"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Può aiutare alla mia amica, per favore?",
+          "noteEs": "Aiutare va sin a, también con las personas: aiutare la mia amica."
+        }
+      ]
+    },
+    {
+      "id": "u20-p11",
+      "it": "Il treno è bloccato, bisogna aspettare.",
+      "es": "El tren está detenido, hay que esperar.",
+      "acceptsIt": [
+        "Il treno è bloccato, si deve aspettare.",
+        "Il treno è fermo, bisogna aspettare.",
+        "Il treno è fermo, si deve aspettare.",
+        "Bisogna aspettare, il treno è bloccato."
+      ],
+      "acceptsEs": [
+        "El tren está parado, hay que esperar.",
+        "El tren está bloqueado, hay que esperar.",
+        "El tren está atascado, hay que esperar.",
+        "El tren está detenido, se debe esperar.",
+        "El tren está detenido, se tiene que esperar.",
+        "El tren quedó detenido, se debe esperar.",
+        "El tren quedó detenido, se tiene que esperar.",
+        "Hay que esperar, el tren está detenido.",
+        "El tren quedó detenido, hay que esperar."
+      ],
+      "wordIds": ["u01-w29", "u10-w01", "u18-w21", "u20-w12", "u20-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il treno è bloccato, bisogna di aspettare.",
+          "noteEs": "Bisogna va directo con el infinitivo, sin di: bisogna aspettare."
+        }
+      ]
+    },
+    {
+      "id": "u20-p12",
+      "it": "Mi gira la testa, mi sento svenire.",
+      "es": "Me da vueltas la cabeza, siento que me voy a desmayar.",
+      "acceptsIt": [
+        "Mi gira la testa, io mi sento svenire.",
+        "Mi sento svenire, mi gira la testa.",
+        "Mi gira la testa, sto per svenire."
+      ],
+      "acceptsEs": [
+        "Me da vueltas la cabeza, yo siento que me voy a desmayar.",
+        "Me da vueltas la cabeza, yo siento que me desmayo.",
+        "Me da vueltas la cabeza, siento que me desmayo.",
+        "Estoy mareada, siento que me voy a desmayar.",
+        "Estoy mareado, siento que me voy a desmayar.",
+        "Ando mareada, siento que me voy a desmayar.",
+        "Ando mareado, siento que me voy a desmayar.",
+        "Me da vueltas la cabeza, creo que me voy a desmayar.",
+        "Me da vueltas la cabeza, me voy a desmayar."
+      ],
+      "wordIds": ["u09-w07", "u15-w19", "u16-w26", "u17-w03", "u17-w31", "u20-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mi gira la testa, me sento svenire.",
+          "noteEs": "«Me», delante del verbo, se dice mi: mi sento."
+        }
+      ]
+    },
+    {
+      "id": "u20-p13",
+      "it": "Ho perso il passaporto, vado al consolato.",
+      "es": "Perdí el pasaporte, voy al consulado.",
+      "acceptsIt": [
+        "Io ho perso il mio passaporto, vado al consolato.",
+        "Io ho perso il passaporto, vado al consolato.",
+        "Io ho smarrito il mio passaporto, vado al consolato.",
+        "Io ho smarrito il passaporto, vado al consolato.",
+        "Ho perso il mio passaporto, vado al consolato.",
+        "Ho smarrito il mio passaporto, vado al consolato.",
+        "Ho smarrito il passaporto, vado al consolato.",
+        "Ho perso il passaporto, io vado al consolato."
+      ],
+      "acceptsEs": [
+        "Yo perdí el pasaporte, voy al consulado.",
+        "Yo perdí mi pasaporte, voy al consulado.",
+        "Yo he perdido el pasaporte, voy al consulado.",
+        "Yo he perdido mi pasaporte, voy al consulado.",
+        "Se me perdió el pasaporte, voy al consulado.",
+        "Se me perdió mi pasaporte, voy al consulado.",
+        "He perdido el pasaporte, voy al consulado.",
+        "He perdido mi pasaporte, voy al consulado.",
+        "Perdí mi pasaporte, voy al consulado.",
+        "Perdí el pasaporte, yo voy al consulado.",
+        "Perdí el pasaporte, voy a ir al consulado."
+      ],
+      "wordIds": ["u02-w21", "u09-w01", "u19-w08", "u20-w21", "u20-w29"],
+      "register": "neutral",
+      "noteId": "u20-n2",
+      "traps": [
+        {
+          "it": "Ho perdido il passaporto, vado al consolato.",
+          "noteEs": "«Perdí» se dice ho perso."
+        }
+      ]
+    },
+    {
+      "id": "u20-p14",
+      "it": "Mi hanno rubato il portafoglio!",
+      "es": "¡Me robaron la billetera!",
+      "acceptsIt": [
+        "Mi hanno rubato il mio portafoglio!",
+        "Mi hanno rubato il mio portafogli!",
+        "Mi hanno rubato il portafogli!"
+      ],
+      "acceptsEs": ["¡Me robaron mi billetera!", "¡Me han robado la billetera!", "¡Me han robado mi billetera!"],
+      "wordIds": ["u20-w22", "u20-w23"],
+      "register": "neutral",
+      "noteId": "u20-n2",
+      "traps": [
+        {
+          "it": "Me hanno rubato il portafoglio!",
+          "noteEs": "«Me», delante del verbo, se dice mi: mi hanno rubato."
+        }
+      ]
+    },
+    {
+      "id": "u20-p15",
+      "it": "Vorrei fare una denuncia per furto.",
+      "es": "Quisiera hacer una denuncia por robo.",
+      "acceptsIt": [
+        "Io vorrei fare una denuncia per furto.",
+        "Io vorrei fare denuncia per furto.",
+        "Io vorrei presentare una denuncia per furto.",
+        "Io vorrei presentare denuncia per furto.",
+        "Io vorrei sporgere una denuncia per furto.",
+        "Io vorrei sporgere denuncia per furto.",
+        "Vorrei fare denuncia per furto.",
+        "Vorrei presentare una denuncia per furto.",
+        "Vorrei presentare denuncia per furto.",
+        "Vorrei sporgere una denuncia per furto.",
+        "Vorrei sporgere denuncia per furto.",
+        "Vorrei denunciare un furto."
+      ],
+      "acceptsEs": [
+        "Yo quisiera hacer una denuncia por robo.",
+        "Yo quisiera poner una denuncia por robo.",
+        "Yo quisiera presentar una denuncia por robo.",
+        "Quisiera poner una denuncia por robo.",
+        "Quisiera presentar una denuncia por robo.",
+        "Me gustaría hacer una denuncia por robo.",
+        "Me gustaría poner una denuncia por robo.",
+        "Me gustaría presentar una denuncia por robo.",
+        "Quisiera hacer una denuncia por hurto.",
+        "Quisiera denunciar un robo."
+      ],
+      "wordIds": ["u06-w01", "u11-w11", "u20-w25", "u20-w26"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vorrei mettere una denuncia per furto.",
+          "noteEs": "«Poner una denuncia» se dice fare una denuncia."
+        }
+      ]
+    },
+    {
+      "id": "u20-p16",
+      "it": "I carabinieri cercano il ladro.",
+      "es": "Los carabineros buscan al ladrón.",
+      "acceptsIt": ["I carabinieri stanno cercando il ladro."],
+      "acceptsEs": [
+        "Los carabineros están buscando al ladrón.",
+        "Los carabineros andan buscando al ladrón.",
+        "Carabineros busca al ladrón.",
+        "Carabineros está buscando al ladrón."
+      ],
+      "wordIds": ["u07-w09", "u20-w24", "u20-w27"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "I carabinieri cercano al ladro.",
+          "noteEs": "Cercare va sin a, también con las personas: cercano il ladro."
+        }
+      ]
+    },
+    {
+      "id": "u20-p17",
+      "it": "Può descrivere il ladro?",
+      "es": "¿Puede describir al ladrón?",
+      "acceptsIt": [
+        "Lei può descrivere il ladro?",
+        "Può Lei descrivere il ladro?",
+        "Mi può descrivere il ladro?",
+        "Ci può descrivere il ladro?"
+      ],
+      "acceptsEs": [
+        "¿Usted puede describir al ladrón?",
+        "¿Puede usted describir al ladrón?",
+        "¿Me puede describir al ladrón?",
+        "¿Nos puede describir al ladrón?",
+        "¿Ud. puede describir al ladrón?",
+        "¿Puede Ud. describir al ladrón?"
+      ],
+      "wordIds": ["u14-w01", "u20-w24", "u20-w30"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Può describere il ladro?",
+          "noteEs": "«Describir» se dice descrivere, con v."
+        }
+      ]
+    },
+    {
+      "id": "u20-p18",
+      "it": "Ho perso la borsa, dov'è l'ufficio oggetti smarriti?",
+      "es": "Perdí la cartera, ¿dónde está la oficina de objetos perdidos?",
+      "acceptsIt": [
+        "Io ho perso la mia borsa, dov'è l'ufficio degli oggetti smarriti?",
+        "Io ho perso la mia borsa, dov'è l'ufficio oggetti smarriti?",
+        "Io ho perso la mia borsa, dove si trova l'ufficio degli oggetti smarriti?",
+        "Io ho perso la mia borsa, dove si trova l'ufficio oggetti smarriti?",
+        "Io ho perso la borsa, dov'è l'ufficio degli oggetti smarriti?",
+        "Io ho perso la borsa, dov'è l'ufficio oggetti smarriti?",
+        "Io ho perso la borsa, dove si trova l'ufficio degli oggetti smarriti?",
+        "Io ho perso la borsa, dove si trova l'ufficio oggetti smarriti?",
+        "Ho perso la mia borsa, dov'è l'ufficio degli oggetti smarriti?",
+        "Ho perso la mia borsa, dov'è l'ufficio oggetti smarriti?",
+        "Ho perso la mia borsa, dove si trova l'ufficio degli oggetti smarriti?",
+        "Ho perso la mia borsa, dove si trova l'ufficio oggetti smarriti?",
+        "Ho perso la borsa, dov'è l'ufficio degli oggetti smarriti?",
+        "Ho perso la borsa, dove si trova l'ufficio degli oggetti smarriti?",
+        "Ho perso la borsa, dove si trova l'ufficio oggetti smarriti?"
+      ],
+      "acceptsEs": [
+        "Yo perdí la cartera, ¿dónde está la oficina de objetos perdidos?",
+        "Se me perdió la cartera, ¿dónde está la oficina de objetos perdidos?",
+        "He perdido la cartera, ¿dónde está la oficina de objetos perdidos?",
+        "Perdí el bolso, ¿dónde está la oficina de objetos perdidos?",
+        "Perdí mi bolso, ¿dónde está la oficina de objetos perdidos?",
+        "Se me perdió el bolso, ¿dónde está la oficina de objetos perdidos?",
+        "Se me perdió mi bolso, ¿dónde está la oficina de objetos perdidos?",
+        "Perdí mi cartera, ¿dónde está la oficina de objetos perdidos?",
+        "Perdí mi cartera, ¿dónde queda la oficina de objetos perdidos?"
+      ],
+      "wordIds": ["u01-w29", "u01-w31", "u02-w21", "u07-w39", "u19-w11", "u20-w21", "u20-w28"],
+      "register": "neutral",
+      "noteId": "u20-n2",
+      "traps": [
+        {
+          "it": "Ho perso la borsa, dov'è l'ufficio oggetti perdidi?",
+          "noteEs": "«Objetos perdidos» se dice oggetti smarriti."
+        }
+      ]
+    },
+    {
+      "id": "u20-p19",
+      "it": "Non si preoccupi, arriva qualcuno.",
+      "es": "No se preocupe, ya viene alguien.",
+      "acceptsIt": [
+        "Non si preoccupi, viene qualcuno.",
+        "Non si preoccupi, qualcuno arriva.",
+        "Non si preoccupi, qualcuno viene."
+      ],
+      "acceptsEs": [
+        "No se preocupe, alguien viene.",
+        "No se preocupe, alguien llega.",
+        "No se preocupe, viene alguien.",
+        "No se preocupe, alguien va a llegar."
+      ],
+      "wordIds": ["u01-w36", "u10-w22", "u20-w31", "u20-w34"],
+      "register": "lei",
+      "noteId": "u20-n1",
+      "traps": [
+        {
+          "it": "Non se preoccupi, arriva qualcuno.",
+          "noteEs": "El «se» de «no se preocupe» es si: non si preoccupi."
+        }
+      ]
+    },
+    {
+      "id": "u20-p20",
+      "it": "Ho paura, non c'è nessuno qui.",
+      "es": "Tengo miedo, no hay nadie aquí.",
+      "acceptsIt": [
+        "Io ho paura, non c'è nessuno qui.",
+        "Io ho paura, non c'è nessuno qua.",
+        "Ho paura, non c'è nessuno qua.",
+        "Ho paura, qui non c'è nessuno.",
+        "Ho paura, qua non c'è nessuno."
+      ],
+      "acceptsEs": [
+        "Yo tengo miedo, no hay nadie aquí.",
+        "Tengo miedo, aquí no hay nadie.",
+        "Me da miedo, no hay nadie aquí.",
+        "Tengo miedo, no hay nadie acá.",
+        "Yo tengo miedo, no hay nadie acá.",
+        "Tengo miedo, acá no hay nadie.",
+        "Me da miedo, no hay nadie acá."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u02-w21", "u05-w03", "u05-w16", "u20-w32", "u20-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ho paura, c'è nessuno qui.",
+          "noteEs": "En una afirmación, si nessuno va después del verbo hace falta non, como en «no hay nadie»: non c'è nessuno."
+        }
+      ]
+    },
+    {
+      "id": "u20-p21",
+      "it": "Mi sono persa, mi può aiutare?",
+      "es": "Me perdí, ¿me puede ayudar?",
+      "acceptsIt": [
+        "Io mi sono persa, Lei mi può aiutare?",
+        "Io mi sono persa, mi può aiutare?",
+        "Io mi sono perso, Lei mi può aiutare?",
+        "Io mi sono perso, mi può aiutare?",
+        "Mi sono persa, Lei mi può aiutare?",
+        "Mi sono perso, Lei mi può aiutare?",
+        "Mi sono perso, mi può aiutare?",
+        "Mi sono persa, può aiutarmi?",
+        "Mi sono perso, può aiutarmi?",
+        "Mi può aiutare? Mi sono persa."
+      ],
+      "acceptsEs": [
+        "Yo me perdí, ¿usted me puede ayudar?",
+        "Yo me perdí, ¿me puede ayudar?",
+        "Me perdí, ¿usted me puede ayudar?",
+        "Me perdí, ¿puede ayudarme?",
+        "Estoy perdida, ¿me puede ayudar?",
+        "Estoy perdida, ¿puede ayudarme?",
+        "Estoy perdido, ¿me puede ayudar?",
+        "Estoy perdido, ¿puede ayudarme?",
+        "Me he perdido, ¿me puede ayudar?",
+        "Me he perdido, ¿puede ayudarme?",
+        "¿Me puede ayudar? Me perdí.",
+        "Yo me perdí, ¿Ud. me puede ayudar?",
+        "Me perdí, ¿Ud. me puede ayudar?"
+      ],
+      "wordIds": ["u01-w27", "u14-w01", "u20-w11", "u20-w33"],
+      "register": "lei",
+      "noteId": "u20-n2",
+      "traps": [
+        {
+          "it": "Mi ho persa, mi può aiutare?",
+          "noteEs": "«Me perdí» en el camino va con essere: mi sono persa."
+        }
+      ]
+    },
+    {
+      "id": "u20-p22",
+      "it": "Scusi, può parlare più lentamente?",
+      "es": "Disculpe, ¿puede hablar más lento?",
+      "acceptsIt": [
+        "Scusi, Lei può parlare più lentamente?",
+        "Può parlare più lentamente, scusi?",
+        "Scusi, può parlare più piano?"
+      ],
+      "acceptsEs": [
+        "Disculpe, ¿usted puede hablar más lento?",
+        "Disculpe, ¿usted puede hablar más lentamente?",
+        "Disculpe, ¿usted puede hablar más despacio?",
+        "Disculpe, ¿puede hablar más lentamente?",
+        "Disculpe, ¿puede hablar más despacio?",
+        "Perdone, ¿usted puede hablar más lento?",
+        "Perdone, ¿usted puede hablar más lentamente?",
+        "Perdone, ¿usted puede hablar más despacio?",
+        "Perdone, ¿puede hablar más lento?",
+        "Perdone, ¿puede hablar más lentamente?",
+        "Perdone, ¿puede hablar más despacio?",
+        "Disculpe, ¿puede usted hablar más lento?",
+        "¿Puede hablar más lento, disculpe?",
+        "Disculpe, ¿Ud. puede hablar más lento?",
+        "Disculpe, ¿Ud. puede hablar más lentamente?",
+        "Disculpe, ¿Ud. puede hablar más despacio?",
+        "Perdone, ¿Ud. puede hablar más lento?",
+        "Perdone, ¿Ud. puede hablar más lentamente?",
+        "Perdone, ¿Ud. puede hablar más despacio?",
+        "Disculpe, ¿puede Ud. hablar más lento?"
+      ],
+      "wordIds": ["u01-w22", "u01-w33", "u06-w36", "u14-w01", "u20-w36"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Scusi, può a parlare più lentamente?",
+          "noteEs": "Potere va directo con el infinitivo: può parlare."
+        }
+      ]
+    },
+    {
+      "id": "u20-p23",
+      "it": "C'è l'allerta rossa: pericolo di alluvione!",
+      "es": "Hay alerta roja: ¡peligro de inundación!",
+      "acceptsIt": [
+        "C'è allerta rossa: pericolo di alluvione!",
+        "C'è un'allerta rossa: pericolo di alluvione!",
+        "C'è l'allerta rossa: rischio di alluvione!",
+        "C'è allerta rossa: rischio di alluvione!",
+        "C'è l'allerta rossa: pericolo d'alluvione!",
+        "C'è l'allerta rossa: pericolo di alluvioni!",
+        "C'è allerta rossa: pericolo d'alluvione!",
+        "C'è allerta rossa: pericolo di alluvioni!"
+      ],
+      "acceptsEs": [
+        "Hay una alerta roja: ¡riesgo de inundación!",
+        "Hay alerta roja: ¡riesgo de inundación!",
+        "Hay una alerta roja: ¡peligro de inundación!",
+        "Hay alerta roja: ¡peligro de inundaciones!",
+        "Hay alerta roja: ¡riesgo de inundaciones!"
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u13-w02", "u20-w17", "u20-w39", "u20-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è l'alerta rossa: pericolo di alluvione!",
+          "noteEs": "Allerta lleva dos l."
+        }
+      ]
+    },
+    {
+      "id": "u20-p24",
+      "it": "L'assicurazione paga tutto?",
+      "es": "¿El seguro paga todo?",
+      "acceptsIt": ["L'assicurazione copre tutto?", "Paga tutto l'assicurazione?"],
+      "acceptsEs": [
+        "¿El seguro lo paga todo?",
+        "¿El seguro lo cubre todo?",
+        "¿El seguro cubre todo?",
+        "¿Paga todo el seguro?",
+        "¿Cubre todo el seguro?",
+        "¿Lo paga todo el seguro?",
+        "¿Lo cubre todo el seguro?"
+      ],
+      "wordIds": ["u04-w22", "u06-w38", "u20-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il assicurazione paga tutto?",
+          "noteEs": "Assicurazione es femenino, y ante vocal el artículo es l': l'assicurazione."
+        }
+      ]
+    },
+    {
+      "id": "u20-p25",
+      "it": "Per sicurezza chiudo la porta a chiave.",
+      "es": "Por seguridad cierro la puerta con llave.",
+      "acceptsIt": [
+        "Per sicurezza io chiudo la porta a chiave.",
+        "Per sicurezza io chiudo a chiave la porta.",
+        "Per sicurezza chiudo a chiave la porta.",
+        "Io chiudo la porta a chiave per sicurezza.",
+        "Chiudo la porta a chiave per sicurezza.",
+        "Io per sicurezza chiudo la porta a chiave."
+      ],
+      "acceptsEs": [
+        "Por seguridad yo cierro la puerta con llave.",
+        "Por precaución yo cierro la puerta con llave.",
+        "Por precaución cierro la puerta con llave.",
+        "Yo cierro la puerta con llave por seguridad.",
+        "Cierro la puerta con llave por seguridad.",
+        "Yo por seguridad cierro la puerta con llave.",
+        "Por seguridad le pongo llave a la puerta."
+      ],
+      "wordIds": ["u05-w11", "u05-w30", "u07-w24", "u20-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Per sicurezza chiudo la porta con chiave.",
+          "noteEs": "«Con llave» se dice a chiave: chiudo a chiave."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u20-d",
+    "titleEs": "Un señor se siente mal",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Signore, sta bene?",
+        "es": "Señor, ¿está bien?"
+      },
+      {
+        "speaker": "signore",
+        "it": "No… Mi gira la testa. Mi aiuti!",
+        "es": "No… Me da vueltas la cabeza. ¡Ayúdeme!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Non si preoccupi. Aiuto! C'è un medico qui? Nessuno? Adesso chiamo un'ambulanza.",
+        "es": "No se preocupe. ¡Ayuda! ¿Hay un médico aquí? ¿Nadie? Ahora llamo una ambulancia."
+      },
+      {
+        "speaker": "operatore",
+        "it": "Pronto, qual è l'emergenza?",
+        "es": "¿Aló? ¿Cuál es la emergencia?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "C'è un signore, sta molto male. Ho paura!",
+        "es": "Hay un señor, está muy mal. ¡Tengo miedo!"
+      },
+      {
+        "speaker": "operatore",
+        "it": "Con calma, signora. Dov'è?",
+        "es": "Tranquila, señora. ¿Dónde está?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "In piazza, davanti alla farmacia.",
+        "es": "En la plaza, delante de la farmacia."
+      },
+      {
+        "speaker": "operatore",
+        "it": "Il signore respira bene?",
+        "es": "¿El señor respira bien?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, ma è molto debole.",
+        "es": "Sí, pero está muy débil."
+      },
+      {
+        "speaker": "operatore",
+        "it": "Va bene. L'ambulanza arriva fra cinque minuti. Può aspettare lì?",
+        "es": "Está bien. La ambulancia llega en cinco minutos. ¿Puede esperar ahí?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u20-q1",
+        "promptEs": "¿Qué le pasa al señor?",
+        "options": ["Le robaron la billetera", "Le da vueltas la cabeza", "Se perdió"],
+        "answer": 1
+      },
+      {
+        "id": "u20-q2",
+        "promptEs": "¿Dónde está Elena?",
+        "options": ["Delante de la farmacia", "En el hospital", "En la estación"],
+        "answer": 0
+      },
+      {
+        "id": "u20-q3",
+        "promptEs": "¿Qué le piden a Elena por teléfono?",
+        "options": ["Que llame a la policía", "Que vaya a la farmacia", "Que espere ahí"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u20-n1",
+      "titleEs": "Mi aiuti, chiami, venga",
+      "bodyEs": "Para pedirle algo a alguien de Lei, el verbo toma una forma especial, como «llame» o «venga» en español. Los verbos en -are normalmente terminan en -i: chiami, «llame»; aiuti, «ayude». Algunos muy usados no: vada, «vaya»; faccia, «haga». Los verbos en -ere e -ire, en general, en -a: prenda, «tome»; venga, «venga». Mi y si van delante, también con non: mi aiuti, non si preoccupi. Ya conocías una: scusi. Y la persona va sin a: chiami un medico.",
+      "examples": [
+        {
+          "it": "Chiami i carabinieri, per favore!",
+          "es": "¡Llame a los carabineros, por favor!"
+        },
+        {
+          "it": "Aiuti la mia amica!",
+          "es": "¡Ayude a mi amiga!"
+        },
+        {
+          "it": "Venga qui, signora.",
+          "es": "Venga aquí, señora."
+        }
+      ]
+    },
+    {
+      "id": "u20-n2",
+      "titleEs": "Ho perso, mi hanno rubato, mi sono persa",
+      "bodyEs": "Por ahora apréndelas como frases hechas: el pasado viene más adelante. Ho perso es «perdí», y después va la cosa: ho perso le chiavi. Mi hanno rubato es «me robaron»: mi hanno rubato la borsa. Mi sono persa es «me perdí» en el camino, y lo dice una mujer; un hombre dice mi sono perso. Fíjate: una va con ho y la otra con sono.",
+      "examples": [
+        {
+          "it": "Ho perso le chiavi di casa.",
+          "es": "Perdí las llaves de la casa."
+        },
+        {
+          "it": "Mi hanno rubato il cellulare!",
+          "es": "¡Me robaron el celular!"
+        },
+        {
+          "it": "Scusi, mi sono persa.",
+          "es": "Disculpe, me perdí."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u20-l1",
+      "kind": "content",
+      "wordIds": [
+        "u20-w01",
+        "u20-w02",
+        "u20-w03",
+        "u20-w04",
+        "u20-w05",
+        "u20-w06",
+        "u20-w07",
+        "u20-w08",
+        "u20-w09",
+        "u20-w10"
+      ],
+      "phraseIds": ["u20-p01", "u20-p02", "u20-p03", "u20-p04", "u20-p05", "u20-p06"],
+      "noteIds": ["u20-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u20-l2",
+      "kind": "content",
+      "wordIds": [
+        "u20-w11",
+        "u20-w12",
+        "u20-w13",
+        "u20-w14",
+        "u20-w15",
+        "u20-w16",
+        "u20-w17",
+        "u20-w18",
+        "u20-w19",
+        "u20-w20"
+      ],
+      "phraseIds": ["u20-p07", "u20-p08", "u20-p09", "u20-p10", "u20-p11", "u20-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u20-l3",
+      "kind": "content",
+      "wordIds": [
+        "u20-w21",
+        "u20-w22",
+        "u20-w23",
+        "u20-w24",
+        "u20-w25",
+        "u20-w26",
+        "u20-w27",
+        "u20-w28",
+        "u20-w29",
+        "u20-w30"
+      ],
+      "phraseIds": ["u20-p13", "u20-p14", "u20-p15", "u20-p16", "u20-p17", "u20-p18"],
+      "noteIds": ["u20-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u20-l4",
+      "kind": "content",
+      "wordIds": [
+        "u20-w31",
+        "u20-w32",
+        "u20-w33",
+        "u20-w34",
+        "u20-w35",
+        "u20-w36",
+        "u20-w37",
+        "u20-w38",
+        "u20-w39",
+        "u20-w40"
+      ],
+      "phraseIds": ["u20-p19", "u20-p20", "u20-p21", "u20-p22", "u20-p23", "u20-p24", "u20-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u20-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u07-w09": ["cercano"],
+    "u17-w20": ["respira"]
+  }
+}

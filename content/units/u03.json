@@ -1,0 +1,1138 @@
+{
+  "id": "u03",
+  "stage": 1,
+  "order": 3,
+  "titleEs": "Números, horas y fechas",
+  "titleIt": "Numeri, ore e date",
+  "situationEs": "Preguntas la hora y fijas un día para verse.",
+  "words": [
+    {
+      "id": "u03-w01",
+      "it": "che ore sono?",
+      "es": "¿qué hora es?",
+      "pos": "expr",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-w02",
+      "it": "uno",
+      "es": "uno",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w03",
+      "it": "due",
+      "es": "dos",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w04",
+      "it": "tre",
+      "es": "tres",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w05",
+      "it": "quattro",
+      "es": "cuatro",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w06",
+      "it": "cinque",
+      "es": "cinco",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w07",
+      "it": "sono le sei",
+      "es": "son las seis",
+      "pos": "expr",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-w08",
+      "it": "sette",
+      "es": "siete",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w09",
+      "it": "otto",
+      "es": "ocho",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w10",
+      "it": "e mezza",
+      "es": "y media",
+      "pos": "expr",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-w11",
+      "it": "nove",
+      "es": "nueve",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w12",
+      "it": "dieci",
+      "es": "diez",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w13",
+      "it": "undici",
+      "es": "once",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w14",
+      "it": "dodici",
+      "es": "doce",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w15",
+      "it": "venti",
+      "es": "veinte",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w16",
+      "it": "trenta",
+      "es": "treinta",
+      "pos": "other"
+    },
+    {
+      "id": "u03-w17",
+      "it": "e un quarto",
+      "es": "y cuarto",
+      "pos": "expr",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-w18",
+      "it": "a che ora?",
+      "es": "¿a qué hora?",
+      "pos": "expr",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-w19",
+      "it": "ci vediamo",
+      "es": "nos vemos",
+      "pos": "expr"
+    },
+    {
+      "id": "u03-w20",
+      "it": "oggi",
+      "es": "hoy",
+      "pos": "adv"
+    },
+    {
+      "id": "u03-w21",
+      "it": "zero",
+      "es": "cero",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u03-n2"
+    },
+    {
+      "id": "u03-w22",
+      "it": "numero",
+      "es": "número",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u03-w23",
+      "it": "giorno",
+      "es": "día",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u03-w24",
+      "it": "settimana",
+      "es": "semana",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u03-w25",
+      "it": "mattina",
+      "es": "mañana (parte del día)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u03-w26",
+      "it": "pomeriggio",
+      "es": "tarde (parte del día)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u03-w27",
+      "it": "sera",
+      "es": "noche (antes de acostarse)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u03-w28",
+      "it": "notte",
+      "es": "noche (para dormir)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u03-w29",
+      "it": "domani",
+      "es": "mañana (el día que viene)",
+      "pos": "adv"
+    },
+    {
+      "id": "u03-w30",
+      "it": "lezione",
+      "es": "clase",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u03-w31",
+      "it": "lunedì",
+      "es": "lunes",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u03-w32",
+      "it": "martedì",
+      "es": "martes",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u03-w33",
+      "it": "mercoledì",
+      "es": "miércoles",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u03-w34",
+      "it": "giovedì",
+      "es": "jueves",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u03-w35",
+      "it": "venerdì",
+      "es": "viernes",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u03-w36",
+      "it": "sabato",
+      "es": "sábado",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u03-w37",
+      "it": "domenica",
+      "es": "domingo",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u03-w38",
+      "it": "quando",
+      "es": "cuándo, cuando",
+      "pos": "adv"
+    },
+    {
+      "id": "u03-w39",
+      "it": "prima",
+      "es": "antes",
+      "pos": "adv"
+    },
+    {
+      "id": "u03-w40",
+      "it": "dopo",
+      "es": "después",
+      "pos": "adv"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u03-p01",
+      "it": "Scusi, che ore sono?",
+      "es": "Disculpe, ¿qué hora es?",
+      "acceptsIt": [
+        "Scusi, che ora è?",
+        "Mi scusi, che ore sono?",
+        "Mi scusi, che ora è?",
+        "Che ore sono, scusi?",
+        "Che ore sono, mi scusi?",
+        "Che ora è, scusi?",
+        "Che ora è, mi scusi?"
+      ],
+      "acceptsEs": [
+        "Perdone, ¿qué hora es?",
+        "Perdón, ¿qué hora es?",
+        "Discúlpeme, ¿qué hora es?",
+        "Perdóneme, ¿qué hora es?",
+        "¿Qué hora es, disculpe?",
+        "¿Qué hora es, perdone?",
+        "¿Qué hora es, perdón?"
+      ],
+      "wordIds": ["u01-w22", "u01-w27", "u03-w01"],
+      "register": "lei",
+      "noteId": "u03-n1",
+      "traps": [
+        {
+          "it": "Scusi, che ora sono?",
+          "noteEs": "Se dice che ore sono o che ora è: todo en plural o todo en singular."
+        }
+      ]
+    },
+    {
+      "id": "u03-p02",
+      "it": "Sono le otto e mezza.",
+      "es": "Son las ocho y media.",
+      "acceptsIt": [
+        "Sono le otto e mezzo.",
+        "Sono le otto e trenta.",
+        "Sono le otto e 30.",
+        "Sono le 8 e mezza.",
+        "Sono le 8 e mezzo.",
+        "Sono le 8 e trenta.",
+        "Sono le 8 e 30.",
+        "Sono le 8:30."
+      ],
+      "acceptsEs": [
+        "Son las ocho y treinta.",
+        "Son las ocho y 30.",
+        "Son las 8 y media.",
+        "Son las 8 y treinta.",
+        "Son las 8 y 30.",
+        "Son las 8:30."
+      ],
+      "wordIds": ["u01-w27", "u03-w09", "u03-w10"],
+      "register": "neutral",
+      "noteId": "u03-n1",
+      "traps": [
+        {
+          "it": "Sono le otto e media.",
+          "noteEs": "En la hora, «y media» se dice e mezza."
+        }
+      ]
+    },
+    {
+      "id": "u03-p03",
+      "it": "Uno, due, tre!",
+      "es": "¡Uno, dos, tres!",
+      "acceptsIt": ["1, 2, 3!"],
+      "acceptsEs": ["¡1, 2, 3!"],
+      "wordIds": ["u03-w02", "u03-w03", "u03-w04"],
+      "register": "neutral"
+    },
+    {
+      "id": "u03-p04",
+      "it": "Sono le sei, signora.",
+      "es": "Son las seis, señora.",
+      "acceptsIt": ["Sono le 6, signora.", "Signora, sono le sei.", "Signora, sono le 6."],
+      "acceptsEs": ["Son las 6, señora.", "Señora, son las seis.", "Señora, son las 6."],
+      "wordIds": ["u01-w03", "u01-w27", "u03-w07"],
+      "register": "lei",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-p05",
+      "it": "Sono le tre o le quattro?",
+      "es": "¿Son las tres o las cuatro?",
+      "acceptsIt": ["Sono le tre o le 4?", "Sono le 3 o le quattro?", "Sono le 3 o le 4?"],
+      "acceptsEs": ["¿Son las tres o las 4?", "¿Son las 3 o las cuatro?", "¿Son las 3 o las 4?"],
+      "wordIds": ["u01-w27", "u03-w04", "u03-w05"],
+      "register": "neutral",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-p06",
+      "it": "Dalle cinque alle sette.",
+      "es": "De cinco a siete.",
+      "acceptsIt": ["Dalle cinque alle 7.", "Dalle 5 alle sette.", "Dalle 5 alle 7."],
+      "acceptsEs": [
+        "De cinco a 7.",
+        "De 5 a siete.",
+        "De 5 a 7.",
+        "De las cinco a las siete.",
+        "De las cinco a las 7.",
+        "De las 5 a las siete.",
+        "De las 5 a las 7.",
+        "Desde las cinco hasta las siete.",
+        "Desde las cinco hasta las 7.",
+        "Desde las 5 hasta las siete.",
+        "Desde las 5 hasta las 7."
+      ],
+      "wordIds": ["u03-w06", "u03-w08"],
+      "register": "neutral",
+      "noteId": "u03-n1",
+      "traps": [
+        {
+          "it": "Dalle cinque a le sette.",
+          "noteEs": "En italiano, a + le se junta: alle."
+        }
+      ]
+    },
+    {
+      "id": "u03-p07",
+      "it": "A che ora ci vediamo oggi?",
+      "es": "¿A qué hora nos vemos hoy?",
+      "acceptsIt": [
+        "Noi a che ora ci vediamo oggi?",
+        "Oggi a che ora ci vediamo?",
+        "Oggi noi a che ora ci vediamo?",
+        "A che ora ci vediamo noi oggi?"
+      ],
+      "acceptsEs": [
+        "¿A qué hora nos juntamos hoy?",
+        "¿A qué hora nos encontramos hoy?",
+        "¿Nosotros a qué hora nos vemos hoy?",
+        "¿Nosotros a qué hora nos juntamos hoy?",
+        "¿Nosotros a qué hora nos encontramos hoy?",
+        "¿Nosotras a qué hora nos vemos hoy?",
+        "¿Nosotras a qué hora nos juntamos hoy?",
+        "¿Nosotras a qué hora nos encontramos hoy?",
+        "Hoy, ¿a qué hora nos vemos?",
+        "Hoy, ¿a qué hora nos juntamos?",
+        "Hoy, ¿a qué hora nos encontramos?",
+        "Hoy, ¿nosotros a qué hora nos vemos?",
+        "Hoy, ¿nosotros a qué hora nos juntamos?",
+        "Hoy, ¿nosotros a qué hora nos encontramos?",
+        "Hoy, ¿nosotras a qué hora nos vemos?",
+        "Hoy, ¿nosotras a qué hora nos juntamos?",
+        "Hoy, ¿nosotras a qué hora nos encontramos?",
+        "¿A qué hora nos vemos nosotros hoy?",
+        "¿A qué hora nos vemos nosotras hoy?",
+        "¿A qué hora nos juntamos nosotros hoy?",
+        "¿A qué hora nos juntamos nosotras hoy?",
+        "¿A qué hora nos encontramos nosotros hoy?",
+        "¿A qué hora nos encontramos nosotras hoy?"
+      ],
+      "wordIds": ["u03-w18", "u03-w19", "u03-w20"],
+      "register": "neutral",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-p08",
+      "it": "È l'una e un quarto.",
+      "es": "Es la una y cuarto.",
+      "acceptsIt": [
+        "È l'una e quindici.",
+        "È l'una e 15.",
+        "È l'1 e un quarto.",
+        "È l'1 e quindici.",
+        "È l'1 e 15.",
+        "È l'1:15."
+      ],
+      "acceptsEs": [
+        "Es la una y quince.",
+        "Es la una y 15.",
+        "Es la 1 y cuarto.",
+        "Es la 1 y quince.",
+        "Es la 1 y 15.",
+        "Es la 1:15."
+      ],
+      "wordIds": ["u01-w29", "u03-w17"],
+      "register": "neutral",
+      "noteId": "u03-n1",
+      "traps": [
+        {
+          "it": "È la una e un quarto.",
+          "noteEs": "Ante vocal, la se acorta: l'una."
+        }
+      ]
+    },
+    {
+      "id": "u03-p09",
+      "it": "Ci vediamo alle nove o alle undici?",
+      "es": "¿Nos vemos a las nueve o a las once?",
+      "acceptsIt": [
+        "Ci vediamo alle nove o alle 11?",
+        "Ci vediamo alle 9 o alle undici?",
+        "Ci vediamo alle 9 o alle 11?",
+        "Noi ci vediamo alle nove o alle undici?",
+        "Noi ci vediamo alle nove o alle 11?",
+        "Noi ci vediamo alle 9 o alle undici?",
+        "Noi ci vediamo alle 9 o alle 11?"
+      ],
+      "acceptsEs": [
+        "¿Nos vemos a las nueve o a las 11?",
+        "¿Nos vemos a las 9 o a las once?",
+        "¿Nos vemos a las 9 o a las 11?",
+        "¿Nos juntamos a las nueve o a las once?",
+        "¿Nos juntamos a las nueve o a las 11?",
+        "¿Nos juntamos a las 9 o a las once?",
+        "¿Nos juntamos a las 9 o a las 11?",
+        "¿Nos encontramos a las nueve o a las once?",
+        "¿Nos encontramos a las nueve o a las 11?",
+        "¿Nos encontramos a las 9 o a las once?",
+        "¿Nos encontramos a las 9 o a las 11?",
+        "¿Nosotros nos vemos a las nueve o a las once?",
+        "¿Nosotros nos vemos a las nueve o a las 11?",
+        "¿Nosotros nos vemos a las 9 o a las once?",
+        "¿Nosotros nos vemos a las 9 o a las 11?",
+        "¿Nosotros nos juntamos a las nueve o a las once?",
+        "¿Nosotros nos juntamos a las nueve o a las 11?",
+        "¿Nosotros nos juntamos a las 9 o a las once?",
+        "¿Nosotros nos juntamos a las 9 o a las 11?",
+        "¿Nosotros nos encontramos a las nueve o a las once?",
+        "¿Nosotros nos encontramos a las nueve o a las 11?",
+        "¿Nosotros nos encontramos a las 9 o a las once?",
+        "¿Nosotros nos encontramos a las 9 o a las 11?",
+        "¿Nosotras nos vemos a las nueve o a las once?",
+        "¿Nosotras nos vemos a las nueve o a las 11?",
+        "¿Nosotras nos vemos a las 9 o a las once?",
+        "¿Nosotras nos vemos a las 9 o a las 11?",
+        "¿Nosotras nos juntamos a las nueve o a las once?",
+        "¿Nosotras nos juntamos a las nueve o a las 11?",
+        "¿Nosotras nos juntamos a las 9 o a las once?",
+        "¿Nosotras nos juntamos a las 9 o a las 11?",
+        "¿Nosotras nos encontramos a las nueve o a las once?",
+        "¿Nosotras nos encontramos a las nueve o a las 11?",
+        "¿Nosotras nos encontramos a las 9 o a las once?",
+        "¿Nosotras nos encontramos a las 9 o a las 11?"
+      ],
+      "wordIds": ["u03-w11", "u03-w13", "u03-w19"],
+      "register": "neutral",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-p10",
+      "it": "Sono le dieci e venti.",
+      "es": "Son las diez y veinte.",
+      "acceptsIt": ["Sono le dieci e 20.", "Sono le 10 e venti.", "Sono le 10 e 20.", "Sono le 10:20."],
+      "acceptsEs": ["Son las diez y 20.", "Son las 10 y veinte.", "Son las 10 y 20.", "Son las 10:20."],
+      "wordIds": ["u01-w27", "u03-w12", "u03-w15"],
+      "register": "neutral",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-p11",
+      "it": "Oggi è il trenta.",
+      "es": "Hoy es treinta.",
+      "acceptsIt": ["Oggi è il 30."],
+      "acceptsEs": [
+        "Hoy es 30.",
+        "Hoy es el treinta.",
+        "Hoy es el 30.",
+        "Hoy estamos a treinta.",
+        "Hoy estamos a 30.",
+        "Hoy es día treinta.",
+        "Hoy es día 30."
+      ],
+      "wordIds": ["u01-w29", "u03-w16", "u03-w20"],
+      "register": "neutral"
+    },
+    {
+      "id": "u03-p12",
+      "it": "Ci vediamo alle dodici!",
+      "es": "¡Nos vemos a las doce!",
+      "acceptsIt": [
+        "Ci vediamo alle 12!",
+        "Ci vediamo a mezzogiorno!",
+        "Noi ci vediamo alle dodici!",
+        "Noi ci vediamo alle 12!",
+        "Noi ci vediamo a mezzogiorno!"
+      ],
+      "acceptsEs": [
+        "¡Nos vemos a las 12!",
+        "¡Nos vemos al mediodía!",
+        "¡Nos juntamos a las doce!",
+        "¡Nos juntamos a las 12!",
+        "¡Nos juntamos al mediodía!",
+        "¡Nos encontramos a las doce!",
+        "¡Nos encontramos a las 12!",
+        "¡Nos encontramos al mediodía!",
+        "¡Nosotros nos vemos a las doce!",
+        "¡Nosotros nos vemos a las 12!",
+        "¡Nosotros nos vemos al mediodía!",
+        "¡Nosotros nos juntamos a las doce!",
+        "¡Nosotros nos juntamos a las 12!",
+        "¡Nosotros nos juntamos al mediodía!",
+        "¡Nosotros nos encontramos a las doce!",
+        "¡Nosotros nos encontramos a las 12!",
+        "¡Nosotros nos encontramos al mediodía!",
+        "¡Nosotras nos vemos a las doce!",
+        "¡Nosotras nos vemos a las 12!",
+        "¡Nosotras nos vemos al mediodía!",
+        "¡Nosotras nos juntamos a las doce!",
+        "¡Nosotras nos juntamos a las 12!",
+        "¡Nosotras nos juntamos al mediodía!",
+        "¡Nosotras nos encontramos a las doce!",
+        "¡Nosotras nos encontramos a las 12!",
+        "¡Nosotras nos encontramos al mediodía!"
+      ],
+      "wordIds": ["u03-w14", "u03-w19"],
+      "register": "neutral",
+      "noteId": "u03-n1",
+      "traps": [
+        {
+          "it": "Ci vediamo a le dodici!",
+          "noteEs": "En italiano, a + le se junta: alle."
+        }
+      ]
+    },
+    {
+      "id": "u03-p13",
+      "it": "Il numero è con lo zero?",
+      "es": "¿El número es con cero?",
+      "acceptsIt": ["Il numero è con lo 0?", "È con lo zero il numero?", "È con lo 0 il numero?"],
+      "acceptsEs": [
+        "¿El número es con 0?",
+        "¿El número es con el cero?",
+        "¿El número es con el 0?",
+        "¿El número va con cero?",
+        "¿El número va con 0?",
+        "¿El número va con el cero?",
+        "¿El número va con el 0?",
+        "¿Es con cero el número?",
+        "¿Es con 0 el número?",
+        "¿El número lleva cero?",
+        "¿El número lleva 0?"
+      ],
+      "wordIds": ["u01-w29", "u03-w21", "u03-w22"],
+      "register": "neutral",
+      "noteId": "u03-n2",
+      "traps": [
+        {
+          "it": "Il numero è con il zero?",
+          "noteEs": "Ante un masculino con z, el artículo es lo: lo zero."
+        }
+      ]
+    },
+    {
+      "id": "u03-p14",
+      "it": "Ci vediamo domani mattina.",
+      "es": "Nos vemos mañana en la mañana.",
+      "acceptsIt": [
+        "Ci vediamo domattina.",
+        "Noi ci vediamo domani mattina.",
+        "Noi ci vediamo domattina.",
+        "Domani mattina ci vediamo.",
+        "Domani mattina noi ci vediamo.",
+        "Domattina ci vediamo.",
+        "Domattina noi ci vediamo."
+      ],
+      "acceptsEs": [
+        "Nos vemos mañana por la mañana.",
+        "Nos juntamos mañana en la mañana.",
+        "Nos juntamos mañana por la mañana.",
+        "Nosotros nos vemos mañana en la mañana.",
+        "Nosotros nos vemos mañana por la mañana.",
+        "Nosotros nos juntamos mañana en la mañana.",
+        "Nosotros nos juntamos mañana por la mañana.",
+        "Nosotras nos vemos mañana en la mañana.",
+        "Nosotras nos vemos mañana por la mañana.",
+        "Nosotras nos juntamos mañana en la mañana.",
+        "Nosotras nos juntamos mañana por la mañana.",
+        "Mañana en la mañana nos vemos.",
+        "Mañana en la mañana nos juntamos.",
+        "Mañana en la mañana nosotros nos vemos.",
+        "Mañana en la mañana nosotros nos juntamos.",
+        "Mañana en la mañana nosotras nos vemos.",
+        "Mañana en la mañana nosotras nos juntamos.",
+        "Mañana por la mañana nos vemos.",
+        "Mañana por la mañana nos juntamos.",
+        "Mañana por la mañana nosotros nos vemos.",
+        "Mañana por la mañana nosotros nos juntamos.",
+        "Mañana por la mañana nosotras nos vemos.",
+        "Mañana por la mañana nosotras nos juntamos.",
+        "Nos encontramos mañana en la mañana.",
+        "Nosotros nos encontramos mañana en la mañana.",
+        "Nosotras nos encontramos mañana en la mañana."
+      ],
+      "wordIds": ["u03-w19", "u03-w25", "u03-w29"],
+      "register": "neutral"
+    },
+    {
+      "id": "u03-p15",
+      "it": "La lezione è alle tre.",
+      "es": "La clase es a las tres.",
+      "acceptsIt": ["La lezione è alle 3.", "È alle tre la lezione.", "È alle 3 la lezione."],
+      "acceptsEs": ["La clase es a las 3.", "Es a las tres la clase.", "Es a las 3 la clase."],
+      "wordIds": ["u01-w29", "u03-w04", "u03-w30"],
+      "register": "neutral",
+      "noteId": "u03-n1",
+      "traps": [
+        {
+          "it": "La lezione è a le tre.",
+          "noteEs": "En italiano, a + le se junta: alle."
+        }
+      ]
+    },
+    {
+      "id": "u03-p16",
+      "it": "Un giorno alla settimana.",
+      "es": "Un día a la semana.",
+      "acceptsIt": ["Un giorno a settimana."],
+      "acceptsEs": ["Un día por semana.", "Un día en la semana."],
+      "wordIds": ["u03-w23", "u03-w24"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Un giorno a la settimana.",
+          "noteEs": "En italiano, a + la se junta: alla."
+        }
+      ]
+    },
+    {
+      "id": "u03-p17",
+      "it": "Oggi pomeriggio o questa sera?",
+      "es": "¿Hoy en la tarde o esta noche?",
+      "acceptsIt": ["Oggi pomeriggio o stasera?", "Questo pomeriggio o questa sera?", "Questo pomeriggio o stasera?"],
+      "acceptsEs": [
+        "¿Hoy por la tarde o esta noche?",
+        "¿Esta tarde o esta noche?",
+        "¿Esta tarde o hoy en la noche?",
+        "¿Esta tarde o hoy por la noche?",
+        "¿Hoy en la tarde o hoy en la noche?",
+        "¿Hoy en la tarde o en la noche?",
+        "¿Hoy por la tarde o hoy por la noche?",
+        "¿Hoy por la tarde o por la noche?"
+      ],
+      "wordIds": ["u02-w05", "u03-w20", "u03-w26", "u03-w27"],
+      "register": "neutral"
+    },
+    {
+      "id": "u03-p18",
+      "it": "È l'una di notte!",
+      "es": "¡Es la una de la madrugada!",
+      "acceptsIt": ["È l'1 di notte!"],
+      "acceptsEs": [
+        "¡Es la una de la mañana!",
+        "¡Es la una de la noche!",
+        "¡Es la 1 de la madrugada!",
+        "¡Es la 1 de la mañana!",
+        "¡Es la 1 de la noche!"
+      ],
+      "wordIds": ["u01-w29", "u03-w28"],
+      "register": "neutral",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-p19",
+      "it": "Quando ci vediamo, lunedì o martedì?",
+      "es": "¿Cuándo nos vemos, el lunes o el martes?",
+      "acceptsIt": ["Noi quando ci vediamo, lunedì o martedì?", "Quando ci vediamo noi, lunedì o martedì?"],
+      "acceptsEs": [
+        "¿Cuándo nos vemos, lunes o martes?",
+        "¿Cuándo nos juntamos, el lunes o el martes?",
+        "¿Cuándo nos juntamos, lunes o martes?",
+        "¿Nosotros cuándo nos vemos, el lunes o el martes?",
+        "¿Nosotros cuándo nos vemos, lunes o martes?",
+        "¿Nosotros cuándo nos juntamos, el lunes o el martes?",
+        "¿Nosotros cuándo nos juntamos, lunes o martes?",
+        "¿Nosotras cuándo nos vemos, el lunes o el martes?",
+        "¿Nosotras cuándo nos vemos, lunes o martes?",
+        "¿Nosotras cuándo nos juntamos, el lunes o el martes?",
+        "¿Nosotras cuándo nos juntamos, lunes o martes?",
+        "¿Cuándo nos vemos nosotros, el lunes o el martes?",
+        "¿Cuándo nos vemos nosotros, lunes o martes?",
+        "¿Cuándo nos vemos nosotras, el lunes o el martes?",
+        "¿Cuándo nos vemos nosotras, lunes o martes?",
+        "¿Cuándo nos juntamos nosotros, el lunes o el martes?",
+        "¿Cuándo nos juntamos nosotros, lunes o martes?",
+        "¿Cuándo nos juntamos nosotras, el lunes o el martes?",
+        "¿Cuándo nos juntamos nosotras, lunes o martes?",
+        "¿Cuándo nos encontramos, el lunes o el martes?",
+        "¿Cuándo nos encontramos, lunes o martes?",
+        "¿Nosotros cuándo nos encontramos, el lunes o el martes?",
+        "¿Nosotros cuándo nos encontramos, lunes o martes?",
+        "¿Nosotras cuándo nos encontramos, el lunes o el martes?",
+        "¿Nosotras cuándo nos encontramos, lunes o martes?",
+        "¿Cuándo nos encontramos nosotros, el lunes o el martes?",
+        "¿Cuándo nos encontramos nosotros, lunes o martes?",
+        "¿Cuándo nos encontramos nosotras, el lunes o el martes?",
+        "¿Cuándo nos encontramos nosotras, lunes o martes?"
+      ],
+      "wordIds": ["u03-w19", "u03-w31", "u03-w32", "u03-w38"],
+      "register": "neutral"
+    },
+    {
+      "id": "u03-p20",
+      "it": "Ci vediamo mercoledì alle quattro.",
+      "es": "Nos vemos el miércoles a las cuatro.",
+      "acceptsIt": [
+        "Ci vediamo mercoledì alle 4.",
+        "Noi ci vediamo mercoledì alle quattro.",
+        "Noi ci vediamo mercoledì alle 4.",
+        "Mercoledì ci vediamo alle quattro.",
+        "Mercoledì ci vediamo alle 4.",
+        "Mercoledì noi ci vediamo alle quattro.",
+        "Mercoledì noi ci vediamo alle 4."
+      ],
+      "acceptsEs": [
+        "Nos vemos el miércoles a las 4.",
+        "Nos juntamos el miércoles a las cuatro.",
+        "Nos juntamos el miércoles a las 4.",
+        "Nos encontramos el miércoles a las cuatro.",
+        "Nos encontramos el miércoles a las 4.",
+        "Nosotros nos vemos el miércoles a las cuatro.",
+        "Nosotros nos vemos el miércoles a las 4.",
+        "Nosotros nos juntamos el miércoles a las cuatro.",
+        "Nosotros nos juntamos el miércoles a las 4.",
+        "Nosotros nos encontramos el miércoles a las cuatro.",
+        "Nosotros nos encontramos el miércoles a las 4.",
+        "Nosotras nos vemos el miércoles a las cuatro.",
+        "Nosotras nos vemos el miércoles a las 4.",
+        "Nosotras nos juntamos el miércoles a las cuatro.",
+        "Nosotras nos juntamos el miércoles a las 4.",
+        "Nosotras nos encontramos el miércoles a las cuatro.",
+        "Nosotras nos encontramos el miércoles a las 4.",
+        "El miércoles nos vemos a las cuatro.",
+        "El miércoles nos vemos a las 4.",
+        "El miércoles nos juntamos a las cuatro.",
+        "El miércoles nos juntamos a las 4.",
+        "El miércoles nos encontramos a las cuatro.",
+        "El miércoles nos encontramos a las 4.",
+        "El miércoles nosotros nos vemos a las cuatro.",
+        "El miércoles nosotros nos vemos a las 4.",
+        "El miércoles nosotros nos juntamos a las cuatro.",
+        "El miércoles nosotros nos juntamos a las 4.",
+        "El miércoles nosotros nos encontramos a las cuatro.",
+        "El miércoles nosotros nos encontramos a las 4.",
+        "El miércoles nosotras nos vemos a las cuatro.",
+        "El miércoles nosotras nos vemos a las 4.",
+        "El miércoles nosotras nos juntamos a las cuatro.",
+        "El miércoles nosotras nos juntamos a las 4.",
+        "El miércoles nosotras nos encontramos a las cuatro.",
+        "El miércoles nosotras nos encontramos a las 4."
+      ],
+      "wordIds": ["u03-w05", "u03-w19", "u03-w33"],
+      "register": "neutral",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-p21",
+      "it": "Il giovedì ho lezione.",
+      "es": "Los jueves tengo clases.",
+      "acceptsIt": [
+        "Il giovedì io ho lezione.",
+        "Ho lezione il giovedì.",
+        "Ho lezione di giovedì.",
+        "Ho lezione ogni giovedì.",
+        "Io ho lezione il giovedì.",
+        "Io ho lezione di giovedì.",
+        "Io ho lezione ogni giovedì.",
+        "Io il giovedì ho lezione.",
+        "Di giovedì ho lezione.",
+        "Di giovedì io ho lezione.",
+        "Ogni giovedì ho lezione.",
+        "Ogni giovedì io ho lezione.",
+        "Tutti i giovedì ho lezione.",
+        "Tutti i giovedì io ho lezione.",
+        "Ho lezione tutti i giovedì.",
+        "Io ho lezione tutti i giovedì."
+      ],
+      "acceptsEs": [
+        "Los jueves tengo clase.",
+        "Los jueves yo tengo clases.",
+        "Los jueves yo tengo clase.",
+        "Tengo clases los jueves.",
+        "Tengo clase los jueves.",
+        "Yo tengo clases los jueves.",
+        "Yo tengo clase los jueves.",
+        "Yo los jueves tengo clases.",
+        "Yo los jueves tengo clase.",
+        "Todos los jueves tengo clases.",
+        "Todos los jueves tengo clase.",
+        "Todos los jueves yo tengo clases.",
+        "Todos los jueves yo tengo clase.",
+        "Tengo clases todos los jueves.",
+        "Tengo clase todos los jueves.",
+        "Yo tengo clases todos los jueves.",
+        "Yo tengo clase todos los jueves."
+      ],
+      "wordIds": ["u02-w21", "u03-w30", "u03-w34"],
+      "register": "neutral",
+      "noteId": "u03-n2"
+    },
+    {
+      "id": "u03-p22",
+      "it": "Venerdì sera o sabato pomeriggio?",
+      "es": "¿El viernes en la noche o el sábado en la tarde?",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "¿El viernes en la noche o el sábado por la tarde?",
+        "¿El viernes por la noche o el sábado en la tarde?",
+        "¿El viernes por la noche o el sábado por la tarde?",
+        "¿Viernes en la noche o sábado en la tarde?",
+        "¿Viernes en la noche o sábado por la tarde?",
+        "¿Viernes por la noche o sábado en la tarde?",
+        "¿Viernes por la noche o sábado por la tarde?"
+      ],
+      "wordIds": ["u03-w26", "u03-w27", "u03-w35", "u03-w36"],
+      "register": "neutral"
+    },
+    {
+      "id": "u03-p23",
+      "it": "Domenica siamo tutti insieme.",
+      "es": "El domingo estamos todos juntos.",
+      "acceptsIt": [
+        "Domenica noi siamo tutti insieme.",
+        "Noi domenica siamo tutti insieme.",
+        "Siamo tutti insieme domenica.",
+        "Noi siamo tutti insieme domenica."
+      ],
+      "acceptsEs": [
+        "El domingo vamos a estar todos juntos.",
+        "El domingo nosotros estamos todos juntos.",
+        "El domingo nosotros vamos a estar todos juntos.",
+        "Nosotros el domingo estamos todos juntos.",
+        "Nosotros el domingo vamos a estar todos juntos.",
+        "Estamos todos juntos el domingo.",
+        "Vamos a estar todos juntos el domingo.",
+        "Nosotros estamos todos juntos el domingo.",
+        "Nosotros vamos a estar todos juntos el domingo.",
+        "El domingo estaremos todos juntos.",
+        "El domingo nosotros estaremos todos juntos.",
+        "Nosotros el domingo estaremos todos juntos.",
+        "Estaremos todos juntos el domingo.",
+        "Nosotros estaremos todos juntos el domingo."
+      ],
+      "wordIds": ["u02-w32", "u02-w33", "u02-w34", "u03-w37"],
+      "register": "neutral"
+    },
+    {
+      "id": "u03-p24",
+      "it": "Prima delle otto o dopo?",
+      "es": "¿Antes de las ocho o después?",
+      "acceptsIt": ["Prima delle 8 o dopo?", "Prima o dopo le otto?", "Prima o dopo le 8?"],
+      "acceptsEs": ["¿Antes de las 8 o después?", "¿Antes o después de las ocho?", "¿Antes o después de las 8?"],
+      "wordIds": ["u03-w09", "u03-w39", "u03-w40"],
+      "register": "neutral",
+      "noteId": "u03-n1"
+    },
+    {
+      "id": "u03-p25",
+      "it": "E dopo lo zero?",
+      "es": "¿Y después del cero?",
+      "acceptsIt": ["E dopo lo 0?"],
+      "acceptsEs": ["¿Y después del 0?"],
+      "wordIds": ["u03-w21", "u03-w40"],
+      "register": "neutral",
+      "noteId": "u03-n2",
+      "traps": [
+        {
+          "it": "E dopo il zero?",
+          "noteEs": "Ante un masculino con z, el artículo es lo: lo zero."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u03-d",
+    "titleEs": "Un café el sábado",
+    "lines": [
+      {
+        "speaker": "Marta",
+        "it": "Ciao, Elena! Quando ci vediamo per un caffè?",
+        "es": "¡Hola, Elena! ¿Cuándo nos vemos para un café?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Ciao, Marta! Che bello! Oggi?",
+        "es": "¡Hola, Marta! ¡Qué lindo! ¿Hoy?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Oggi no, ho lezione. Venerdì alle cinque?",
+        "es": "Hoy no, tengo clases. ¿El viernes a las cinco?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Venerdì pomeriggio ho lezione anch'io. E sabato?",
+        "es": "El viernes en la tarde yo también tengo clases. ¿Y el sábado?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Sabato va bene! Di mattina o di pomeriggio?",
+        "es": "¡El sábado está bien! ¿En la mañana o en la tarde?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Di pomeriggio. A che ora?",
+        "es": "En la tarde. ¿A qué hora?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Alle quattro e mezza?",
+        "es": "¿A las cuatro y media?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Perfetto! A sabato, Marta!",
+        "es": "¡Perfecto! ¡Hasta el sábado, Marta!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "A sabato, un abbraccio!",
+        "es": "¡Hasta el sábado, un abrazo!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u03-q1",
+        "promptEs": "¿Por qué Marta no puede hoy?",
+        "options": ["Está de viaje", "Tiene clases", "Está cansada"],
+        "answer": 1
+      },
+      {
+        "id": "u03-q2",
+        "promptEs": "¿Qué día se van a ver?",
+        "options": ["El sábado", "El viernes", "El domingo"],
+        "answer": 0
+      },
+      {
+        "id": "u03-q3",
+        "promptEs": "¿A qué hora se van a ver?",
+        "options": ["A las cinco", "A las cuatro", "A las cuatro y media"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u03-n1",
+      "titleEs": "La hora: è l'una, sono le due, alle tre",
+      "bodyEs": "Con la una se usa è: è l'una. Con los demás números va sono le: sono le due, sono le tre. Para decir a qué hora pasa algo, a se junta con el artículo: all'una, alle due, alle tre. E mezza es «y media» y e un quarto es «y cuarto». Para preguntar la hora sirven che ore sono? y che ora è?, que significan lo mismo.",
+      "examples": [
+        {
+          "it": "È l'una.",
+          "es": "Es la una."
+        },
+        {
+          "it": "Sono le due e mezza.",
+          "es": "Son las dos y media."
+        },
+        {
+          "it": "Ci vediamo alle tre.",
+          "es": "Nos vemos a las tres."
+        }
+      ]
+    },
+    {
+      "id": "u03-n2",
+      "titleEs": "El artículo en singular: il, lo, la, l'",
+      "bodyEs": "Ante un masculino, «el» normalmente es il: il giorno. Cambia a lo ante z, ante s seguida de otra consonante y en unos pocos casos más: lo zero, lo spagnolo. Ante un femenino va la: la settimana. Ante vocal, lo y la se acortan a l': l'italiano, l'amica. Con los días de la semana el artículo cambia el sentido: lunedì es un lunes en particular; il lunedì, todos los lunes. Domenica es femenino: la domenica, todos los domingos.",
+      "examples": [
+        {
+          "it": "Il giorno e la notte.",
+          "es": "El día y la noche."
+        },
+        {
+          "it": "Ecco l'amica di Anna!",
+          "es": "¡Aquí está la amiga de Anna!"
+        },
+        {
+          "it": "Il lunedì ho lezione.",
+          "es": "Los lunes tengo clases."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u03-l1",
+      "kind": "content",
+      "wordIds": [
+        "u03-w01",
+        "u03-w02",
+        "u03-w03",
+        "u03-w04",
+        "u03-w05",
+        "u03-w06",
+        "u03-w07",
+        "u03-w08",
+        "u03-w09",
+        "u03-w10"
+      ],
+      "phraseIds": ["u03-p01", "u03-p02", "u03-p03", "u03-p04", "u03-p05", "u03-p06"],
+      "noteIds": ["u03-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u03-l2",
+      "kind": "content",
+      "wordIds": [
+        "u03-w11",
+        "u03-w12",
+        "u03-w13",
+        "u03-w14",
+        "u03-w15",
+        "u03-w16",
+        "u03-w17",
+        "u03-w18",
+        "u03-w19",
+        "u03-w20"
+      ],
+      "phraseIds": ["u03-p07", "u03-p08", "u03-p09", "u03-p10", "u03-p11", "u03-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u03-l3",
+      "kind": "content",
+      "wordIds": [
+        "u03-w21",
+        "u03-w22",
+        "u03-w23",
+        "u03-w24",
+        "u03-w25",
+        "u03-w26",
+        "u03-w27",
+        "u03-w28",
+        "u03-w29",
+        "u03-w30"
+      ],
+      "phraseIds": ["u03-p13", "u03-p14", "u03-p15", "u03-p16", "u03-p17", "u03-p18"],
+      "noteIds": ["u03-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u03-l4",
+      "kind": "content",
+      "wordIds": [
+        "u03-w31",
+        "u03-w32",
+        "u03-w33",
+        "u03-w34",
+        "u03-w35",
+        "u03-w36",
+        "u03-w37",
+        "u03-w38",
+        "u03-w39",
+        "u03-w40"
+      ],
+      "phraseIds": ["u03-p19", "u03-p20", "u03-p21", "u03-p22", "u03-p23", "u03-p24", "u03-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u03-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ]
+}

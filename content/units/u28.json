@@ -1,0 +1,1213 @@
+{
+  "id": "u28",
+  "stage": 6,
+  "order": 28,
+  "titleEs": "Cuando era niña",
+  "titleIt": "Da bambina",
+  "situationEs": "Recuerdas cómo eran las cosas antes.",
+  "words": [
+    {
+      "id": "u28-w01",
+      "it": "ero",
+      "es": "era (yo)",
+      "pos": "verb",
+      "noteId": "u28-n1",
+      "forms": ["eravamo"]
+    },
+    {
+      "id": "u28-w02",
+      "it": "era",
+      "es": "era (él, ella o eso)",
+      "pos": "verb",
+      "noteId": "u28-n1"
+    },
+    {
+      "id": "u28-w03",
+      "it": "c'era",
+      "es": "había",
+      "pos": "expr",
+      "noteId": "u28-n1",
+      "forms": ["c'erano"]
+    },
+    {
+      "id": "u28-w04",
+      "it": "avevo",
+      "es": "tenía (yo)",
+      "pos": "verb",
+      "noteId": "u28-n1",
+      "forms": ["aveva", "avevamo"]
+    },
+    {
+      "id": "u28-w05",
+      "it": "giocare",
+      "es": "jugar",
+      "pos": "verb",
+      "forms": ["giocavo", "giocavamo", "giocavate"]
+    },
+    {
+      "id": "u28-w06",
+      "it": "gioco",
+      "es": "juego",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u28-w07",
+      "it": "bambola",
+      "es": "muñeca",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w08",
+      "it": "palla",
+      "es": "pelota",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w09",
+      "it": "nascondino",
+      "es": "escondida (el juego)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u28-w10",
+      "it": "altalena",
+      "es": "columpio",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["altalene"]
+    },
+    {
+      "id": "u28-w11",
+      "it": "scuola",
+      "es": "escuela, colegio",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w12",
+      "it": "maestra",
+      "es": "profesora (de niños)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w13",
+      "it": "classe",
+      "es": "curso (del colegio)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w14",
+      "it": "quaderno",
+      "es": "cuaderno",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u28-w15",
+      "it": "penna",
+      "es": "lápiz pasta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w16",
+      "it": "voto",
+      "es": "nota (del colegio), voto",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["voti"]
+    },
+    {
+      "id": "u28-w17",
+      "it": "lingua",
+      "es": "idioma, lengua",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w18",
+      "it": "storia",
+      "es": "historia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w19",
+      "it": "ricreazione",
+      "es": "recreo",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w20",
+      "it": "vacanza",
+      "es": "vacaciones",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w21",
+      "it": "da bambina",
+      "es": "de niña",
+      "pos": "expr",
+      "noteId": "u28-n2"
+    },
+    {
+      "id": "u28-w22",
+      "it": "una volta",
+      "es": "una vez, antiguamente",
+      "pos": "expr",
+      "noteId": "u28-n2"
+    },
+    {
+      "id": "u28-w23",
+      "it": "di solito",
+      "es": "normalmente",
+      "pos": "expr",
+      "noteId": "u28-n2"
+    },
+    {
+      "id": "u28-w24",
+      "it": "ogni tanto",
+      "es": "de vez en cuando",
+      "pos": "expr",
+      "noteId": "u28-n2"
+    },
+    {
+      "id": "u28-w25",
+      "it": "ricordare",
+      "es": "recordar",
+      "pos": "verb",
+      "forms": ["ricordo"]
+    },
+    {
+      "id": "u28-w26",
+      "it": "ricordo",
+      "es": "recuerdo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u28-w27",
+      "it": "crescere",
+      "es": "crecer",
+      "pos": "verb",
+      "forms": ["cresciuta"]
+    },
+    {
+      "id": "u28-w28",
+      "it": "infanzia",
+      "es": "infancia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w29",
+      "it": "passato",
+      "es": "pasado (tiempo que ya pasó)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u28-w30",
+      "it": "mi manca",
+      "es": "echo de menos, me falta",
+      "pos": "expr"
+    },
+    {
+      "id": "u28-w31",
+      "it": "campagna",
+      "es": "campo (fuera de la ciudad)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w32",
+      "it": "collina",
+      "es": "cerro, colina",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w33",
+      "it": "animale",
+      "es": "animal",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["animali"]
+    },
+    {
+      "id": "u28-w34",
+      "it": "giocattolo",
+      "es": "juguete",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u28-w35",
+      "it": "favola",
+      "es": "cuento, fábula",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w36",
+      "it": "merenda",
+      "es": "merienda (la once)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w37",
+      "it": "semplice",
+      "es": "simple, sencillo",
+      "pos": "adj"
+    },
+    {
+      "id": "u28-w38",
+      "it": "diverso",
+      "es": "distinto",
+      "pos": "adj",
+      "forms": ["diversa"]
+    },
+    {
+      "id": "u28-w39",
+      "it": "libertà",
+      "es": "libertad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u28-w40",
+      "it": "mondo",
+      "es": "mundo",
+      "pos": "noun",
+      "gender": "m"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u28-p01",
+      "it": "Ero una bambina molto timida.",
+      "es": "Yo era una niña muy tímida.",
+      "acceptsIt": [
+        "Io ero una bambina molto timida.",
+        "Ero una bimba molto timida.",
+        "Io ero una bimba molto timida."
+      ],
+      "acceptsEs": ["Era una niña muy tímida."],
+      "wordIds": ["u01-w14", "u02-w27", "u23-w28", "u28-w01"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "Era una bambina molto timida.",
+          "noteEs": "Con «yo» se dice ero: era es para él, ella o eso."
+        }
+      ]
+    },
+    {
+      "id": "u28-p02",
+      "it": "C'era una palla rossa in giardino.",
+      "es": "Había una pelota roja en el jardín.",
+      "acceptsIt": [
+        "In giardino c'era una palla rossa.",
+        "C'era una palla rossa nel giardino.",
+        "Nel giardino c'era una palla rossa."
+      ],
+      "acceptsEs": ["En el jardín había una pelota roja."],
+      "wordIds": ["u05-w38", "u13-w02", "u28-w02", "u28-w03", "u28-w08"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "Aveva una palla rossa in giardino.",
+          "noteEs": "«Había» se dice c'era: aveva es «tenía»."
+        }
+      ]
+    },
+    {
+      "id": "u28-p03",
+      "it": "Avevo una bambola con i capelli biondi.",
+      "es": "Yo tenía una muñeca de pelo rubio.",
+      "acceptsIt": [
+        "Io avevo una bambola con i capelli biondi.",
+        "Avevo una bambola dai capelli biondi.",
+        "Io avevo una bambola dai capelli biondi.",
+        "Avevo una bambola bionda.",
+        "Io avevo una bambola bionda."
+      ],
+      "acceptsEs": [
+        "Tenía una muñeca de pelo rubio.",
+        "Tenía una muñeca con el pelo rubio.",
+        "Yo tenía una muñeca con el pelo rubio.",
+        "Tenía una muñeca rubia.",
+        "Yo tenía una muñeca rubia."
+      ],
+      "wordIds": ["u23-w04", "u23-w07", "u28-w04", "u28-w07"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "Avevo una bambola con il capello biondo.",
+          "noteEs": "«El pelo» de la cabeza se dice en plural: i capelli biondi."
+        }
+      ]
+    },
+    {
+      "id": "u28-p04",
+      "it": "Giocavamo sempre a nascondino.",
+      "es": "Siempre jugábamos a la escondida.",
+      "acceptsIt": ["Noi giocavamo sempre a nascondino.", "Giocavamo a nascondino sempre."],
+      "acceptsEs": [
+        "Nosotros siempre jugábamos a la escondida.",
+        "Nosotras siempre jugábamos a la escondida.",
+        "Siempre nosotros jugábamos a la escondida.",
+        "Siempre nosotras jugábamos a la escondida.",
+        "Siempre jugábamos a las escondidas.",
+        "Nosotros siempre jugábamos a las escondidas.",
+        "Nosotras siempre jugábamos a las escondidas.",
+        "Jugábamos siempre a la escondida.",
+        "Jugábamos siempre a las escondidas.",
+        "Nosotros jugábamos siempre a la escondida.",
+        "Nosotros jugábamos siempre a las escondidas.",
+        "Nosotras jugábamos siempre a la escondida.",
+        "Nosotras jugábamos siempre a las escondidas.",
+        "Siempre jugábamos al escondite."
+      ],
+      "wordIds": ["u02-w38", "u28-w05", "u28-w09"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "Giocabamo sempre a nascondino.",
+          "noteEs": "En italiano, esa terminación lleva v: giocavamo."
+        }
+      ]
+    },
+    {
+      "id": "u28-p05",
+      "it": "Il mio gioco preferito era l'altalena.",
+      "es": "Mi juego favorito era el columpio.",
+      "acceptsIt": ["L'altalena era il mio gioco preferito."],
+      "acceptsEs": [
+        "Mi juego preferido era el columpio.",
+        "El columpio era mi juego favorito.",
+        "El columpio era mi juego preferido."
+      ],
+      "wordIds": ["u02-w01", "u24-w27", "u28-w02", "u28-w06", "u28-w10"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "Mio gioco preferito era l'altalena.",
+          "noteEs": "Con las cosas, el posesivo normalmente lleva artículo: il mio gioco."
+        }
+      ]
+    },
+    {
+      "id": "u28-p06",
+      "it": "Ti piaceva giocare a palla?",
+      "es": "¿Te gustaba jugar a la pelota?",
+      "acceptsIt": ["A te piaceva giocare a palla?", "Ti piaceva giocare con la palla?"],
+      "acceptsEs": [
+        "¿A ti te gustaba jugar a la pelota?",
+        "¿Te gustaba jugar con la pelota?",
+        "¿A ti te gustaba jugar con la pelota?",
+        "¿Te gustaba jugar pelota?",
+        "¿A ti te gustaba jugar pelota?"
+      ],
+      "wordIds": ["u24-w01", "u28-w05", "u28-w08"],
+      "register": "tu",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "Ti piaceva di giocare a palla?",
+          "noteEs": "Después de ti piaceva, el infinitivo va sin di: ti piaceva giocare."
+        }
+      ]
+    },
+    {
+      "id": "u28-p07",
+      "it": "La scuola era vicino a casa mia.",
+      "es": "El colegio quedaba cerca de mi casa.",
+      "acceptsIt": ["La scuola era vicina a casa mia.", "La scuola si trovava vicino a casa mia."],
+      "acceptsEs": [
+        "La escuela quedaba cerca de mi casa.",
+        "El colegio estaba cerca de mi casa.",
+        "La escuela estaba cerca de mi casa."
+      ],
+      "wordIds": ["u02-w03", "u05-w01", "u09-w11", "u28-w02", "u28-w11"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "La scuola era vicino a mia casa.",
+          "noteEs": "Con a casa, el posesivo va después: a casa mia."
+        }
+      ]
+    },
+    {
+      "id": "u28-p08",
+      "it": "La nostra maestra era molto paziente.",
+      "es": "Nuestra profesora era muy paciente.",
+      "acceptsIt": [],
+      "acceptsEs": ["Nuestra maestra era muy paciente.", "La profesora nuestra era muy paciente."],
+      "wordIds": ["u01-w14", "u23-w26", "u25-w07", "u28-w02", "u28-w12"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "Nostra maestra era molto paziente.",
+          "noteEs": "Aquí el posesivo lleva artículo: la nostra maestra."
+        }
+      ]
+    },
+    {
+      "id": "u28-p09",
+      "it": "In classe eravamo in trenta.",
+      "es": "En el curso éramos treinta.",
+      "acceptsIt": [
+        "In classe eravamo trenta.",
+        "In classe eravamo 30.",
+        "In classe eravamo in 30.",
+        "In classe noi eravamo trenta.",
+        "In classe noi eravamo 30.",
+        "In classe noi eravamo in trenta.",
+        "In classe noi eravamo in 30.",
+        "Eravamo trenta in classe.",
+        "Eravamo 30 in classe.",
+        "Eravamo in trenta in classe.",
+        "Eravamo in 30 in classe.",
+        "Noi eravamo trenta in classe.",
+        "Noi eravamo 30 in classe.",
+        "Noi eravamo in trenta in classe.",
+        "Noi eravamo in 30 in classe."
+      ],
+      "acceptsEs": [
+        "En el curso éramos 30.",
+        "En el curso nosotros éramos treinta.",
+        "En el curso nosotros éramos 30.",
+        "En el curso nosotras éramos treinta.",
+        "En el curso nosotras éramos 30.",
+        "Éramos treinta en el curso.",
+        "Éramos 30 en el curso.",
+        "Nosotros éramos treinta en el curso.",
+        "Nosotros éramos 30 en el curso.",
+        "Nosotras éramos treinta en el curso.",
+        "Nosotras éramos 30 en el curso.",
+        "En la clase éramos treinta.",
+        "En la clase éramos 30.",
+        "En la sala éramos treinta.",
+        "En la sala éramos 30."
+      ],
+      "wordIds": ["u03-w16", "u28-w01", "u28-w13"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "In classe eramo in trenta.",
+          "noteEs": "El imperfetto de siamo es eravamo, con -va-: eravamo in trenta."
+        }
+      ]
+    },
+    {
+      "id": "u28-p10",
+      "it": "Ho perso la penna e il quaderno.",
+      "es": "Perdí el lápiz pasta y el cuaderno.",
+      "acceptsIt": [
+        "Io ho perso la penna e il quaderno.",
+        "Ho perso il quaderno e la penna.",
+        "Io ho perso il quaderno e la penna."
+      ],
+      "acceptsEs": [
+        "Yo perdí el lápiz pasta y el cuaderno.",
+        "Perdí el lápiz y el cuaderno.",
+        "Yo perdí el lápiz y el cuaderno.",
+        "Perdí el cuaderno y el lápiz pasta.",
+        "Yo perdí el cuaderno y el lápiz pasta.",
+        "Se me perdieron el lápiz pasta y el cuaderno."
+      ],
+      "wordIds": ["u02-w21", "u20-w21", "u26-w06", "u28-w14", "u28-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ho perso la penna e lo quaderno.",
+          "noteEs": "Lo va ante masculinos con z, s más consonante y pocos casos más: il quaderno."
+        }
+      ]
+    },
+    {
+      "id": "u28-p11",
+      "it": "In storia avevo sempre buoni voti.",
+      "es": "En historia yo siempre tenía buenas notas.",
+      "acceptsIt": [
+        "In storia io avevo sempre buoni voti.",
+        "Avevo sempre buoni voti in storia.",
+        "Io avevo sempre buoni voti in storia.",
+        "Io in storia avevo sempre buoni voti.",
+        "In storia avevo sempre dei buoni voti.",
+        "In storia avevo sempre bei voti.",
+        "In storia io avevo sempre dei buoni voti.",
+        "In storia io avevo sempre bei voti.",
+        "In storia prendevo sempre buoni voti.",
+        "In storia io prendevo sempre buoni voti."
+      ],
+      "acceptsEs": [
+        "En historia siempre tenía buenas notas.",
+        "Siempre tenía buenas notas en historia.",
+        "Yo siempre tenía buenas notas en historia.",
+        "Yo en historia siempre tenía buenas notas.",
+        "En historia tenía siempre buenas notas.",
+        "En historia yo tenía siempre buenas notas.",
+        "En historia siempre me sacaba buenas notas.",
+        "En historia yo siempre me sacaba buenas notas."
+      ],
+      "wordIds": ["u02-w38", "u04-w39", "u28-w04", "u28-w16", "u28-w18"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "In storia avevo sempre buone voti.",
+          "noteEs": "Voto es masculino, aunque «nota» sea femenino: buoni voti."
+        }
+      ]
+    },
+    {
+      "id": "u28-p12",
+      "it": "Durante la ricreazione giocavamo a palla.",
+      "es": "En el recreo jugábamos a la pelota.",
+      "acceptsIt": [
+        "Durante la ricreazione noi giocavamo a palla.",
+        "Giocavamo a palla durante la ricreazione.",
+        "Noi giocavamo a palla durante la ricreazione.",
+        "A ricreazione giocavamo a palla.",
+        "A ricreazione noi giocavamo a palla.",
+        "Durante la ricreazione giocavamo con la palla.",
+        "Durante la ricreazione noi giocavamo con la palla."
+      ],
+      "acceptsEs": [
+        "En el recreo nosotros jugábamos a la pelota.",
+        "En el recreo nosotras jugábamos a la pelota.",
+        "Durante el recreo jugábamos a la pelota.",
+        "Durante el recreo nosotros jugábamos a la pelota.",
+        "Durante el recreo nosotras jugábamos a la pelota.",
+        "Jugábamos a la pelota en el recreo.",
+        "Jugábamos a la pelota durante el recreo.",
+        "Nosotros jugábamos a la pelota en el recreo.",
+        "Nosotros jugábamos a la pelota durante el recreo.",
+        "Nosotras jugábamos a la pelota en el recreo.",
+        "Nosotras jugábamos a la pelota durante el recreo.",
+        "En el recreo jugábamos pelota.",
+        "Durante el recreo jugábamos pelota."
+      ],
+      "wordIds": ["u16-w37", "u28-w05", "u28-w08", "u28-w19"],
+      "register": "neutral",
+      "noteId": "u28-n1"
+    },
+    {
+      "id": "u28-p13",
+      "it": "Da bambina avevo un cane nero.",
+      "es": "De niña tenía un perro negro.",
+      "acceptsIt": [
+        "Da bambina io avevo un cane nero.",
+        "Avevo un cane nero da bambina.",
+        "Io avevo un cane nero da bambina.",
+        "Io da bambina avevo un cane nero.",
+        "Da piccola avevo un cane nero.",
+        "Da piccola io avevo un cane nero.",
+        "Quando ero bambina avevo un cane nero.",
+        "Quando ero bambina io avevo un cane nero.",
+        "Quando ero piccola avevo un cane nero.",
+        "Quando ero piccola io avevo un cane nero."
+      ],
+      "acceptsEs": [
+        "De niña yo tenía un perro negro.",
+        "Yo de niña tenía un perro negro.",
+        "Tenía un perro negro de niña.",
+        "Yo tenía un perro negro de niña.",
+        "De chica tenía un perro negro.",
+        "De chica yo tenía un perro negro.",
+        "Cuando niña tenía un perro negro.",
+        "Cuando niña yo tenía un perro negro.",
+        "Cuando chica tenía un perro negro.",
+        "Cuando chica yo tenía un perro negro.",
+        "Cuando era niña tenía un perro negro.",
+        "Cuando era niña yo tenía un perro negro.",
+        "Cuando era chica tenía un perro negro.",
+        "Cuando era chica yo tenía un perro negro."
+      ],
+      "wordIds": ["u02-w23", "u02-w27", "u13-w03", "u28-w04", "u28-w21"],
+      "register": "neutral",
+      "noteId": "u28-n2",
+      "traps": [
+        {
+          "it": "Di bambina avevo un cane nero.",
+          "noteEs": "«De niña» se dice con da: da bambina."
+        }
+      ]
+    },
+    {
+      "id": "u28-p14",
+      "it": "Di solito andavamo in vacanza al mare.",
+      "es": "Normalmente íbamos de vacaciones a la playa.",
+      "acceptsIt": [
+        "Di solito noi andavamo in vacanza al mare.",
+        "Andavamo di solito in vacanza al mare.",
+        "Noi andavamo di solito in vacanza al mare.",
+        "Noi di solito andavamo in vacanza al mare.",
+        "Di solito andavamo al mare in vacanza.",
+        "Di solito noi andavamo al mare in vacanza.",
+        "Andavamo in vacanza al mare, di solito.",
+        "Noi andavamo in vacanza al mare, di solito."
+      ],
+      "acceptsEs": [
+        "Normalmente nosotros íbamos de vacaciones a la playa.",
+        "Normalmente nosotras íbamos de vacaciones a la playa.",
+        "Normalmente íbamos de vacaciones al mar.",
+        "Nosotros normalmente íbamos de vacaciones a la playa.",
+        "Nosotros normalmente íbamos de vacaciones al mar.",
+        "Nosotras normalmente íbamos de vacaciones a la playa.",
+        "Nosotras normalmente íbamos de vacaciones al mar.",
+        "Por lo general íbamos de vacaciones a la playa.",
+        "Generalmente íbamos de vacaciones a la playa.",
+        "Íbamos normalmente de vacaciones a la playa.",
+        "Nosotros íbamos normalmente de vacaciones a la playa.",
+        "Nosotras íbamos normalmente de vacaciones a la playa."
+      ],
+      "wordIds": ["u09-w01", "u12-w12", "u28-w20", "u28-w23"],
+      "register": "neutral",
+      "noteId": "u28-n2",
+      "traps": [
+        {
+          "it": "Di solito andavamo di vacanza al mare.",
+          "noteEs": "«Ir de vacaciones» se dice andare in vacanza."
+        }
+      ]
+    },
+    {
+      "id": "u28-p15",
+      "it": "Una volta qui c'era un mercato.",
+      "es": "Antiguamente aquí había un mercado.",
+      "acceptsIt": [
+        "Una volta qua c'era un mercato.",
+        "Un tempo qui c'era un mercato.",
+        "Un tempo qua c'era un mercato.",
+        "Qui una volta c'era un mercato.",
+        "Qua una volta c'era un mercato.",
+        "Una volta c'era un mercato, qui."
+      ],
+      "acceptsEs": [
+        "Antiguamente aquí había una feria.",
+        "Antes aquí había un mercado.",
+        "Antes aquí había una feria.",
+        "Una vez aquí había un mercado.",
+        "Una vez aquí había una feria.",
+        "Aquí antiguamente había un mercado.",
+        "Aquí antiguamente había una feria.",
+        "Aquí antes había un mercado.",
+        "Aquí antes había una feria.",
+        "Antiguamente había un mercado aquí.",
+        "Antiguamente acá había un mercado.",
+        "Antiguamente acá había una feria.",
+        "Antes acá había un mercado.",
+        "Antes acá había una feria.",
+        "Una vez acá había un mercado.",
+        "Una vez acá había una feria.",
+        "Acá antiguamente había un mercado.",
+        "Acá antiguamente había una feria.",
+        "Acá antes había un mercado.",
+        "Acá antes había una feria.",
+        "Antiguamente había un mercado acá."
+      ],
+      "wordIds": ["u05-w16", "u06-w27", "u16-w31", "u28-w02", "u28-w03", "u28-w22"],
+      "register": "neutral",
+      "noteId": "u28-n2",
+      "traps": [
+        {
+          "it": "Una volta qui aveva un mercato.",
+          "noteEs": "«Había» se dice c'era: aveva es «tenía»."
+        }
+      ]
+    },
+    {
+      "id": "u28-p16",
+      "it": "Ogni tanto mi manca il Cile.",
+      "es": "De vez en cuando echo de menos Chile.",
+      "acceptsIt": [
+        "Il Cile ogni tanto mi manca.",
+        "Ogni tanto il Cile mi manca.",
+        "Mi manca il Cile, ogni tanto.",
+        "A me ogni tanto manca il Cile."
+      ],
+      "acceptsEs": [
+        "De vez en cuando yo echo de menos Chile.",
+        "De vez en cuando echo de menos a Chile.",
+        "Yo de vez en cuando echo de menos a Chile.",
+        "Echo de menos Chile de vez en cuando.",
+        "Yo echo de menos Chile de vez en cuando.",
+        "De vez en cuando extraño Chile.",
+        "De vez en cuando extraño a Chile.",
+        "De vez en cuando yo extraño Chile.",
+        "De vez en cuando yo extraño a Chile.",
+        "De vez en cuando me hace falta Chile."
+      ],
+      "wordIds": ["u10-w28", "u19-w23", "u23-w22", "u28-w24", "u28-w30"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ogni tanto manco il Cile.",
+          "noteEs": "Se dice al revés, como «me falta»: mi manca il Cile."
+        }
+      ]
+    },
+    {
+      "id": "u28-p17",
+      "it": "Ricordo bene la mia infanzia.",
+      "es": "Recuerdo bien mi infancia.",
+      "acceptsIt": [
+        "Io ricordo bene la mia infanzia.",
+        "Mi ricordo bene la mia infanzia.",
+        "Mi ricordo bene della mia infanzia.",
+        "Io mi ricordo bene la mia infanzia.",
+        "Io mi ricordo bene della mia infanzia."
+      ],
+      "acceptsEs": [
+        "Yo recuerdo bien mi infancia.",
+        "Me acuerdo bien de mi infancia.",
+        "Yo me acuerdo bien de mi infancia.",
+        "Recuerdo bien mi niñez.",
+        "Yo recuerdo bien mi niñez."
+      ],
+      "wordIds": ["u01-w15", "u02-w03", "u28-w25", "u28-w26", "u28-w28"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ricordo bene mia infanzia.",
+          "noteEs": "Aquí el posesivo lleva artículo: la mia infanzia."
+        }
+      ]
+    },
+    {
+      "id": "u28-p18",
+      "it": "È un bel ricordo del passato.",
+      "es": "Es un lindo recuerdo del pasado.",
+      "acceptsIt": ["È un ricordo bello del passato."],
+      "acceptsEs": [
+        "Es un bonito recuerdo del pasado.",
+        "Es un recuerdo lindo del pasado.",
+        "Es un recuerdo bonito del pasado.",
+        "Es un buen recuerdo del pasado.",
+        "Es un bello recuerdo del pasado."
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u28-w25", "u28-w26", "u28-w29"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "È un bello ricordo del passato.",
+          "noteEs": "Ante ricordo, bello se acorta: un bel ricordo."
+        }
+      ]
+    },
+    {
+      "id": "u28-p19",
+      "it": "Da bambina giocavo in campagna.",
+      "es": "De niña jugaba en el campo.",
+      "acceptsIt": [
+        "Da bambina io giocavo in campagna.",
+        "Giocavo in campagna da bambina.",
+        "Io giocavo in campagna da bambina.",
+        "Io da bambina giocavo in campagna.",
+        "Da piccola giocavo in campagna.",
+        "Da piccola io giocavo in campagna.",
+        "Quando ero bambina giocavo in campagna.",
+        "Quando ero bambina io giocavo in campagna.",
+        "Quando ero piccola giocavo in campagna.",
+        "Quando ero piccola io giocavo in campagna."
+      ],
+      "acceptsEs": [
+        "De niña yo jugaba en el campo.",
+        "Yo de niña jugaba en el campo.",
+        "Jugaba en el campo de niña.",
+        "Yo jugaba en el campo de niña.",
+        "De chica jugaba en el campo.",
+        "De chica yo jugaba en el campo.",
+        "Cuando niña jugaba en el campo.",
+        "Cuando niña yo jugaba en el campo.",
+        "Cuando chica jugaba en el campo.",
+        "Cuando chica yo jugaba en el campo.",
+        "Cuando era niña jugaba en el campo.",
+        "Cuando era niña yo jugaba en el campo.",
+        "Cuando era chica jugaba en el campo.",
+        "Cuando era chica yo jugaba en el campo."
+      ],
+      "wordIds": ["u02-w27", "u28-w05", "u28-w21", "u28-w31"],
+      "register": "neutral",
+      "noteId": "u28-n2",
+      "traps": [
+        {
+          "it": "Di bambina giocavo in campagna.",
+          "noteEs": "«De niña» se dice con da: da bambina."
+        }
+      ]
+    },
+    {
+      "id": "u28-p20",
+      "it": "Sulla collina c'erano molti animali.",
+      "es": "En el cerro había muchos animales.",
+      "acceptsIt": [
+        "C'erano molti animali sulla collina.",
+        "Sulla collina c'erano tanti animali.",
+        "C'erano tanti animali sulla collina."
+      ],
+      "acceptsEs": [
+        "Había muchos animales en el cerro.",
+        "En la colina había muchos animales.",
+        "Había muchos animales en la colina."
+      ],
+      "wordIds": ["u01-w14", "u28-w03", "u28-w32", "u28-w33"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "Sulla collina c'era molti animali.",
+          "noteEs": "Con varias cosas, «había» se dice c'erano."
+        }
+      ]
+    },
+    {
+      "id": "u28-p21",
+      "it": "Ogni giocattolo aveva una storia.",
+      "es": "Cada juguete tenía una historia.",
+      "acceptsIt": ["Ogni giocattolo aveva la sua storia.", "Tutti i giocattoli avevano una storia."],
+      "acceptsEs": ["Cada juguete tenía su historia.", "Todos los juguetes tenían una historia."],
+      "wordIds": ["u10-w28", "u28-w04", "u28-w18", "u28-w34"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "Ogni giocattoli aveva una storia.",
+          "noteEs": "Ogni, sin un número, va con el singular: ogni giocattolo."
+        }
+      ]
+    },
+    {
+      "id": "u28-p22",
+      "it": "La maestra leggeva una favola al giorno.",
+      "es": "La profesora leía un cuento al día.",
+      "acceptsIt": ["La maestra leggeva una favola ogni giorno.", "Ogni giorno la maestra leggeva una favola."],
+      "acceptsEs": [
+        "La profesora leía un cuento cada día.",
+        "La profesora leía un cuento todos los días.",
+        "La profesora leía un cuento por día.",
+        "La maestra leía un cuento al día.",
+        "La maestra leía un cuento cada día.",
+        "La maestra leía un cuento todos los días.",
+        "La maestra leía un cuento por día.",
+        "La profesora leía una fábula al día.",
+        "Cada día la profesora leía un cuento.",
+        "Todos los días la profesora leía un cuento."
+      ],
+      "wordIds": ["u03-w23", "u11-w26", "u16-w32", "u28-w12", "u28-w35"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "La maestra leggeba una favola al giorno.",
+          "noteEs": "En italiano, esa terminación lleva v: leggeva."
+        }
+      ]
+    },
+    {
+      "id": "u28-p23",
+      "it": "A merenda mangiavamo pane e olio.",
+      "es": "En la once comíamos pan con aceite.",
+      "acceptsIt": [
+        "A merenda noi mangiavamo pane e olio.",
+        "Mangiavamo pane e olio a merenda.",
+        "Noi mangiavamo pane e olio a merenda.",
+        "Per merenda mangiavamo pane e olio.",
+        "Per merenda noi mangiavamo pane e olio.",
+        "A merenda mangiavamo pane con l'olio.",
+        "A merenda noi mangiavamo pane con l'olio."
+      ],
+      "acceptsEs": [
+        "En la once nosotros comíamos pan con aceite.",
+        "En la once nosotras comíamos pan con aceite.",
+        "A la once comíamos pan con aceite.",
+        "A la once nosotros comíamos pan con aceite.",
+        "A la once nosotras comíamos pan con aceite.",
+        "De once comíamos pan con aceite.",
+        "De once nosotros comíamos pan con aceite.",
+        "De once nosotras comíamos pan con aceite.",
+        "Comíamos pan con aceite en la once.",
+        "Comíamos pan con aceite a la once.",
+        "Nosotros comíamos pan con aceite en la once.",
+        "Nosotros comíamos pan con aceite a la once.",
+        "Nosotras comíamos pan con aceite en la once.",
+        "Nosotras comíamos pan con aceite a la once.",
+        "En la merienda comíamos pan con aceite.",
+        "De merienda comíamos pan con aceite.",
+        "En la once comíamos pan y aceite."
+      ],
+      "wordIds": ["u04-w23", "u08-w02", "u08-w10", "u28-w36"],
+      "register": "neutral",
+      "noteId": "u28-n1"
+    },
+    {
+      "id": "u28-p24",
+      "it": "La vita era più semplice.",
+      "es": "La vida era más simple.",
+      "acceptsIt": ["Era più semplice la vita."],
+      "acceptsEs": ["La vida era más sencilla.", "Era más simple la vida.", "Era más sencilla la vida."],
+      "wordIds": ["u06-w36", "u11-w40", "u28-w02", "u28-w37"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "La vita era più semplici.",
+          "noteEs": "Semplice concuerda con la vita, en singular: più semplice."
+        }
+      ]
+    },
+    {
+      "id": "u28-p25",
+      "it": "Era un mondo diverso, con più libertà.",
+      "es": "Era un mundo distinto, con más libertad.",
+      "acceptsIt": ["Era un mondo diverso, c'era più libertà."],
+      "acceptsEs": ["Era un mundo diferente, con más libertad.", "Era otro mundo, con más libertad."],
+      "wordIds": ["u06-w36", "u28-w02", "u28-w38", "u28-w39", "u28-w40"],
+      "register": "neutral",
+      "noteId": "u28-n1",
+      "traps": [
+        {
+          "it": "Era un mondo diverso, con più di libertà.",
+          "noteEs": "Ante un sustantivo, più va sin di: più libertà."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u28-d",
+    "titleEs": "Una foto antigua del barrio",
+    "lines": [
+      {
+        "speaker": "Bruna",
+        "it": "Ecco, Elena: una vecchia foto del quartiere!",
+        "es": "Aquí tienes, Elena: ¡una foto antigua del barrio!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Che bella! Questa è la nostra strada?",
+        "es": "¡Qué linda! ¿Esta es nuestra calle?"
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Sì, sono cresciuta qui! Questa era la scuola, e lì c'era un giardino con l'altalena.",
+        "es": "¡Sí, yo crecí aquí! Este era el colegio, y ahí había un jardín con un columpio."
+      },
+      {
+        "speaker": "Elena",
+        "it": "E le macchine?",
+        "es": "¿Y los autos?"
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Una volta c'erano poche macchine. Giocavamo sempre in strada!",
+        "es": "Antiguamente había pocos autos. ¡Siempre jugábamos en la calle!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "E a cosa giocavate?",
+        "es": "¿Y a qué jugaban?"
+      },
+      {
+        "speaker": "Bruna",
+        "it": "A palla e a nascondino. E tu, da bambina?",
+        "es": "A la pelota y a la escondida. ¿Y tú, de niña?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Io avevo una bambola, e giocavo in campagna con le mie amiche.",
+        "es": "Yo tenía una muñeca, y jugaba en el campo con mis amigas."
+      },
+      {
+        "speaker": "Bruna",
+        "it": "Che bello! Era un mondo più semplice.",
+        "es": "¡Qué lindo! Era un mundo más simple."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, e con più libertà. Ogni tanto mi manca!",
+        "es": "Sí, y con más libertad. ¡De vez en cuando lo echo de menos!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u28-q1",
+        "promptEs": "¿Qué había en el jardín?",
+        "options": ["Una pelota", "Un perro", "Un columpio"],
+        "answer": 2
+      },
+      {
+        "id": "u28-q2",
+        "promptEs": "¿Dónde jugaba Bruna de niña?",
+        "options": ["En la calle", "En la playa", "En el campo"],
+        "answer": 0
+      },
+      {
+        "id": "u28-q3",
+        "promptEs": "¿Qué tenía Elena de niña?",
+        "options": ["Un gato", "Una muñeca", "Una bicicleta"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u28-n1",
+      "titleEs": "El imperfetto: giocavo, era, c'era",
+      "bodyEs": "Para contar cómo eran las cosas antes, o lo que uno hacía siempre, se usa el imperfetto. Se parece a nuestro «jugaba», pero con v: giocavo, giocavi, giocava, giocavamo, giocavate, giocavano. Los demás cambian la vocal: leggevo, dormivo. Essere es irregular: ero, eri, era, eravamo, eravate, erano. «Había» es c'era con una cosa y c'erano con varias. Ojo: «yo tenía» es avevo, y «él tenía» o «ella tenía», aveva.",
+      "examples": [
+        {
+          "it": "Ero sempre in giardino.",
+          "es": "Yo estaba siempre en el jardín."
+        },
+        {
+          "it": "La domenica dormivo molto.",
+          "es": "Los domingos yo dormía mucho."
+        },
+        {
+          "it": "C'erano due altalene.",
+          "es": "Había dos columpios."
+        }
+      ]
+    },
+    {
+      "id": "u28-n2",
+      "titleEs": "Da bambina, una volta, di solito",
+      "bodyEs": "«De niña» se dice da bambina, con da; «cuando yo era chica», quando ero piccola, con ero y no con sono stata. Una volta es «una vez» y, al hablar de otros tiempos, «antiguamente». Di solito es «normalmente», y ogni tanto, «de vez en cuando». Para las costumbres de antes, estas expresiones van con el imperfetto: di solito giocavo in giardino.",
+      "examples": [
+        {
+          "it": "Da bambina ero timida.",
+          "es": "De niña yo era tímida."
+        },
+        {
+          "it": "Di solito mangiavo a casa.",
+          "es": "Normalmente yo comía en la casa."
+        },
+        {
+          "it": "Una volta c'erano pochi negozi.",
+          "es": "Antiguamente había pocas tiendas."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u28-l1",
+      "kind": "content",
+      "wordIds": [
+        "u28-w01",
+        "u28-w02",
+        "u28-w03",
+        "u28-w04",
+        "u28-w05",
+        "u28-w06",
+        "u28-w07",
+        "u28-w08",
+        "u28-w09",
+        "u28-w10"
+      ],
+      "phraseIds": ["u28-p01", "u28-p02", "u28-p03", "u28-p04", "u28-p05", "u28-p06"],
+      "noteIds": ["u28-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u28-l2",
+      "kind": "content",
+      "wordIds": [
+        "u28-w11",
+        "u28-w12",
+        "u28-w13",
+        "u28-w14",
+        "u28-w15",
+        "u28-w16",
+        "u28-w17",
+        "u28-w18",
+        "u28-w19",
+        "u28-w20"
+      ],
+      "phraseIds": ["u28-p07", "u28-p08", "u28-p09", "u28-p10", "u28-p11", "u28-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u28-l3",
+      "kind": "content",
+      "wordIds": [
+        "u28-w21",
+        "u28-w22",
+        "u28-w23",
+        "u28-w24",
+        "u28-w25",
+        "u28-w26",
+        "u28-w27",
+        "u28-w28",
+        "u28-w29",
+        "u28-w30"
+      ],
+      "phraseIds": ["u28-p13", "u28-p14", "u28-p15", "u28-p16", "u28-p17", "u28-p18"],
+      "noteIds": ["u28-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u28-l4",
+      "kind": "content",
+      "wordIds": [
+        "u28-w31",
+        "u28-w32",
+        "u28-w33",
+        "u28-w34",
+        "u28-w35",
+        "u28-w36",
+        "u28-w37",
+        "u28-w38",
+        "u28-w39",
+        "u28-w40"
+      ],
+      "phraseIds": ["u28-p19", "u28-p20", "u28-p21", "u28-p22", "u28-p23", "u28-p24", "u28-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u28-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u02-w07": ["bel"],
+    "u02-w27": ["bambina"],
+    "u02-w40": ["amiche"],
+    "u04-w23": ["mangiavo", "mangiavamo"],
+    "u04-w39": ["buoni"],
+    "u05-w35": ["vecchia"],
+    "u09-w01": ["andavamo"],
+    "u10-w04": ["macchine"],
+    "u11-w26": ["leggeva"],
+    "u11-w29": ["dormivo"],
+    "u13-w31": ["negozi"],
+    "u23-w21": ["poche"],
+    "u24-w01": ["ti piaceva"]
+  }
+}

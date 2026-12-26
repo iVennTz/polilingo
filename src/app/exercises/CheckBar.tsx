@@ -1,8 +1,10 @@
+import { useState } from 'react';
 import type { GrammarNote } from '../../content/schema';
 import type { Exercise } from '../../engine/exercises';
 import { Button } from '../components/Button';
 import { FeedbackSheet, type Graded } from '../components/FeedbackSheet';
 import { ReportButton } from '../components/ReportButton';
+import { tapOf, type Tap } from '../components/tap';
 import type { ExerciseProps } from './ExerciseView';
 
 /** El pie de todo ejercicio: "Comprobar" y, ya comprobado, la respuesta con "Continuar". */
@@ -27,6 +29,8 @@ export function CheckBar({
   onDone: ExerciseProps['onDone'];
   children?: React.ReactNode; // lo que acompaña a "Comprobar" mientras no se ha comprobado
 }) {
+  const [tap, setTap] = useState<Tap>();
+
   if (graded) {
     return (
       <FeedbackSheet
@@ -35,18 +39,29 @@ export function CheckBar({
         userAnswer={userAnswer}
         note={note}
         gender={gender}
+        tap={tap}
         onContinue={() => onDone(graded.result, userAnswer)}
       />
     );
   }
   return (
-    <>
-      <Button primary className="check" disabled={!ready} onClick={onCheck}>
+    <div className="dock check-dock">
+      <Button
+        primary
+        className="check"
+        disabled={!ready}
+        onClick={(event) => {
+          setTap(tapOf(event));
+          onCheck();
+        }}
+      >
         Comprobar
       </Button>
-      {children}
-      {/* Antes de comprobar ella todavía no responde. */}
-      <ReportButton exercise={exercise} userAnswer="" />
-    </>
+      <div className="links">
+        {children}
+        {/* Antes de comprobar ella todavía no responde. */}
+        <ReportButton exercise={exercise} userAnswer="" />
+      </div>
+    </div>
   );
 }

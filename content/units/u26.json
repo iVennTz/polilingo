@@ -1,0 +1,1226 @@
+{
+  "id": "u26",
+  "stage": 6,
+  "order": 26,
+  "titleEs": "El pasado I",
+  "titleIt": "Ieri ho…",
+  "situationEs": "Cuentas qué hiciste ayer.",
+  "words": [
+    {
+      "id": "u26-w01",
+      "it": "ieri",
+      "es": "ayer",
+      "pos": "adv"
+    },
+    {
+      "id": "u26-w02",
+      "it": "ieri sera",
+      "es": "anoche",
+      "pos": "expr"
+    },
+    {
+      "id": "u26-w03",
+      "it": "stamattina",
+      "es": "esta mañana",
+      "pos": "adv"
+    },
+    {
+      "id": "u26-w04",
+      "it": "fa",
+      "es": "hace (tiempo atrás)",
+      "pos": "adv"
+    },
+    {
+      "id": "u26-w05",
+      "it": "scorso",
+      "es": "pasado (el mes, el año)",
+      "pos": "adj",
+      "forms": ["scorsa"]
+    },
+    {
+      "id": "u26-w06",
+      "it": "perdere",
+      "es": "perder",
+      "pos": "verb",
+      "forms": ["perso"]
+    },
+    {
+      "id": "u26-w07",
+      "it": "studiare",
+      "es": "estudiar",
+      "pos": "verb",
+      "noteId": "u26-n1",
+      "forms": ["studiato"]
+    },
+    {
+      "id": "u26-w08",
+      "it": "guidare",
+      "es": "manejar",
+      "pos": "verb",
+      "forms": ["guidato"]
+    },
+    {
+      "id": "u26-w09",
+      "it": "pranzare",
+      "es": "almorzar",
+      "pos": "verb",
+      "forms": ["pranzato"]
+    },
+    {
+      "id": "u26-w10",
+      "it": "cenare",
+      "es": "cenar",
+      "pos": "verb",
+      "noteId": "u26-n1",
+      "forms": ["cenato"]
+    },
+    {
+      "id": "u26-w11",
+      "it": "imparare",
+      "es": "aprender",
+      "pos": "verb",
+      "forms": ["imparato"]
+    },
+    {
+      "id": "u26-w12",
+      "it": "insegnante",
+      "es": "profesor",
+      "pos": "noun"
+    },
+    {
+      "id": "u26-w13",
+      "it": "compagno",
+      "es": "compañero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u26-w14",
+      "it": "compito",
+      "es": "tarea",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["compiti"]
+    },
+    {
+      "id": "u26-w15",
+      "it": "esercizio",
+      "es": "ejercicio",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["esercizi"]
+    },
+    {
+      "id": "u26-w16",
+      "it": "parola",
+      "es": "palabra",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u26-w17",
+      "it": "partita",
+      "es": "partido",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u26-w18",
+      "it": "nuotare",
+      "es": "nadar",
+      "pos": "verb"
+    },
+    {
+      "id": "u26-w19",
+      "it": "fare un giro",
+      "es": "dar una vuelta",
+      "pos": "expr",
+      "forms": ["fatto un giro"]
+    },
+    {
+      "id": "u26-w20",
+      "it": "mettere in ordine",
+      "es": "ordenar",
+      "pos": "expr",
+      "forms": ["messo in ordine"]
+    },
+    {
+      "id": "u26-w21",
+      "it": "ho fatto",
+      "es": "hice",
+      "pos": "expr",
+      "noteId": "u26-n2",
+      "forms": ["hai fatto", "abbiamo fatto"]
+    },
+    {
+      "id": "u26-w22",
+      "it": "ho detto",
+      "es": "dije",
+      "pos": "expr",
+      "noteId": "u26-n2",
+      "forms": ["hai detto", "ha detto"]
+    },
+    {
+      "id": "u26-w23",
+      "it": "ho preso",
+      "es": "tomé",
+      "pos": "expr",
+      "noteId": "u26-n2",
+      "forms": ["abbiamo preso"]
+    },
+    {
+      "id": "u26-w24",
+      "it": "ho visto",
+      "es": "vi",
+      "pos": "expr",
+      "noteId": "u26-n2",
+      "forms": ["abbiamo visto"]
+    },
+    {
+      "id": "u26-w25",
+      "it": "ho scritto",
+      "es": "escribí",
+      "pos": "expr",
+      "noteId": "u26-n2"
+    },
+    {
+      "id": "u26-w26",
+      "it": "ho letto",
+      "es": "leí",
+      "pos": "expr",
+      "noteId": "u26-n2"
+    },
+    {
+      "id": "u26-w27",
+      "it": "ho messo",
+      "es": "puse",
+      "pos": "expr",
+      "noteId": "u26-n2"
+    },
+    {
+      "id": "u26-w28",
+      "it": "ho chiesto",
+      "es": "pregunté, pedí",
+      "pos": "expr",
+      "noteId": "u26-n2"
+    },
+    {
+      "id": "u26-w29",
+      "it": "ho aperto",
+      "es": "abrí",
+      "pos": "expr",
+      "noteId": "u26-n2"
+    },
+    {
+      "id": "u26-w30",
+      "it": "ho bevuto",
+      "es": "bebí",
+      "pos": "expr",
+      "noteId": "u26-n2",
+      "forms": ["abbiamo bevuto"]
+    },
+    {
+      "id": "u26-w31",
+      "it": "niente",
+      "es": "nada",
+      "pos": "other"
+    },
+    {
+      "id": "u26-w32",
+      "it": "qualche",
+      "es": "algún, algunos",
+      "pos": "other"
+    },
+    {
+      "id": "u26-w33",
+      "it": "l'altro ieri",
+      "es": "anteayer",
+      "pos": "expr"
+    },
+    {
+      "id": "u26-w34",
+      "it": "finalmente",
+      "es": "por fin",
+      "pos": "adv"
+    },
+    {
+      "id": "u26-w35",
+      "it": "per caso",
+      "es": "por casualidad",
+      "pos": "expr"
+    },
+    {
+      "id": "u26-w36",
+      "it": "interessante",
+      "es": "interesante",
+      "pos": "adj"
+    },
+    {
+      "id": "u26-w37",
+      "it": "facile",
+      "es": "fácil",
+      "pos": "adj"
+    },
+    {
+      "id": "u26-w38",
+      "it": "difficile",
+      "es": "difícil",
+      "pos": "adj"
+    },
+    {
+      "id": "u26-w39",
+      "it": "giusto",
+      "es": "correcto, justo",
+      "pos": "adj",
+      "forms": ["giusta"]
+    },
+    {
+      "id": "u26-w40",
+      "it": "errore",
+      "es": "error",
+      "pos": "noun",
+      "gender": "m"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u26-p01",
+      "it": "Ieri ho studiato italiano.",
+      "es": "Ayer estudié italiano.",
+      "acceptsIt": [
+        "Ieri io ho studiato italiano.",
+        "Io ieri ho studiato italiano.",
+        "Ho studiato italiano ieri.",
+        "Io ho studiato italiano ieri.",
+        "Ieri ho studiato l'italiano.",
+        "Ieri io ho studiato l'italiano."
+      ],
+      "acceptsEs": [
+        "Ayer yo estudié italiano.",
+        "Yo ayer estudié italiano.",
+        "Estudié italiano ayer.",
+        "Yo estudié italiano ayer."
+      ],
+      "wordIds": ["u01-w35", "u02-w21", "u26-w01", "u26-w07"],
+      "register": "neutral",
+      "noteId": "u26-n1",
+      "traps": [
+        {
+          "it": "Ieri ho estudiato italiano.",
+          "noteEs": "Studiare empieza con st, sin e: ho studiato."
+        }
+      ]
+    },
+    {
+      "id": "u26-p02",
+      "it": "Ieri sera ho cenato con Marta.",
+      "es": "Anoche cené con Marta.",
+      "acceptsIt": [
+        "Ieri sera io ho cenato con Marta.",
+        "Io ieri sera ho cenato con Marta.",
+        "Ho cenato con Marta ieri sera.",
+        "Io ho cenato con Marta ieri sera."
+      ],
+      "acceptsEs": [
+        "Anoche yo cené con Marta.",
+        "Yo anoche cené con Marta.",
+        "Cené con Marta anoche.",
+        "Yo cené con Marta anoche.",
+        "Anoche comí con Marta.",
+        "Anoche yo comí con Marta.",
+        "Yo anoche comí con Marta.",
+        "Ayer en la noche cené con Marta.",
+        "Ayer en la noche yo cené con Marta.",
+        "Ayer por la noche cené con Marta.",
+        "Ayer por la noche yo cené con Marta."
+      ],
+      "wordIds": ["u02-w21", "u03-w27", "u26-w01", "u26-w02", "u26-w10"],
+      "register": "neutral",
+      "noteId": "u26-n1",
+      "traps": [
+        {
+          "it": "Ieri sera sono cenato con Marta.",
+          "noteEs": "Cenare forma el pasado con avere: ho cenato."
+        }
+      ]
+    },
+    {
+      "id": "u26-p03",
+      "it": "Stamattina ho perso l'autobus.",
+      "es": "Esta mañana perdí el bus.",
+      "acceptsIt": [
+        "Stamattina io ho perso l'autobus.",
+        "Io stamattina ho perso l'autobus.",
+        "Ho perso l'autobus stamattina.",
+        "Io ho perso l'autobus stamattina.",
+        "Questa mattina ho perso l'autobus.",
+        "Questa mattina io ho perso l'autobus.",
+        "Stamattina ho perso il bus.",
+        "Stamattina io ho perso il bus."
+      ],
+      "acceptsEs": [
+        "Esta mañana yo perdí el bus.",
+        "Esta mañana yo perdí la micro.",
+        "Yo esta mañana perdí el bus.",
+        "Yo esta mañana perdí la micro.",
+        "Esta mañana perdí la micro.",
+        "Perdí el bus esta mañana.",
+        "Perdí la micro esta mañana.",
+        "Yo perdí el bus esta mañana.",
+        "Yo perdí la micro esta mañana.",
+        "Hoy en la mañana perdí el bus.",
+        "Hoy en la mañana perdí la micro.",
+        "Hoy en la mañana yo perdí el bus.",
+        "Hoy en la mañana yo perdí la micro.",
+        "Esta mañana se me pasó el bus.",
+        "Esta mañana se me pasó la micro."
+      ],
+      "wordIds": ["u02-w21", "u10-w02", "u20-w21", "u26-w03", "u26-w06"],
+      "register": "neutral",
+      "noteId": "u26-n1",
+      "traps": [
+        {
+          "it": "Stamattina ho perso il autobus.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'autobus."
+        }
+      ]
+    },
+    {
+      "id": "u26-p04",
+      "it": "Due anni fa ho guidato fino a Roma.",
+      "es": "Hace dos años manejé hasta Roma.",
+      "acceptsIt": [
+        "Due anni fa io ho guidato fino a Roma.",
+        "2 anni fa ho guidato fino a Roma.",
+        "2 anni fa io ho guidato fino a Roma.",
+        "Ho guidato fino a Roma due anni fa.",
+        "Ho guidato fino a Roma 2 anni fa.",
+        "Io ho guidato fino a Roma due anni fa.",
+        "Io ho guidato fino a Roma 2 anni fa.",
+        "Io due anni fa ho guidato fino a Roma.",
+        "Io 2 anni fa ho guidato fino a Roma."
+      ],
+      "acceptsEs": [
+        "Hace dos años yo manejé hasta Roma.",
+        "Hace 2 años manejé hasta Roma.",
+        "Hace 2 años yo manejé hasta Roma.",
+        "Manejé hasta Roma hace dos años.",
+        "Manejé hasta Roma hace 2 años.",
+        "Yo manejé hasta Roma hace dos años.",
+        "Yo manejé hasta Roma hace 2 años.",
+        "Yo hace dos años manejé hasta Roma.",
+        "Yo hace 2 años manejé hasta Roma.",
+        "Hace dos años conduje hasta Roma.",
+        "Hace dos años yo conduje hasta Roma.",
+        "Hace 2 años conduje hasta Roma.",
+        "Hace 2 años yo conduje hasta Roma."
+      ],
+      "wordIds": ["u02-w21", "u03-w03", "u09-w18", "u12-w38", "u26-w04", "u26-w08"],
+      "register": "neutral",
+      "noteId": "u26-n1",
+      "traps": [
+        {
+          "it": "Fa due anni ho guidato fino a Roma.",
+          "noteEs": "«Hace dos años» va al revés: due anni fa."
+        }
+      ]
+    },
+    {
+      "id": "u26-p05",
+      "it": "Sabato scorso abbiamo pranzato da Anna.",
+      "es": "El sábado pasado almorzamos donde Anna.",
+      "acceptsIt": [
+        "Sabato scorso noi abbiamo pranzato da Anna.",
+        "Noi sabato scorso abbiamo pranzato da Anna.",
+        "Abbiamo pranzato da Anna sabato scorso.",
+        "Noi abbiamo pranzato da Anna sabato scorso.",
+        "Sabato scorso abbiamo pranzato a casa di Anna.",
+        "Sabato scorso noi abbiamo pranzato a casa di Anna.",
+        "Lo scorso sabato abbiamo pranzato da Anna.",
+        "Lo scorso sabato noi abbiamo pranzato da Anna."
+      ],
+      "acceptsEs": [
+        "El sábado pasado nosotros almorzamos donde Anna.",
+        "El sábado pasado nosotras almorzamos donde Anna.",
+        "Nosotros el sábado pasado almorzamos donde Anna.",
+        "Nosotras el sábado pasado almorzamos donde Anna.",
+        "Almorzamos donde Anna el sábado pasado.",
+        "Nosotros almorzamos donde Anna el sábado pasado.",
+        "Nosotras almorzamos donde Anna el sábado pasado.",
+        "El sábado pasado almorzamos en la casa de Anna.",
+        "El sábado pasado almorzamos en casa de Anna.",
+        "El sábado pasado nosotros almorzamos en la casa de Anna.",
+        "El sábado pasado nosotros almorzamos en casa de Anna.",
+        "El sábado pasado nosotras almorzamos en la casa de Anna.",
+        "El sábado pasado nosotras almorzamos en casa de Anna."
+      ],
+      "wordIds": ["u02-w21", "u03-w36", "u26-w05", "u26-w09"],
+      "register": "neutral",
+      "noteId": "u26-n1",
+      "traps": [
+        {
+          "it": "Sabato scorso siamo pranzati da Anna.",
+          "noteEs": "Pranzare forma el pasado con avere: abbiamo pranzato."
+        }
+      ]
+    },
+    {
+      "id": "u26-p06",
+      "it": "Non mi piace guidare di notte.",
+      "es": "No me gusta manejar de noche.",
+      "acceptsIt": [
+        "A me non piace guidare di notte.",
+        "Di notte non mi piace guidare.",
+        "Non mi piace guidare la notte."
+      ],
+      "acceptsEs": [
+        "A mí no me gusta manejar de noche.",
+        "A mí no me gusta manejar en la noche.",
+        "No me gusta manejar en la noche.",
+        "No me gusta manejar por la noche.",
+        "De noche no me gusta manejar.",
+        "No me gusta conducir de noche.",
+        "A mí no me gusta conducir de noche."
+      ],
+      "wordIds": ["u01-w36", "u03-w28", "u24-w01", "u26-w08"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Non mi piace di guidare di notte.",
+          "noteEs": "Después de mi piace, el infinitivo va sin di: mi piace guidare."
+        }
+      ]
+    },
+    {
+      "id": "u26-p07",
+      "it": "Ho imparato a nuotare.",
+      "es": "Aprendí a nadar.",
+      "acceptsIt": ["Io ho imparato a nuotare."],
+      "acceptsEs": ["Yo aprendí a nadar.", "He aprendido a nadar.", "Yo he aprendido a nadar."],
+      "wordIds": ["u02-w21", "u26-w11", "u26-w18"],
+      "register": "neutral",
+      "noteId": "u26-n1",
+      "traps": [
+        {
+          "it": "Ho imparado a nuotare.",
+          "noteEs": "El participio de los verbos en -are termina en -ato: imparato."
+        }
+      ]
+    },
+    {
+      "id": "u26-p08",
+      "it": "L'insegnante ha ripetuto la parola.",
+      "es": "La profesora repitió la palabra.",
+      "acceptsIt": ["La professoressa ha ripetuto la parola."],
+      "acceptsEs": ["El profesor repitió la palabra."],
+      "wordIds": ["u01-w38", "u02-w25", "u26-w12", "u26-w16"],
+      "register": "neutral",
+      "noteId": "u26-n1",
+      "traps": [
+        {
+          "it": "L'insegnante ha ripetito la parola.",
+          "noteEs": "Ripetere es de los verbos en -ere que hacen el participio en -uto: ripetuto."
+        }
+      ]
+    },
+    {
+      "id": "u26-p09",
+      "it": "Ho studiato con un compagno.",
+      "es": "Estudié con un compañero.",
+      "acceptsIt": [
+        "Io ho studiato con un compagno.",
+        "Ho studiato insieme a un compagno.",
+        "Io ho studiato insieme a un compagno.",
+        "Ho studiato con un compagno di classe.",
+        "Ho studiato con un compagno di corso.",
+        "Io ho studiato con un compagno di classe.",
+        "Io ho studiato con un compagno di corso."
+      ],
+      "acceptsEs": [
+        "Yo estudié con un compañero.",
+        "Estudié junto a un compañero.",
+        "Yo estudié junto a un compañero.",
+        "Estudié con un compañero de curso.",
+        "Yo estudié con un compañero de curso."
+      ],
+      "wordIds": ["u02-w21", "u26-w07", "u26-w13"],
+      "register": "neutral",
+      "noteId": "u26-n1",
+      "traps": [
+        {
+          "it": "Ho studiato con uno compagno.",
+          "noteEs": "Uno va ante masculinos con z, s más consonante y pocos casos más: un compagno."
+        }
+      ]
+    },
+    {
+      "id": "u26-p10",
+      "it": "Il compito ha due esercizi.",
+      "es": "La tarea tiene dos ejercicios.",
+      "acceptsIt": [
+        "Il compito ha 2 esercizi.",
+        "Nel compito ci sono due esercizi.",
+        "Nel compito ci sono 2 esercizi."
+      ],
+      "acceptsEs": [
+        "La tarea tiene 2 ejercicios.",
+        "En la tarea hay dos ejercicios.",
+        "En la tarea hay 2 ejercicios.",
+        "La tarea trae dos ejercicios.",
+        "La tarea trae 2 ejercicios."
+      ],
+      "wordIds": ["u02-w25", "u03-w03", "u26-w14", "u26-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La compito ha due esercizi.",
+          "noteEs": "Compito es masculino, aunque «tarea» sea femenino: il compito."
+        }
+      ]
+    },
+    {
+      "id": "u26-p11",
+      "it": "Ieri sera abbiamo guardato la partita.",
+      "es": "Anoche vimos el partido.",
+      "acceptsIt": [
+        "Ieri sera noi abbiamo guardato la partita.",
+        "Noi ieri sera abbiamo guardato la partita.",
+        "Abbiamo guardato la partita ieri sera.",
+        "Noi abbiamo guardato la partita ieri sera.",
+        "Ieri sera abbiamo visto la partita.",
+        "Ieri sera noi abbiamo visto la partita.",
+        "Abbiamo visto la partita ieri sera.",
+        "Noi abbiamo visto la partita ieri sera."
+      ],
+      "acceptsEs": [
+        "Anoche nosotros vimos el partido.",
+        "Anoche nosotras vimos el partido.",
+        "Nosotros anoche vimos el partido.",
+        "Nosotras anoche vimos el partido.",
+        "Vimos el partido anoche.",
+        "Nosotros vimos el partido anoche.",
+        "Nosotras vimos el partido anoche.",
+        "Anoche miramos el partido.",
+        "Ayer en la noche vimos el partido.",
+        "Ayer en la noche nosotros vimos el partido.",
+        "Ayer en la noche nosotras vimos el partido.",
+        "Ayer por la noche vimos el partido.",
+        "Ayer por la noche nosotros vimos el partido.",
+        "Ayer por la noche nosotras vimos el partido."
+      ],
+      "wordIds": ["u02-w21", "u03-w27", "u11-w28", "u26-w01", "u26-w02", "u26-w17"],
+      "register": "neutral",
+      "noteId": "u26-n1",
+      "traps": [
+        {
+          "it": "Ieri sera abbiamo guardato il partito.",
+          "noteEs": "Un partido de fútbol es la partita: il partito es el político."
+        }
+      ]
+    },
+    {
+      "id": "u26-p12",
+      "it": "Ti va di fare un giro in centro?",
+      "es": "¿Tienes ganas de dar una vuelta por el centro?",
+      "acceptsIt": [
+        "Ti va un giro in centro?",
+        "Hai voglia di fare un giro in centro?",
+        "Ti va di fare un giro per il centro?",
+        "A te va di fare un giro in centro?",
+        "Tu hai voglia di fare un giro in centro?"
+      ],
+      "acceptsEs": [
+        "¿Tú tienes ganas de dar una vuelta por el centro?",
+        "¿Tienes tú ganas de dar una vuelta por el centro?",
+        "¿Te gustaría dar una vuelta por el centro?",
+        "¿A ti te gustaría dar una vuelta por el centro?",
+        "¿Tienes ganas de dar una vuelta en el centro?",
+        "¿Tú tienes ganas de dar una vuelta en el centro?",
+        "¿Quieres dar una vuelta por el centro?",
+        "¿Tú quieres dar una vuelta por el centro?",
+        "¿Te tinca dar una vuelta por el centro?",
+        "¿A ti te tinca dar una vuelta por el centro?",
+        "¿Te tinca dar una vuelta en el centro?"
+      ],
+      "wordIds": ["u09-w01", "u09-w07", "u09-w22", "u11-w11", "u22-w01", "u26-w19"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Ti va di dare un giro in centro?",
+          "noteEs": "«Dar una vuelta» se dice con fare: fare un giro."
+        }
+      ]
+    },
+    {
+      "id": "u26-p13",
+      "it": "Cosa hai fatto ieri?",
+      "es": "¿Qué hiciste ayer?",
+      "acceptsIt": [
+        "Che cosa hai fatto ieri?",
+        "Che hai fatto ieri?",
+        "Cos'hai fatto ieri?",
+        "Tu cosa hai fatto ieri?",
+        "Tu che cosa hai fatto ieri?",
+        "Tu che hai fatto ieri?",
+        "Cosa hai fatto tu ieri?",
+        "Ieri cosa hai fatto?",
+        "Ieri che cosa hai fatto?",
+        "Ieri che hai fatto?"
+      ],
+      "acceptsEs": [
+        "¿Tú qué hiciste ayer?",
+        "¿Qué hiciste tú ayer?",
+        "¿Ayer qué hiciste?",
+        "¿Ayer tú qué hiciste?",
+        "¿Qué hiciste ayer tú?"
+      ],
+      "wordIds": ["u02-w22", "u06-w24", "u26-w01", "u26-w21"],
+      "register": "tu",
+      "noteId": "u26-n2",
+      "traps": [
+        {
+          "it": "Cosa hai faciuto ieri?",
+          "noteEs": "El participio de fare es irregular: fatto."
+        }
+      ]
+    },
+    {
+      "id": "u26-p14",
+      "it": "Ho preso un caffè con Marta.",
+      "es": "Me tomé un café con Marta.",
+      "acceptsIt": [
+        "Io ho preso un caffè con Marta.",
+        "Ho bevuto un caffè con Marta.",
+        "Io ho bevuto un caffè con Marta.",
+        "Ho preso un caffè insieme a Marta.",
+        "Io ho preso un caffè insieme a Marta.",
+        "Con Marta ho preso un caffè.",
+        "Con Marta io ho preso un caffè."
+      ],
+      "acceptsEs": [
+        "Yo me tomé un café con Marta.",
+        "Tomé un café con Marta.",
+        "Yo tomé un café con Marta.",
+        "Con Marta me tomé un café.",
+        "Con Marta yo me tomé un café."
+      ],
+      "wordIds": ["u02-w21", "u04-w02", "u26-w23"],
+      "register": "neutral",
+      "noteId": "u26-n2",
+      "traps": [
+        {
+          "it": "Ho prenduto un caffè con Marta.",
+          "noteEs": "El participio de prendere es irregular: preso."
+        }
+      ]
+    },
+    {
+      "id": "u26-p15",
+      "it": "Ho visto Marco al mercato.",
+      "es": "Vi a Marco en el mercado.",
+      "acceptsIt": ["Io ho visto Marco al mercato.", "Al mercato ho visto Marco.", "Al mercato io ho visto Marco."],
+      "acceptsEs": [
+        "Yo vi a Marco en el mercado.",
+        "Vi a Marco en la feria.",
+        "Yo vi a Marco en la feria.",
+        "En el mercado vi a Marco.",
+        "En el mercado yo vi a Marco.",
+        "En la feria vi a Marco.",
+        "En la feria yo vi a Marco."
+      ],
+      "wordIds": ["u02-w21", "u06-w27", "u26-w24"],
+      "register": "neutral",
+      "noteId": "u26-n2",
+      "traps": [
+        {
+          "it": "Ho visto a Marco al mercato.",
+          "noteEs": "En italiano, la persona a quien viste va sin a: ho visto Marco."
+        }
+      ]
+    },
+    {
+      "id": "u26-p16",
+      "it": "Stamattina ho scritto due messaggi.",
+      "es": "Esta mañana escribí dos mensajes.",
+      "acceptsIt": [
+        "Stamattina io ho scritto due messaggi.",
+        "Stamattina io ho scritto 2 messaggi.",
+        "Io stamattina ho scritto due messaggi.",
+        "Io stamattina ho scritto 2 messaggi.",
+        "Stamattina ho scritto 2 messaggi.",
+        "Ho scritto due messaggi stamattina.",
+        "Ho scritto 2 messaggi stamattina.",
+        "Io ho scritto due messaggi stamattina.",
+        "Io ho scritto 2 messaggi stamattina.",
+        "Questa mattina ho scritto due messaggi.",
+        "Questa mattina ho scritto 2 messaggi.",
+        "Questa mattina io ho scritto due messaggi.",
+        "Questa mattina io ho scritto 2 messaggi."
+      ],
+      "acceptsEs": [
+        "Esta mañana yo escribí dos mensajes.",
+        "Esta mañana yo escribí 2 mensajes.",
+        "Yo esta mañana escribí dos mensajes.",
+        "Yo esta mañana escribí 2 mensajes.",
+        "Esta mañana escribí 2 mensajes.",
+        "Escribí dos mensajes esta mañana.",
+        "Escribí 2 mensajes esta mañana.",
+        "Yo escribí dos mensajes esta mañana.",
+        "Yo escribí 2 mensajes esta mañana.",
+        "Hoy en la mañana escribí dos mensajes.",
+        "Hoy en la mañana escribí 2 mensajes.",
+        "Hoy en la mañana yo escribí dos mensajes.",
+        "Hoy en la mañana yo escribí 2 mensajes."
+      ],
+      "wordIds": ["u02-w21", "u03-w03", "u15-w08", "u26-w03", "u26-w25"],
+      "register": "neutral",
+      "noteId": "u26-n2",
+      "traps": [
+        {
+          "it": "Stamattina ho scrivuto due messaggi.",
+          "noteEs": "El participio de scrivere es irregular: scritto."
+        }
+      ]
+    },
+    {
+      "id": "u26-p17",
+      "it": "Ho aperto la finestra e ho letto un po'.",
+      "es": "Abrí la ventana y leí un poco.",
+      "acceptsIt": [
+        "Io ho aperto la finestra e ho letto un po'.",
+        "Ho aperto la finestra e letto un po'.",
+        "Io ho aperto la finestra e letto un po'."
+      ],
+      "acceptsEs": [
+        "Yo abrí la ventana y leí un poco.",
+        "Abrí la ventana y leí un rato.",
+        "Yo abrí la ventana y leí un rato."
+      ],
+      "wordIds": ["u01-w34", "u02-w21", "u05-w12", "u05-w13", "u07-w25", "u26-w26", "u26-w29"],
+      "register": "neutral",
+      "noteId": "u26-n2",
+      "traps": [
+        {
+          "it": "Ho aprito la finestra e ho letto un po'.",
+          "noteEs": "El participio de aprire es irregular: aperto."
+        }
+      ]
+    },
+    {
+      "id": "u26-p18",
+      "it": "Ho messo in ordine la cucina.",
+      "es": "Ordené la cocina.",
+      "acceptsIt": [
+        "Io ho messo in ordine la cucina.",
+        "Ho messo la cucina in ordine.",
+        "Io ho messo la cucina in ordine.",
+        "Ho riordinato la cucina.",
+        "Io ho riordinato la cucina."
+      ],
+      "acceptsEs": [
+        "Yo ordené la cocina.",
+        "Puse en orden la cocina.",
+        "Yo puse en orden la cocina.",
+        "Dejé ordenada la cocina.",
+        "Yo dejé ordenada la cocina."
+      ],
+      "wordIds": ["u02-w21", "u05-w05", "u26-w20", "u26-w27"],
+      "register": "neutral",
+      "noteId": "u26-n2",
+      "traps": [
+        {
+          "it": "Ho mettuto in ordine la cucina.",
+          "noteEs": "El participio de mettere es irregular: messo."
+        }
+      ]
+    },
+    {
+      "id": "u26-p19",
+      "it": "Non ho detto niente.",
+      "es": "No dije nada.",
+      "acceptsIt": ["Io non ho detto niente.", "Non ho detto nulla.", "Io non ho detto nulla."],
+      "acceptsEs": ["Yo no dije nada.", "No he dicho nada.", "Yo no he dicho nada."],
+      "wordIds": ["u01-w36", "u02-w21", "u26-w22", "u26-w31"],
+      "register": "neutral",
+      "noteId": "u26-n2",
+      "traps": [
+        {
+          "it": "Ho detto niente.",
+          "noteEs": "Si niente va después del verbo, delante va non: non ho detto niente."
+        }
+      ]
+    },
+    {
+      "id": "u26-p20",
+      "it": "Ho fatto qualche errore.",
+      "es": "Cometí algunos errores.",
+      "acceptsIt": [
+        "Io ho fatto qualche errore.",
+        "Ho fatto alcuni errori.",
+        "Ho fatto degli errori.",
+        "Io ho fatto alcuni errori.",
+        "Io ho fatto degli errori.",
+        "Ho commesso qualche errore.",
+        "Io ho commesso qualche errore."
+      ],
+      "acceptsEs": [
+        "Yo cometí algunos errores.",
+        "Cometí algún error.",
+        "Yo cometí algún error.",
+        "Cometí unos errores.",
+        "Yo cometí unos errores.",
+        "Hice algunos errores.",
+        "Yo hice algunos errores.",
+        "Tuve algunos errores.",
+        "Yo tuve algunos errores."
+      ],
+      "wordIds": ["u02-w21", "u26-w21", "u26-w32", "u26-w40"],
+      "register": "neutral",
+      "noteId": "u26-n2",
+      "traps": [
+        {
+          "it": "Ho fatto qualche errori.",
+          "noteEs": "Qualche va siempre con el singular, aunque sean varios: qualche errore."
+        }
+      ]
+    },
+    {
+      "id": "u26-p21",
+      "it": "L'altro ieri ho visto Bruna per caso.",
+      "es": "Anteayer vi a Bruna por casualidad.",
+      "acceptsIt": [
+        "L'altro ieri io ho visto Bruna per caso.",
+        "Io l'altro ieri ho visto Bruna per caso.",
+        "Ho visto Bruna per caso l'altro ieri.",
+        "Io ho visto Bruna per caso l'altro ieri.",
+        "L'altro ieri ho visto per caso Bruna.",
+        "L'altro ieri io ho visto per caso Bruna.",
+        "L'altro ieri per caso ho visto Bruna.",
+        "L'altro ieri per caso io ho visto Bruna."
+      ],
+      "acceptsEs": [
+        "Anteayer yo vi a Bruna por casualidad.",
+        "Yo anteayer vi a Bruna por casualidad.",
+        "Vi a Bruna por casualidad anteayer.",
+        "Yo vi a Bruna por casualidad anteayer.",
+        "Antes de ayer vi a Bruna por casualidad.",
+        "Antes de ayer yo vi a Bruna por casualidad.",
+        "Anteayer vi por casualidad a Bruna.",
+        "Anteayer yo vi por casualidad a Bruna.",
+        "Anteayer por casualidad vi a Bruna.",
+        "Anteayer por casualidad yo vi a Bruna."
+      ],
+      "wordIds": ["u02-w21", "u04-w37", "u26-w01", "u26-w24", "u26-w33", "u26-w35"],
+      "register": "neutral",
+      "noteId": "u26-n2",
+      "traps": [
+        {
+          "it": "L'altro ieri ho visto a Bruna per caso.",
+          "noteEs": "En italiano, la persona a quien viste va sin a: ho visto Bruna."
+        }
+      ]
+    },
+    {
+      "id": "u26-p22",
+      "it": "Finalmente ho finito il libro!",
+      "es": "¡Por fin terminé el libro!",
+      "acceptsIt": [
+        "Finalmente io ho finito il libro!",
+        "Ho finalmente finito il libro!",
+        "Io ho finalmente finito il libro!",
+        "Ho finito il libro, finalmente!",
+        "Io ho finito il libro, finalmente!"
+      ],
+      "acceptsEs": [
+        "¡Por fin yo terminé el libro!",
+        "¡Al fin terminé el libro!",
+        "¡Al fin yo terminé el libro!",
+        "¡Terminé el libro, por fin!",
+        "¡Yo terminé el libro, por fin!",
+        "¡Por fin acabé el libro!",
+        "¡Por fin yo acabé el libro!",
+        "¡Finalmente terminé el libro!",
+        "¡Finalmente yo terminé el libro!"
+      ],
+      "wordIds": ["u02-w21", "u07-w22", "u11-w39", "u26-w34"],
+      "register": "neutral",
+      "noteId": "u26-n1",
+      "traps": [
+        {
+          "it": "Finalmente sono finito il libro!",
+          "noteEs": "Si se termina algo, como il libro, el pasado de finire va con avere: ho finito."
+        }
+      ]
+    },
+    {
+      "id": "u26-p23",
+      "it": "Il libro è difficile ma interessante.",
+      "es": "El libro es difícil pero interesante.",
+      "acceptsIt": [
+        "Il libro è difficile però interessante.",
+        "Il libro è difficile ma è interessante.",
+        "Il libro è difficile però è interessante."
+      ],
+      "acceptsEs": ["El libro es difícil pero es interesante."],
+      "wordIds": ["u01-w29", "u11-w39", "u26-w36", "u26-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il libro è dificile ma interessante.",
+          "noteEs": "Difficile lleva dos f."
+        }
+      ]
+    },
+    {
+      "id": "u26-p24",
+      "it": "L'esercizio è facile, ma c'è un errore.",
+      "es": "El ejercicio es fácil, pero hay un error.",
+      "acceptsIt": ["L'esercizio è facile, però c'è un errore."],
+      "acceptsEs": ["El ejercicio es fácil, pero tiene un error.", "El ejercicio es fácil, pero hay una falta."],
+      "wordIds": ["u01-w29", "u05-w03", "u26-w15", "u26-w37", "u26-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "L'esercizio è facile, ma c'è uno errore.",
+          "noteEs": "Ante vocal, el masculino de «un, una» es un, no uno: un errore."
+        }
+      ]
+    },
+    {
+      "id": "u26-p25",
+      "it": "Ho detto la parola giusta?",
+      "es": "¿Dije la palabra correcta?",
+      "acceptsIt": ["Io ho detto la parola giusta?", "Ho detto la parola corretta?", "Io ho detto la parola corretta?"],
+      "acceptsEs": [
+        "¿Yo dije la palabra correcta?",
+        "¿Dije yo la palabra correcta?",
+        "¿Dije la palabra justa?",
+        "¿Dije la palabra adecuada?",
+        "¿Yo dije la palabra justa?",
+        "¿Yo dije la palabra adecuada?"
+      ],
+      "wordIds": ["u02-w21", "u26-w16", "u26-w22", "u26-w39"],
+      "register": "neutral",
+      "noteId": "u26-n2",
+      "traps": [
+        {
+          "it": "Ho dicito la parola giusta?",
+          "noteEs": "El participio de dire es irregular: detto."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u26-d",
+    "titleEs": "Un café con Marta",
+    "lines": [
+      {
+        "speaker": "Marta",
+        "it": "Ciao, Elena! Cosa hai fatto ieri?",
+        "es": "¡Hola, Elena! ¿Qué hiciste ayer?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "La mattina ho studiato, e dopo ho pranzato con Anna.",
+        "es": "En la mañana estudié, y después almorcé con Anna."
+      },
+      {
+        "speaker": "Marta",
+        "it": "Dove avete mangiato?",
+        "es": "¿Dónde comieron?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "In una trattoria vicino al porto. Ho preso il pesce, buonissimo! E dopo ho chiesto il conto.",
+        "es": "En un restaurante familiar cerca del puerto. Comí pescado, ¡riquísimo! Y después pedí la cuenta."
+      },
+      {
+        "speaker": "Marta",
+        "it": "E il pomeriggio?",
+        "es": "¿Y en la tarde?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Abbiamo fatto un giro in centro e, per caso, abbiamo visto Bruna!",
+        "es": "Dimos una vuelta por el centro y, por casualidad, ¡vimos a Bruna!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Davvero? E cosa ha detto?",
+        "es": "¿De verdad? ¿Y qué dijo?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Ha detto: «Un caffè?» E abbiamo bevuto un caffè insieme.",
+        "es": "Dijo: «¿Un café?». Y nos tomamos un café juntas."
+      },
+      {
+        "speaker": "Marta",
+        "it": "Che bello! E la sera?",
+        "es": "¡Qué lindo! ¿Y en la noche?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Niente, ho letto un po' e a letto presto!",
+        "es": "Nada, leí un poco, ¡y a la cama temprano!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u26-q1",
+        "promptEs": "¿Con quién almorzó Elena?",
+        "options": ["Con Marta", "Con Bruna", "Con Anna"],
+        "answer": 2
+      },
+      {
+        "id": "u26-q2",
+        "promptEs": "¿Qué comió Elena?",
+        "options": ["Pescado", "Pasta", "Carne"],
+        "answer": 0
+      },
+      {
+        "id": "u26-q3",
+        "promptEs": "¿A quién vieron por casualidad?",
+        "options": ["A Marco", "A Bruna", "A Carlo"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u26-n1",
+      "titleEs": "El pasado con avere",
+      "bodyEs": "Para contar algo que ya pasó se usa el presente de avere más el participio: ho mangiato, hai mangiato, ha mangiato, abbiamo mangiato, avete mangiato, hanno mangiato. Los verbos en -are hacen el participio en -ato (parlato), los en -ire normalmente en -ito (finito) y muchos en -ere, en -uto (venduto). Al conversar, en el norte de Italia sirve tanto para «comí» como para «he comido». La mayoría de los verbos lleva avere; otros, como andare, llevan essere: se ven en la próxima unidad.",
+      "examples": [
+        {
+          "it": "Ho mangiato un panino.",
+          "es": "Comí un sándwich."
+        },
+        {
+          "it": "Hai venduto la macchina?",
+          "es": "¿Vendiste el auto?"
+        },
+        {
+          "it": "Abbiamo dormito bene.",
+          "es": "Dormimos bien."
+        }
+      ]
+    },
+    {
+      "id": "u26-n2",
+      "titleEs": "Participios irregulares",
+      "bodyEs": "Muchos verbos de todos los días tienen un participio irregular: fare, fatto; dire, detto; prendere, preso; vedere, visto; scrivere, scritto; leggere, letto; mettere, messo; chiedere, chiesto; aprire, aperto; bere, bevuto. Conviene aprenderlos enteros: ho fatto, ho detto. Ojo con las personas: a quien viste no le pones «a», así que «vi a Marta» es ho visto Marta.",
+      "examples": [
+        {
+          "it": "Ho visto Anna in piazza.",
+          "es": "Vi a Anna en la plaza."
+        },
+        {
+          "it": "Abbiamo preso il treno.",
+          "es": "Tomamos el tren."
+        },
+        {
+          "it": "Cosa hai detto?",
+          "es": "¿Qué dijiste?"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u26-l1",
+      "kind": "content",
+      "wordIds": [
+        "u26-w01",
+        "u26-w02",
+        "u26-w03",
+        "u26-w04",
+        "u26-w05",
+        "u26-w06",
+        "u26-w07",
+        "u26-w08",
+        "u26-w09",
+        "u26-w10"
+      ],
+      "phraseIds": ["u26-p01", "u26-p02", "u26-p03", "u26-p04", "u26-p05", "u26-p06"],
+      "noteIds": ["u26-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u26-l2",
+      "kind": "content",
+      "wordIds": [
+        "u26-w11",
+        "u26-w12",
+        "u26-w13",
+        "u26-w14",
+        "u26-w15",
+        "u26-w16",
+        "u26-w17",
+        "u26-w18",
+        "u26-w19",
+        "u26-w20"
+      ],
+      "phraseIds": ["u26-p07", "u26-p08", "u26-p09", "u26-p10", "u26-p11", "u26-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u26-l3",
+      "kind": "content",
+      "wordIds": [
+        "u26-w21",
+        "u26-w22",
+        "u26-w23",
+        "u26-w24",
+        "u26-w26",
+        "u26-w29",
+        "u26-w30",
+        "u26-w31",
+        "u26-w32",
+        "u26-w40"
+      ],
+      "phraseIds": ["u26-p13", "u26-p14", "u26-p15", "u26-p17", "u26-p19", "u26-p20"],
+      "noteIds": ["u26-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u26-l4",
+      "kind": "content",
+      "wordIds": [
+        "u26-w25",
+        "u26-w27",
+        "u26-w28",
+        "u26-w33",
+        "u26-w34",
+        "u26-w35",
+        "u26-w36",
+        "u26-w37",
+        "u26-w38",
+        "u26-w39"
+      ],
+      "phraseIds": ["u26-p16", "u26-p18", "u26-p21", "u26-p22", "u26-p23", "u26-p24", "u26-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u26-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u01-w38": ["ripetuto"],
+    "u02-w21": ["avete"],
+    "u04-w23": ["mangiato"],
+    "u04-w39": ["buonissimo"],
+    "u06-w22": ["venduto"],
+    "u07-w22": ["finito"],
+    "u11-w28": ["guardato"],
+    "u11-w29": ["dormito"],
+    "u12-w38": ["anni"]
+  }
+}

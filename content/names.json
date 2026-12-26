@@ -1,0 +1,22 @@
+{
+  "family": ["Poli", "Pablo", "Claudio", "Claudia", "Gabriel", "Lina", "Juan Gabriel", "Pamela", "Ximena"],
+  "people": ["Anna", "Marco", "Marta", "Elena", "Bruna", "Carlo", "Giulia"],
+  "places": [
+    "Genova",
+    "Liguria",
+    "Italia",
+    "Cile",
+    "Roma",
+    "Milano",
+    "Torino",
+    "Firenze",
+    "Venezia",
+    "Nervi",
+    "Boccadasse",
+    "Camogli",
+    "Portofino",
+    "Cinque Terre",
+    "Sanremo",
+    "Europa"
+  ]
+}

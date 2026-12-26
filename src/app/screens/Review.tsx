@@ -10,7 +10,7 @@ export function Review() {
   const { state, content, dispatch } = useApp();
   const [, navigate] = useRoute();
   const mine = state.activeSession?.lessonId === REVIEW_ID;
-  useLeaveWhenOver(REVIEW_ID);
+  useLeaveWhenOver(mine);
 
   // Qué hacer al entrar se decide una sola vez. Con un repaso guardado lo retoma.
   const entered = useRef(false);

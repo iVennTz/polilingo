@@ -15,12 +15,19 @@ export type ProgressEvent =
   | { type: 'unitCompleted'; unitId: string; day: string }
   | { type: 'stageCompleted'; stage: number; day: string }
   | { type: 'courseCompleted'; day: string }
+  | { type: 'stageSkipped'; stage: number; day: string }
   | { type: 'streakMilestone'; days: 7 | 30 | 100; day: string };
 
 /** Las unidades en el orden en que las nombran las etapas del curso. */
 export function orderedUnits(course: Course, units: Unit[]): Unit[] {
   const byId = new Map(units.map((unit) => [unit.id, unit]));
   return course.stages.flatMap((stage) => stage.unitIds).flatMap((id) => byId.get(id) ?? []);
+}
+
+/** Las unidades de una etapa que están en el contenido, en el orden del curso. */
+export function unitsOfStage(course: Course, units: Unit[], stage: number): Unit[] {
+  const ids = course.stages.find(({ id }) => id === stage)?.unitIds ?? [];
+  return orderedUnits(course, units).filter((unit) => ids.includes(unit.id));
 }
 
 export function lessonStatus(
@@ -43,10 +50,17 @@ export function lessonStatus(
   return lessons.slice(0, index).every((lesson) => isDone(p, lesson.id)) ? 'open' : 'locked';
 }
 
-/** La primera lección abierta en el orden del curso, o null si no queda ninguna. */
+/**
+ * La primera lección abierta en el orden del curso, dejando las etapas saltadas para cuando no quede otra. Null si no
+ * queda ninguna.
+ */
 export function nextLesson(course: Course, units: Unit[], p: CourseProgress): string | null {
-  const lessons = orderedUnits(course, units).flatMap((unit) => unit.lessons);
-  return lessons.find((lesson) => lessonStatus(course, units, p, lesson.id) === 'open')?.id ?? null;
+  const open = orderedUnits(course, units).flatMap((unit) =>
+    unit.lessons
+      .filter((lesson) => lessonStatus(course, units, p, lesson.id) === 'open')
+      .map((lesson) => ({ id: lesson.id, skipped: p.skippedStages.includes(stageOf(course, unit.id).id) })),
+  );
+  return (open.find((lesson) => !lesson.skipped) ?? open[0])?.id ?? null;
 }
 
 /**
@@ -76,16 +90,38 @@ export function completeLesson(
     if (ordered.filter((u) => stage.unitIds.includes(u.id)).every((u) => isUnitDone(u, progress))) {
       events.push({ type: 'stageCompleted', stage: stage.id, day });
     }
-    if (ordered.every((u) => isUnitDone(u, progress))) events.push({ type: 'courseCompleted', day });
+    if (finishesCourse(course, ordered, p, progress)) events.push({ type: 'courseCompleted', day });
   }
   return { progress, events, repeated: false };
+}
+
+/** Da una etapa por sabida sin hacer sus lecciones. Con una ya saltada devuelve el mismo avance, sin eventos. */
+export function skipStage(
+  course: Course,
+  units: Unit[],
+  p: CourseProgress,
+  stage: number,
+  day: string,
+): { progress: CourseProgress; events: ProgressEvent[] } {
+  if (p.skippedStages.includes(stage)) return { progress: p, events: [] };
+  const progress = { ...p, skippedStages: [...p.skippedStages, stage] };
+  const events: ProgressEvent[] = [{ type: 'stageSkipped', stage, day }];
+  if (finishesCourse(course, orderedUnits(course, units), p, progress)) events.push({ type: 'courseCompleted', day });
+  return { progress, events };
+}
+
+/** Si con este cambio se pasa de faltar algo a tener cada unidad completa o en una etapa saltada. */
+function finishesCourse(course: Course, ordered: Unit[], before: CourseProgress, after: CourseProgress): boolean {
+  const finished = (p: CourseProgress) =>
+    ordered.every((unit) => isUnitDone(unit, p) || p.skippedStages.includes(stageOf(course, unit.id).id));
+  return !finished(before) && finished(after);
 }
 
 function isDone(p: CourseProgress, lessonId: string): boolean {
   return Object.hasOwn(p.lessons, lessonId);
 }
 
-function isUnitDone(unit: Unit, p: CourseProgress): boolean {
+export function isUnitDone(unit: Unit, p: CourseProgress): boolean {
   return unit.lessons.every((lesson) => isDone(p, lesson.id));
 }
 

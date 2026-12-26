@@ -241,3 +241,13 @@ test('lo apartado no se adopta encima de una versión más nueva', async () => {
   expect(await a.adoptSetAside()).toBeNull();
   expect(await getRaw('state')).toEqual(newer);
 });
+
+test('una etapa saltada es avance: lo apartado no la reemplaza', async () => {
+  const good = firstLesson(),
+    current = { ...initialState(), progress: { lessons: {}, skippedStages: [1] } };
+  await putRaw('state-corrupt', good);
+  await putRaw('state', current);
+  const store = await openStore();
+  expect(await store.load()).toEqual(current);
+  expect(store.setAside).toEqual(good);
+});

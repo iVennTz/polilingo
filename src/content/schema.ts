@@ -1,4 +1,6 @@
 import { z } from 'zod';
+import type { HouseMap, HousePlan } from '../house/schema';
+import type { CatalogItem } from '../house/shop';
 
 export type Pos = 'noun' | 'verb' | 'adj' | 'adv' | 'expr' | 'other';
 // noteId, en Word y en Phrase: la nota de gramática que esa palabra o frase ilustra
@@ -9,6 +11,18 @@ export interface Word {
   pos: Pos;
   gender?: 'm' | 'f';
   noteId?: string;
+  /** Otras formas de esta palabra que usa el curso. */
+  forms?: string[];
+}
+/** La frase entera mal dicha, y por qué está mal. */
+export interface Trap {
+  it: string;
+  noteEs: string;
+}
+/** Una variante mecánica que en esta frase queda mal, y por qué. */
+export interface NoVariant {
+  text: string;
+  reason: string;
 }
 export interface Phrase {
   id: string;
@@ -19,6 +33,8 @@ export interface Phrase {
   wordIds: string[];
   register: 'tu' | 'lei' | 'neutral';
   noteId?: string;
+  traps?: Trap[];
+  noVariants?: NoVariant[];
 }
 export interface DialogueLine {
   speaker: string;
@@ -63,6 +79,8 @@ export interface Unit {
   dialogue: Dialogue;
   notes: GrammarNote[];
   lessons: LessonPlan[];
+  /** Formas que estrena esta unidad de palabras de otra: `{ 'u06-w12': ['prende'] }`. */
+  newForms?: Record<string, string[]>;
 }
 export interface Stage {
   id: number;
@@ -72,9 +90,18 @@ export interface Stage {
 export interface Course {
   stages: Stage[];
 }
-export interface Content {
+/** El curso sin la casa: lo que leen y revisan los comandos de contenido. */
+export interface CourseContent {
   course: Course;
   units: Unit[];
+}
+export interface HouseData {
+  plan: HousePlan;
+  map: HouseMap;
+  catalog: CatalogItem[];
+}
+export interface Content extends CourseContent {
+  house: HouseData;
 }
 
 // Aquí se revisa la forma de una unidad y del curso. Que lo referenciado exista, los tamaños y las reglas
@@ -98,6 +125,7 @@ const wordSchema = z.strictObject({
   pos: z.enum(['noun', 'verb', 'adj', 'adv', 'expr', 'other']),
   gender: z.enum(['m', 'f']).optional(),
   noteId: noteIdSchema.optional(),
+  forms: z.array(text).optional(),
 });
 
 const phraseSchema = z.strictObject({
@@ -110,6 +138,8 @@ const phraseSchema = z.strictObject({
   wordIds: z.array(wordIdSchema),
   register: z.enum(['tu', 'lei', 'neutral']),
   noteId: noteIdSchema.optional(),
+  traps: z.array(z.strictObject({ it: text, noteEs: text })).optional(),
+  noVariants: z.array(z.strictObject({ text, reason: text })).optional(),
 });
 
 const questionSchema = z
@@ -160,6 +190,8 @@ const unitSchema: z.ZodType<Unit> = z
     dialogue: dialogueSchema,
     notes: z.array(noteSchema),
     lessons: z.array(lessonSchema),
+    // Las claves son palabras de otra unidad: no llevan el prefijo propio.
+    newForms: z.record(wordIdSchema, z.array(text)).optional(),
   })
   .superRefine((unit, ctx) => {
     // Los identificadores que define la unidad, y el noteId de sus palabras y frases, llevan su prefijo.

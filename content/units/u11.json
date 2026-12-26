@@ -1,0 +1,1306 @@
+{
+  "id": "u11",
+  "stage": 3,
+  "order": 11,
+  "titleEs": "La rutina diaria",
+  "titleIt": "La mia giornata",
+  "situationEs": "Cuentas cómo es un día tuyo.",
+  "words": [
+    {
+      "id": "u11-w01",
+      "it": "mi sveglio",
+      "es": "me despierto",
+      "pos": "expr",
+      "noteId": "u11-n1",
+      "forms": ["ti svegli"]
+    },
+    {
+      "id": "u11-w02",
+      "it": "mi alzo",
+      "es": "me levanto",
+      "pos": "expr",
+      "noteId": "u11-n1",
+      "forms": ["ti alzi"]
+    },
+    {
+      "id": "u11-w03",
+      "it": "mi lavo",
+      "es": "me lavo",
+      "pos": "expr",
+      "noteId": "u11-n1"
+    },
+    {
+      "id": "u11-w04",
+      "it": "mi vesto",
+      "es": "me visto",
+      "pos": "expr",
+      "noteId": "u11-n1"
+    },
+    {
+      "id": "u11-w05",
+      "it": "presto",
+      "es": "temprano, pronto",
+      "pos": "adv"
+    },
+    {
+      "id": "u11-w06",
+      "it": "tardi",
+      "es": "tarde (no temprano)",
+      "pos": "adv"
+    },
+    {
+      "id": "u11-w07",
+      "it": "doccia",
+      "es": "ducha",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u11-w08",
+      "it": "asciugamano",
+      "es": "toalla",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u11-w09",
+      "it": "spazzolino",
+      "es": "cepillo de dientes",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u11-w10",
+      "it": "sveglia",
+      "es": "despertador",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u11-w11",
+      "it": "fare",
+      "es": "hacer",
+      "pos": "verb",
+      "forms": ["faccio", "fai", "facciamo"]
+    },
+    {
+      "id": "u11-w12",
+      "it": "uscire",
+      "es": "salir",
+      "pos": "verb",
+      "forms": ["esco", "esci"]
+    },
+    {
+      "id": "u11-w13",
+      "it": "lavorare",
+      "es": "trabajar",
+      "pos": "verb",
+      "forms": ["lavori"]
+    },
+    {
+      "id": "u11-w14",
+      "it": "cucinare",
+      "es": "cocinar",
+      "pos": "verb",
+      "forms": ["cucino"]
+    },
+    {
+      "id": "u11-w15",
+      "it": "pranzo",
+      "es": "almuerzo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u11-w16",
+      "it": "cena",
+      "es": "cena, comida (de la noche)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u11-w17",
+      "it": "pulizie",
+      "es": "aseo (de la casa)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u11-w18",
+      "it": "lavatrice",
+      "es": "lavadora",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u11-w19",
+      "it": "stirare",
+      "es": "planchar",
+      "pos": "verb"
+    },
+    {
+      "id": "u11-w20",
+      "it": "giornata",
+      "es": "día (todo lo que dura)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u11-w21",
+      "it": "spesso",
+      "es": "a menudo, seguido",
+      "pos": "adv",
+      "noteId": "u11-n2"
+    },
+    {
+      "id": "u11-w22",
+      "it": "a volte",
+      "es": "a veces",
+      "pos": "expr",
+      "noteId": "u11-n2"
+    },
+    {
+      "id": "u11-w23",
+      "it": "mai",
+      "es": "nunca",
+      "pos": "adv",
+      "noteId": "u11-n2"
+    },
+    {
+      "id": "u11-w24",
+      "it": "quasi",
+      "es": "casi",
+      "pos": "adv",
+      "noteId": "u11-n2"
+    },
+    {
+      "id": "u11-w25",
+      "it": "tutti i giorni",
+      "es": "todos los días",
+      "pos": "expr",
+      "noteId": "u11-n2"
+    },
+    {
+      "id": "u11-w26",
+      "it": "leggere",
+      "es": "leer",
+      "pos": "verb",
+      "forms": ["leggo", "leggi"]
+    },
+    {
+      "id": "u11-w27",
+      "it": "ascoltare",
+      "es": "escuchar",
+      "pos": "verb",
+      "forms": ["ascolto"]
+    },
+    {
+      "id": "u11-w28",
+      "it": "guardare",
+      "es": "mirar",
+      "pos": "verb",
+      "forms": ["guardo"]
+    },
+    {
+      "id": "u11-w29",
+      "it": "dormire",
+      "es": "dormir",
+      "pos": "verb",
+      "forms": ["dormo"]
+    },
+    {
+      "id": "u11-w30",
+      "it": "mi riposo",
+      "es": "yo descanso",
+      "pos": "expr",
+      "noteId": "u11-n1"
+    },
+    {
+      "id": "u11-w31",
+      "it": "stanco",
+      "es": "cansado",
+      "pos": "adj",
+      "forms": ["stanca"]
+    },
+    {
+      "id": "u11-w32",
+      "it": "ho sonno",
+      "es": "tengo sueño",
+      "pos": "expr"
+    },
+    {
+      "id": "u11-w33",
+      "it": "mi addormento",
+      "es": "me duermo",
+      "pos": "expr",
+      "noteId": "u11-n1"
+    },
+    {
+      "id": "u11-w34",
+      "it": "mi preparo",
+      "es": "me arreglo, me preparo",
+      "pos": "expr",
+      "noteId": "u11-n1"
+    },
+    {
+      "id": "u11-w35",
+      "it": "lavoro",
+      "es": "trabajo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u11-w36",
+      "it": "pausa",
+      "es": "pausa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u11-w37",
+      "it": "abitudine",
+      "es": "costumbre, hábito",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u11-w38",
+      "it": "passeggiata",
+      "es": "caminata, paseo (a pie)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u11-w39",
+      "it": "libro",
+      "es": "libro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u11-w40",
+      "it": "vita",
+      "es": "vida",
+      "pos": "noun",
+      "gender": "f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u11-p01",
+      "it": "Mi sveglio presto, ma mi alzo tardi.",
+      "es": "Me despierto temprano, pero me levanto tarde.",
+      "acceptsIt": [
+        "Io mi sveglio presto, ma mi alzo tardi.",
+        "Io mi sveglio presto, però mi alzo tardi.",
+        "Mi sveglio presto, però mi alzo tardi."
+      ],
+      "acceptsEs": ["Yo me despierto temprano, pero me levanto tarde."],
+      "wordIds": ["u11-w01", "u11-w02", "u11-w05", "u11-w06"],
+      "register": "neutral",
+      "noteId": "u11-n1",
+      "traps": [
+        {
+          "it": "Mi sveglio presto, ma alzo tardi.",
+          "noteEs": "«Levantarse» también es reflexivo en italiano: mi alzo."
+        }
+      ]
+    },
+    {
+      "id": "u11-p02",
+      "it": "Ti alzi tardi la domenica?",
+      "es": "¿Te levantas tarde los domingos?",
+      "acceptsIt": [
+        "Tu ti alzi tardi la domenica?",
+        "Tu ti alzi tardi di domenica?",
+        "Ti alzi tardi di domenica?",
+        "Tu la domenica ti alzi tardi?",
+        "Tu di domenica ti alzi tardi?",
+        "La domenica ti alzi tardi?",
+        "Di domenica ti alzi tardi?",
+        "La domenica tu ti alzi tardi?"
+      ],
+      "acceptsEs": [
+        "¿Tú te levantas tarde los domingos?",
+        "¿Tú los domingos te levantas tarde?",
+        "¿Los domingos te levantas tarde?",
+        "¿Los domingos tú te levantas tarde?",
+        "¿Te levantas tú tarde los domingos?"
+      ],
+      "wordIds": ["u03-w37", "u11-w02", "u11-w06"],
+      "register": "tu",
+      "noteId": "u11-n1",
+      "traps": [
+        {
+          "it": "Te alzi tardi la domenica?",
+          "noteEs": "Con tu, el pronombre reflexivo es ti: ti alzi."
+        }
+      ]
+    },
+    {
+      "id": "u11-p03",
+      "it": "Di mattina mi lavo con l'acqua fredda.",
+      "es": "En la mañana me lavo con agua fría.",
+      "acceptsIt": [
+        "Io di mattina mi lavo con l'acqua fredda.",
+        "Io di mattina mi lavo con acqua fredda.",
+        "Io la mattina mi lavo con l'acqua fredda.",
+        "Io la mattina mi lavo con acqua fredda.",
+        "Io al mattino mi lavo con l'acqua fredda.",
+        "Io al mattino mi lavo con acqua fredda.",
+        "Di mattina mi lavo con acqua fredda.",
+        "La mattina mi lavo con l'acqua fredda.",
+        "La mattina mi lavo con acqua fredda.",
+        "Al mattino mi lavo con l'acqua fredda.",
+        "Al mattino mi lavo con acqua fredda.",
+        "Io mi lavo con l'acqua fredda di mattina.",
+        "Io mi lavo con l'acqua fredda la mattina.",
+        "Io mi lavo con acqua fredda di mattina.",
+        "Io mi lavo con acqua fredda la mattina.",
+        "Mi lavo con l'acqua fredda di mattina.",
+        "Mi lavo con l'acqua fredda la mattina.",
+        "Mi lavo con acqua fredda di mattina.",
+        "Mi lavo con acqua fredda la mattina.",
+        "Di mattina io mi lavo con l'acqua fredda.",
+        "La mattina io mi lavo con l'acqua fredda."
+      ],
+      "acceptsEs": [
+        "Yo en la mañana me lavo con agua fría.",
+        "Yo por la mañana me lavo con agua fría.",
+        "Yo en las mañanas me lavo con agua fría.",
+        "Yo por las mañanas me lavo con agua fría.",
+        "Por la mañana me lavo con agua fría.",
+        "En las mañanas me lavo con agua fría.",
+        "Por las mañanas me lavo con agua fría.",
+        "Yo me lavo con agua fría en la mañana.",
+        "Yo me lavo con agua fría por la mañana.",
+        "Me lavo con agua fría en la mañana.",
+        "Me lavo con agua fría por la mañana.",
+        "En la mañana yo me lavo con agua fría.",
+        "Por la mañana yo me lavo con agua fría."
+      ],
+      "wordIds": ["u03-w25", "u04-w06", "u04-w20", "u11-w03"],
+      "register": "neutral",
+      "noteId": "u11-n1",
+      "traps": [
+        {
+          "it": "In la mattina mi lavo con l'acqua fredda.",
+          "noteEs": "Lo que haces cada mañana se dice con di mattina o la mattina, sin in."
+        }
+      ]
+    },
+    {
+      "id": "u11-p04",
+      "it": "Dopo la doccia mi vesto.",
+      "es": "Después de la ducha me visto.",
+      "acceptsIt": [
+        "Io dopo la doccia mi vesto.",
+        "Dopo la doccia io mi vesto.",
+        "Io mi vesto dopo la doccia.",
+        "Mi vesto dopo la doccia."
+      ],
+      "acceptsEs": [
+        "Yo después de la ducha me visto.",
+        "Yo después de ducharme me visto.",
+        "Después de ducharme me visto.",
+        "Después de la ducha yo me visto.",
+        "Después de ducharme yo me visto.",
+        "Yo me visto después de la ducha.",
+        "Yo me visto después de ducharme.",
+        "Me visto después de la ducha.",
+        "Me visto después de ducharme."
+      ],
+      "wordIds": ["u03-w40", "u11-w04", "u11-w07"],
+      "register": "neutral",
+      "noteId": "u11-n1",
+      "traps": [
+        {
+          "it": "Dopo della doccia mi vesto.",
+          "noteEs": "Ante un sustantivo, dopo va sin «de»: dopo la doccia."
+        }
+      ]
+    },
+    {
+      "id": "u11-p05",
+      "it": "Ecco lo spazzolino e l'asciugamano.",
+      "es": "Aquí tienes el cepillo de dientes y la toalla.",
+      "acceptsIt": ["Ecco l'asciugamano e lo spazzolino.", "Ecco lo spazzolino da denti e l'asciugamano."],
+      "acceptsEs": [
+        "Aquí tienes la toalla y el cepillo de dientes.",
+        "Aquí tiene el cepillo de dientes y la toalla.",
+        "Aquí tiene la toalla y el cepillo de dientes.",
+        "Aquí está el cepillo de dientes y la toalla.",
+        "Aquí está la toalla y el cepillo de dientes.",
+        "Aquí están el cepillo de dientes y la toalla.",
+        "Aquí están la toalla y el cepillo de dientes.",
+        "Acá tienes el cepillo de dientes y la toalla.",
+        "Acá tienes la toalla y el cepillo de dientes.",
+        "Acá tiene el cepillo de dientes y la toalla.",
+        "Acá tiene la toalla y el cepillo de dientes.",
+        "Acá está el cepillo de dientes y la toalla.",
+        "Acá está la toalla y el cepillo de dientes.",
+        "Acá están el cepillo de dientes y la toalla.",
+        "Acá están la toalla y el cepillo de dientes."
+      ],
+      "wordIds": ["u02-w17", "u11-w08", "u11-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ecco il spazzolino e l'asciugamano.",
+          "noteEs": "Ante un masculino con s más otra consonante, el artículo es lo: lo spazzolino."
+        }
+      ]
+    },
+    {
+      "id": "u11-p06",
+      "it": "Metto la sveglia alle otto.",
+      "es": "Pongo el despertador a las ocho.",
+      "acceptsIt": [
+        "Io metto la sveglia alle otto.",
+        "Io metto la sveglia alle 8.",
+        "Io metto la sveglia per le otto.",
+        "Io metto la sveglia per le 8.",
+        "Io punto la sveglia alle otto.",
+        "Io punto la sveglia alle 8.",
+        "Io punto la sveglia per le otto.",
+        "Io punto la sveglia per le 8.",
+        "Metto la sveglia alle 8.",
+        "Metto la sveglia per le otto.",
+        "Metto la sveglia per le 8.",
+        "Punto la sveglia alle otto.",
+        "Punto la sveglia alle 8.",
+        "Punto la sveglia per le otto.",
+        "Punto la sveglia per le 8."
+      ],
+      "acceptsEs": [
+        "Yo pongo el despertador a las ocho.",
+        "Yo pongo el despertador a las 8.",
+        "Yo pongo el despertador para las ocho.",
+        "Yo pongo el despertador para las 8.",
+        "Yo pongo la alarma a las ocho.",
+        "Yo pongo la alarma a las 8.",
+        "Yo pongo la alarma para las ocho.",
+        "Yo pongo la alarma para las 8.",
+        "Pongo el despertador a las 8.",
+        "Pongo el despertador para las ocho.",
+        "Pongo el despertador para las 8.",
+        "Pongo la alarma a las ocho.",
+        "Pongo la alarma a las 8.",
+        "Pongo la alarma para las ocho.",
+        "Pongo la alarma para las 8."
+      ],
+      "wordIds": ["u03-w09", "u07-w08", "u11-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Metto la sveglia a le otto.",
+          "noteEs": "En italiano, a + le se junta: alle."
+        }
+      ]
+    },
+    {
+      "id": "u11-p07",
+      "it": "Oggi faccio le pulizie.",
+      "es": "Hoy hago el aseo.",
+      "acceptsIt": [
+        "Io oggi faccio le pulizie di casa.",
+        "Io oggi faccio le pulizie.",
+        "Oggi faccio le pulizie di casa.",
+        "Oggi io faccio le pulizie.",
+        "Io faccio le pulizie oggi.",
+        "Faccio le pulizie oggi."
+      ],
+      "acceptsEs": [
+        "Yo hoy hago el aseo.",
+        "Yo hoy hago la limpieza.",
+        "Yo hoy limpio la casa.",
+        "Hoy hago la limpieza.",
+        "Hoy limpio la casa.",
+        "Hoy yo hago el aseo.",
+        "Yo hago el aseo hoy.",
+        "Hago el aseo hoy."
+      ],
+      "wordIds": ["u03-w20", "u11-w11", "u11-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Oggi faccio le pulicie.",
+          "noteEs": "Pulizie se escribe con z."
+        }
+      ]
+    },
+    {
+      "id": "u11-p08",
+      "it": "A che ora esci di casa?",
+      "es": "¿A qué hora sales de la casa?",
+      "acceptsIt": ["A che ora esci tu di casa?", "Tu a che ora esci di casa?", "A che ora esci da casa?"],
+      "acceptsEs": [
+        "¿A qué hora sales de tu casa?",
+        "¿A qué hora sales de casa?",
+        "¿A qué hora sales tú de la casa?",
+        "¿Tú a qué hora sales de la casa?",
+        "¿Tú a qué hora sales de casa?"
+      ],
+      "wordIds": ["u03-w18", "u05-w01", "u11-w12"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "A che ora esci della casa?",
+          "noteEs": "«Salir de la casa», cuando es la propia, se dice uscire di casa, sin artículo."
+        }
+      ]
+    },
+    {
+      "id": "u11-p09",
+      "it": "Lavori anche il sabato?",
+      "es": "¿Trabajas también los sábados?",
+      "acceptsIt": [
+        "Tu lavori anche il sabato?",
+        "Tu lavori anche di sabato?",
+        "Lavori anche di sabato?",
+        "Tu anche il sabato lavori?",
+        "Tu anche di sabato lavori?",
+        "Anche il sabato lavori?",
+        "Anche di sabato lavori?"
+      ],
+      "acceptsEs": [
+        "¿Tú trabajas también los sábados?",
+        "¿Tú también trabajas los sábados?",
+        "¿También trabajas los sábados?",
+        "¿Tú trabajas los sábados también?",
+        "¿Trabajas los sábados también?",
+        "¿También los sábados trabajas?"
+      ],
+      "wordIds": ["u02-w11", "u03-w36", "u11-w13"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Lavori anche i sabato?",
+          "noteEs": "El sábado de cada semana va en singular: il sabato."
+        }
+      ]
+    },
+    {
+      "id": "u11-p10",
+      "it": "Io cucino il pranzo e tu la cena.",
+      "es": "Yo cocino el almuerzo y tú la cena.",
+      "acceptsIt": [
+        "Io preparo il pranzo e tu la cena.",
+        "Io faccio il pranzo e tu la cena.",
+        "Cucino io il pranzo e tu la cena.",
+        "Io cucino il pranzo e tu cucini la cena.",
+        "Cucino il pranzo e tu la cena.",
+        "Preparo il pranzo e tu la cena.",
+        "Faccio il pranzo e tu la cena.",
+        "Cucino il pranzo e tu cucini la cena."
+      ],
+      "acceptsEs": [
+        "Yo cocino el almuerzo y tú la comida.",
+        "Yo preparo el almuerzo y tú la cena.",
+        "Yo preparo el almuerzo y tú la comida.",
+        "Yo hago el almuerzo y tú la cena.",
+        "Yo hago el almuerzo y tú la comida.",
+        "Yo cocino el almuerzo y tú cocinas la cena.",
+        "Cocino yo el almuerzo y tú la cena.",
+        "Cocino el almuerzo y tú la cena.",
+        "Cocino el almuerzo y tú la comida.",
+        "Preparo el almuerzo y tú la cena.",
+        "Preparo el almuerzo y tú la comida.",
+        "Hago el almuerzo y tú la cena.",
+        "Hago el almuerzo y tú la comida.",
+        "Cocino el almuerzo y tú cocinas la cena."
+      ],
+      "wordIds": ["u01-w19", "u11-w14", "u11-w15", "u11-w16"],
+      "register": "tu"
+    },
+    {
+      "id": "u11-p11",
+      "it": "Fare la lavatrice va bene, ma stirare no!",
+      "es": "Poner la lavadora está bien, ¡pero planchar no!",
+      "acceptsIt": ["Fare la lavatrice va bene, però stirare no!", "Fare la lavatrice sì, ma stirare no!"],
+      "acceptsEs": [
+        "Echar a andar la lavadora está bien, ¡pero planchar no!",
+        "Lavar ropa está bien, ¡pero planchar no!",
+        "Poner la lavadora sí, ¡pero planchar no!"
+      ],
+      "wordIds": ["u01-w15", "u04-w12", "u04-w36", "u09-w01", "u11-w11", "u11-w18", "u11-w19"],
+      "register": "neutral"
+    },
+    {
+      "id": "u11-p12",
+      "it": "Una giornata intera senza cucinare, che bello!",
+      "es": "Un día entero sin cocinar, ¡qué bueno!",
+      "acceptsIt": [
+        "Un'intera giornata senza cucinare, che bello!",
+        "Un giorno intero senza cucinare, che bello!",
+        "Tutta una giornata senza cucinare, che bello!"
+      ],
+      "acceptsEs": [
+        "Un día entero sin cocinar, ¡qué rico!",
+        "Un día entero sin cocinar, ¡qué lindo!",
+        "Un día entero sin cocinar, ¡qué bien!",
+        "Un día completo sin cocinar, ¡qué bueno!",
+        "Un día completo sin cocinar, ¡qué rico!",
+        "Un día completo sin cocinar, ¡qué lindo!",
+        "Un día completo sin cocinar, ¡qué bien!",
+        "Todo un día sin cocinar, ¡qué bueno!"
+      ],
+      "wordIds": ["u02-w07", "u04-w14", "u08-w35", "u11-w14", "u11-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Un giornata intera senza cucinare, che bello!",
+          "noteEs": "Giornata es femenino: una giornata."
+        }
+      ]
+    },
+    {
+      "id": "u11-p13",
+      "it": "Non esco mai di sera.",
+      "es": "Nunca salgo de noche.",
+      "acceptsIt": [
+        "Io non esco mai di sera.",
+        "Io non esco mai la sera.",
+        "Io non esco mai di notte.",
+        "Non esco mai la sera.",
+        "Non esco mai di notte.",
+        "Io di sera non esco mai.",
+        "Io la sera non esco mai.",
+        "Io di notte non esco mai.",
+        "Di sera non esco mai.",
+        "La sera non esco mai.",
+        "Di notte non esco mai.",
+        "Di sera io non esco mai.",
+        "Di notte io non esco mai."
+      ],
+      "acceptsEs": [
+        "Yo nunca salgo de noche.",
+        "Yo nunca salgo en la noche.",
+        "Yo nunca salgo por la noche.",
+        "Yo nunca salgo en las noches.",
+        "Nunca salgo en la noche.",
+        "Nunca salgo por la noche.",
+        "Nunca salgo en las noches.",
+        "Yo no salgo nunca de noche.",
+        "Yo no salgo nunca en la noche.",
+        "No salgo nunca de noche.",
+        "No salgo nunca en la noche.",
+        "Yo de noche nunca salgo.",
+        "Yo en la noche nunca salgo.",
+        "De noche nunca salgo.",
+        "En la noche nunca salgo.",
+        "De noche yo nunca salgo."
+      ],
+      "wordIds": ["u01-w36", "u03-w27", "u11-w12", "u11-w23"],
+      "register": "neutral",
+      "noteId": "u11-n2",
+      "traps": [
+        {
+          "it": "Mai esco di sera.",
+          "noteEs": "Normalmente «nunca» es non + verbo + mai: non esco mai."
+        }
+      ]
+    },
+    {
+      "id": "u11-p14",
+      "it": "A volte mi riposo dopo pranzo.",
+      "es": "A veces descanso después de almuerzo.",
+      "acceptsIt": [
+        "Io a volte mi riposo dopo pranzo.",
+        "Io a volte mi riposo dopo il pranzo.",
+        "Io qualche volta mi riposo dopo pranzo.",
+        "Io qualche volta mi riposo dopo il pranzo.",
+        "A volte mi riposo dopo il pranzo.",
+        "Qualche volta mi riposo dopo pranzo.",
+        "Qualche volta mi riposo dopo il pranzo.",
+        "A volte io mi riposo dopo pranzo.",
+        "Io dopo pranzo a volte mi riposo.",
+        "Dopo pranzo a volte mi riposo.",
+        "Io a volte, dopo pranzo, mi riposo.",
+        "A volte, dopo pranzo, mi riposo."
+      ],
+      "acceptsEs": [
+        "Yo a veces descanso después de almuerzo.",
+        "Yo a veces descanso después del almuerzo.",
+        "Yo a veces descanso después de almorzar.",
+        "A veces descanso después del almuerzo.",
+        "A veces descanso después de almorzar.",
+        "A veces yo descanso después de almuerzo.",
+        "Yo después de almuerzo a veces descanso.",
+        "Yo después de almorzar a veces descanso.",
+        "Después de almuerzo a veces descanso.",
+        "Después de almorzar a veces descanso."
+      ],
+      "wordIds": ["u03-w40", "u11-w15", "u11-w22", "u11-w30"],
+      "register": "neutral",
+      "noteId": "u11-n2",
+      "traps": [
+        {
+          "it": "A volta mi riposo dopo pranzo.",
+          "noteEs": "«A veces» va en plural: a volte."
+        }
+      ]
+    },
+    {
+      "id": "u11-p15",
+      "it": "Leggi spesso prima di dormire?",
+      "es": "¿Lees a menudo antes de dormir?",
+      "acceptsIt": [
+        "Tu leggi spesso prima di dormire?",
+        "Tu prima di dormire leggi spesso?",
+        "Prima di dormire leggi spesso?",
+        "Prima di dormire tu leggi spesso?"
+      ],
+      "acceptsEs": [
+        "¿Tú lees a menudo antes de dormir?",
+        "¿Tú lees seguido antes de dormir?",
+        "¿Tú lees con frecuencia antes de dormir?",
+        "¿Lees seguido antes de dormir?",
+        "¿Lees con frecuencia antes de dormir?",
+        "¿Tú sueles leer antes de dormir?",
+        "¿Sueles leer antes de dormir?",
+        "¿Antes de dormir tú lees a menudo?",
+        "¿Antes de dormir tú lees seguido?",
+        "¿Antes de dormir lees a menudo?",
+        "¿Antes de dormir lees seguido?"
+      ],
+      "wordIds": ["u03-w39", "u11-w21", "u11-w26", "u11-w29"],
+      "register": "tu",
+      "noteId": "u11-n2",
+      "traps": [
+        {
+          "it": "Leggi spesso prima dormire?",
+          "noteEs": "Falta la preposición di ante el infinitivo: di dormire."
+        }
+      ]
+    },
+    {
+      "id": "u11-p16",
+      "it": "Ascolto l'italiano tutti i giorni.",
+      "es": "Escucho italiano todos los días.",
+      "acceptsIt": [
+        "Io ascolto l'italiano tutti i giorni.",
+        "Io ascolto l'italiano ogni giorno.",
+        "Io ascolto italiano tutti i giorni.",
+        "Io ascolto italiano ogni giorno.",
+        "Ascolto l'italiano ogni giorno.",
+        "Ascolto italiano tutti i giorni.",
+        "Ascolto italiano ogni giorno.",
+        "Io tutti i giorni ascolto l'italiano.",
+        "Io ogni giorno ascolto l'italiano.",
+        "Tutti i giorni ascolto l'italiano.",
+        "Ogni giorno ascolto l'italiano.",
+        "Tutti i giorni io ascolto l'italiano."
+      ],
+      "acceptsEs": [
+        "Yo escucho italiano todos los días.",
+        "Yo escucho italiano cada día.",
+        "Escucho italiano cada día.",
+        "Yo todos los días escucho italiano.",
+        "Yo cada día escucho italiano.",
+        "Todos los días escucho italiano.",
+        "Cada día escucho italiano.",
+        "Todos los días yo escucho italiano.",
+        "Escucho el italiano todos los días."
+      ],
+      "wordIds": ["u01-w35", "u02-w33", "u11-w25", "u11-w27"],
+      "register": "neutral",
+      "noteId": "u11-n2",
+      "traps": [
+        {
+          "it": "Ascolto l'italiano tutti giorni.",
+          "noteEs": "Entre tutti y el sustantivo va el artículo: tutti i giorni."
+        }
+      ]
+    },
+    {
+      "id": "u11-p17",
+      "it": "Guardo spesso la piazza dalla finestra.",
+      "es": "Miro seguido la plaza por la ventana.",
+      "acceptsIt": [
+        "Io guardo spesso la piazza dalla finestra.",
+        "Io spesso guardo la piazza dalla finestra.",
+        "Spesso guardo la piazza dalla finestra.",
+        "Io dalla finestra guardo spesso la piazza.",
+        "Dalla finestra guardo spesso la piazza."
+      ],
+      "acceptsEs": [
+        "Yo miro seguido la plaza por la ventana.",
+        "Yo miro seguido la plaza desde la ventana.",
+        "Yo miro a menudo la plaza por la ventana.",
+        "Yo miro a menudo la plaza desde la ventana.",
+        "Miro seguido la plaza desde la ventana.",
+        "Miro a menudo la plaza por la ventana.",
+        "Miro a menudo la plaza desde la ventana.",
+        "Yo seguido miro la plaza por la ventana.",
+        "Yo seguido miro la plaza desde la ventana.",
+        "Yo a menudo miro la plaza por la ventana.",
+        "Yo a menudo miro la plaza desde la ventana.",
+        "Seguido miro la plaza por la ventana.",
+        "Seguido miro la plaza desde la ventana.",
+        "A menudo miro la plaza por la ventana.",
+        "A menudo miro la plaza desde la ventana.",
+        "Por la ventana miro seguido la plaza.",
+        "Desde la ventana miro seguido la plaza."
+      ],
+      "wordIds": ["u05-w12", "u09-w23", "u11-w21", "u11-w28"],
+      "register": "neutral",
+      "noteId": "u11-n2",
+      "traps": [
+        {
+          "it": "Guardo spesso la piazza da la finestra.",
+          "noteEs": "En italiano, da + la se junta: dalla."
+        }
+      ]
+    },
+    {
+      "id": "u11-p18",
+      "it": "Di notte dormo quasi sempre bene.",
+      "es": "De noche duermo casi siempre bien.",
+      "acceptsIt": [
+        "Io di notte dormo quasi sempre bene.",
+        "Io la notte dormo quasi sempre bene.",
+        "La notte dormo quasi sempre bene.",
+        "Io dormo quasi sempre bene di notte.",
+        "Io dormo quasi sempre bene la notte.",
+        "Dormo quasi sempre bene di notte.",
+        "Dormo quasi sempre bene la notte.",
+        "Di notte io dormo quasi sempre bene.",
+        "Di notte quasi sempre dormo bene."
+      ],
+      "acceptsEs": [
+        "Yo de noche duermo casi siempre bien.",
+        "Yo en la noche duermo casi siempre bien.",
+        "Yo por la noche duermo casi siempre bien.",
+        "En la noche duermo casi siempre bien.",
+        "Por la noche duermo casi siempre bien.",
+        "Yo de noche casi siempre duermo bien.",
+        "Yo en la noche casi siempre duermo bien.",
+        "Yo por la noche casi siempre duermo bien.",
+        "De noche casi siempre duermo bien.",
+        "En la noche casi siempre duermo bien.",
+        "Por la noche casi siempre duermo bien.",
+        "Yo casi siempre duermo bien de noche.",
+        "Yo casi siempre duermo bien en la noche.",
+        "Casi siempre duermo bien de noche.",
+        "Casi siempre duermo bien en la noche.",
+        "De noche yo duermo casi siempre bien."
+      ],
+      "wordIds": ["u01-w15", "u02-w38", "u03-w28", "u11-w24", "u11-w29"],
+      "register": "neutral",
+      "noteId": "u11-n2",
+      "traps": [
+        {
+          "it": "In la notte dormo quasi sempre bene.",
+          "noteEs": "Para las horas de dormir, «en la noche» se dice di notte o la notte, sin in."
+        }
+      ]
+    },
+    {
+      "id": "u11-p19",
+      "it": "Sono stanca e ho sonno.",
+      "es": "Estoy cansada y tengo sueño.",
+      "acceptsIt": ["Io sono stanca e ho sonno.", "Io ho sonno e sono stanca.", "Ho sonno e sono stanca."],
+      "acceptsEs": [
+        "Yo estoy cansada y tengo sueño.",
+        "Yo tengo sueño y estoy cansada.",
+        "Tengo sueño y estoy cansada."
+      ],
+      "wordIds": ["u01-w27", "u02-w21", "u11-w31", "u11-w32"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Sto stanca e ho sonno.",
+          "noteEs": "«Estar cansada» se dice con essere: sono stanca."
+        }
+      ]
+    },
+    {
+      "id": "u11-p20",
+      "it": "Mi addormento quasi sempre con un libro.",
+      "es": "Me duermo casi siempre con un libro.",
+      "acceptsIt": [
+        "Io mi addormento quasi sempre con un libro.",
+        "Io quasi sempre mi addormento con un libro.",
+        "Quasi sempre mi addormento con un libro."
+      ],
+      "acceptsEs": [
+        "Yo me duermo casi siempre con un libro.",
+        "Yo me quedo dormida casi siempre con un libro.",
+        "Me quedo dormida casi siempre con un libro.",
+        "Yo casi siempre me duermo con un libro.",
+        "Yo casi siempre me quedo dormida con un libro.",
+        "Casi siempre me duermo con un libro.",
+        "Casi siempre me quedo dormida con un libro."
+      ],
+      "wordIds": ["u02-w38", "u11-w24", "u11-w33", "u11-w39"],
+      "register": "neutral",
+      "noteId": "u11-n1",
+      "traps": [
+        {
+          "it": "Me addormento quasi sempre con un libro.",
+          "noteEs": "Con io, el pronombre reflexivo es mi: mi addormento."
+        }
+      ]
+    },
+    {
+      "id": "u11-p21",
+      "it": "Mi preparo in dieci minuti.",
+      "es": "Me arreglo en diez minutos.",
+      "acceptsIt": [
+        "Io mi preparo in dieci minuti.",
+        "Io mi preparo in 10 minuti.",
+        "Mi preparo in 10 minuti.",
+        "Io in dieci minuti mi preparo.",
+        "Io in 10 minuti mi preparo.",
+        "In dieci minuti mi preparo.",
+        "In 10 minuti mi preparo."
+      ],
+      "acceptsEs": [
+        "Yo me arreglo en diez minutos.",
+        "Yo me arreglo en 10 minutos.",
+        "Yo me preparo en diez minutos.",
+        "Yo me preparo en 10 minutos.",
+        "Me arreglo en 10 minutos.",
+        "Me preparo en diez minutos.",
+        "Me preparo en 10 minutos.",
+        "Yo en diez minutos me arreglo.",
+        "Yo en diez minutos me preparo.",
+        "Yo en 10 minutos me arreglo.",
+        "Yo en 10 minutos me preparo.",
+        "En diez minutos me arreglo.",
+        "En diez minutos me preparo.",
+        "En 10 minutos me arreglo.",
+        "En 10 minutos me preparo."
+      ],
+      "wordIds": ["u03-w12", "u09-w20", "u11-w34"],
+      "register": "neutral",
+      "noteId": "u11-n1",
+      "traps": [
+        {
+          "it": "Preparo in dieci minuti.",
+          "noteEs": "«Arreglarse» es reflexivo: mi preparo."
+        }
+      ]
+    },
+    {
+      "id": "u11-p22",
+      "it": "Vado al lavoro a piedi.",
+      "es": "Voy al trabajo a pie.",
+      "acceptsIt": [
+        "Io vado al lavoro a piedi.",
+        "Io vado a piedi al lavoro.",
+        "Vado a piedi al lavoro.",
+        "Io vado a lavorare a piedi.",
+        "Vado a lavorare a piedi."
+      ],
+      "acceptsEs": [
+        "Yo voy al trabajo a pie.",
+        "Yo voy al trabajo caminando.",
+        "Yo me voy al trabajo a pie.",
+        "Yo me voy al trabajo caminando.",
+        "Voy al trabajo caminando.",
+        "Me voy al trabajo a pie.",
+        "Me voy al trabajo caminando.",
+        "Yo voy a pie al trabajo.",
+        "Yo voy caminando al trabajo.",
+        "Voy a pie al trabajo.",
+        "Voy caminando al trabajo.",
+        "Yo voy a trabajar a pie.",
+        "Yo voy a trabajar caminando.",
+        "Voy a trabajar a pie.",
+        "Voy a trabajar caminando."
+      ],
+      "wordIds": ["u09-w01", "u10-w06", "u11-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vado al lavoro a piede.",
+          "noteEs": "«A pie» va en plural: a piedi."
+        }
+      ]
+    },
+    {
+      "id": "u11-p23",
+      "it": "Facciamo una pausa alle undici?",
+      "es": "¿Hacemos una pausa a las once?",
+      "acceptsIt": [
+        "Facciamo una pausa alle 11?",
+        "Facciamo pausa alle undici?",
+        "Facciamo pausa alle 11?",
+        "Alle undici facciamo una pausa?",
+        "Alle 11 facciamo una pausa?"
+      ],
+      "acceptsEs": [
+        "¿Hacemos una pausa a las 11?",
+        "¿Hacemos un descanso a las once?",
+        "¿Hacemos un descanso a las 11?",
+        "¿Tomamos una pausa a las once?",
+        "¿Tomamos una pausa a las 11?",
+        "¿Tomamos un descanso a las once?",
+        "¿Tomamos un descanso a las 11?",
+        "¿A las once hacemos una pausa?",
+        "¿A las 11 hacemos una pausa?"
+      ],
+      "wordIds": ["u03-w13", "u11-w11", "u11-w36"],
+      "register": "neutral"
+    },
+    {
+      "id": "u11-p24",
+      "it": "Una passeggiata dopo cena è una bella abitudine.",
+      "es": "Una caminata después de la cena es una linda costumbre.",
+      "acceptsIt": [
+        "Una passeggiata dopo cena è una buona abitudine.",
+        "Fare una passeggiata dopo cena è una bella abitudine.",
+        "La passeggiata dopo cena è una bella abitudine.",
+        "Una passeggiata dopo la cena è una bella abitudine."
+      ],
+      "acceptsEs": [
+        "Una caminata después de la cena es una bonita costumbre.",
+        "Una caminata después de cenar es una linda costumbre.",
+        "Una caminata después de cenar es una bonita costumbre.",
+        "Una caminata después de comer es una linda costumbre.",
+        "Una caminata después de comer es una bonita costumbre.",
+        "Un paseo después de la cena es una linda costumbre.",
+        "Un paseo después de la cena es una bonita costumbre.",
+        "Un paseo después de cenar es una linda costumbre.",
+        "Un paseo después de cenar es una bonita costumbre.",
+        "Un paseo después de comer es una linda costumbre.",
+        "Un paseo después de comer es una bonita costumbre.",
+        "Una caminata después de la cena es un lindo hábito.",
+        "Una caminata después de la cena es un bonito hábito.",
+        "Una caminata después de la cena es una buena costumbre."
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u03-w40", "u11-w16", "u11-w37", "u11-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Una passegiata dopo cena è una bella abitudine.",
+          "noteEs": "Passeggiata lleva dos g."
+        }
+      ]
+    },
+    {
+      "id": "u11-p25",
+      "it": "Che bella vita!",
+      "es": "¡Qué linda vida!",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "¡Qué bonita vida!",
+        "¡Qué buena vida!",
+        "¡Qué vida más linda!",
+        "¡Qué vida más bonita!",
+        "¡Qué vida tan linda!",
+        "¡Qué vida tan bonita!"
+      ],
+      "wordIds": ["u02-w07", "u11-w40"],
+      "register": "neutral"
+    }
+  ],
+  "dialogue": {
+    "id": "u11-d",
+    "titleEs": "Un café entre amigas",
+    "lines": [
+      {
+        "speaker": "Marta",
+        "it": "Elena, hai sonno?",
+        "es": "Elena, ¿tienes sueño?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Un po'. Mi sveglio alle sette tutti i giorni.",
+        "es": "Un poco. Me despierto a las siete todos los días."
+      },
+      {
+        "speaker": "Marta",
+        "it": "Così presto? E cosa fai di mattina?",
+        "es": "¿Tan temprano? ¿Y qué haces en la mañana?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Faccio la doccia, mi vesto e vado a piedi al mercato. E tu?",
+        "es": "Me ducho, me visto y voy caminando al mercado. ¿Y tú?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Io mi alzo tardi! Lavoro di pomeriggio.",
+        "es": "¡Yo me levanto tarde! Trabajo en la tarde."
+      },
+      {
+        "speaker": "Elena",
+        "it": "E la sera? Esci spesso?",
+        "es": "¿Y en la noche? ¿Sales seguido?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Quasi mai. Leggo un po' e mi addormento!",
+        "es": "Casi nunca. ¡Leo un poco y me duermo!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Domenica facciamo una passeggiata insieme?",
+        "es": "¿El domingo salimos a caminar juntas?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Certo! Ma non troppo presto!",
+        "es": "¡Claro! ¡Pero no muy temprano!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene, alle undici!",
+        "es": "Ya, ¡a las once!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u11-q1",
+        "promptEs": "¿Qué hace Elena en la mañana?",
+        "options": ["Trabaja en casa", "Va al mercado", "Duerme hasta tarde"],
+        "answer": 1
+      },
+      {
+        "id": "u11-q2",
+        "promptEs": "¿Cuándo trabaja Marta?",
+        "options": ["En la tarde", "En la mañana", "En la noche"],
+        "answer": 0
+      },
+      {
+        "id": "u11-q3",
+        "promptEs": "¿Qué van a hacer el domingo?",
+        "options": ["Ir al mercado", "Leer juntas", "Salir a caminar"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u11-n1",
+      "titleEs": "Verbos reflexivos: mi alzo, ti svegli",
+      "bodyEs": "En estos verbos, el pronombre normalmente va antes del verbo conjugado y cambia con la persona: mi alzo, ti alzi, si alza, ci alziamo, vi alzate, si alzano. Muchos calzan con los nuestros: mi sveglio, «me despierto»; mi lavo, «me lavo». Otros no: mi riposo es «descanso», sin «me». En el infinitivo, el pronombre normalmente va pegado al final: alzarsi, «levantarse». Para negar, non va antes del pronombre: non mi alzo.",
+      "examples": [
+        {
+          "it": "Mi sveglio alle sette.",
+          "es": "Me despierto a las siete."
+        },
+        {
+          "it": "A che ora ti alzi?",
+          "es": "¿A qué hora te levantas?"
+        },
+        {
+          "it": "Non mi riposo mai.",
+          "es": "Nunca descanso."
+        }
+      ]
+    },
+    {
+      "id": "u11-n2",
+      "titleEs": "Siempre, a veces, nunca y su lugar en la frase",
+      "bodyEs": "Sempre, spesso y mai normalmente van después del verbo: esco sempre, leggo spesso. «Nunca» pide además non antes del verbo: non esco mai. Quasi va antes de la palabra que modifica: quasi sempre, quasi mai. A volte y tutti i giorni suelen ir al comienzo o al final: a volte leggo, leggo tutti i giorni. Para lo que haces en una parte del día se usa di o solo el artículo: di mattina, la mattina.",
+      "examples": [
+        {
+          "it": "Non cucino mai di sera.",
+          "es": "Nunca cocino en la noche."
+        },
+        {
+          "it": "Leggo spesso in treno.",
+          "es": "Leo seguido en el tren."
+        },
+        {
+          "it": "A volte esco con Anna.",
+          "es": "A veces salgo con Anna."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u11-l1",
+      "kind": "content",
+      "wordIds": [
+        "u11-w01",
+        "u11-w02",
+        "u11-w03",
+        "u11-w04",
+        "u11-w05",
+        "u11-w06",
+        "u11-w07",
+        "u11-w08",
+        "u11-w09",
+        "u11-w10"
+      ],
+      "phraseIds": ["u11-p01", "u11-p02", "u11-p03", "u11-p04", "u11-p05", "u11-p06"],
+      "noteIds": ["u11-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u11-l2",
+      "kind": "content",
+      "wordIds": [
+        "u11-w11",
+        "u11-w12",
+        "u11-w13",
+        "u11-w14",
+        "u11-w15",
+        "u11-w16",
+        "u11-w17",
+        "u11-w18",
+        "u11-w19",
+        "u11-w20"
+      ],
+      "phraseIds": ["u11-p07", "u11-p08", "u11-p09", "u11-p10", "u11-p11", "u11-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u11-l3",
+      "kind": "content",
+      "wordIds": [
+        "u11-w21",
+        "u11-w22",
+        "u11-w23",
+        "u11-w24",
+        "u11-w25",
+        "u11-w26",
+        "u11-w27",
+        "u11-w28",
+        "u11-w29",
+        "u11-w30"
+      ],
+      "phraseIds": ["u11-p13", "u11-p14", "u11-p15", "u11-p16", "u11-p17", "u11-p18"],
+      "noteIds": ["u11-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u11-l4",
+      "kind": "content",
+      "wordIds": [
+        "u11-w31",
+        "u11-w32",
+        "u11-w33",
+        "u11-w34",
+        "u11-w35",
+        "u11-w36",
+        "u11-w37",
+        "u11-w38",
+        "u11-w39",
+        "u11-w40"
+      ],
+      "phraseIds": ["u11-p19", "u11-p20", "u11-p21", "u11-p22", "u11-p23", "u11-p24", "u11-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u11-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u04-w20": ["fredda"],
+    "u08-w35": ["intera"]
+  }
+}

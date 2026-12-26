@@ -1,0 +1,1246 @@
+{
+  "id": "u29",
+  "stage": 6,
+  "order": 29,
+  "titleEs": "Viajes por Liguria e Italia",
+  "titleIt": "In viaggio",
+  "situationEs": "Cuentas un viaje y das consejos.",
+  "words": [
+    {
+      "id": "u29-w01",
+      "it": "viaggio",
+      "es": "viaje",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u29-w02",
+      "it": "viaggiare",
+      "es": "viajar",
+      "pos": "verb"
+    },
+    {
+      "id": "u29-w03",
+      "it": "visitare",
+      "es": "visitar (un lugar)",
+      "pos": "verb",
+      "forms": ["visitato"]
+    },
+    {
+      "id": "u29-w04",
+      "it": "turista",
+      "es": "turista",
+      "pos": "noun",
+      "forms": ["turisti"]
+    },
+    {
+      "id": "u29-w05",
+      "it": "paesaggio",
+      "es": "paisaje",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u29-w06",
+      "it": "panorama",
+      "es": "vista panorámica",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u29-w07",
+      "it": "borgo",
+      "es": "pueblo antiguo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u29-w08",
+      "it": "castello",
+      "es": "castillo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u29-w09",
+      "it": "isola",
+      "es": "isla",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w10",
+      "it": "lago",
+      "es": "lago",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u29-w11",
+      "it": "albergo",
+      "es": "hotel",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u29-w12",
+      "it": "prenotazione",
+      "es": "reserva",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w13",
+      "it": "camera singola",
+      "es": "pieza para una persona",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w14",
+      "it": "camera doppia",
+      "es": "pieza doble",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w15",
+      "it": "valigia",
+      "es": "maleta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w16",
+      "it": "bagaglio",
+      "es": "equipaje",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u29-w17",
+      "it": "incluso",
+      "es": "incluido",
+      "pos": "adj",
+      "forms": ["inclusa"]
+    },
+    {
+      "id": "u29-w18",
+      "it": "vista",
+      "es": "vista",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w19",
+      "it": "lenzuolo",
+      "es": "sábana",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["lenzuola"]
+    },
+    {
+      "id": "u29-w20",
+      "it": "piscina",
+      "es": "piscina",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w21",
+      "it": "ci vado",
+      "es": "voy (a ese lugar)",
+      "pos": "expr",
+      "noteId": "u29-n2"
+    },
+    {
+      "id": "u29-w22",
+      "it": "ci sono stata",
+      "es": "estuve ahí",
+      "pos": "expr",
+      "noteId": "u29-n2"
+    },
+    {
+      "id": "u29-w23",
+      "it": "ci vuole",
+      "es": "se demora (un tiempo), se necesita",
+      "pos": "expr"
+    },
+    {
+      "id": "u29-w24",
+      "it": "mi godo",
+      "es": "disfruto",
+      "pos": "expr"
+    },
+    {
+      "id": "u29-w25",
+      "it": "scoprire",
+      "es": "descubrir",
+      "pos": "verb",
+      "forms": ["scoperto"]
+    },
+    {
+      "id": "u29-w26",
+      "it": "sentiero",
+      "es": "sendero",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["sentieri"]
+    },
+    {
+      "id": "u29-w27",
+      "it": "barca",
+      "es": "bote",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w28",
+      "it": "costa",
+      "es": "costa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w29",
+      "it": "nord",
+      "es": "norte",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u29-w30",
+      "it": "sud",
+      "es": "sur",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u29-w31",
+      "it": "ne vale la pena",
+      "es": "vale la pena",
+      "pos": "expr"
+    },
+    {
+      "id": "u29-w32",
+      "it": "meraviglioso",
+      "es": "maravilloso",
+      "pos": "adj"
+    },
+    {
+      "id": "u29-w33",
+      "it": "stancante",
+      "es": "cansador, agotador",
+      "pos": "adj"
+    },
+    {
+      "id": "u29-w34",
+      "it": "scoglio",
+      "es": "roca (en el mar)",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["scogli"]
+    },
+    {
+      "id": "u29-w35",
+      "it": "sabbia",
+      "es": "arena",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w36",
+      "it": "ombrellone",
+      "es": "quitasol",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["ombrelloni"]
+    },
+    {
+      "id": "u29-w37",
+      "it": "mappa",
+      "es": "mapa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u29-w38",
+      "it": "cartolina",
+      "es": "postal",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["cartoline"]
+    },
+    {
+      "id": "u29-w39",
+      "it": "noleggiare",
+      "es": "arrendar (un auto o una bicicleta)",
+      "pos": "verb"
+    },
+    {
+      "id": "u29-w40",
+      "it": "galleria",
+      "es": "túnel, galería",
+      "pos": "noun",
+      "gender": "f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u29-p01",
+      "it": "Mi piace viaggiare in treno.",
+      "es": "Me gusta viajar en tren.",
+      "acceptsIt": ["A me piace viaggiare in treno.", "Mi piace viaggiare con il treno."],
+      "acceptsEs": ["A mí me gusta viajar en tren.", "Viajar en tren me gusta."],
+      "wordIds": ["u10-w01", "u24-w01", "u29-w02"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mi piace viaggiare con treno.",
+          "noteEs": "«En tren» se dice in treno: con sin artículo no se usa aquí."
+        }
+      ]
+    },
+    {
+      "id": "u29-p02",
+      "it": "È stato un viaggio lungo ma bello.",
+      "es": "Fue un viaje largo pero lindo.",
+      "acceptsIt": [
+        "È stato un viaggio lungo però bello.",
+        "Il viaggio è stato lungo ma bello.",
+        "Il viaggio è stato lungo però bello."
+      ],
+      "acceptsEs": [
+        "Fue un viaje largo pero bonito.",
+        "El viaje fue largo pero lindo.",
+        "El viaje fue largo pero bonito.",
+        "Ha sido un viaje largo pero lindo.",
+        "Ha sido un viaje largo pero bonito."
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u13-w17", "u27-w02", "u29-w01"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "Ha stato un viaggio lungo ma bello.",
+          "noteEs": "Essere forma el pasado con essere: è stato."
+        }
+      ]
+    },
+    {
+      "id": "u29-p03",
+      "it": "Abbiamo visitato un borgo e un castello.",
+      "es": "Visitamos un pueblo antiguo y un castillo.",
+      "acceptsIt": [
+        "Noi abbiamo visitato un borgo e un castello.",
+        "Abbiamo visitato un castello e un borgo.",
+        "Noi abbiamo visitato un castello e un borgo."
+      ],
+      "acceptsEs": [
+        "Nosotros visitamos un pueblo antiguo y un castillo.",
+        "Nosotras visitamos un pueblo antiguo y un castillo.",
+        "Visitamos un pueblito y un castillo.",
+        "Visitamos un pueblo y un castillo.",
+        "Nosotros visitamos un pueblito y un castillo.",
+        "Nosotros visitamos un pueblo y un castillo.",
+        "Nosotras visitamos un pueblito y un castillo.",
+        "Nosotras visitamos un pueblo y un castillo.",
+        "Visitamos un castillo y un pueblo antiguo.",
+        "Nosotros visitamos un castillo y un pueblo antiguo.",
+        "Nosotras visitamos un castillo y un pueblo antiguo.",
+        "Conocimos un pueblo antiguo y un castillo.",
+        "Conocimos un pueblito y un castillo.",
+        "Nosotros conocimos un pueblo antiguo y un castillo.",
+        "Nosotros conocimos un pueblito y un castillo.",
+        "Nosotras conocimos un pueblo antiguo y un castillo.",
+        "Nosotras conocimos un pueblito y un castillo."
+      ],
+      "wordIds": ["u02-w21", "u29-w03", "u29-w07", "u29-w08"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "Siamo visitato un borgo e un castello.",
+          "noteEs": "Visitare forma el pasado con avere: abbiamo visitato."
+        }
+      ]
+    },
+    {
+      "id": "u29-p04",
+      "it": "Il panorama dal castello era bellissimo.",
+      "es": "La vista desde el castillo era lindísima.",
+      "acceptsIt": [
+        "Dal castello il panorama era bellissimo.",
+        "La vista dal castello era bellissima.",
+        "Era bellissimo il panorama dal castello."
+      ],
+      "acceptsEs": [
+        "La vista desde el castillo era bellísima.",
+        "La vista desde el castillo era preciosa.",
+        "La vista desde el castillo era muy linda.",
+        "La vista desde el castillo era muy bonita.",
+        "La vista panorámica desde el castillo era bellísima.",
+        "La vista panorámica desde el castillo era preciosa.",
+        "La vista panorámica desde el castillo era muy linda.",
+        "La vista panorámica desde el castillo era muy bonita.",
+        "La vista panorámica desde el castillo era lindísima.",
+        "El panorama desde el castillo era lindísimo.",
+        "El panorama desde el castillo era bellísimo.",
+        "Desde el castillo la vista era lindísima."
+      ],
+      "wordIds": ["u02-w07", "u28-w02", "u29-w06", "u29-w08"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "Il panorama da il castello era bellissimo.",
+          "noteEs": "En italiano, da + il se junta: dal."
+        }
+      ]
+    },
+    {
+      "id": "u29-p05",
+      "it": "Il lago era tranquillo, non c'erano turisti.",
+      "es": "El lago estaba tranquilo, no había turistas.",
+      "acceptsIt": ["Il lago era tranquillo, e non c'erano turisti.", "Il lago era calmo, non c'erano turisti."],
+      "acceptsEs": [
+        "El lago estaba tranquilo y no había turistas.",
+        "El lago era tranquilo, no había turistas.",
+        "El lago estaba en calma, no había turistas."
+      ],
+      "wordIds": ["u01-w36", "u21-w31", "u28-w02", "u28-w03", "u29-w04", "u29-w10"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "Il lago stava tranquillo, non c'erano turisti.",
+          "noteEs": "Para decir cómo estaba el lago se usa essere: era tranquillo."
+        }
+      ]
+    },
+    {
+      "id": "u29-p06",
+      "it": "Vorrei visitare un'isola.",
+      "es": "Quisiera visitar una isla.",
+      "acceptsIt": ["Io vorrei visitare un'isola.", "Mi piacerebbe visitare un'isola."],
+      "acceptsEs": [
+        "Yo quisiera visitar una isla.",
+        "Me gustaría visitar una isla.",
+        "A mí me gustaría visitar una isla.",
+        "Querría visitar una isla.",
+        "Yo querría visitar una isla.",
+        "Quisiera conocer una isla.",
+        "Yo quisiera conocer una isla.",
+        "Me gustaría conocer una isla.",
+        "A mí me gustaría conocer una isla."
+      ],
+      "wordIds": ["u06-w01", "u29-w03", "u29-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vorrei visitare una isola.",
+          "noteEs": "Ante vocal, una se acorta: un'isola."
+        }
+      ]
+    },
+    {
+      "id": "u29-p07",
+      "it": "L'albergo è piccolo, ma ha la piscina.",
+      "es": "El hotel es chico, pero tiene piscina.",
+      "acceptsIt": [
+        "L'albergo è piccolo, ma ha una piscina.",
+        "L'albergo è piccolo, però ha la piscina.",
+        "L'albergo è piccolo, però ha una piscina.",
+        "L'hotel è piccolo, ma ha la piscina.",
+        "L'hotel è piccolo, ma ha una piscina.",
+        "L'hotel è piccolo, però ha la piscina.",
+        "L'hotel è piccolo, però ha una piscina.",
+        "L'albergo è piccolo, ma c'è la piscina."
+      ],
+      "acceptsEs": [
+        "El hotel es chico, pero tiene una piscina.",
+        "El hotel es pequeño, pero tiene piscina.",
+        "El hotel es pequeño, pero tiene una piscina.",
+        "El hotel es chico, pero hay piscina.",
+        "El hotel es pequeño, pero hay piscina."
+      ],
+      "wordIds": ["u01-w29", "u02-w25", "u02-w28", "u29-w11", "u29-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il albergo è piccolo, ma ha la piscina.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'albergo."
+        }
+      ]
+    },
+    {
+      "id": "u29-p08",
+      "it": "Ho una prenotazione per una camera doppia.",
+      "es": "Tengo una reserva para una pieza doble.",
+      "acceptsIt": [
+        "Io ho una prenotazione per una camera doppia.",
+        "Ho una prenotazione per una doppia.",
+        "Io ho una prenotazione per una doppia."
+      ],
+      "acceptsEs": [
+        "Yo tengo una reserva para una pieza doble.",
+        "Tengo una reserva para una habitación doble.",
+        "Yo tengo una reserva para una habitación doble.",
+        "Tengo una reserva de una pieza doble.",
+        "Tengo una reserva de una habitación doble.",
+        "Tengo una reserva por una pieza doble.",
+        "Tengo una reserva por una habitación doble.",
+        "Yo tengo una reserva de una pieza doble.",
+        "Yo tengo una reserva de una habitación doble.",
+        "Yo tengo una reserva por una pieza doble.",
+        "Yo tengo una reserva por una habitación doble.",
+        "Tengo reservada una pieza doble.",
+        "Tengo reservada una habitación doble.",
+        "Yo tengo reservada una pieza doble.",
+        "Yo tengo reservada una habitación doble."
+      ],
+      "wordIds": ["u02-w21", "u05-w07", "u29-w12", "u29-w14"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ho una prenotazzione per una camera doppia.",
+          "noteEs": "Prenotazione lleva una sola z."
+        }
+      ]
+    },
+    {
+      "id": "u29-p09",
+      "it": "La colazione è inclusa?",
+      "es": "¿El desayuno está incluido?",
+      "acceptsIt": ["È inclusa la colazione?", "La colazione è compresa?", "È compresa la colazione?"],
+      "acceptsEs": [
+        "¿Está incluido el desayuno?",
+        "¿El desayuno viene incluido?",
+        "¿Viene incluido el desayuno?",
+        "¿Incluye desayuno?",
+        "¿Incluye el desayuno?"
+      ],
+      "wordIds": ["u01-w29", "u04-w11", "u29-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La colazione sta inclusa?",
+          "noteEs": "Para decir que está incluido se usa essere: è inclusa."
+        }
+      ]
+    },
+    {
+      "id": "u29-p10",
+      "it": "La camera singola era piccola, ma con vista sul mare.",
+      "es": "La pieza para una persona era chica, pero con vista al mar.",
+      "acceptsIt": [
+        "La camera singola era piccola, ma con vista mare.",
+        "La camera singola era piccola, però con vista sul mare.",
+        "La camera singola era piccola, però con vista mare.",
+        "La singola era piccola, ma con vista sul mare.",
+        "La camera singola era piccola, ma aveva la vista sul mare."
+      ],
+      "acceptsEs": [
+        "La pieza para una persona era pequeña, pero con vista al mar.",
+        "La pieza individual era chica, pero con vista al mar.",
+        "La pieza individual era pequeña, pero con vista al mar.",
+        "La pieza single era chica, pero con vista al mar.",
+        "La pieza single era pequeña, pero con vista al mar.",
+        "La habitación para una persona era chica, pero con vista al mar.",
+        "La habitación para una persona era pequeña, pero con vista al mar.",
+        "La habitación individual era chica, pero con vista al mar.",
+        "La habitación individual era pequeña, pero con vista al mar.",
+        "La habitación single era chica, pero con vista al mar.",
+        "La habitación single era pequeña, pero con vista al mar.",
+        "La pieza para una persona era chica, pero tenía vista al mar.",
+        "La pieza para una persona era pequeña, pero tenía vista al mar.",
+        "La habitación para una persona era chica, pero tenía vista al mar.",
+        "La habitación para una persona era pequeña, pero tenía vista al mar."
+      ],
+      "wordIds": ["u02-w28", "u05-w07", "u12-w12", "u28-w02", "u29-w13", "u29-w18"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "La camera singola era piccola, ma con vista su il mare.",
+          "noteEs": "En italiano, su + il se junta: sul."
+        }
+      ]
+    },
+    {
+      "id": "u29-p11",
+      "it": "Ho lasciato la valigia in albergo.",
+      "es": "Dejé la maleta en el hotel.",
+      "acceptsIt": [
+        "Io ho lasciato la valigia in albergo.",
+        "Ho lasciato la valigia nell'albergo.",
+        "Io ho lasciato la valigia nell'albergo.",
+        "Ho lasciato la valigia in hotel.",
+        "Io ho lasciato la valigia in hotel.",
+        "Ho lasciato in albergo la valigia.",
+        "Io ho lasciato in albergo la valigia."
+      ],
+      "acceptsEs": [
+        "Yo dejé la maleta en el hotel.",
+        "Dejé en el hotel la maleta.",
+        "Yo dejé en el hotel la maleta.",
+        "En el hotel dejé la maleta.",
+        "En el hotel yo dejé la maleta."
+      ],
+      "wordIds": ["u02-w21", "u15-w31", "u29-w11", "u29-w15"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "Ho lasciato la valigia in l'albergo.",
+          "noteEs": "In + l' se junta: nell'albergo. También basta in, sin artículo: in albergo."
+        }
+      ]
+    },
+    {
+      "id": "u29-p12",
+      "it": "Il bagaglio è pesante, ci sono anche le lenzuola!",
+      "es": "¡El equipaje está pesado, también van las sábanas!",
+      "acceptsIt": ["Il bagaglio è pesante, ci sono pure le lenzuola!", "Il bagaglio pesa, ci sono anche le lenzuola!"],
+      "acceptsEs": [
+        "¡El equipaje está pesado, también están las sábanas!",
+        "¡El equipaje es pesado, también van las sábanas!",
+        "¡El equipaje es pesado, también están las sábanas!",
+        "¡El equipaje está pesado, van también las sábanas!",
+        "¡El equipaje está pesado, están también las sábanas!",
+        "¡El equipaje es pesado, van también las sábanas!",
+        "¡El equipaje es pesado, están también las sábanas!",
+        "¡El equipaje pesa, también están las sábanas!",
+        "¡El equipaje está pesado, también hay sábanas!",
+        "¡El equipaje es pesado, también hay sábanas!"
+      ],
+      "wordIds": ["u01-w27", "u01-w29", "u02-w11", "u05-w04", "u18-w20", "u29-w16", "u29-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il bagaglio è pesante, ci sono anche le lenzuole!",
+          "noteEs": "Las sábanas de la cama son le lenzuola: el plural termina en -a."
+        }
+      ]
+    },
+    {
+      "id": "u29-p13",
+      "it": "Camogli? Ci vado domani.",
+      "es": "¿Camogli? Voy mañana.",
+      "acceptsIt": [
+        "Camogli? Io ci vado domani.",
+        "Camogli? Domani ci vado.",
+        "Camogli? Domani io ci vado.",
+        "Camogli? Ci vado io domani."
+      ],
+      "acceptsEs": [
+        "¿Camogli? Yo voy mañana.",
+        "¿Camogli? Mañana voy.",
+        "¿Camogli? Mañana yo voy.",
+        "¿Camogli? Voy para allá mañana.",
+        "¿Camogli? Yo voy para allá mañana.",
+        "¿Camogli? Mañana voy para allá.",
+        "¿Camogli? Mañana yo voy para allá.",
+        "¿Camogli? Voy allí mañana.",
+        "¿Camogli? Voy allá mañana.",
+        "¿Camogli? Voy ahí mañana.",
+        "¿Camogli? Yo voy allí mañana.",
+        "¿Camogli? Yo voy allá mañana.",
+        "¿Camogli? Yo voy ahí mañana."
+      ],
+      "wordIds": ["u03-w29", "u09-w01", "u29-w21"],
+      "register": "neutral",
+      "noteId": "u29-n2",
+      "traps": [
+        {
+          "it": "Camogli? Vado ci domani.",
+          "noteEs": "Ci va delante del verbo conjugado: ci vado."
+        }
+      ]
+    },
+    {
+      "id": "u29-p14",
+      "it": "Ci sono stata due volte.",
+      "es": "Estuve ahí dos veces.",
+      "acceptsIt": [
+        "Io ci sono stata due volte.",
+        "Io ci sono stata 2 volte.",
+        "Ci sono stata 2 volte.",
+        "Sono stata lì due volte.",
+        "Sono stata lì 2 volte.",
+        "Sono stata là due volte.",
+        "Sono stata là 2 volte.",
+        "Io sono stata lì due volte.",
+        "Io sono stata lì 2 volte.",
+        "Io sono stata là due volte.",
+        "Io sono stata là 2 volte."
+      ],
+      "acceptsEs": [
+        "Yo estuve ahí dos veces.",
+        "Yo estuve ahí 2 veces.",
+        "Estuve ahí 2 veces.",
+        "Estuve allí dos veces.",
+        "Estuve allí 2 veces.",
+        "Estuve allá dos veces.",
+        "Estuve allá 2 veces.",
+        "Yo estuve allí dos veces.",
+        "Yo estuve allí 2 veces.",
+        "Yo estuve allá dos veces.",
+        "Yo estuve allá 2 veces.",
+        "He estado ahí dos veces.",
+        "He estado ahí 2 veces.",
+        "He estado allí dos veces.",
+        "He estado allí 2 veces.",
+        "He estado allá dos veces.",
+        "He estado allá 2 veces.",
+        "Yo he estado ahí dos veces.",
+        "Yo he estado ahí 2 veces.",
+        "Yo he estado allí dos veces.",
+        "Yo he estado allí 2 veces.",
+        "Yo he estado allá dos veces.",
+        "Yo he estado allá 2 veces.",
+        "Estuve dos veces ahí.",
+        "Estuve 2 veces ahí.",
+        "Yo estuve dos veces ahí.",
+        "Yo estuve 2 veces ahí.",
+        "Fui dos veces.",
+        "Fui 2 veces.",
+        "Yo fui dos veces.",
+        "Yo fui 2 veces."
+      ],
+      "wordIds": ["u01-w27", "u03-w03", "u05-w04", "u16-w31", "u27-w02", "u29-w22"],
+      "register": "neutral",
+      "noteId": "u29-n2",
+      "traps": [
+        {
+          "it": "Ci ho stata due volte.",
+          "noteEs": "Essere forma el pasado con essere: ci sono stata."
+        }
+      ]
+    },
+    {
+      "id": "u29-p15",
+      "it": "Ci vuole un'ora in barca.",
+      "es": "Se demora una hora en bote.",
+      "acceptsIt": ["In barca ci vuole un'ora."],
+      "acceptsEs": [
+        "Toma una hora en bote.",
+        "En bote toma una hora.",
+        "Se necesita una hora en bote.",
+        "Se tarda una hora en bote.",
+        "En bote se necesita una hora.",
+        "En bote se demora una hora.",
+        "En bote se tarda una hora.",
+        "Es una hora en bote."
+      ],
+      "wordIds": ["u14-w02", "u29-w23", "u29-w27"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ci vogliono un'ora in barca.",
+          "noteEs": "Con una sola hora va en singular: ci vuole."
+        }
+      ]
+    },
+    {
+      "id": "u29-p16",
+      "it": "Mi godo il paesaggio della costa.",
+      "es": "Disfruto el paisaje de la costa.",
+      "acceptsIt": ["Io mi godo il paesaggio della costa."],
+      "acceptsEs": [
+        "Yo disfruto el paisaje de la costa.",
+        "Disfruto del paisaje de la costa.",
+        "Yo disfruto del paisaje de la costa.",
+        "Estoy disfrutando el paisaje de la costa.",
+        "Estoy disfrutando del paisaje de la costa.",
+        "Yo estoy disfrutando el paisaje de la costa.",
+        "Yo estoy disfrutando del paisaje de la costa."
+      ],
+      "wordIds": ["u29-w05", "u29-w24", "u29-w28"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Me godo il paesaggio della costa.",
+          "noteEs": "Antes del verbo, «me» se dice mi: mi godo."
+        }
+      ]
+    },
+    {
+      "id": "u29-p17",
+      "it": "Abbiamo scoperto un sentiero sopra il mare.",
+      "es": "Descubrimos un sendero sobre el mar.",
+      "acceptsIt": [
+        "Noi abbiamo scoperto un sentiero sopra il mare.",
+        "Abbiamo scoperto un sentiero sopra al mare.",
+        "Abbiamo scoperto un sentiero sul mare.",
+        "Noi abbiamo scoperto un sentiero sopra al mare.",
+        "Noi abbiamo scoperto un sentiero sul mare."
+      ],
+      "acceptsEs": [
+        "Nosotros descubrimos un sendero sobre el mar.",
+        "Nosotras descubrimos un sendero sobre el mar.",
+        "Descubrimos un sendero encima del mar.",
+        "Descubrimos un sendero arriba del mar.",
+        "Nosotros descubrimos un sendero encima del mar.",
+        "Nosotros descubrimos un sendero arriba del mar.",
+        "Nosotras descubrimos un sendero encima del mar.",
+        "Nosotras descubrimos un sendero arriba del mar.",
+        "Descubrimos un camino sobre el mar.",
+        "Nosotros descubrimos un camino sobre el mar.",
+        "Nosotras descubrimos un camino sobre el mar."
+      ],
+      "wordIds": ["u02-w21", "u05-w18", "u12-w12", "u29-w25", "u29-w26"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "Abbiamo scoprito un sentiero sopra il mare.",
+          "noteEs": "El participio de scoprire es irregular: scoperto."
+        }
+      ]
+    },
+    {
+      "id": "u29-p18",
+      "it": "Al nord pioveva, al sud c'era il sole.",
+      "es": "En el norte llovía, en el sur había sol.",
+      "acceptsIt": [
+        "Al nord pioveva, e al sud c'era il sole.",
+        "A nord pioveva, a sud c'era il sole.",
+        "Al nord pioveva, ma al sud c'era il sole.",
+        "Al nord pioveva, al sud c'era sole."
+      ],
+      "acceptsEs": [
+        "En el norte llovía y en el sur había sol.",
+        "En el norte llovía, pero en el sur había sol.",
+        "En el norte llovía, en el sur estaba soleado."
+      ],
+      "wordIds": ["u12-w04", "u12-w05", "u28-w02", "u28-w03", "u29-w29", "u29-w30"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "Al nord pioveva, al sud era il sole.",
+          "noteEs": "«Había sol» se dice c'era il sole."
+        }
+      ]
+    },
+    {
+      "id": "u29-p19",
+      "it": "Sono stata alle Cinque Terre: ne vale la pena!",
+      "es": "Estuve en las Cinque Terre: ¡vale la pena!",
+      "acceptsIt": [
+        "Io sono stata alle Cinque Terre: ne vale la pena!",
+        "Sono stata alle 5 Terre: ne vale la pena!",
+        "Io sono stata alle 5 Terre: ne vale la pena!"
+      ],
+      "acceptsEs": [
+        "Yo estuve en las Cinque Terre: ¡vale la pena!",
+        "Estuve en Cinque Terre: ¡vale la pena!",
+        "Yo estuve en Cinque Terre: ¡vale la pena!",
+        "Estuve en las Cinco Tierras: ¡vale la pena!",
+        "Yo estuve en las Cinco Tierras: ¡vale la pena!",
+        "Estuve en las 5 Terre: ¡vale la pena!",
+        "Estuve en las 5 Tierras: ¡vale la pena!",
+        "Yo estuve en las 5 Terre: ¡vale la pena!",
+        "Yo estuve en las 5 Tierras: ¡vale la pena!",
+        "Fui a las Cinque Terre: ¡vale la pena!",
+        "Yo fui a las Cinque Terre: ¡vale la pena!"
+      ],
+      "wordIds": ["u01-w27", "u03-w06", "u27-w02", "u29-w31"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "Sono stata in le Cinque Terre: ne vale la pena!",
+          "noteEs": "Con este lugar se usa a, y a + le se junta: alle Cinque Terre."
+        }
+      ]
+    },
+    {
+      "id": "u29-p20",
+      "it": "Ci sono andata a piedi: meraviglioso ma stancante!",
+      "es": "Fui a pie: ¡maravilloso pero cansador!",
+      "acceptsIt": [
+        "Io ci sono andata a piedi: meraviglioso ma stancante!",
+        "Ci sono andata a piedi: meraviglioso però stancante!",
+        "Io ci sono andata a piedi: meraviglioso però stancante!"
+      ],
+      "acceptsEs": [
+        "Yo fui a pie: ¡maravilloso pero cansador!",
+        "Fui a pie: ¡maravilloso pero agotador!",
+        "Yo fui a pie: ¡maravilloso pero agotador!",
+        "Fui caminando: ¡maravilloso pero cansador!",
+        "Fui caminando: ¡maravilloso pero agotador!",
+        "Yo fui caminando: ¡maravilloso pero cansador!",
+        "Yo fui caminando: ¡maravilloso pero agotador!",
+        "Fui allá a pie: ¡maravilloso pero cansador!",
+        "Fui ahí a pie: ¡maravilloso pero cansador!",
+        "Fui allí a pie: ¡maravilloso pero cansador!",
+        "Yo fui allá a pie: ¡maravilloso pero cansador!",
+        "Yo fui ahí a pie: ¡maravilloso pero cansador!",
+        "Yo fui allí a pie: ¡maravilloso pero cansador!"
+      ],
+      "wordIds": ["u01-w27", "u05-w04", "u10-w06", "u17-w10", "u27-w01", "u29-w32", "u29-w33"],
+      "register": "neutral",
+      "noteId": "u29-n2",
+      "traps": [
+        {
+          "it": "Ci ho andata a piedi: meraviglioso ma stancante!",
+          "noteEs": "Andare forma el pasado con essere: ci sono andata."
+        }
+      ]
+    },
+    {
+      "id": "u29-p21",
+      "it": "Faceva caldo e la spiaggia era piena di ombrelloni.",
+      "es": "Hacía calor y la playa estaba llena de quitasoles.",
+      "acceptsIt": ["Era caldo e la spiaggia era piena di ombrelloni."],
+      "acceptsEs": [
+        "Hacía calor y la playa estaba llena de sombrillas.",
+        "Hacía calor y la playa estaba repleta de quitasoles."
+      ],
+      "wordIds": ["u04-w19", "u09-w25", "u10-w34", "u12-w02", "u28-w02", "u29-w36"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "Faceva caldo e la spiaggia stava piena di ombrelloni.",
+          "noteEs": "Para decir cómo estaba la playa se usa essere: era piena."
+        }
+      ]
+    },
+    {
+      "id": "u29-p22",
+      "it": "Sugli scogli non c'è sabbia.",
+      "es": "En las rocas no hay arena.",
+      "acceptsIt": ["Non c'è sabbia sugli scogli."],
+      "acceptsEs": [
+        "No hay arena en las rocas.",
+        "Sobre las rocas no hay arena.",
+        "No hay arena sobre las rocas.",
+        "En los roqueríos no hay arena."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u05-w03", "u29-w34", "u29-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Sui scogli non c'è sabbia.",
+          "noteEs": "Ante un masculino con s más consonante, el plural es gli, y su + gli se junta: sugli."
+        }
+      ]
+    },
+    {
+      "id": "u29-p23",
+      "it": "Ho comprato una mappa e tre cartoline.",
+      "es": "Compré un mapa y tres postales.",
+      "acceptsIt": [
+        "Io ho comprato una mappa e tre cartoline.",
+        "Io ho comprato una mappa e 3 cartoline.",
+        "Ho comprato una mappa e 3 cartoline.",
+        "Ho comprato una cartina e tre cartoline.",
+        "Ho comprato una cartina e 3 cartoline.",
+        "Io ho comprato una cartina e tre cartoline.",
+        "Io ho comprato una cartina e 3 cartoline.",
+        "Ho comprato tre cartoline e una mappa.",
+        "Ho comprato 3 cartoline e una mappa.",
+        "Io ho comprato tre cartoline e una mappa.",
+        "Io ho comprato 3 cartoline e una mappa."
+      ],
+      "acceptsEs": [
+        "Yo compré un mapa y tres postales.",
+        "Yo compré un mapa y 3 postales.",
+        "Compré un mapa y 3 postales.",
+        "Compré tres postales y un mapa.",
+        "Compré 3 postales y un mapa.",
+        "Yo compré tres postales y un mapa.",
+        "Yo compré 3 postales y un mapa."
+      ],
+      "wordIds": ["u02-w21", "u03-w04", "u07-w11", "u29-w37", "u29-w38"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "Ho comprato un mappa e tre cartoline.",
+          "noteEs": "Mappa es femenino, aunque «mapa» sea masculino: una mappa."
+        }
+      ]
+    },
+    {
+      "id": "u29-p24",
+      "it": "Nella galleria non c'era campo.",
+      "es": "En el túnel no había señal.",
+      "acceptsIt": [
+        "In galleria non c'era campo.",
+        "Non c'era campo nella galleria.",
+        "Non c'era campo in galleria.",
+        "Nella galleria non c'era segnale."
+      ],
+      "acceptsEs": [
+        "No había señal en el túnel.",
+        "Adentro del túnel no había señal.",
+        "En el túnel no había cobertura."
+      ],
+      "wordIds": ["u01-w36", "u15-w13", "u28-w02", "u28-w03", "u29-w40"],
+      "register": "neutral",
+      "noteId": "u29-n1",
+      "traps": [
+        {
+          "it": "In la galleria non c'era campo.",
+          "noteEs": "En italiano, in + la se junta: nella."
+        }
+      ]
+    },
+    {
+      "id": "u29-p25",
+      "it": "Vorrei noleggiare una bicicletta.",
+      "es": "Quisiera arrendar una bicicleta.",
+      "acceptsIt": [
+        "Io vorrei noleggiare una bicicletta.",
+        "Vorrei noleggiare una bici.",
+        "Io vorrei noleggiare una bici.",
+        "Vorrei affittare una bici.",
+        "Vorrei affittare una bicicletta.",
+        "Io vorrei affittare una bici.",
+        "Io vorrei affittare una bicicletta.",
+        "Mi piacerebbe noleggiare una bicicletta."
+      ],
+      "acceptsEs": [
+        "Yo quisiera arrendar una bicicleta.",
+        "Quisiera arrendar una bici.",
+        "Yo quisiera arrendar una bici.",
+        "Quisiera alquilar una bicicleta.",
+        "Quisiera alquilar una bici.",
+        "Yo quisiera alquilar una bicicleta.",
+        "Yo quisiera alquilar una bici.",
+        "Me gustaría arrendar una bicicleta.",
+        "A mí me gustaría arrendar una bicicleta.",
+        "Querría arrendar una bicicleta.",
+        "Yo querría arrendar una bicicleta."
+      ],
+      "wordIds": ["u06-w01", "u10-w05", "u29-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vorrei di noleggiare una bicicletta.",
+          "noteEs": "Vorrei va directo con el infinitivo, sin di: vorrei noleggiare."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u29-d",
+    "titleEs": "Consejos para un viaje",
+    "lines": [
+      {
+        "speaker": "Carlo",
+        "it": "Elena, sei stata alle Cinque Terre?",
+        "es": "Elena, ¿has estado en las Cinque Terre?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, ci sono stata il mese scorso con Marta. Un viaggio meraviglioso!",
+        "es": "Sí, estuve el mes pasado con Marta. ¡Un viaje maravilloso!"
+      },
+      {
+        "speaker": "Carlo",
+        "it": "Ci vado sabato con Giulia. Cosa mi consigli?",
+        "es": "Yo voy el sábado con Giulia. ¿Qué me recomiendas?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Ti consiglio il nostro albergo: è piccolo e semplice, ma con vista sul mare.",
+        "es": "Te recomiendo nuestro hotel: es chico y sencillo, pero con vista al mar."
+      },
+      {
+        "speaker": "Carlo",
+        "it": "E la colazione era inclusa?",
+        "es": "¿Y el desayuno estaba incluido?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Certo! E devi visitare il castello: c'è un panorama bellissimo.",
+        "es": "¡Claro! Y tienes que visitar el castillo: hay una vista lindísima."
+      },
+      {
+        "speaker": "Carlo",
+        "it": "Posso andare in macchina?",
+        "es": "¿Puedo ir en auto?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, ma è meglio in treno: c'è sempre traffico.",
+        "es": "Sí, pero es mejor en tren: siempre hay taco."
+      },
+      {
+        "speaker": "Carlo",
+        "it": "E c'è qualche sentiero facile?",
+        "es": "¿Y hay algún sendero fácil?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, c'è un sentiero facile: ci vuole un'ora. È un po' stancante, ma ne vale la pena!",
+        "es": "Sí, hay un sendero fácil: se demora una hora. Es un poco cansador, ¡pero vale la pena!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u29-q1",
+        "promptEs": "¿Cuándo fue Elena a las Cinque Terre?",
+        "options": ["La semana pasada", "El mes pasado", "El año pasado"],
+        "answer": 1
+      },
+      {
+        "id": "u29-q2",
+        "promptEs": "¿Cómo es el hotel que recomienda Elena?",
+        "options": ["Grande y con piscina", "Caro y sin desayuno", "Sencillo y con vista al mar"],
+        "answer": 2
+      },
+      {
+        "id": "u29-q3",
+        "promptEs": "¿Cómo le conviene viajar a Carlo, según Elena?",
+        "options": ["En tren", "En auto", "En barco"],
+        "answer": 0
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u29-n1",
+      "titleEs": "¿Imperfetto o passato prossimo?",
+      "bodyEs": "El passato prossimo cuenta un hecho terminado: ho visitato il castello, siamo arrivate. El imperfetto describe cómo era todo, o lo que uno hacía siempre: faceva caldo, l'albergo era piccolo. En una misma historia van juntos: faceva caldo e ho preso un gelato. Se reparten casi como «visité» y «hacía». Con essere: era describe, y è stato resume cómo resultó algo: è stato un viaggio lungo.",
+      "examples": [
+        {
+          "it": "L'albergo era bello e abbiamo dormito bene.",
+          "es": "El hotel era lindo y dormimos bien."
+        },
+        {
+          "it": "Pioveva e siamo restate in albergo.",
+          "es": "Llovía y nos quedamos en el hotel."
+        },
+        {
+          "it": "Ho visitato un castello: era molto grande.",
+          "es": "Visité un castillo: era muy grande."
+        }
+      ]
+    },
+    {
+      "id": "u29-n2",
+      "titleEs": "Ci: a ese lugar",
+      "bodyEs": "Ci reemplaza un lugar que ya se nombró. Va delante del verbo conjugado: ci vado, ci sono stata. Nosotros a menudo no decimos nada: si preguntan «¿vas a Roma?», basta «sí, voy»; en italiano se dice sì, ci vado. Con un infinitivo puede ir pegado al final: voglio andarci. En ci vuole, «se necesita», ci no señala un lugar: es parte de la expresión, y con varias cosas se dice ci vogliono.",
+      "examples": [
+        {
+          "it": "Vai a Roma? Sì, ci vado domani.",
+          "es": "¿Vas a Roma? Sí, voy mañana."
+        },
+        {
+          "it": "Portofino? Ci sono andata con Marta.",
+          "es": "¿Portofino? Fui con Marta."
+        },
+        {
+          "it": "Genova è bella, ci abito da due anni.",
+          "es": "Génova es linda, vivo ahí hace dos años."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u29-l1",
+      "kind": "content",
+      "wordIds": [
+        "u29-w01",
+        "u29-w02",
+        "u29-w03",
+        "u29-w04",
+        "u29-w05",
+        "u29-w06",
+        "u29-w07",
+        "u29-w08",
+        "u29-w09",
+        "u29-w10"
+      ],
+      "phraseIds": ["u29-p01", "u29-p02", "u29-p03", "u29-p04", "u29-p05", "u29-p06"],
+      "noteIds": ["u29-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u29-l2",
+      "kind": "content",
+      "wordIds": [
+        "u29-w11",
+        "u29-w12",
+        "u29-w13",
+        "u29-w14",
+        "u29-w15",
+        "u29-w16",
+        "u29-w17",
+        "u29-w18",
+        "u29-w19",
+        "u29-w20"
+      ],
+      "phraseIds": ["u29-p07", "u29-p08", "u29-p09", "u29-p10", "u29-p11", "u29-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u29-l3",
+      "kind": "content",
+      "wordIds": [
+        "u29-w21",
+        "u29-w22",
+        "u29-w23",
+        "u29-w24",
+        "u29-w25",
+        "u29-w26",
+        "u29-w27",
+        "u29-w28",
+        "u29-w29",
+        "u29-w30"
+      ],
+      "phraseIds": ["u29-p13", "u29-p14", "u29-p15", "u29-p16", "u29-p17", "u29-p18"],
+      "noteIds": ["u29-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u29-l4",
+      "kind": "content",
+      "wordIds": [
+        "u29-w31",
+        "u29-w32",
+        "u29-w33",
+        "u29-w34",
+        "u29-w35",
+        "u29-w36",
+        "u29-w37",
+        "u29-w38",
+        "u29-w39",
+        "u29-w40"
+      ],
+      "phraseIds": ["u29-p19", "u29-p20", "u29-p21", "u29-p22", "u29-p23", "u29-p24", "u29-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u29-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u04-w25": ["portato"],
+    "u07-w11": ["comprato"],
+    "u09-w01": ["vai"],
+    "u10-w34": ["piena"],
+    "u12-w02": ["faceva caldo"],
+    "u12-w03": ["faceva freddo"],
+    "u12-w05": ["pioveva"],
+    "u14-w03": ["devi"],
+    "u14-w05": ["consigli", "consiglio"],
+    "u15-w31": ["lasciato"],
+    "u27-w04": ["restate"],
+    "u27-w02": ["sei stata"]
+  }
+}

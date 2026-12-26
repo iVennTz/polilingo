@@ -1,20 +1,67 @@
-/* Estilo provisional. El definitivo llega en la Etapa 2; ninguna pantalla fija valores propios. */
+/* Los valores del sistema de diseño: pizarra y cal, y color solo para decir "toca aquí" o "esto pasó" (DESIGN.md).
+   Ninguna pantalla fija valores propios. Los `--color-*` van en `#rrggbb` y en este primer `:root`: el manifiesto y los
+   íconos los leen con una expresión regular. */
 :root {
-  --color-bg: #f6f6f8;
+  color-scheme: only light;
+
+  /* La paleta: cinco colores, cinco trabajos. Ninguno decora. */
+  --color-mar: #0c4e84; /* la acción principal, y la lección que se abre */
+  --color-persiana: #24694a; /* hecho, bien */
+  --color-ocre: #dda63a; /* casi */
+  --color-terracota: #a8402a; /* la respuesta corregida */
+  --color-rosa: #eeb0a8; /* la meta del día, cumplida */
+
+  /* Neutros: pizarra y cal. */
+  --color-bg: #eef1f0;
   --color-surface: #ffffff;
-  --color-text: #1c1c1e;
-  --color-muted: #5c5c66;
-  --color-primary: #1a5fb4;
+  --color-text: #1b2427;
+  --color-muted: #536063;
+  --color-line: #c6cfcd; /* filetes que solo separan */
+  --color-control: #748287; /* borde de lo que se toca: 3:1 o más, también sobre el vano cerrado */
+  --color-recess: #dfe5e3; /* vano cerrado, apretado, fondo del retrato */
+  --color-slot: #b7c2c0; /* vano sin llenar */
+
+  /* Trabajos: cada uno toma uno de los cinco (el hexadecimal se repite para que todos se lean igual). */
+  --color-primary: #0c4e84;
+  --color-primary-pressed: #083a64;
   --color-on-primary: #ffffff;
-  --color-ok: #1e7b34;
-  --color-warn: #8a5a00;
-  --color-bad: #b3261e;
-  --radius: 12px;
+  --color-ok: #24694a;
+  --color-warn: #7a5200; /* el ocre, oscurecido para leerse como texto */
+  --color-bad: #a8402a;
+  --color-ok-soft: #e3f0e8;
+  --color-warn-soft: #fbf0d6;
+  --color-bad-soft: #fae8e1;
+
+  --radius: 8px; /* controles y hojas */
+  --radius-vano: 5px; /* vanos y marcas */
+  --radius-pill: 999px; /* solo el interruptor */
   --tap: 48px;
-  --space: 0.75rem;
   --border: 1px;
   --width-screen: 34rem;
-  /* En rem para que siga el tamaño de letra del navegador: 17 px con el tamaño por defecto. */
-  --font-base: 1.0625rem;
-  --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* En rem: el espacio crece con la letra del teléfono. */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space: var(--space-3);
+  --side: 16px;
+
+  /* Una sola familia; la escala se distingue por tamaño y peso. */
+  --font-text: 'Atkinson Hyperlegible Next Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-text);
+  --font-family: var(--font-text);
+  /* En rem para que siga el tamaño de letra del navegador: 18 px con el tamaño por defecto. */
+  --font-base: 1.125rem;
+  --leading-body: 1.45;
+  --size-action: 1.25rem; /* la acción principal y la pregunta de un diálogo */
+  --size-unit: 1.375rem;
+  --size-expected: 1.5rem;
+  --size-title: 1.75rem;
+  --size-prompt: 1.875rem;
+
+  /* Plano: la hondura la dan el tono y un filete, no la sombra. */
+  --shadow-card: none;
 }

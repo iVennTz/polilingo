@@ -1,0 +1,958 @@
+{
+  "id": "u35",
+  "stage": 7,
+  "order": 35,
+  "titleEs": "El arte y la decoración",
+  "titleIt": "Arte e arredamento",
+  "situationEs": "Visitas una muestra y opinas.",
+  "words": [
+    {
+      "id": "u35-w01",
+      "it": "arte",
+      "es": "arte",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w02",
+      "it": "mostra",
+      "es": "exposición, muestra",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w03",
+      "it": "opera",
+      "es": "obra, ópera",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["opere"]
+    },
+    {
+      "id": "u35-w04",
+      "it": "artista",
+      "es": "artista",
+      "pos": "noun"
+    },
+    {
+      "id": "u35-w05",
+      "it": "pittore",
+      "es": "pintor (artista)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w06",
+      "it": "ritratto",
+      "es": "retrato",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w07",
+      "it": "scultura",
+      "es": "escultura",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w08",
+      "it": "stile",
+      "es": "estilo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w09",
+      "it": "cornice",
+      "es": "marco",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w10",
+      "it": "esporre",
+      "es": "exponer",
+      "pos": "verb",
+      "forms": ["espone"]
+    },
+    {
+      "id": "u35-w11",
+      "it": "arredamento",
+      "es": "decoración, muebles de una casa",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w12",
+      "it": "mobile",
+      "es": "mueble",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["mobili"]
+    },
+    {
+      "id": "u35-w13",
+      "it": "poltrona",
+      "es": "sillón (para una persona)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w14",
+      "it": "mensola",
+      "es": "repisa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w15",
+      "it": "legno",
+      "es": "madera",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w16",
+      "it": "ferro",
+      "es": "fierro, hierro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w17",
+      "it": "marmo",
+      "es": "mármol",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w18",
+      "it": "plastica",
+      "es": "plástico",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w19",
+      "it": "tessuto",
+      "es": "tela (en general), tejido",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w20",
+      "it": "appendere",
+      "es": "colgar (un cuadro)",
+      "pos": "verb"
+    },
+    {
+      "id": "u35-w21",
+      "it": "antico",
+      "es": "antiguo",
+      "pos": "adj"
+    },
+    {
+      "id": "u35-w22",
+      "it": "moderno",
+      "es": "moderno",
+      "pos": "adj"
+    },
+    {
+      "id": "u35-w23",
+      "it": "luminoso",
+      "es": "luminoso",
+      "pos": "adj",
+      "forms": ["luminosa"]
+    },
+    {
+      "id": "u35-w24",
+      "it": "accogliente",
+      "es": "acogedor",
+      "pos": "adj"
+    },
+    {
+      "id": "u35-w25",
+      "it": "raffinato",
+      "es": "refinado",
+      "pos": "adj"
+    },
+    {
+      "id": "u35-w26",
+      "it": "colorato",
+      "es": "colorido, de colores",
+      "pos": "adj"
+    },
+    {
+      "id": "u35-w27",
+      "it": "spazioso",
+      "es": "espacioso",
+      "pos": "adj"
+    },
+    {
+      "id": "u35-w28",
+      "it": "artigianale",
+      "es": "artesanal",
+      "pos": "adj"
+    },
+    {
+      "id": "u35-w29",
+      "it": "prezioso",
+      "es": "valioso, preciado",
+      "pos": "adj",
+      "forms": ["preziosissimo"]
+    },
+    {
+      "id": "u35-w30",
+      "it": "fatto a mano",
+      "es": "hecho a mano",
+      "pos": "expr"
+    },
+    {
+      "id": "u35-w31",
+      "it": "ingresso",
+      "es": "entrada (a un lugar)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w32",
+      "it": "secolo",
+      "es": "siglo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w33",
+      "it": "epoca",
+      "es": "época",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w34",
+      "it": "bellezza",
+      "es": "belleza",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w35",
+      "it": "ombra",
+      "es": "sombra",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w36",
+      "it": "sfondo",
+      "es": "fondo (de un cuadro)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w37",
+      "it": "significato",
+      "es": "significado",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u35-w38",
+      "it": "emozione",
+      "es": "emoción",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u35-w39",
+      "it": "abbinare",
+      "es": "combinar (colores o ropa)",
+      "pos": "verb"
+    },
+    {
+      "id": "u35-w40",
+      "it": "restaurare",
+      "es": "restaurar",
+      "pos": "verb"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u35-p01",
+      "it": "Che bel ritratto!",
+      "es": "¡Qué lindo retrato!",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "¡Qué bonito retrato!",
+        "¡Qué hermoso retrato!",
+        "¡Qué retrato más lindo!",
+        "¡Qué retrato más bonito!",
+        "¡Qué retrato más hermoso!",
+        "¡Qué retrato tan lindo!",
+        "¡Qué retrato tan bonito!",
+        "¡Qué retrato tan hermoso!"
+      ],
+      "wordIds": ["u02-w07", "u35-w06"],
+      "register": "neutral",
+      "noteId": "u35-n1",
+      "traps": [
+        {
+          "it": "Che bello ritratto!",
+          "noteEs": "Ante un masculino como ritratto, bello se acorta: bel ritratto."
+        }
+      ]
+    },
+    {
+      "id": "u35-p02",
+      "it": "Questa mostra d'arte è interessante.",
+      "es": "Esta exposición de arte es interesante.",
+      "acceptsIt": ["Questa mostra di arte è interessante."],
+      "acceptsEs": ["Esta muestra de arte es interesante."],
+      "wordIds": ["u01-w29", "u02-w05", "u26-w36", "u35-w01", "u35-w02"],
+      "register": "neutral"
+    },
+    {
+      "id": "u35-p03",
+      "it": "L'artista ha un bello stile.",
+      "es": "El artista tiene un lindo estilo.",
+      "acceptsIt": ["L'artista ha uno stile bello."],
+      "acceptsEs": [
+        "El artista tiene un bonito estilo.",
+        "La artista tiene un lindo estilo.",
+        "La artista tiene un bonito estilo.",
+        "El artista tiene un estilo lindo.",
+        "El artista tiene un estilo bonito.",
+        "La artista tiene un estilo lindo.",
+        "La artista tiene un estilo bonito."
+      ],
+      "wordIds": ["u02-w07", "u02-w25", "u35-w04", "u35-w08"],
+      "register": "neutral",
+      "noteId": "u35-n1",
+      "traps": [
+        {
+          "it": "L'artista ha un bel stile.",
+          "noteEs": "Ante un masculino que empieza con s más otra consonante va bello: un bello stile."
+        }
+      ]
+    },
+    {
+      "id": "u35-p04",
+      "it": "Il pittore espone le sue opere a Genova.",
+      "es": "El pintor expone sus obras en Génova.",
+      "acceptsIt": ["Il pittore espone a Genova le sue opere."],
+      "acceptsEs": [
+        "El pintor exhibe sus obras en Génova.",
+        "El pintor expone en Génova sus obras.",
+        "El pintor exhibe en Génova sus obras."
+      ],
+      "wordIds": ["u19-w01", "u35-w03", "u35-w05", "u35-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il pittore expone le sue opere a Genova.",
+          "noteEs": "«Exponer» es esporre, con s: espone."
+        }
+      ]
+    },
+    {
+      "id": "u35-p05",
+      "it": "Ecco la foto di zia Ximena, che bella cornice!",
+      "es": "Aquí está la foto de la tía Ximena, ¡qué lindo marco!",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "Aquí está la foto de la tía Ximena, ¡qué bonito marco!",
+        "Aquí está la foto de tía Ximena, ¡qué lindo marco!",
+        "Aquí está la foto de tía Ximena, ¡qué bonito marco!",
+        "Aquí tienes la foto de la tía Ximena, ¡qué lindo marco!",
+        "Aquí tienes la foto de la tía Ximena, ¡qué bonito marco!",
+        "Aquí tienes la foto de tía Ximena, ¡qué lindo marco!",
+        "Aquí tienes la foto de tía Ximena, ¡qué bonito marco!",
+        "Esta es la foto de la tía Ximena, ¡qué lindo marco!",
+        "Esta es la foto de la tía Ximena, ¡qué bonito marco!",
+        "Esta es la foto de tía Ximena, ¡qué lindo marco!",
+        "Esta es la foto de tía Ximena, ¡qué bonito marco!",
+        "Acá está la foto de la tía Ximena, ¡qué lindo marco!",
+        "Acá está la foto de la tía Ximena, ¡qué bonito marco!",
+        "Acá está la foto de tía Ximena, ¡qué lindo marco!",
+        "Acá está la foto de tía Ximena, ¡qué bonito marco!",
+        "Acá tienes la foto de la tía Ximena, ¡qué lindo marco!",
+        "Acá tienes la foto de la tía Ximena, ¡qué bonito marco!",
+        "Acá tienes la foto de tía Ximena, ¡qué lindo marco!",
+        "Acá tienes la foto de tía Ximena, ¡qué bonito marco!"
+      ],
+      "wordIds": ["u02-w07", "u02-w14", "u02-w17", "u02-w18", "u35-w09"],
+      "register": "neutral",
+      "noteId": "u35-n1"
+    },
+    {
+      "id": "u35-p06",
+      "it": "È la scultura più bella della mostra.",
+      "es": "Es la escultura más linda de la exposición.",
+      "acceptsIt": ["Questa è la scultura più bella della mostra.", "È la più bella scultura della mostra."],
+      "acceptsEs": [
+        "Es la escultura más linda de la muestra.",
+        "Es la escultura más bonita de la exposición.",
+        "Es la escultura más bonita de la muestra.",
+        "Es la escultura más bella de la exposición.",
+        "Es la escultura más bella de la muestra.",
+        "Esta es la escultura más linda de la exposición.",
+        "Esta es la escultura más linda de la muestra.",
+        "Esta es la escultura más bonita de la exposición.",
+        "Esta es la escultura más bonita de la muestra.",
+        "Esta es la escultura más bella de la exposición.",
+        "Esta es la escultura más bella de la muestra."
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u06-w36", "u35-w02", "u35-w07"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "È la scultura più bella che la mostra.",
+          "noteEs": "«La más linda de» se dice con di, que se junta con el artículo: della mostra."
+        }
+      ]
+    },
+    {
+      "id": "u35-p07",
+      "it": "Il tavolo è di legno, la lampada di ferro.",
+      "es": "La mesa es de madera, la lámpara de fierro.",
+      "acceptsIt": [
+        "Il tavolo è di legno, la lampada in ferro.",
+        "Il tavolo è in legno, la lampada di ferro.",
+        "Il tavolo è in legno, la lampada in ferro.",
+        "Il tavolo è di legno, la lampada è di ferro.",
+        "Il tavolo è di legno e la lampada di ferro.",
+        "Il tavolo è di legno e la lampada è di ferro.",
+        "Il tavolo è in legno e la lampada in ferro."
+      ],
+      "acceptsEs": [
+        "La mesa es de madera, la lámpara de hierro.",
+        "La mesa es de madera, la lámpara es de fierro.",
+        "La mesa es de madera, la lámpara es de hierro.",
+        "La mesa es de madera y la lámpara de fierro.",
+        "La mesa es de madera y la lámpara de hierro."
+      ],
+      "wordIds": ["u01-w29", "u04-w28", "u05-w27", "u35-w15", "u35-w16"],
+      "register": "neutral"
+    },
+    {
+      "id": "u35-p08",
+      "it": "Voglio appendere il quadro sopra la poltrona.",
+      "es": "Quiero colgar el cuadro encima del sillón.",
+      "acceptsIt": [
+        "Voglio appendere il quadro sopra alla poltrona.",
+        "Io voglio appendere il quadro sopra la poltrona.",
+        "Io voglio appendere il quadro sopra alla poltrona."
+      ],
+      "acceptsEs": [
+        "Quiero colgar el cuadro sobre el sillón.",
+        "Quiero colgar el cuadro arriba del sillón.",
+        "Yo quiero colgar el cuadro encima del sillón.",
+        "Yo quiero colgar el cuadro sobre el sillón.",
+        "Yo quiero colgar el cuadro arriba del sillón."
+      ],
+      "wordIds": ["u05-w18", "u05-w24", "u14-w02", "u35-w13", "u35-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Voglio colgare il quadro sopra la poltrona.",
+          "noteEs": "«Colgar» un cuadro se dice appendere."
+        }
+      ]
+    },
+    {
+      "id": "u35-p09",
+      "it": "Sulla mensola c'è un bel vaso di marmo.",
+      "es": "En la repisa hay un lindo florero de mármol.",
+      "acceptsIt": ["C'è un bel vaso di marmo sulla mensola."],
+      "acceptsEs": [
+        "En la repisa hay un lindo macetero de mármol.",
+        "En la repisa hay un bonito florero de mármol.",
+        "En la repisa hay un bonito macetero de mármol.",
+        "Sobre la repisa hay un lindo florero de mármol.",
+        "Sobre la repisa hay un lindo macetero de mármol.",
+        "Sobre la repisa hay un bonito florero de mármol.",
+        "Sobre la repisa hay un bonito macetero de mármol.",
+        "Hay un lindo florero de mármol en la repisa.",
+        "Hay un lindo florero de mármol sobre la repisa.",
+        "Hay un lindo macetero de mármol en la repisa.",
+        "Hay un lindo macetero de mármol sobre la repisa.",
+        "Hay un bonito florero de mármol en la repisa.",
+        "Hay un bonito florero de mármol sobre la repisa.",
+        "Hay un bonito macetero de mármol en la repisa.",
+        "Hay un bonito macetero de mármol sobre la repisa."
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u05-w03", "u24-w32", "u35-w14", "u35-w17"],
+      "register": "neutral",
+      "noteId": "u35-n1",
+      "traps": [
+        {
+          "it": "Sulla mensola c'è un bello vaso di marmo.",
+          "noteEs": "Ante un masculino como vaso, bello se acorta: un bel vaso."
+        }
+      ]
+    },
+    {
+      "id": "u35-p10",
+      "it": "Che bei mobili, che bell'arredamento!",
+      "es": "¡Qué lindos muebles, qué linda decoración!",
+      "acceptsIt": ["Che bei mobili e che bell'arredamento!"],
+      "acceptsEs": [
+        "¡Qué lindos muebles, qué bonita decoración!",
+        "¡Qué bonitos muebles, qué linda decoración!",
+        "¡Qué bonitos muebles, qué bonita decoración!",
+        "¡Qué lindos muebles y qué linda decoración!",
+        "¡Qué lindos muebles y qué bonita decoración!",
+        "¡Qué bonitos muebles y qué linda decoración!",
+        "¡Qué bonitos muebles y qué bonita decoración!"
+      ],
+      "wordIds": ["u02-w07", "u35-w11", "u35-w12"],
+      "register": "neutral",
+      "noteId": "u35-n1",
+      "traps": [
+        {
+          "it": "Che belli mobili, che bell'arredamento!",
+          "noteEs": "Antes del sustantivo, el plural de bel es bei: bei mobili."
+        }
+      ]
+    },
+    {
+      "id": "u35-p11",
+      "it": "Le sedie di plastica sono brutte.",
+      "es": "Las sillas de plástico son feas.",
+      "acceptsIt": ["Sono brutte le sedie di plastica."],
+      "acceptsEs": ["Son feas las sillas de plástico."],
+      "wordIds": ["u01-w27", "u05-w15", "u23-w20", "u35-w18"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Le sedie di plastico sono brutte.",
+          "noteEs": "El material es femenino: la plastica."
+        }
+      ]
+    },
+    {
+      "id": "u35-p12",
+      "it": "Questo tessuto è molto morbido.",
+      "es": "Esta tela es muy suave.",
+      "acceptsIt": [],
+      "acceptsEs": ["Este tejido es muy suave.", "Este género es muy suave."],
+      "wordIds": ["u01-w14", "u01-w29", "u08-w14", "u08-w21", "u35-w19"],
+      "register": "neutral"
+    },
+    {
+      "id": "u35-p13",
+      "it": "La casa è bellissima, luminosa e accogliente.",
+      "es": "La casa es lindísima, luminosa y acogedora.",
+      "acceptsIt": ["È bellissima la casa, luminosa e accogliente."],
+      "acceptsEs": [
+        "La casa es muy linda, luminosa y acogedora.",
+        "La casa es bellísima, luminosa y acogedora.",
+        "La casa es preciosa, luminosa y acogedora.",
+        "La casa es hermosísima, luminosa y acogedora."
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u05-w01", "u35-w23", "u35-w24"],
+      "register": "neutral",
+      "noteId": "u35-n2",
+      "traps": [
+        {
+          "it": "La casa è più bellissima, luminosa e accogliente.",
+          "noteEs": "Bellissima ya es «lindísima»: no lleva più."
+        }
+      ]
+    },
+    {
+      "id": "u35-p14",
+      "it": "Preferisci un mobile antico o moderno?",
+      "es": "¿Prefieres un mueble antiguo o moderno?",
+      "acceptsIt": ["Tu preferisci un mobile antico o moderno?"],
+      "acceptsEs": [
+        "¿Prefieres un mueble antiguo o uno moderno?",
+        "¿Tú prefieres un mueble antiguo o moderno?",
+        "¿Tú prefieres un mueble antiguo o uno moderno?",
+        "¿Prefieres tú un mueble antiguo o moderno?"
+      ],
+      "wordIds": ["u33-w03", "u35-w12", "u35-w21", "u35-w22"],
+      "register": "tu"
+    },
+    {
+      "id": "u35-p15",
+      "it": "È il tappeto più colorato del negozio.",
+      "es": "Es la alfombra más colorida de la tienda.",
+      "acceptsIt": ["Questo è il tappeto più colorato del negozio."],
+      "acceptsEs": [
+        "Esta es la alfombra más colorida de la tienda.",
+        "Es la alfombra con más colores de la tienda.",
+        "Esta es la alfombra con más colores de la tienda."
+      ],
+      "wordIds": ["u01-w29", "u05-w25", "u06-w36", "u13-w31", "u35-w26"],
+      "register": "neutral",
+      "noteId": "u35-n2",
+      "traps": [
+        {
+          "it": "È il tappeto il più colorato del negozio.",
+          "noteEs": "El artículo no se repite: il tappeto più colorato."
+        }
+      ]
+    },
+    {
+      "id": "u35-p16",
+      "it": "È un vaso artigianale, fatto a mano.",
+      "es": "Es un florero artesanal, hecho a mano.",
+      "acceptsIt": ["È un vaso artigianale, è fatto a mano."],
+      "acceptsEs": [
+        "Es un florero artesanal, está hecho a mano.",
+        "Es un macetero artesanal, hecho a mano.",
+        "Es un macetero artesanal, está hecho a mano."
+      ],
+      "wordIds": ["u01-w29", "u17-w22", "u24-w32", "u35-w28", "u35-w30"],
+      "register": "neutral"
+    },
+    {
+      "id": "u35-p17",
+      "it": "Il salotto è spazioso e raffinato.",
+      "es": "El living es espacioso y refinado.",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "El living es espacioso y elegante.",
+        "El living es amplio y refinado.",
+        "El living es amplio y elegante.",
+        "La sala es espaciosa y refinada.",
+        "La sala es espaciosa y elegante.",
+        "La sala es amplia y refinada.",
+        "La sala es amplia y elegante."
+      ],
+      "wordIds": ["u01-w29", "u05-w08", "u35-w25", "u35-w27"],
+      "register": "neutral"
+    },
+    {
+      "id": "u35-p18",
+      "it": "Questo quadro è preziosissimo!",
+      "es": "¡Este cuadro es valiosísimo!",
+      "acceptsIt": [],
+      "acceptsEs": ["¡Este cuadro es muy valioso!"],
+      "wordIds": ["u01-w29", "u05-w24", "u08-w21", "u35-w29"],
+      "register": "neutral",
+      "noteId": "u35-n2",
+      "traps": [
+        {
+          "it": "Questo quadro è molto preziosissimo!",
+          "noteEs": "La terminación -issimo ya quiere decir «muy»: va sin molto."
+        }
+      ]
+    },
+    {
+      "id": "u35-p19",
+      "it": "Il quadro più prezioso è all'ingresso.",
+      "es": "El cuadro más valioso está en la entrada.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u05-w24", "u06-w36", "u35-w29", "u35-w31"],
+      "register": "neutral",
+      "noteId": "u35-n2"
+    },
+    {
+      "id": "u35-p20",
+      "it": "È un'opera di un'altra epoca, che bellezza!",
+      "es": "Es una obra de otra época, ¡qué belleza!",
+      "acceptsIt": [],
+      "acceptsEs": ["Es una obra de otra época, ¡qué maravilla!"],
+      "wordIds": ["u01-w29", "u04-w37", "u35-w03", "u35-w33", "u35-w34"],
+      "register": "neutral"
+    },
+    {
+      "id": "u35-p21",
+      "it": "Di che secolo è questa scultura?",
+      "es": "¿De qué siglo es esta escultura?",
+      "acceptsIt": ["Di quale secolo è questa scultura?", "Questa scultura di che secolo è?"],
+      "acceptsEs": ["Esta escultura, ¿de qué siglo es?"],
+      "wordIds": ["u01-w29", "u02-w05", "u35-w07", "u35-w32"],
+      "register": "neutral"
+    },
+    {
+      "id": "u35-p22",
+      "it": "Lo sfondo è scuro, c'è molta ombra.",
+      "es": "El fondo es oscuro, hay mucha sombra.",
+      "acceptsIt": [],
+      "acceptsEs": ["El fondo está oscuro, hay mucha sombra."],
+      "wordIds": ["u01-w14", "u01-w29", "u05-w03", "u23-w37", "u35-w35", "u35-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il sfondo è scuro, c'è molta ombra.",
+          "noteEs": "Ante un masculino que empieza con s más otra consonante, el artículo es lo: lo sfondo."
+        }
+      ]
+    },
+    {
+      "id": "u35-p23",
+      "it": "Qual è il significato di quest'opera?",
+      "es": "¿Cuál es el significado de esta obra?",
+      "acceptsIt": ["Qual è il significato di questa opera?"],
+      "acceptsEs": ["¿Qué significado tiene esta obra?"],
+      "wordIds": ["u01-w29", "u06-w29", "u08-w21", "u35-w03", "u35-w37"],
+      "register": "neutral"
+    },
+    {
+      "id": "u35-p24",
+      "it": "Vorrei abbinare i cuscini al tappeto.",
+      "es": "Quisiera combinar los cojines con la alfombra.",
+      "acceptsIt": [
+        "Vorrei abbinare i cuscini con il tappeto.",
+        "Vorrei abbinare i cuscini col tappeto.",
+        "Io vorrei abbinare i cuscini al tappeto.",
+        "Io vorrei abbinare i cuscini con il tappeto.",
+        "Io vorrei abbinare i cuscini col tappeto."
+      ],
+      "acceptsEs": [
+        "Quisiera combinar las almohadas con la alfombra.",
+        "Querría combinar los cojines con la alfombra.",
+        "Querría combinar las almohadas con la alfombra.",
+        "Yo quisiera combinar los cojines con la alfombra.",
+        "Yo quisiera combinar las almohadas con la alfombra.",
+        "Yo querría combinar los cojines con la alfombra.",
+        "Yo querría combinar las almohadas con la alfombra."
+      ],
+      "wordIds": ["u05-w25", "u05-w26", "u06-w01", "u35-w39"],
+      "register": "neutral"
+    },
+    {
+      "id": "u35-p25",
+      "it": "Restaurare un bell'armadio antico, che emozione!",
+      "es": "Restaurar un lindo ropero antiguo, ¡qué emoción!",
+      "acceptsIt": ["Che emozione restaurare un bell'armadio antico!"],
+      "acceptsEs": [
+        "Restaurar un lindo clóset antiguo, ¡qué emoción!",
+        "Restaurar un lindo armario antiguo, ¡qué emoción!",
+        "Restaurar un bonito ropero antiguo, ¡qué emoción!",
+        "Restaurar un bonito clóset antiguo, ¡qué emoción!",
+        "Restaurar un bonito armario antiguo, ¡qué emoción!",
+        "¡Qué emoción restaurar un lindo ropero antiguo!",
+        "¡Qué emoción restaurar un lindo clóset antiguo!",
+        "¡Qué emoción restaurar un lindo armario antiguo!",
+        "¡Qué emoción restaurar un bonito ropero antiguo!",
+        "¡Qué emoción restaurar un bonito clóset antiguo!",
+        "¡Qué emoción restaurar un bonito armario antiguo!"
+      ],
+      "wordIds": ["u02-w07", "u05-w23", "u35-w21", "u35-w38", "u35-w40"],
+      "register": "neutral",
+      "noteId": "u35-n1",
+      "traps": [
+        {
+          "it": "Restaurare un bel armadio antico, che emozione!",
+          "noteEs": "Ante un masculino que empieza con vocal, bello queda en bell': un bell'armadio."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u35-d",
+    "titleEs": "En la exposición",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Che bella mostra! Ti piace questo ritratto?",
+        "es": "¡Qué linda exposición! ¿Te gusta este retrato?"
+      },
+      {
+        "speaker": "Anna",
+        "it": "È un bel ritratto, ma è un po' scuro. Io preferisco quel quadro con il mare sullo sfondo.",
+        "es": "Es un lindo retrato, pero es un poco oscuro. Yo prefiero ese cuadro con el mar al fondo."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Bellissimo, che luce! Di che epoca è?",
+        "es": "¡Lindísimo, qué luz! ¿De qué época es?"
+      },
+      {
+        "speaker": "Anna",
+        "it": "Del secolo scorso. Il pittore è ligure.",
+        "es": "Del siglo pasado. El pintor es de Liguria."
+      },
+      {
+        "speaker": "Elena",
+        "it": "A casa mia sarebbe perfetto!",
+        "es": "¡En mi casa quedaría perfecto!"
+      },
+      {
+        "speaker": "Anna",
+        "it": "In salotto, sopra il divano?",
+        "es": "¿En el living, encima del sofá?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "No, all'ingresso, accanto allo specchio. E tu, che cosa vorresti?",
+        "es": "No, en la entrada, al lado del espejo. ¿Y a ti qué te gustaría?"
+      },
+      {
+        "speaker": "Anna",
+        "it": "La scultura di marmo! Ma casa mia è troppo piccola.",
+        "es": "¡La escultura de mármol! Pero mi casa es demasiado chica."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Allora compriamo due cartoline!",
+        "es": "¡Entonces compremos dos postales!"
+      },
+      {
+        "speaker": "Anna",
+        "it": "Buona idea!",
+        "es": "¡Buena idea!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u35-q1",
+        "promptEs": "¿Qué hay al fondo del cuadro que prefiere Anna?",
+        "options": ["Una iglesia", "Un jardín", "El mar"],
+        "answer": 2
+      },
+      {
+        "id": "u35-q2",
+        "promptEs": "¿Dónde pondría Elena ese cuadro?",
+        "options": ["En la entrada", "Encima del sofá", "En el dormitorio"],
+        "answer": 0
+      },
+      {
+        "id": "u35-q3",
+        "promptEs": "¿Qué deciden comprar?",
+        "options": ["La escultura", "Dos postales", "Un marco"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u35-n1",
+      "titleEs": "Bello antes del nombre: bel, bell', bei, begli",
+      "bodyEs": "Antes del sustantivo, bello cambia como el artículo. En masculino: il quadro, un bel quadro; lo stile, un bello stile; l'armadio, un bell'armadio; i mobili, bei mobili; gli specchi, begli specchi. En femenino es más simple: bella casa, belle sedie, y ante vocal se puede decir bell'opera. Con essere va la forma completa: il quadro è bello, i mobili sono belli. Quello hace lo mismo: quel quadro, quei mobili, quegli specchi.",
+      "examples": [
+        {
+          "it": "Che bel vaso!",
+          "es": "¡Qué lindo florero!"
+        },
+        {
+          "it": "Che begli specchi!",
+          "es": "¡Qué lindos espejos!"
+        },
+        {
+          "it": "Il quadro è bello.",
+          "es": "El cuadro es lindo."
+        }
+      ]
+    },
+    {
+      "id": "u35-n2",
+      "titleEs": "Bellissimo, il più bello",
+      "bodyEs": "Para decir «muy» en una sola palabra normalmente se quita la última vocal y se agrega -issimo, como nuestro «-ísimo»: bello, bellissimo. Concuerda: una casa bellissima. Como ya dice «muy», no lleva più ni molto. «El más lindo de» es il più bello di, y di se junta con el artículo: il più bello della mostra. Si el sustantivo va antes, el artículo no se repite: il quadro più bello.",
+      "examples": [
+        {
+          "it": "La mostra è bellissima.",
+          "es": "La exposición es lindísima."
+        },
+        {
+          "it": "È il quadro più bello della mostra.",
+          "es": "Es el cuadro más lindo de la exposición."
+        },
+        {
+          "it": "Questo è il più antico di tutti.",
+          "es": "Este es el más antiguo de todos."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u35-l1",
+      "kind": "content",
+      "wordIds": [
+        "u35-w01",
+        "u35-w02",
+        "u35-w03",
+        "u35-w04",
+        "u35-w05",
+        "u35-w06",
+        "u35-w07",
+        "u35-w08",
+        "u35-w09",
+        "u35-w10"
+      ],
+      "phraseIds": ["u35-p01", "u35-p02", "u35-p03", "u35-p04", "u35-p05", "u35-p06"],
+      "noteIds": ["u35-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u35-l2",
+      "kind": "content",
+      "wordIds": [
+        "u35-w11",
+        "u35-w12",
+        "u35-w13",
+        "u35-w14",
+        "u35-w15",
+        "u35-w16",
+        "u35-w17",
+        "u35-w18",
+        "u35-w19",
+        "u35-w20"
+      ],
+      "phraseIds": ["u35-p07", "u35-p08", "u35-p09", "u35-p10", "u35-p11", "u35-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u35-l3",
+      "kind": "content",
+      "wordIds": [
+        "u35-w21",
+        "u35-w22",
+        "u35-w23",
+        "u35-w24",
+        "u35-w25",
+        "u35-w26",
+        "u35-w27",
+        "u35-w28",
+        "u35-w29",
+        "u35-w30"
+      ],
+      "phraseIds": ["u35-p13", "u35-p14", "u35-p15", "u35-p16", "u35-p17", "u35-p18"],
+      "noteIds": ["u35-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u35-l4",
+      "kind": "content",
+      "wordIds": [
+        "u35-w31",
+        "u35-w32",
+        "u35-w33",
+        "u35-w34",
+        "u35-w35",
+        "u35-w36",
+        "u35-w37",
+        "u35-w38",
+        "u35-w39",
+        "u35-w40"
+      ],
+      "phraseIds": ["u35-p19", "u35-p20", "u35-p21", "u35-p22", "u35-p23", "u35-p24", "u35-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u35-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u02-w07": ["bei", "bell'", "begli"],
+    "u04-w37": ["altra"],
+    "u06-w01": ["vorresti"],
+    "u07-w11": ["compriamo"],
+    "u19-w01": ["sue"],
+    "u23-w20": ["brutte"]
+  }
+}

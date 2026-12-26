@@ -9,3 +9,7 @@ test-results
 playwright-report
 .superpowers/
 .vitest/
+.impeccable/*
+!.impeccable/surfaces/
+!.impeccable/design.json
+__pycache__/

@@ -1,0 +1,1199 @@
+{
+  "id": "u39",
+  "stage": 8,
+  "order": 39,
+  "titleEs": "Noticias, tele y cultura",
+  "titleIt": "Notizie, TV e cultura",
+  "situationEs": "Comentas una noticia y una película.",
+  "words": [
+    {
+      "id": "u39-w01",
+      "it": "ne parlo",
+      "es": "hablo de eso",
+      "pos": "expr",
+      "noteId": "u39-n1",
+      "forms": ["ne parliamo"]
+    },
+    {
+      "id": "u39-w02",
+      "it": "notizia",
+      "es": "noticia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u39-w03",
+      "it": "giornale",
+      "es": "diario",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w04",
+      "it": "rivista",
+      "es": "revista",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["riviste"]
+    },
+    {
+      "id": "u39-w05",
+      "it": "articolo",
+      "es": "artículo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w06",
+      "it": "titolo",
+      "es": "título, titular",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w07",
+      "it": "pagina",
+      "es": "página",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u39-w08",
+      "it": "televisione",
+      "es": "televisión",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u39-w09",
+      "it": "telegiornale",
+      "es": "noticiero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w10",
+      "it": "canale",
+      "es": "canal",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w11",
+      "it": "film",
+      "es": "película",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w12",
+      "it": "cinema",
+      "es": "cine",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w13",
+      "it": "attore",
+      "es": "actor",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w14",
+      "it": "regista",
+      "es": "director, directora de cine",
+      "pos": "noun"
+    },
+    {
+      "id": "u39-w15",
+      "it": "personaggio",
+      "es": "personaje",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w16",
+      "it": "serie",
+      "es": "serie",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u39-w17",
+      "it": "puntata",
+      "es": "capítulo (de una serie)",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["puntate"]
+    },
+    {
+      "id": "u39-w18",
+      "it": "sottotitolo",
+      "es": "subtítulo",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["sottotitoli"]
+    },
+    {
+      "id": "u39-w19",
+      "it": "seguire",
+      "es": "seguir",
+      "pos": "verb",
+      "forms": ["seguo"]
+    },
+    {
+      "id": "u39-w20",
+      "it": "trasmettere",
+      "es": "transmitir",
+      "pos": "verb"
+    },
+    {
+      "id": "u39-w21",
+      "it": "si dice che",
+      "es": "se dice que",
+      "pos": "expr",
+      "noteId": "u39-n2"
+    },
+    {
+      "id": "u39-w22",
+      "it": "ho sentito che",
+      "es": "supe que, oí que",
+      "pos": "expr",
+      "noteId": "u39-n2"
+    },
+    {
+      "id": "u39-w23",
+      "it": "a quanto pare",
+      "es": "al parecer",
+      "pos": "expr",
+      "noteId": "u39-n2"
+    },
+    {
+      "id": "u39-w24",
+      "it": "commentare",
+      "es": "comentar",
+      "pos": "verb"
+    },
+    {
+      "id": "u39-w25",
+      "it": "giornalista",
+      "es": "periodista",
+      "pos": "noun"
+    },
+    {
+      "id": "u39-w26",
+      "it": "intervista",
+      "es": "entrevista",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u39-w27",
+      "it": "governo",
+      "es": "gobierno",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w28",
+      "it": "politica",
+      "es": "política",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u39-w29",
+      "it": "sindaco",
+      "es": "alcalde",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w30",
+      "it": "società",
+      "es": "sociedad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u39-w31",
+      "it": "canzone",
+      "es": "canción",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u39-w32",
+      "it": "cantante",
+      "es": "cantante",
+      "pos": "noun"
+    },
+    {
+      "id": "u39-w33",
+      "it": "concerto",
+      "es": "concierto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w34",
+      "it": "teatro",
+      "es": "teatro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w35",
+      "it": "spettacolo",
+      "es": "espectáculo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w36",
+      "it": "romanzo",
+      "es": "novela",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["romanzi"]
+    },
+    {
+      "id": "u39-w37",
+      "it": "scrittore",
+      "es": "escritor",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w38",
+      "it": "premio",
+      "es": "premio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w39",
+      "it": "pubblico",
+      "es": "público",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u39-w40",
+      "it": "recente",
+      "es": "reciente",
+      "pos": "adj"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u39-p01",
+      "it": "È una bella notizia: ne parlo con Anna.",
+      "es": "Es una linda noticia: hablo de eso con Anna.",
+      "acceptsIt": [
+        "È una bella notizia: io ne parlo con Anna.",
+        "È una buona notizia: io ne parlo con Anna.",
+        "È una buona notizia: ne parlo con Anna."
+      ],
+      "acceptsEs": [
+        "Es una linda noticia: yo hablo de eso con Anna.",
+        "Es una linda noticia: yo hablo de ella con Anna.",
+        "Es una linda noticia: yo lo hablo con Anna.",
+        "Es una linda noticia: yo la comento con Anna.",
+        "Es una linda noticia: hablo de ella con Anna.",
+        "Es una linda noticia: lo hablo con Anna.",
+        "Es una linda noticia: la comento con Anna.",
+        "Es una buena noticia: yo hablo de eso con Anna.",
+        "Es una buena noticia: yo lo hablo con Anna.",
+        "Es una buena noticia: hablo de eso con Anna.",
+        "Es una buena noticia: lo hablo con Anna.",
+        "Es una bonita noticia: yo hablo de eso con Anna.",
+        "Es una bonita noticia: hablo de eso con Anna.",
+        "Es una linda noticia: converso de eso con Anna.",
+        "Es una linda noticia: yo converso de eso con Anna.",
+        "Es una linda noticia: lo converso con Anna.",
+        "Es una linda noticia: yo lo converso con Anna."
+      ],
+      "wordIds": ["u01-w29", "u01-w33", "u02-w07", "u39-w01", "u39-w02"],
+      "register": "neutral",
+      "noteId": "u39-n1",
+      "traps": [
+        {
+          "it": "È una bella notizia: lo parlo con Anna.",
+          "noteEs": "Parlare va con di: «de eso» se dice ne."
+        }
+      ]
+    },
+    {
+      "id": "u39-p02",
+      "it": "Riviste? Ne voglio tre.",
+      "es": "¿Revistas? Quiero tres.",
+      "acceptsIt": ["Riviste? Io ne voglio tre.", "Riviste? Io ne voglio 3.", "Riviste? Ne voglio 3."],
+      "acceptsEs": ["¿Revistas? Yo quiero tres.", "¿Revistas? Yo quiero 3.", "¿Revistas? Quiero 3."],
+      "wordIds": ["u03-w04", "u14-w02", "u39-w04"],
+      "register": "neutral",
+      "noteId": "u39-n1",
+      "traps": [
+        {
+          "it": "Riviste? Voglio tre.",
+          "noteEs": "Si dices solo la cantidad, falta ne: ne voglio tre."
+        }
+      ]
+    },
+    {
+      "id": "u39-p03",
+      "it": "Il titolo dell'articolo è strano.",
+      "es": "El título del artículo es raro.",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "El título del artículo es extraño.",
+        "El titular del artículo es raro.",
+        "El titular del artículo es extraño.",
+        "El título del artículo está raro."
+      ],
+      "wordIds": ["u01-w29", "u27-w38", "u39-w05", "u39-w06"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il titolo del articolo è strano.",
+          "noteEs": "Ante vocal, di + l' se junta: dell'articolo."
+        }
+      ]
+    },
+    {
+      "id": "u39-p04",
+      "it": "L'articolo è nell'ultima pagina del giornale.",
+      "es": "El artículo está en la última página del diario.",
+      "acceptsIt": [
+        "L'articolo è sull'ultima pagina del giornale.",
+        "L'articolo è all'ultima pagina del giornale.",
+        "L'articolo si trova nell'ultima pagina del giornale."
+      ],
+      "acceptsEs": [
+        "El artículo está en la última página del periódico.",
+        "El artículo sale en la última página del diario.",
+        "El artículo sale en la última página del periódico.",
+        "El artículo aparece en la última página del diario.",
+        "El artículo aparece en la última página del periódico."
+      ],
+      "wordIds": ["u01-w29", "u10-w31", "u39-w03", "u39-w05", "u39-w07"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "L'articolo è nell'ultima pagina di il giornale.",
+          "noteEs": "En italiano, di + il se junta: del."
+        }
+      ]
+    },
+    {
+      "id": "u39-p05",
+      "it": "La sera guardo il telegiornale in televisione.",
+      "es": "En la noche veo el noticiero en la televisión.",
+      "acceptsIt": [
+        "La sera io guardo il telegiornale in televisione.",
+        "La sera io guardo il telegiornale alla televisione.",
+        "La sera io guardo il telegiornale in TV.",
+        "La sera io guardo il telegiornale alla TV.",
+        "La sera guardo il telegiornale alla televisione.",
+        "La sera guardo il telegiornale in TV.",
+        "La sera guardo il telegiornale alla TV.",
+        "Di sera io guardo il telegiornale in televisione.",
+        "Di sera io guardo il telegiornale alla televisione.",
+        "Di sera io guardo il telegiornale in TV.",
+        "Di sera io guardo il telegiornale alla TV.",
+        "Di sera guardo il telegiornale in televisione.",
+        "Di sera guardo il telegiornale alla televisione.",
+        "Di sera guardo il telegiornale in TV.",
+        "Di sera guardo il telegiornale alla TV.",
+        "Io guardo il telegiornale in televisione la sera.",
+        "Guardo il telegiornale in televisione la sera."
+      ],
+      "acceptsEs": [
+        "En la noche yo veo el noticiero en la televisión.",
+        "En la noche yo veo el noticiero en la tele.",
+        "En la noche yo veo las noticias en la televisión.",
+        "En la noche yo veo las noticias en la tele.",
+        "En la noche yo miro el noticiero en la televisión.",
+        "En la noche veo el noticiero en la tele.",
+        "En la noche veo las noticias en la televisión.",
+        "En la noche veo las noticias en la tele.",
+        "En la noche miro el noticiero en la televisión.",
+        "Por la noche yo veo el noticiero en la televisión.",
+        "Por la noche yo veo el noticiero en la tele.",
+        "Por la noche veo el noticiero en la televisión.",
+        "Por la noche veo el noticiero en la tele.",
+        "En las noches veo el noticiero en la televisión.",
+        "En las noches yo veo el noticiero en la televisión.",
+        "En las noches veo el noticiero en la tele.",
+        "En las noches yo veo el noticiero en la tele."
+      ],
+      "wordIds": ["u03-w27", "u11-w28", "u39-w08", "u39-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "In la sera guardo il telegiornale in televisione.",
+          "noteEs": "Para lo que haces cada noche basta la sera, sin in."
+        }
+      ]
+    },
+    {
+      "id": "u39-p06",
+      "it": "Su quale canale c'è il telegiornale?",
+      "es": "¿En qué canal está el noticiero?",
+      "acceptsIt": [
+        "Su quale canale è il telegiornale?",
+        "Su quale canale danno il telegiornale?",
+        "Su quale canale fanno il telegiornale?",
+        "Su quale canale trasmettono il telegiornale?",
+        "Su che canale c'è il telegiornale?",
+        "Su che canale è il telegiornale?",
+        "Su che canale danno il telegiornale?",
+        "Su che canale fanno il telegiornale?"
+      ],
+      "acceptsEs": [
+        "¿En qué canal dan el noticiero?",
+        "¿En qué canal sale el noticiero?",
+        "¿En qué canal es el noticiero?",
+        "¿En cuál canal está el noticiero?",
+        "¿En cuál canal dan el noticiero?",
+        "¿En cuál canal sale el noticiero?",
+        "¿En cuál canal es el noticiero?",
+        "¿En qué canal dan las noticias?"
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u06-w29", "u39-w09", "u39-w10"],
+      "register": "neutral"
+    },
+    {
+      "id": "u39-p07",
+      "it": "Al cinema danno un film nuovo.",
+      "es": "En el cine dan una película nueva.",
+      "acceptsIt": [
+        "Al cinema danno un nuovo film.",
+        "Al cinema c'è un film nuovo.",
+        "Al cinema c'è un nuovo film.",
+        "Al cinema fanno un film nuovo.",
+        "Al cinema fanno un nuovo film.",
+        "Danno un film nuovo al cinema.",
+        "Danno un nuovo film al cinema.",
+        "C'è un film nuovo al cinema."
+      ],
+      "acceptsEs": [
+        "En el cine dan una nueva película.",
+        "En el cine hay una película nueva.",
+        "En el cine hay una nueva película.",
+        "En el cine están dando una película nueva.",
+        "En el cine están dando una nueva película.",
+        "Dan una película nueva en el cine.",
+        "Dan una nueva película en el cine.",
+        "Hay una película nueva en el cine."
+      ],
+      "wordIds": ["u05-w34", "u08-w23", "u39-w11", "u39-w12"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Al cinema danno una film nuova.",
+          "noteEs": "Film es masculino: un film nuovo."
+        }
+      ]
+    },
+    {
+      "id": "u39-p08",
+      "it": "Serie italiane? Ne seguo due.",
+      "es": "¿Series italianas? Sigo dos.",
+      "acceptsIt": [
+        "Serie italiane? Io ne seguo due.",
+        "Serie italiane? Io ne seguo 2.",
+        "Serie italiane? Ne seguo 2."
+      ],
+      "acceptsEs": [
+        "¿Series italianas? Yo sigo dos.",
+        "¿Series italianas? Yo sigo 2.",
+        "¿Series italianas? Yo veo dos.",
+        "¿Series italianas? Yo veo 2.",
+        "¿Series italianas? Sigo 2.",
+        "¿Series italianas? Veo dos.",
+        "¿Series italianas? Veo 2."
+      ],
+      "wordIds": ["u01-w35", "u03-w03", "u39-w16", "u39-w19"],
+      "register": "neutral",
+      "noteId": "u39-n1",
+      "traps": [
+        {
+          "it": "Serie italiane? Seguo due.",
+          "noteEs": "Si dices solo la cantidad, falta ne: ne seguo due."
+        }
+      ]
+    },
+    {
+      "id": "u39-p09",
+      "it": "Il regista è anche attore.",
+      "es": "El director también es actor.",
+      "acceptsIt": ["Il regista è anche un attore.", "Il regista è pure un attore.", "Il regista è pure attore."],
+      "acceptsEs": [
+        "El director es también actor.",
+        "El director de cine también es actor.",
+        "El director de cine es también actor.",
+        "El director también es un actor.",
+        "El director es también un actor."
+      ],
+      "wordIds": ["u01-w29", "u02-w11", "u39-w13", "u39-w14"],
+      "register": "neutral"
+    },
+    {
+      "id": "u39-p10",
+      "it": "È il mio personaggio preferito della serie.",
+      "es": "Es mi personaje favorito de la serie.",
+      "acceptsIt": [
+        "Questo è il mio personaggio preferito della serie.",
+        "È il personaggio della serie che preferisco.",
+        "È il mio personaggio preferito nella serie."
+      ],
+      "acceptsEs": [
+        "Es mi personaje preferido de la serie.",
+        "Él es mi personaje favorito de la serie.",
+        "Él es mi personaje preferido de la serie.",
+        "Ella es mi personaje favorito de la serie.",
+        "Ella es mi personaje preferido de la serie."
+      ],
+      "wordIds": ["u01-w29", "u02-w01", "u24-w27", "u39-w15", "u39-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "È mio personaggio preferito della serie.",
+          "noteEs": "El posesivo normalmente lleva artículo: il mio personaggio."
+        }
+      ]
+    },
+    {
+      "id": "u39-p11",
+      "it": "La serie ha dieci puntate: ne mancano due.",
+      "es": "La serie tiene diez capítulos: faltan dos.",
+      "acceptsIt": [
+        "La serie ha dieci puntate: ne mancano 2.",
+        "La serie ha dieci episodi: ne mancano due.",
+        "La serie ha dieci episodi: ne mancano 2.",
+        "La serie ha 10 puntate: ne mancano due.",
+        "La serie ha 10 puntate: ne mancano 2.",
+        "La serie ha 10 episodi: ne mancano due.",
+        "La serie ha 10 episodi: ne mancano 2."
+      ],
+      "acceptsEs": [
+        "La serie tiene diez capítulos: me faltan dos.",
+        "La serie tiene diez capítulos: me faltan 2.",
+        "La serie tiene diez capítulos: nos faltan dos.",
+        "La serie tiene diez capítulos: nos faltan 2.",
+        "La serie tiene diez capítulos: faltan 2.",
+        "La serie tiene diez episodios: me faltan dos.",
+        "La serie tiene diez episodios: me faltan 2.",
+        "La serie tiene diez episodios: nos faltan dos.",
+        "La serie tiene diez episodios: nos faltan 2.",
+        "La serie tiene diez episodios: faltan dos.",
+        "La serie tiene diez episodios: faltan 2.",
+        "La serie tiene 10 capítulos: me faltan dos.",
+        "La serie tiene 10 capítulos: me faltan 2.",
+        "La serie tiene 10 capítulos: nos faltan dos.",
+        "La serie tiene 10 capítulos: nos faltan 2.",
+        "La serie tiene 10 capítulos: faltan dos.",
+        "La serie tiene 10 capítulos: faltan 2.",
+        "La serie tiene 10 episodios: me faltan dos.",
+        "La serie tiene 10 episodios: me faltan 2.",
+        "La serie tiene 10 episodios: nos faltan dos.",
+        "La serie tiene 10 episodios: nos faltan 2.",
+        "La serie tiene 10 episodios: faltan dos.",
+        "La serie tiene 10 episodios: faltan 2.",
+        "La serie tiene diez capítulos y faltan dos.",
+        "La serie tiene diez capítulos y faltan 2.",
+        "La serie tiene diez episodios y faltan dos.",
+        "La serie tiene diez episodios y faltan 2.",
+        "La serie tiene 10 capítulos y faltan dos.",
+        "La serie tiene 10 capítulos y faltan 2.",
+        "La serie tiene 10 episodios y faltan dos.",
+        "La serie tiene 10 episodios y faltan 2."
+      ],
+      "wordIds": ["u02-w25", "u03-w03", "u03-w12", "u19-w23", "u39-w16", "u39-w17"],
+      "register": "neutral",
+      "noteId": "u39-n1",
+      "traps": [
+        {
+          "it": "La serie tiene dieci puntate: ne mancano due.",
+          "noteEs": "«Tiene», de tener, se dice con avere: la serie ha."
+        }
+      ]
+    },
+    {
+      "id": "u39-p12",
+      "it": "Riesco a seguire il film senza sottotitoli.",
+      "es": "Logro seguir la película sin subtítulos.",
+      "acceptsIt": [
+        "Io riesco a seguire il film senza sottotitoli.",
+        "Io riesco a seguire il film senza i sottotitoli.",
+        "Riesco a seguire il film senza i sottotitoli."
+      ],
+      "acceptsEs": [
+        "Yo logro seguir la película sin subtítulos.",
+        "Yo logro seguir la película sin los subtítulos.",
+        "Yo puedo seguir la película sin subtítulos.",
+        "Yo puedo seguir la película sin los subtítulos.",
+        "Yo soy capaz de seguir la película sin subtítulos.",
+        "Yo soy capaz de seguir la película sin los subtítulos.",
+        "Logro seguir la película sin los subtítulos.",
+        "Puedo seguir la película sin subtítulos.",
+        "Puedo seguir la película sin los subtítulos.",
+        "Soy capaz de seguir la película sin subtítulos.",
+        "Soy capaz de seguir la película sin los subtítulos."
+      ],
+      "wordIds": ["u04-w14", "u27-w37", "u39-w11", "u39-w18", "u39-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Riesco seguire il film senza sottotitoli.",
+          "noteEs": "Riuscire pide a ante otro verbo: riesco a seguire."
+        }
+      ]
+    },
+    {
+      "id": "u39-p13",
+      "it": "Ho sentito che il sindaco viene alla festa.",
+      "es": "Supe que el alcalde viene a la fiesta.",
+      "acceptsIt": [
+        "Io ho sentito che il sindaco viene alla festa.",
+        "Io ho sentito che il sindaco verrà alla festa.",
+        "Ho sentito che il sindaco verrà alla festa.",
+        "Ho sentito dire che il sindaco viene alla festa."
+      ],
+      "acceptsEs": [
+        "Yo supe que el alcalde viene a la fiesta.",
+        "Yo supe que el alcalde va a venir a la fiesta.",
+        "Yo oí que el alcalde viene a la fiesta.",
+        "Yo oí que el alcalde va a venir a la fiesta.",
+        "Yo escuché que el alcalde viene a la fiesta.",
+        "Yo escuché que el alcalde va a venir a la fiesta.",
+        "Yo me enteré de que el alcalde viene a la fiesta.",
+        "Yo me enteré de que el alcalde va a venir a la fiesta.",
+        "Supe que el alcalde va a venir a la fiesta.",
+        "Oí que el alcalde viene a la fiesta.",
+        "Oí que el alcalde va a venir a la fiesta.",
+        "Escuché que el alcalde viene a la fiesta.",
+        "Escuché que el alcalde va a venir a la fiesta.",
+        "Me enteré de que el alcalde viene a la fiesta.",
+        "Me enteré de que el alcalde va a venir a la fiesta."
+      ],
+      "wordIds": ["u02-w21", "u09-w02", "u25-w08", "u39-w22", "u39-w29"],
+      "register": "neutral",
+      "noteId": "u39-n2",
+      "traps": [
+        {
+          "it": "Ho sentito di che il sindaco viene alla festa.",
+          "noteEs": "Ante che no va di: ho sentito che."
+        }
+      ]
+    },
+    {
+      "id": "u39-p14",
+      "it": "Si dice che il governo cambierà presto.",
+      "es": "Se dice que el gobierno va a cambiar pronto.",
+      "acceptsIt": [
+        "Dicono che il governo cambierà presto.",
+        "Si dice che presto il governo cambierà.",
+        "Si dice che il governo cambia presto."
+      ],
+      "acceptsEs": [
+        "Se dice que el gobierno cambiará pronto.",
+        "Dicen que el gobierno va a cambiar pronto.",
+        "Dicen que el gobierno cambiará pronto.",
+        "Se dice que pronto va a cambiar el gobierno.",
+        "Dicen que pronto va a cambiar el gobierno."
+      ],
+      "wordIds": ["u11-w05", "u13-w34", "u15-w23", "u39-w21", "u39-w27"],
+      "register": "neutral",
+      "noteId": "u39-n2",
+      "traps": [
+        {
+          "it": "Se dice che il governo cambierà presto.",
+          "noteEs": "«Se dice» es si dice, con i: se en italiano es «si»."
+        }
+      ]
+    },
+    {
+      "id": "u39-p15",
+      "it": "A quanto pare, il sindaco non vuole commentare.",
+      "es": "Al parecer, el alcalde no quiere comentar.",
+      "acceptsIt": [
+        "Il sindaco, a quanto pare, non vuole commentare.",
+        "Il sindaco non vuole commentare, a quanto pare.",
+        "A quanto sembra, il sindaco non vuole commentare."
+      ],
+      "acceptsEs": [
+        "Parece que el alcalde no quiere comentar.",
+        "Al parecer, el alcalde no quiere hacer comentarios.",
+        "Al parecer, el alcalde no quiere comentar nada.",
+        "Por lo visto, el alcalde no quiere comentar.",
+        "Por lo visto, el alcalde no quiere hacer comentarios.",
+        "Por lo visto, el alcalde no quiere comentar nada.",
+        "El alcalde no quiere comentar, al parecer."
+      ],
+      "wordIds": ["u01-w36", "u04-w32", "u14-w02", "u39-w23", "u39-w24", "u39-w29"],
+      "register": "neutral",
+      "noteId": "u39-n2"
+    },
+    {
+      "id": "u39-p16",
+      "it": "La giornalista ha fatto un'intervista al sindaco.",
+      "es": "La periodista le hizo una entrevista al alcalde.",
+      "acceptsIt": ["La giornalista ha intervistato il sindaco."],
+      "acceptsEs": [
+        "La periodista hizo una entrevista al alcalde.",
+        "La periodista entrevistó al alcalde.",
+        "La periodista ha entrevistado al alcalde.",
+        "La periodista le ha hecho una entrevista al alcalde."
+      ],
+      "wordIds": ["u02-w25", "u11-w11", "u39-w25", "u39-w26", "u39-w29"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La giornalista ha fatto un'intervista a il sindaco.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u39-p17",
+      "it": "Di politica non ne parlo mai.",
+      "es": "De política no hablo nunca.",
+      "acceptsIt": [
+        "Io di politica non ne parlo mai.",
+        "Io di politica non parlo mai.",
+        "Di politica non parlo mai.",
+        "Di politica io non ne parlo mai.",
+        "Di politica io non parlo mai.",
+        "Io non parlo mai di politica.",
+        "Non parlo mai di politica."
+      ],
+      "acceptsEs": [
+        "Yo de política no hablo nunca.",
+        "Yo de política nunca hablo.",
+        "De política nunca hablo.",
+        "Yo no hablo nunca de política.",
+        "Yo nunca hablo de política.",
+        "No hablo nunca de política.",
+        "Nunca hablo de política.",
+        "De política yo no hablo nunca.",
+        "De política yo nunca hablo."
+      ],
+      "wordIds": ["u01-w33", "u01-w36", "u11-w23", "u39-w01", "u39-w28"],
+      "register": "neutral",
+      "noteId": "u39-n1",
+      "traps": [
+        {
+          "it": "Di politica ne parlo mai.",
+          "noteEs": "Con mai después del verbo hace falta non: non ne parlo mai."
+        }
+      ]
+    },
+    {
+      "id": "u39-p18",
+      "it": "È un articolo sulla politica e la società.",
+      "es": "Es un artículo sobre la política y la sociedad.",
+      "acceptsIt": ["È un articolo su politica e società.", "È un articolo sulla politica e sulla società."],
+      "acceptsEs": [
+        "Es un artículo sobre política y sociedad.",
+        "Es un artículo sobre la política y sobre la sociedad."
+      ],
+      "wordIds": ["u01-w29", "u39-w05", "u39-w28", "u39-w30"],
+      "register": "neutral"
+    },
+    {
+      "id": "u39-p19",
+      "it": "Questa canzone è di un cantante cileno.",
+      "es": "Esta canción es de un cantante chileno.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u01-w32", "u02-w05", "u39-w31", "u39-w32"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Questa canzone è di uno cantante cileno.",
+          "noteEs": "Uno va, por ejemplo, ante un masculino con z o con s más otra consonante; aquí va un."
+        }
+      ]
+    },
+    {
+      "id": "u39-p20",
+      "it": "Ieri c'era molto pubblico a teatro.",
+      "es": "Ayer había mucho público en el teatro.",
+      "acceptsIt": [
+        "Ieri c'era molto pubblico al teatro.",
+        "C'era molto pubblico ieri a teatro.",
+        "C'era molto pubblico ieri al teatro.",
+        "Ieri a teatro c'era molto pubblico.",
+        "Ieri c'era tanto pubblico a teatro.",
+        "Ieri c'era molta gente a teatro."
+      ],
+      "acceptsEs": [
+        "Ayer había mucha gente en el teatro.",
+        "Ayer hubo mucho público en el teatro.",
+        "Ayer hubo mucha gente en el teatro.",
+        "Ayer en el teatro había mucho público.",
+        "Ayer en el teatro hubo mucho público."
+      ],
+      "wordIds": ["u01-w14", "u26-w01", "u28-w02", "u28-w03", "u39-w34", "u39-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ieri era molto pubblico a teatro.",
+          "noteEs": "«Había», para lo que existe en un lugar, es c'era, con ci."
+        }
+      ]
+    },
+    {
+      "id": "u39-p21",
+      "it": "Lo scrittore ha ricevuto un premio.",
+      "es": "El escritor recibió un premio.",
+      "acceptsIt": ["Lo scrittore ha vinto un premio.", "Lo scrittore ha preso un premio."],
+      "acceptsEs": [
+        "El escritor ganó un premio.",
+        "El escritor ha recibido un premio.",
+        "El escritor obtuvo un premio.",
+        "Al escritor le dieron un premio."
+      ],
+      "wordIds": ["u02-w25", "u18-w12", "u39-w37", "u39-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il scrittore ha ricevuto un premio.",
+          "noteEs": "Ante un masculino con s más otra consonante, el artículo es lo: lo scrittore."
+        }
+      ]
+    },
+    {
+      "id": "u39-p22",
+      "it": "Romanzi? Ne leggo due al mese.",
+      "es": "¿Novelas? Leo dos al mes.",
+      "acceptsIt": [
+        "Romanzi? Io ne leggo due al mese.",
+        "Romanzi? Io ne leggo 2 al mese.",
+        "Romanzi? Ne leggo 2 al mese."
+      ],
+      "acceptsEs": [
+        "¿Novelas? Yo leo dos al mes.",
+        "¿Novelas? Yo leo dos por mes.",
+        "¿Novelas? Yo leo 2 al mes.",
+        "¿Novelas? Yo leo 2 por mes.",
+        "¿Novelas? Leo dos por mes.",
+        "¿Novelas? Leo 2 al mes.",
+        "¿Novelas? Leo 2 por mes."
+      ],
+      "wordIds": ["u03-w03", "u11-w26", "u12-w39", "u39-w36"],
+      "register": "neutral",
+      "noteId": "u39-n1",
+      "traps": [
+        {
+          "it": "Romanzi? Leggo due al mese.",
+          "noteEs": "Si dices solo la cantidad, falta ne: ne leggo due."
+        }
+      ]
+    },
+    {
+      "id": "u39-p23",
+      "it": "Il suo romanzo più recente è molto bello.",
+      "es": "Su novela más reciente es muy linda.",
+      "acceptsIt": ["Il suo romanzo più recente è bellissimo.", "Il suo ultimo romanzo è molto bello."],
+      "acceptsEs": [
+        "Su novela más reciente es muy bonita.",
+        "Su novela más reciente es muy buena.",
+        "Su última novela es muy linda.",
+        "Su última novela es muy bonita.",
+        "Su última novela es muy buena."
+      ],
+      "wordIds": ["u01-w14", "u01-w29", "u02-w07", "u06-w36", "u19-w01", "u39-w36", "u39-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La sua romanzo più recente è molto bello.",
+          "noteEs": "Romanzo es masculino: il suo romanzo."
+        }
+      ]
+    },
+    {
+      "id": "u39-p24",
+      "it": "Andiamo al concerto o a teatro?",
+      "es": "¿Vamos al concierto o al teatro?",
+      "acceptsIt": [
+        "Noi andiamo al concerto o a teatro?",
+        "Noi andiamo al concerto o al teatro?",
+        "Andiamo al concerto o al teatro?"
+      ],
+      "acceptsEs": ["¿Nosotros vamos al concierto o al teatro?", "¿Nosotras vamos al concierto o al teatro?"],
+      "wordIds": ["u09-w01", "u39-w33", "u39-w34"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Andiamo a il concerto o a teatro?",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u39-p25",
+      "it": "Ho sentito che lo spettacolo è bellissimo.",
+      "es": "Oí que el espectáculo es lindísimo.",
+      "acceptsIt": [
+        "Io ho sentito che lo spettacolo è bellissimo.",
+        "Io ho sentito che lo spettacolo è molto bello.",
+        "Io ho sentito dire che lo spettacolo è bellissimo.",
+        "Io ho sentito dire che lo spettacolo è molto bello.",
+        "Ho sentito che lo spettacolo è molto bello.",
+        "Ho sentito dire che lo spettacolo è bellissimo.",
+        "Ho sentito dire che lo spettacolo è molto bello."
+      ],
+      "acceptsEs": [
+        "Yo oí que el espectáculo es lindísimo.",
+        "Yo oí que el espectáculo es muy lindo.",
+        "Yo oí que el espectáculo es precioso.",
+        "Yo oí que el espectáculo es buenísimo.",
+        "Yo supe que el espectáculo es lindísimo.",
+        "Yo supe que el espectáculo es precioso.",
+        "Yo supe que el espectáculo es buenísimo.",
+        "Yo escuché que el espectáculo es lindísimo.",
+        "Yo escuché que el espectáculo es precioso.",
+        "Oí que el espectáculo es muy lindo.",
+        "Oí que el espectáculo es precioso.",
+        "Oí que el espectáculo es buenísimo.",
+        "Supe que el espectáculo es lindísimo.",
+        "Supe que el espectáculo es precioso.",
+        "Supe que el espectáculo es buenísimo.",
+        "Escuché que el espectáculo es lindísimo.",
+        "Escuché que el espectáculo es precioso."
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u02-w21", "u39-w22", "u39-w35"],
+      "register": "neutral",
+      "noteId": "u39-n2",
+      "traps": [
+        {
+          "it": "Ho sentito che il spettacolo è bellissimo.",
+          "noteEs": "Ante un masculino con s más otra consonante, el artículo es lo: lo spettacolo."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u39-d",
+    "titleEs": "Una noticia y una película",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "it": "Hai letto il giornale? Si dice che il vecchio cinema chiuderà.",
+        "es": "¿Leíste el diario? Se dice que el cine viejo va a cerrar."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Davvero? Che peccato! Chi lo dice?",
+        "es": "¿De verdad? ¡Qué lástima! ¿Quién lo dice?"
+      },
+      {
+        "speaker": "Marco",
+        "it": "C'è un'intervista al sindaco. A quanto pare, mancano i soldi.",
+        "es": "Hay una entrevista al alcalde. Al parecer, falta plata."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Ma ci siamo andati la settimana scorsa!",
+        "es": "¡Pero si fuimos la semana pasada!"
+      },
+      {
+        "speaker": "Marco",
+        "it": "È vero! A proposito, ti è piaciuto il film?",
+        "es": "¡Es verdad! A propósito, ¿te gustó la película?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Molto! L'attore era bravissimo. Però ho perso qualche parola.",
+        "es": "¡Mucho! El actor era buenísimo. Pero se me escaparon algunas palabras."
+      },
+      {
+        "speaker": "Marco",
+        "it": "Quanti film italiani guardi al mese?",
+        "es": "¿Cuántas películas italianas ves al mes?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Ne guardo due o tre, ma con i sottotitoli.",
+        "es": "Veo dos o tres, pero con subtítulos."
+      },
+      {
+        "speaker": "Marco",
+        "it": "Allora sabato ne guardiamo un altro?",
+        "es": "¿Entonces vemos otra el sábado?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Volentieri! E dopo ne parliamo davanti a un gelato.",
+        "es": "¡Con gusto! Y después la comentamos con un helado."
+      }
+    ],
+    "questions": [
+      {
+        "id": "u39-q1",
+        "promptEs": "¿Qué se dice del cine?",
+        "options": ["Que va a cambiar de dueño", "Que va a cerrar", "Que está muy caro"],
+        "answer": 1
+      },
+      {
+        "id": "u39-q2",
+        "promptEs": "¿Cuántas películas italianas ve Elena al mes?",
+        "options": ["Una", "Cuatro o cinco", "Dos o tres"],
+        "answer": 2
+      },
+      {
+        "id": "u39-q3",
+        "promptEs": "¿Cuándo van a ver otra película?",
+        "options": ["El sábado", "La próxima semana", "Mañana"],
+        "answer": 0
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u39-n1",
+      "titleEs": "Ne: hablo de eso, tengo dos",
+      "bodyEs": "Ne reemplaza algo que va con di: ne parlo, «hablo de eso». También retoma aquello que cuentas cuando dices solo la cantidad. En español basta «quiero tres»; en italiano hace falta ne: ne voglio tre. Vale con números y con palabras como molti o pochi. Va antes del verbo conjugado, igual que lo y la. Si no es una parte sino todo, se usa lo, la, li o le: li leggo tutti, «los leo todos».",
+      "examples": [
+        {
+          "it": "Quante riviste hai? Ne ho due.",
+          "es": "¿Cuántas revistas tienes? Tengo dos."
+        },
+        {
+          "it": "È un bel film: ne parliamo dopo.",
+          "es": "Es una linda película: hablamos de ella después."
+        },
+        {
+          "it": "Romanzi cileni? Ne leggo tanti.",
+          "es": "¿Novelas chilenas? Leo muchas."
+        }
+      ]
+    },
+    {
+      "id": "u39-n2",
+      "titleEs": "Si dice che, ho sentito che",
+      "bodyEs": "Para contar algo que no te consta, puedes partir con si dice che, «se dice que», con ho sentito che, «supe que», o con a quanto pare, «al parecer». Al hablar, después va el verbo de siempre: ho sentito che il museo è chiuso. Con si dice che, en textos cuidados verás también otra forma del verbo: si dice che sia vero. Ojo con tres palabras parecidas: si es «se», se es «si» y sì es «sí».",
+      "examples": [
+        {
+          "it": "Si dice che il cinema chiuderà.",
+          "es": "Se dice que el cine va a cerrar."
+        },
+        {
+          "it": "Ho sentito che c'è uno sciopero.",
+          "es": "Supe que hay una huelga."
+        },
+        {
+          "it": "A quanto pare, il museo è chiuso.",
+          "es": "Al parecer, el museo está cerrado."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u39-l1",
+      "kind": "content",
+      "wordIds": [
+        "u39-w01",
+        "u39-w02",
+        "u39-w03",
+        "u39-w04",
+        "u39-w05",
+        "u39-w06",
+        "u39-w07",
+        "u39-w08",
+        "u39-w09",
+        "u39-w10"
+      ],
+      "phraseIds": ["u39-p01", "u39-p02", "u39-p03", "u39-p04", "u39-p05", "u39-p06"],
+      "noteIds": ["u39-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u39-l2",
+      "kind": "content",
+      "wordIds": [
+        "u39-w11",
+        "u39-w12",
+        "u39-w13",
+        "u39-w14",
+        "u39-w15",
+        "u39-w16",
+        "u39-w17",
+        "u39-w18",
+        "u39-w19",
+        "u39-w20"
+      ],
+      "phraseIds": ["u39-p07", "u39-p08", "u39-p09", "u39-p10", "u39-p11", "u39-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u39-l3",
+      "kind": "content",
+      "wordIds": [
+        "u39-w21",
+        "u39-w22",
+        "u39-w23",
+        "u39-w24",
+        "u39-w25",
+        "u39-w26",
+        "u39-w27",
+        "u39-w28",
+        "u39-w29",
+        "u39-w30"
+      ],
+      "phraseIds": ["u39-p13", "u39-p14", "u39-p15", "u39-p16", "u39-p17", "u39-p18"],
+      "noteIds": ["u39-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u39-l4",
+      "kind": "content",
+      "wordIds": [
+        "u39-w31",
+        "u39-w32",
+        "u39-w33",
+        "u39-w34",
+        "u39-w35",
+        "u39-w36",
+        "u39-w37",
+        "u39-w38",
+        "u39-w39",
+        "u39-w40"
+      ],
+      "phraseIds": ["u39-p19", "u39-p20", "u39-p21", "u39-p22", "u39-p23", "u39-p24", "u39-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u39-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u01-w35": ["italiani", "italiane"],
+    "u10-w31": ["ultima"],
+    "u11-w28": ["guardi", "guardiamo"],
+    "u08-w23": ["danno"],
+    "u27-w37": ["riesco"],
+    "u13-w34": ["cambierà"],
+    "u11-w26": ["letto"],
+    "u09-w01": ["andati"],
+    "u24-w01": ["piaciuto"],
+    "u24-w38": ["bravissimo"],
+    "u04-w32": ["quanti", "quante"],
+    "u11-w11": ["fatto"],
+    "u15-w23": ["dice"],
+    "u01-w32": ["cileni"],
+    "u07-w24": ["chiuderà"]
+  }
+}

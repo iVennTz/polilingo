@@ -1,0 +1,1281 @@
+{
+  "id": "u38",
+  "stage": 8,
+  "order": 38,
+  "titleEs": "Hablar por teléfono con oficinas",
+  "titleIt": "Telefonate agli uffici",
+  "situationEs": "Llamas a una oficina y te derivan.",
+  "words": [
+    {
+      "id": "u38-w01",
+      "it": "telefonata",
+      "es": "llamada telefónica",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u38-w02",
+      "it": "centralino",
+      "es": "central telefónica",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w03",
+      "it": "operatore",
+      "es": "operador",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w04",
+      "it": "responsabile",
+      "es": "encargado, encargada",
+      "pos": "noun"
+    },
+    {
+      "id": "u38-w05",
+      "it": "collega",
+      "es": "colega",
+      "pos": "noun"
+    },
+    {
+      "id": "u38-w06",
+      "it": "in linea",
+      "es": "en línea",
+      "pos": "expr"
+    },
+    {
+      "id": "u38-w07",
+      "it": "interno",
+      "es": "anexo (de teléfono), interior",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w08",
+      "it": "attendere",
+      "es": "esperar (más formal)",
+      "pos": "verb",
+      "forms": ["attenda"]
+    },
+    {
+      "id": "u38-w09",
+      "it": "richiamare",
+      "es": "volver a llamar",
+      "pos": "verb",
+      "forms": ["richiami"]
+    },
+    {
+      "id": "u38-w10",
+      "it": "Le passo",
+      "es": "le comunico con",
+      "pos": "expr"
+    },
+    {
+      "id": "u38-w11",
+      "it": "reclamo",
+      "es": "reclamo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w12",
+      "it": "fattura",
+      "es": "factura",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u38-w13",
+      "it": "contratto",
+      "es": "contrato",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w14",
+      "it": "numero di pratica",
+      "es": "número de caso",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w15",
+      "it": "importo",
+      "es": "monto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w16",
+      "it": "addebito",
+      "es": "cobro, cargo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w17",
+      "it": "rimborso",
+      "es": "reembolso",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["rimborsi"]
+    },
+    {
+      "id": "u38-w18",
+      "it": "doppio",
+      "es": "doble",
+      "pos": "adj"
+    },
+    {
+      "id": "u38-w19",
+      "it": "sbagliato",
+      "es": "equivocado, incorrecto",
+      "pos": "adj"
+    },
+    {
+      "id": "u38-w20",
+      "it": "annullare",
+      "es": "anular",
+      "pos": "verb"
+    },
+    {
+      "id": "u38-w21",
+      "it": "con cui",
+      "es": "con quien, con el que",
+      "pos": "expr",
+      "noteId": "u38-n2"
+    },
+    {
+      "id": "u38-w22",
+      "it": "a cui",
+      "es": "a quien, al que",
+      "pos": "expr",
+      "noteId": "u38-n2"
+    },
+    {
+      "id": "u38-w23",
+      "it": "di cui",
+      "es": "de quien, del que",
+      "pos": "expr",
+      "noteId": "u38-n2"
+    },
+    {
+      "id": "u38-w24",
+      "it": "per cui",
+      "es": "por el que, por lo que",
+      "pos": "expr",
+      "noteId": "u38-n2"
+    },
+    {
+      "id": "u38-w25",
+      "it": "azienda",
+      "es": "empresa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u38-w26",
+      "it": "situazione",
+      "es": "situación",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u38-w27",
+      "it": "questione",
+      "es": "asunto, cuestión",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u38-w28",
+      "it": "caso",
+      "es": "caso",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w29",
+      "it": "soluzione",
+      "es": "solución",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u38-w30",
+      "it": "segnalare",
+      "es": "avisar de, reportar",
+      "pos": "verb"
+    },
+    {
+      "id": "u38-w31",
+      "it": "risolvere",
+      "es": "resolver",
+      "pos": "verb"
+    },
+    {
+      "id": "u38-w32",
+      "it": "verificare",
+      "es": "verificar",
+      "pos": "verb",
+      "forms": ["verifico"]
+    },
+    {
+      "id": "u38-w33",
+      "it": "fornire",
+      "es": "proporcionar",
+      "pos": "verb"
+    },
+    {
+      "id": "u38-w34",
+      "it": "dati",
+      "es": "datos",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w35",
+      "it": "chiarimento",
+      "es": "aclaración",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w36",
+      "it": "inoltre",
+      "es": "además",
+      "pos": "adv"
+    },
+    {
+      "id": "u38-w37",
+      "it": "premere",
+      "es": "apretar (un botón)",
+      "pos": "verb"
+    },
+    {
+      "id": "u38-w38",
+      "it": "tasto",
+      "es": "tecla, botón",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u38-w39",
+      "it": "registrare",
+      "es": "grabar, registrar",
+      "pos": "verb"
+    },
+    {
+      "id": "u38-w40",
+      "it": "riattaccare",
+      "es": "colgar (el teléfono)",
+      "pos": "verb",
+      "forms": ["riattacchi"]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u38-p01",
+      "it": "Le passo un collega.",
+      "es": "Le comunico con un colega.",
+      "acceptsIt": ["Io Le passo un collega.", "Io Le passo un mio collega.", "Le passo un mio collega."],
+      "acceptsEs": [
+        "Yo le comunico con un colega.",
+        "Yo le comunico con un compañero.",
+        "Yo lo comunico con un colega.",
+        "Yo lo comunico con un compañero.",
+        "Yo la comunico con un colega.",
+        "Yo la comunico con un compañero.",
+        "Le comunico con un compañero.",
+        "Lo comunico con un colega.",
+        "Lo comunico con un compañero.",
+        "La comunico con un colega.",
+        "La comunico con un compañero.",
+        "Yo le paso con un colega.",
+        "Yo lo paso con un colega.",
+        "Yo la paso con un colega.",
+        "Le paso con un colega.",
+        "Lo paso con un colega.",
+        "La paso con un colega."
+      ],
+      "wordIds": ["u38-w05", "u38-w10"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Le passo con un collega.",
+          "noteEs": "Passare va sin con: Le passo un collega."
+        }
+      ]
+    },
+    {
+      "id": "u38-p02",
+      "it": "Può attendere in linea, per favore?",
+      "es": "¿Puede esperar en línea, por favor?",
+      "acceptsIt": [
+        "Lei può attendere in linea, per favore?",
+        "Lei può aspettare in linea, per favore?",
+        "Lei può restare in linea, per favore?",
+        "Lei può rimanere in linea, per favore?",
+        "Può aspettare in linea, per favore?",
+        "Può restare in linea, per favore?",
+        "Può rimanere in linea, per favore?",
+        "Per favore, può attendere in linea?",
+        "Può attendere in linea, per cortesia?"
+      ],
+      "acceptsEs": [
+        "¿Usted puede esperar en línea, por favor?",
+        "¿Usted puede quedarse en línea, por favor?",
+        "¿Puede quedarse en línea, por favor?",
+        "¿Puede usted esperar en línea, por favor?",
+        "Por favor, ¿puede esperar en línea?",
+        "¿Ud. puede esperar en línea, por favor?",
+        "¿Ud. puede quedarse en línea, por favor?",
+        "¿Puede Ud. esperar en línea, por favor?"
+      ],
+      "wordIds": ["u01-w21", "u14-w01", "u15-w12", "u32-w05", "u38-w06", "u38-w08"],
+      "register": "lei"
+    },
+    {
+      "id": "u38-p03",
+      "it": "Vorrei parlare con il responsabile.",
+      "es": "Quisiera hablar con el encargado.",
+      "acceptsIt": [
+        "Io vorrei parlare con il responsabile.",
+        "Io vorrei parlare col responsabile.",
+        "Io vorrei parlare con la responsabile.",
+        "Vorrei parlare col responsabile.",
+        "Vorrei parlare con la responsabile."
+      ],
+      "acceptsEs": [
+        "Yo quisiera hablar con el encargado.",
+        "Yo quisiera hablar con la encargada.",
+        "Yo quisiera hablar con el responsable.",
+        "Yo quisiera hablar con la responsable.",
+        "Yo querría hablar con el encargado.",
+        "Yo querría hablar con la encargada.",
+        "Yo querría hablar con el responsable.",
+        "Yo querría hablar con la responsable.",
+        "Quisiera hablar con la encargada.",
+        "Quisiera hablar con el responsable.",
+        "Quisiera hablar con la responsable.",
+        "Querría hablar con el encargado.",
+        "Querría hablar con la encargada.",
+        "Querría hablar con el responsable.",
+        "Querría hablar con la responsable.",
+        "Me gustaría hablar con el encargado."
+      ],
+      "wordIds": ["u01-w33", "u06-w01", "u38-w04"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vorrei parlare con il responsable.",
+          "noteEs": "Se escribe con i: responsabile."
+        }
+      ]
+    },
+    {
+      "id": "u38-p04",
+      "it": "L'operatore che risponde è molto gentile.",
+      "es": "El operador que contesta es muy amable.",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "El operador que contesta es muy gentil.",
+        "El operador que responde es muy amable.",
+        "El operador que responde es muy gentil.",
+        "El operador que atiende es muy amable.",
+        "El operador que atiende es muy gentil."
+      ],
+      "wordIds": ["u01-w14", "u01-w29", "u01-w30", "u15-w06", "u38-w03"],
+      "register": "neutral",
+      "noteId": "u38-n1",
+      "traps": [
+        {
+          "it": "L'operatore chi risponde è molto gentile.",
+          "noteEs": "Para unir dos ideas, «que» es che; chi es «quién»."
+        }
+      ]
+    },
+    {
+      "id": "u38-p05",
+      "it": "Devo richiamare il centralino.",
+      "es": "Tengo que volver a llamar a la central telefónica.",
+      "acceptsIt": [
+        "Io devo richiamare il centralino.",
+        "Io devo chiamare di nuovo il centralino.",
+        "Devo chiamare di nuovo il centralino."
+      ],
+      "acceptsEs": [
+        "Yo tengo que volver a llamar a la central.",
+        "Yo tengo que volver a llamar a la central telefónica.",
+        "Yo tengo que llamar de nuevo a la central.",
+        "Yo tengo que llamar de nuevo a la central telefónica.",
+        "Yo tengo que llamar otra vez a la central.",
+        "Yo tengo que llamar otra vez a la central telefónica.",
+        "Yo debo volver a llamar a la central.",
+        "Yo debo volver a llamar a la central telefónica.",
+        "Yo debo llamar de nuevo a la central telefónica.",
+        "Tengo que volver a llamar a la central.",
+        "Tengo que llamar de nuevo a la central.",
+        "Tengo que llamar de nuevo a la central telefónica.",
+        "Tengo que llamar otra vez a la central.",
+        "Tengo que llamar otra vez a la central telefónica.",
+        "Debo volver a llamar a la central.",
+        "Debo volver a llamar a la central telefónica.",
+        "Debo llamar de nuevo a la central telefónica."
+      ],
+      "wordIds": ["u14-w03", "u38-w02", "u38-w09"],
+      "register": "neutral"
+    },
+    {
+      "id": "u38-p06",
+      "it": "La telefonata che aspetto è importante.",
+      "es": "La llamada que espero es importante.",
+      "acceptsIt": [
+        "La telefonata che io aspetto è importante.",
+        "La chiamata che aspetto è importante.",
+        "La telefonata che sto aspettando è importante."
+      ],
+      "acceptsEs": [
+        "La llamada que yo espero es importante.",
+        "La llamada que yo estoy esperando es importante.",
+        "La llamada que estoy esperando es importante.",
+        "El llamado que yo espero es importante.",
+        "El llamado que yo estoy esperando es importante.",
+        "El llamado que espero es importante.",
+        "El llamado que estoy esperando es importante.",
+        "La llamada telefónica que espero es importante."
+      ],
+      "wordIds": ["u01-w29", "u15-w37", "u20-w12", "u38-w01"],
+      "register": "neutral",
+      "noteId": "u38-n1",
+      "traps": [
+        {
+          "it": "La telefonata chi aspetto è importante.",
+          "noteEs": "Para cosas y personas, «que» es che; chi es «quién»."
+        }
+      ]
+    },
+    {
+      "id": "u38-p07",
+      "it": "L'importo della fattura è sbagliato.",
+      "es": "El monto de la factura está equivocado.",
+      "acceptsIt": ["L'importo della fattura non è giusto.", "L'importo della fattura non è corretto."],
+      "acceptsEs": [
+        "El monto de la factura es incorrecto.",
+        "El monto de la factura está incorrecto.",
+        "El monto de la factura está mal.",
+        "El monto de la factura está malo.",
+        "El importe de la factura está equivocado.",
+        "El importe de la factura está incorrecto.",
+        "El importe de la factura está mal.",
+        "El importe de la factura está malo."
+      ],
+      "wordIds": ["u01-w29", "u38-w12", "u38-w15", "u38-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "L'importo della fattura sta sbagliato.",
+          "noteEs": "Con sbagliato se usa essere: è sbagliato."
+        }
+      ]
+    },
+    {
+      "id": "u38-p08",
+      "it": "C'è un doppio addebito sul mio conto.",
+      "es": "Hay un doble cobro en mi cuenta.",
+      "acceptsIt": ["Sul mio conto c'è un doppio addebito.", "C'è un addebito doppio sul mio conto."],
+      "acceptsEs": [
+        "Hay un cobro doble en mi cuenta.",
+        "Hay un doble cargo en mi cuenta.",
+        "Hay un cargo doble en mi cuenta.",
+        "En mi cuenta hay un doble cobro.",
+        "En mi cuenta hay un cobro doble.",
+        "En mi cuenta hay un doble cargo."
+      ],
+      "wordIds": ["u01-w29", "u02-w01", "u04-w31", "u05-w03", "u38-w16", "u38-w18"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è un doppio addebito su mio conto.",
+          "noteEs": "El posesivo normalmente lleva artículo, y su + il se junta: sul mio conto."
+        }
+      ]
+    },
+    {
+      "id": "u38-p09",
+      "it": "Vorrei fare un reclamo e chiedere il rimborso.",
+      "es": "Quisiera hacer un reclamo y pedir el reembolso.",
+      "acceptsIt": [
+        "Io vorrei fare un reclamo e chiedere il rimborso.",
+        "Io vorrei fare un reclamo e chiedere un rimborso.",
+        "Vorrei fare un reclamo e chiedere un rimborso."
+      ],
+      "acceptsEs": [
+        "Yo quisiera hacer un reclamo y pedir el reembolso.",
+        "Yo quisiera hacer un reclamo y pedir el reintegro.",
+        "Yo quisiera hacer un reclamo y pedir un reembolso.",
+        "Yo quisiera hacer un reclamo y pedir un reintegro.",
+        "Yo querría hacer un reclamo y pedir el reembolso.",
+        "Yo querría hacer un reclamo y pedir el reintegro.",
+        "Yo querría hacer un reclamo y pedir un reembolso.",
+        "Quisiera hacer un reclamo y pedir el reintegro.",
+        "Quisiera hacer un reclamo y pedir un reembolso.",
+        "Quisiera hacer un reclamo y pedir un reintegro.",
+        "Querría hacer un reclamo y pedir el reembolso.",
+        "Querría hacer un reclamo y pedir el reintegro.",
+        "Querría hacer un reclamo y pedir un reembolso.",
+        "Me gustaría hacer un reclamo y pedir el reembolso.",
+        "Me gustaría hacer un reclamo y pedir un reembolso."
+      ],
+      "wordIds": ["u06-w01", "u06-w25", "u11-w11", "u38-w11", "u38-w17"],
+      "register": "neutral"
+    },
+    {
+      "id": "u38-p10",
+      "it": "Vorrei annullare il contratto che ho firmato.",
+      "es": "Quisiera anular el contrato que firmé.",
+      "acceptsIt": [
+        "Io vorrei annullare il contratto che ho firmato.",
+        "Io vorrei disdire il contratto che ho firmato.",
+        "Vorrei annullare il contratto che io ho firmato.",
+        "Vorrei disdire il contratto che io ho firmato.",
+        "Vorrei disdire il contratto che ho firmato."
+      ],
+      "acceptsEs": [
+        "Yo quisiera anular el contrato que firmé.",
+        "Yo quisiera anular el contrato que he firmado.",
+        "Yo quisiera cancelar el contrato que firmé.",
+        "Yo quisiera cancelar el contrato que he firmado.",
+        "Yo querría anular el contrato que firmé.",
+        "Yo querría anular el contrato que he firmado.",
+        "Yo querría cancelar el contrato que firmé.",
+        "Quisiera anular el contrato que he firmado.",
+        "Quisiera cancelar el contrato que firmé.",
+        "Quisiera cancelar el contrato que he firmado.",
+        "Querría anular el contrato que firmé.",
+        "Querría anular el contrato que he firmado.",
+        "Querría cancelar el contrato que firmé.",
+        "Me gustaría anular el contrato que firmé.",
+        "Me gustaría cancelar el contrato que firmé."
+      ],
+      "wordIds": ["u02-w21", "u06-w01", "u18-w23", "u38-w13", "u38-w20"],
+      "register": "neutral",
+      "noteId": "u38-n1",
+      "traps": [
+        {
+          "it": "Vorrei anullare il contratto che ho firmato.",
+          "noteEs": "Annullare lleva dos n y dos l."
+        }
+      ]
+    },
+    {
+      "id": "u38-p11",
+      "it": "Mi può dire il numero di pratica?",
+      "es": "¿Me puede decir el número de caso?",
+      "acceptsIt": [
+        "Lei mi può dire il numero di pratica?",
+        "Lei mi può dire il Suo numero di pratica?",
+        "Lei può dirmi il numero di pratica?",
+        "Lei può dirmi il Suo numero di pratica?",
+        "Mi può dire il Suo numero di pratica?",
+        "Può dirmi il numero di pratica?",
+        "Può dirmi il Suo numero di pratica?"
+      ],
+      "acceptsEs": [
+        "¿Usted me puede decir el número de caso?",
+        "¿Usted me puede decir el número de trámite?",
+        "¿Usted me puede decir su número de caso?",
+        "¿Usted me puede decir su número de trámite?",
+        "¿Usted puede decirme el número de caso?",
+        "¿Usted puede decirme el número de trámite?",
+        "¿Usted puede decirme su número de caso?",
+        "¿Usted puede decirme su número de trámite?",
+        "¿Me puede decir el número de trámite?",
+        "¿Me puede decir su número de caso?",
+        "¿Me puede decir su número de trámite?",
+        "¿Puede decirme el número de caso?",
+        "¿Puede decirme el número de trámite?",
+        "¿Puede decirme su número de caso?",
+        "¿Puede decirme su número de trámite?",
+        "¿Me puede decir usted el número de caso?",
+        "¿Ud. me puede decir el número de caso?",
+        "¿Ud. me puede decir el número de trámite?",
+        "¿Ud. me puede decir su número de caso?",
+        "¿Ud. me puede decir su número de trámite?",
+        "¿Ud. puede decirme el número de caso?",
+        "¿Ud. puede decirme el número de trámite?",
+        "¿Ud. puede decirme su número de caso?",
+        "¿Ud. puede decirme su número de trámite?",
+        "¿Me puede decir Ud. el número de caso?"
+      ],
+      "wordIds": ["u03-w22", "u14-w01", "u15-w23", "u19-w22", "u19-w38", "u38-w14"],
+      "register": "lei"
+    },
+    {
+      "id": "u38-p12",
+      "it": "Ecco la fattura che ho ricevuto.",
+      "es": "Aquí está la factura que recibí.",
+      "acceptsIt": ["Ecco la fattura che io ho ricevuto.", "Questa è la fattura che ho ricevuto."],
+      "acceptsEs": [
+        "Aquí está la factura que yo recibí.",
+        "Aquí tiene la factura que yo recibí.",
+        "Aquí tiene la factura que recibí.",
+        "Esta es la factura que yo recibí.",
+        "Esta es la factura que recibí.",
+        "Aquí está la factura que he recibido.",
+        "Aquí está la factura que me llegó.",
+        "Acá está la factura que recibí.",
+        "Acá está la factura que yo recibí.",
+        "Acá tiene la factura que yo recibí.",
+        "Acá tiene la factura que recibí.",
+        "Acá está la factura que he recibido.",
+        "Acá está la factura que me llegó."
+      ],
+      "wordIds": ["u02-w17", "u02-w21", "u18-w12", "u38-w12"],
+      "register": "neutral",
+      "noteId": "u38-n1"
+    },
+    {
+      "id": "u38-p13",
+      "it": "La signora con cui ho parlato è gentile.",
+      "es": "La señora con quien hablé es amable.",
+      "acceptsIt": ["La signora con cui io ho parlato è gentile.", "La signora con la quale ho parlato è gentile."],
+      "acceptsEs": [
+        "La señora con quien yo hablé es amable.",
+        "La señora con quien yo hablé es gentil.",
+        "La señora con quien hablé es gentil.",
+        "La señora con la que yo hablé es amable.",
+        "La señora con la que yo hablé es gentil.",
+        "La señora con la que hablé es amable.",
+        "La señora con la que hablé es gentil.",
+        "La señora con la cual yo hablé es amable.",
+        "La señora con la cual yo hablé es gentil.",
+        "La señora con la cual hablé es amable.",
+        "La señora con la cual hablé es gentil.",
+        "La señora con quien he hablado es amable.",
+        "La señora con la que he hablado es amable."
+      ],
+      "wordIds": ["u01-w03", "u01-w29", "u01-w30", "u01-w33", "u02-w21", "u38-w21"],
+      "register": "neutral",
+      "noteId": "u38-n2",
+      "traps": [
+        {
+          "it": "La signora che ho parlato con è gentile.",
+          "noteEs": "La preposición va antes, y con ella se usa cui: con cui."
+        }
+      ]
+    },
+    {
+      "id": "u38-p14",
+      "it": "L'azienda a cui ho scritto non risponde.",
+      "es": "La empresa a la que le escribí no contesta.",
+      "acceptsIt": [
+        "L'azienda a cui io ho scritto non risponde.",
+        "L'azienda alla quale io ho scritto non risponde.",
+        "L'azienda alla quale ho scritto non risponde.",
+        "L'azienda cui io ho scritto non risponde.",
+        "L'azienda cui ho scritto non risponde.",
+        "La ditta a cui ho scritto non risponde."
+      ],
+      "acceptsEs": [
+        "La empresa a la que yo le escribí no contesta.",
+        "La empresa a la que yo le escribí no responde.",
+        "La empresa a la que yo escribí no contesta.",
+        "La empresa a la que yo escribí no responde.",
+        "La empresa a la que le escribí no responde.",
+        "La empresa a la que escribí no contesta.",
+        "La empresa a la que escribí no responde.",
+        "La empresa a la cual yo le escribí no contesta.",
+        "La empresa a la cual yo le escribí no responde.",
+        "La empresa a la cual yo escribí no contesta.",
+        "La empresa a la cual yo escribí no responde.",
+        "La empresa a la cual le escribí no contesta.",
+        "La empresa a la cual le escribí no responde.",
+        "La empresa a la cual escribí no contesta.",
+        "La empresa a la cual escribí no responde."
+      ],
+      "wordIds": ["u01-w36", "u02-w21", "u15-w06", "u15-w24", "u26-w25", "u38-w22", "u38-w25"],
+      "register": "neutral",
+      "noteId": "u38-n2",
+      "traps": [
+        {
+          "it": "L'azienda a che ho scritto non risponde.",
+          "noteEs": "Tras una preposición no va che, sino cui: a cui."
+        }
+      ]
+    },
+    {
+      "id": "u38-p15",
+      "it": "È il caso di cui Le ho parlato.",
+      "es": "Es el caso del que le hablé.",
+      "acceptsIt": [
+        "È il caso di cui io Le ho parlato.",
+        "È il caso del quale Le ho parlato.",
+        "Questo è il caso di cui Le ho parlato."
+      ],
+      "acceptsEs": [
+        "Es el caso del que yo le hablé.",
+        "Es el caso del cual yo le hablé.",
+        "Es el caso del cual le hablé.",
+        "Este es el caso del que yo le hablé.",
+        "Este es el caso del que le hablé.",
+        "Este es el caso del cual yo le hablé.",
+        "Este es el caso del cual le hablé.",
+        "Es el caso del que le he hablado.",
+        "Es el caso del cual le he hablado."
+      ],
+      "wordIds": ["u01-w29", "u01-w33", "u02-w21", "u38-w23", "u38-w28"],
+      "register": "lei",
+      "noteId": "u38-n2",
+      "traps": [
+        {
+          "it": "È il caso del che Le ho parlato.",
+          "noteEs": "Tras una preposición no va che, sino cui: di cui."
+        }
+      ]
+    },
+    {
+      "id": "u38-p16",
+      "it": "Il motivo per cui chiamo è semplice.",
+      "es": "El motivo por el que llamo es simple.",
+      "acceptsIt": [
+        "Il motivo per cui io chiamo è semplice.",
+        "Il motivo per il quale chiamo è semplice.",
+        "La ragione per cui chiamo è semplice."
+      ],
+      "acceptsEs": [
+        "El motivo por el que yo llamo es simple.",
+        "El motivo por el que yo llamo es sencillo.",
+        "El motivo por el que llamo es sencillo.",
+        "El motivo por el cual yo llamo es simple.",
+        "El motivo por el cual yo llamo es sencillo.",
+        "El motivo por el cual llamo es simple.",
+        "El motivo por el cual llamo es sencillo.",
+        "La razón por la que yo llamo es simple.",
+        "La razón por la que yo llamo es sencilla.",
+        "La razón por la que llamo es simple.",
+        "La razón por la que llamo es sencilla."
+      ],
+      "wordIds": ["u01-w29", "u15-w05", "u28-w37", "u31-w37", "u38-w24"],
+      "register": "neutral",
+      "noteId": "u38-n2",
+      "traps": [
+        {
+          "it": "Il motivo per che chiamo è semplice.",
+          "noteEs": "Tras una preposición no va che, sino cui: per cui."
+        }
+      ]
+    },
+    {
+      "id": "u38-p17",
+      "it": "Vorrei segnalare la situazione all'azienda.",
+      "es": "Quisiera reportar la situación a la empresa.",
+      "acceptsIt": [
+        "Io vorrei segnalare la situazione all'azienda.",
+        "Io vorrei segnalare la situazione alla ditta.",
+        "Vorrei segnalare la situazione alla ditta."
+      ],
+      "acceptsEs": [
+        "Yo quisiera reportar la situación a la empresa.",
+        "Yo quisiera informar la situación a la empresa.",
+        "Yo quisiera avisar de la situación a la empresa.",
+        "Yo querría reportar la situación a la empresa.",
+        "Yo querría informar la situación a la empresa.",
+        "Yo querría avisar de la situación a la empresa.",
+        "Quisiera informar la situación a la empresa.",
+        "Quisiera avisar de la situación a la empresa.",
+        "Querría reportar la situación a la empresa.",
+        "Querría informar la situación a la empresa.",
+        "Querría avisar de la situación a la empresa.",
+        "Yo quisiera reportarle la situación a la empresa.",
+        "Yo quisiera informarle la situación a la empresa.",
+        "Quisiera reportarle la situación a la empresa.",
+        "Quisiera informarle la situación a la empresa.",
+        "Me gustaría reportar la situación a la empresa."
+      ],
+      "wordIds": ["u06-w01", "u38-w25", "u38-w26", "u38-w30"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vorrei segnalare la situazione a l'azienda.",
+          "noteEs": "En italiano, a + l' se junta: all'azienda."
+        }
+      ]
+    },
+    {
+      "id": "u38-p18",
+      "it": "È una questione urgente: serve una soluzione.",
+      "es": "Es un asunto urgente: hace falta una solución.",
+      "acceptsIt": [
+        "È una questione urgente: ci vuole una soluzione.",
+        "È una questione urgente: occorre una soluzione.",
+        "La questione è urgente: serve una soluzione."
+      ],
+      "acceptsEs": [
+        "Es un asunto urgente: se necesita una solución.",
+        "Es una cuestión urgente: hace falta una solución.",
+        "Es una cuestión urgente: se necesita una solución.",
+        "Es un tema urgente: hace falta una solución.",
+        "Es un tema urgente: se necesita una solución.",
+        "El asunto es urgente: hace falta una solución.",
+        "El asunto es urgente: se necesita una solución."
+      ],
+      "wordIds": ["u01-w29", "u15-w38", "u34-w21", "u38-w27", "u38-w29"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "È una questione urgente: serve una solucione.",
+          "noteEs": "Soluzione se escribe con z."
+        }
+      ]
+    },
+    {
+      "id": "u38-p19",
+      "it": "Per parlare con un operatore, premere il tasto due.",
+      "es": "Para hablar con un operador, presione la tecla dos.",
+      "acceptsIt": [
+        "Per parlare con un operatore, premere il tasto 2.",
+        "Per parlare con un operatore, prema il tasto due.",
+        "Per parlare con un operatore, prema il tasto 2.",
+        "Per parlare con un operatore, digitare il tasto due.",
+        "Per parlare con un operatore, digitare il tasto 2.",
+        "Premere il tasto due per parlare con un operatore.",
+        "Premere il tasto 2 per parlare con un operatore.",
+        "Per parlare con un operatore, premere due.",
+        "Per parlare con un operatore, premere 2.",
+        "Per parlare con un operatore, prema due.",
+        "Per parlare con un operatore, prema 2."
+      ],
+      "acceptsEs": [
+        "Para hablar con un operador, apriete la tecla dos.",
+        "Para hablar con un operador, apriete la tecla 2.",
+        "Para hablar con un operador, apriete el botón dos.",
+        "Para hablar con un operador, apriete el botón 2.",
+        "Para hablar con un operador, presione la tecla 2.",
+        "Para hablar con un operador, oprima la tecla dos.",
+        "Para hablar con un operador, oprima la tecla 2.",
+        "Para hablar con un operador, apretar la tecla dos.",
+        "Para hablar con un operador, apretar la tecla 2.",
+        "Para hablar con un operador, presionar la tecla dos.",
+        "Para hablar con un operador, presionar la tecla 2.",
+        "Para hablar con un operador, apriete el dos.",
+        "Para hablar con un operador, apriete el 2.",
+        "Para hablar con un operador, presione el dos.",
+        "Para hablar con un operador, presione el 2.",
+        "Para hablar con un operador, marque el dos.",
+        "Para hablar con un operador, marque el 2."
+      ],
+      "wordIds": ["u01-w33", "u03-w03", "u38-w03", "u38-w37", "u38-w38"],
+      "register": "lei"
+    },
+    {
+      "id": "u38-p20",
+      "it": "Devo verificare i Suoi dati.",
+      "es": "Tengo que verificar sus datos.",
+      "acceptsIt": [
+        "Io devo verificare i Suoi dati.",
+        "Io devo controllare i Suoi dati.",
+        "Devo controllare i Suoi dati."
+      ],
+      "acceptsEs": [
+        "Yo tengo que verificar sus datos.",
+        "Yo tengo que revisar sus datos.",
+        "Yo tengo que comprobar sus datos.",
+        "Yo debo verificar sus datos.",
+        "Yo debo revisar sus datos.",
+        "Yo debo comprobar sus datos.",
+        "Tengo que revisar sus datos.",
+        "Tengo que comprobar sus datos.",
+        "Debo verificar sus datos.",
+        "Debo revisar sus datos.",
+        "Debo comprobar sus datos."
+      ],
+      "wordIds": ["u14-w03", "u19-w01", "u38-w32", "u38-w34"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Devo verificare Suoi dati.",
+          "noteEs": "El posesivo normalmente lleva artículo: i Suoi dati."
+        }
+      ]
+    },
+    {
+      "id": "u38-p21",
+      "it": "Mi può fornire un chiarimento?",
+      "es": "¿Me puede dar una aclaración?",
+      "acceptsIt": [
+        "Lei mi può fornire un chiarimento?",
+        "Lei mi può dare un chiarimento?",
+        "Mi può dare un chiarimento?",
+        "Lei può fornirmi un chiarimento?",
+        "Lei può darmi un chiarimento?",
+        "Può fornirmi un chiarimento?",
+        "Può darmi un chiarimento?"
+      ],
+      "acceptsEs": [
+        "¿Usted me puede dar una aclaración?",
+        "¿Usted puede darme una aclaración?",
+        "¿Usted puede proporcionarme una aclaración?",
+        "¿Puede darme una aclaración?",
+        "¿Puede proporcionarme una aclaración?",
+        "¿Me puede proporcionar una aclaración?",
+        "¿Ud. me puede dar una aclaración?",
+        "¿Ud. puede darme una aclaración?",
+        "¿Ud. puede proporcionarme una aclaración?"
+      ],
+      "wordIds": ["u14-w01", "u38-w33", "u38-w35"],
+      "register": "lei"
+    },
+    {
+      "id": "u38-p22",
+      "it": "Possiamo registrare la telefonata?",
+      "es": "¿Podemos grabar la llamada?",
+      "acceptsIt": [
+        "Noi possiamo registrare la telefonata?",
+        "Noi possiamo registrare la chiamata?",
+        "Possiamo registrare la chiamata?"
+      ],
+      "acceptsEs": [
+        "¿Nosotros podemos grabar la llamada?",
+        "¿Nosotros podemos grabar la llamada telefónica?",
+        "¿Nosotros podemos registrar la llamada?",
+        "¿Nosotros podemos registrar la llamada telefónica?",
+        "¿Nosotras podemos grabar la llamada?",
+        "¿Nosotras podemos grabar la llamada telefónica?",
+        "¿Nosotras podemos registrar la llamada?",
+        "¿Nosotras podemos registrar la llamada telefónica?",
+        "¿Podemos grabar la llamada telefónica?",
+        "¿Podemos registrar la llamada?",
+        "¿Podemos registrar la llamada telefónica?"
+      ],
+      "wordIds": ["u14-w01", "u38-w01", "u38-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Possiamo gravare la telefonata?",
+          "noteEs": "«Grabar» se dice registrare; gravare es otra cosa."
+        }
+      ]
+    },
+    {
+      "id": "u38-p23",
+      "it": "Non riattacchi, per favore!",
+      "es": "¡No cuelgue, por favor!",
+      "acceptsIt": [
+        "Per favore, non riattacchi!",
+        "Non riagganci, per favore!",
+        "Non metta giù, per favore!",
+        "Non riattacchi, per cortesia!",
+        "Non riattacchi, per piacere!"
+      ],
+      "acceptsEs": [
+        "¡Por favor, no cuelgue!",
+        "¡No corte, por favor!",
+        "¡No me corte, por favor!",
+        "¡No me cuelgue, por favor!"
+      ],
+      "wordIds": ["u01-w21", "u01-w36", "u32-w05", "u38-w40"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Non riattacca, per favore!",
+          "noteEs": "Con Lei, la orden de riattaccare termina en i: non riattacchi."
+        }
+      ]
+    },
+    {
+      "id": "u38-p24",
+      "it": "Inoltre, vorrei risolvere questo problema oggi.",
+      "es": "Además, quisiera resolver este problema hoy.",
+      "acceptsIt": [
+        "Inoltre, io vorrei risolvere oggi questo problema.",
+        "Inoltre, io vorrei risolvere questo problema oggi.",
+        "Inoltre, vorrei risolvere oggi questo problema."
+      ],
+      "acceptsEs": [
+        "Además, yo quisiera resolver este problema hoy.",
+        "Además, yo quisiera solucionar este problema hoy.",
+        "Además, yo querría resolver este problema hoy.",
+        "Además, yo querría solucionar este problema hoy.",
+        "Además, quisiera solucionar este problema hoy.",
+        "Además, querría resolver este problema hoy.",
+        "Además, querría solucionar este problema hoy.",
+        "Además, yo quisiera resolver hoy este problema.",
+        "Además, yo quisiera solucionar hoy este problema.",
+        "Además, quisiera resolver hoy este problema.",
+        "Además, quisiera solucionar hoy este problema.",
+        "Además, me gustaría resolver este problema hoy."
+      ],
+      "wordIds": ["u03-w20", "u06-w01", "u08-w21", "u32-w25", "u38-w31", "u38-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Inoltre, vorrei risolvere questa problema oggi.",
+          "noteEs": "Problema termina en a, pero es masculino: questo problema."
+        }
+      ]
+    },
+    {
+      "id": "u38-p25",
+      "it": "Chi è la persona a cui devo mandare i dati?",
+      "es": "¿Quién es la persona a la que le tengo que mandar los datos?",
+      "acceptsIt": [
+        "Chi è la persona a cui io devo mandare i dati?",
+        "Chi è la persona a cui io devo inviare i dati?",
+        "Chi è la persona a cui devo inviare i dati?",
+        "Chi è la persona alla quale io devo mandare i dati?",
+        "Chi è la persona alla quale io devo inviare i dati?",
+        "Chi è la persona alla quale devo mandare i dati?",
+        "Chi è la persona alla quale devo inviare i dati?"
+      ],
+      "acceptsEs": [
+        "¿Quién es la persona a la que yo le tengo que mandar los datos?",
+        "¿Quién es la persona a la que yo tengo que mandar los datos?",
+        "¿Quién es la persona a la que tengo que mandar los datos?",
+        "¿Quién es la persona a quien yo le tengo que mandar los datos?",
+        "¿Quién es la persona a quien yo tengo que mandar los datos?",
+        "¿Quién es la persona a quien le tengo que mandar los datos?",
+        "¿Quién es la persona a quien tengo que mandar los datos?",
+        "¿Quién es la persona a la que yo le tengo que enviar los datos?",
+        "¿Quién es la persona a la que yo le debo mandar los datos?",
+        "¿Quién es la persona a la que yo tengo que enviar los datos?",
+        "¿Quién es la persona a la que le tengo que enviar los datos?",
+        "¿Quién es la persona a la que le debo mandar los datos?",
+        "¿Quién es la persona a la que tengo que enviar los datos?",
+        "¿Quién es la persona a la que yo tengo que mandarle los datos?",
+        "¿Quién es la persona a la que yo tengo que enviarle los datos?",
+        "¿Quién es la persona a la que tengo que mandarle los datos?",
+        "¿Quién es la persona a la que tengo que enviarle los datos?"
+      ],
+      "wordIds": ["u01-w29", "u02-w09", "u14-w03", "u14-w09", "u15-w07", "u38-w22", "u38-w34"],
+      "register": "neutral",
+      "noteId": "u38-n2",
+      "traps": [
+        {
+          "it": "Chi è la persona a chi devo mandare i dati?",
+          "noteEs": "Chi va en la pregunta; para unir, tras una preposición, va cui: a cui."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u38-d",
+    "titleEs": "Un cobro doble",
+    "lines": [
+      {
+        "speaker": "operatrice",
+        "it": "Buongiorno, mi dica.",
+        "es": "Buenos días, dígame."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno. Il motivo per cui chiamo è semplice: ho pagato due volte la stessa bolletta.",
+        "es": "Buenos días. El motivo por el que llamo es simple: pagué dos veces la misma cuenta."
+      },
+      {
+        "speaker": "operatrice",
+        "it": "Mi dispiace, signora. Ha il numero di pratica?",
+        "es": "Lo siento, señora. ¿Tiene el número de caso?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "No, ma ho qui la bolletta. L'importo è di cinquanta euro.",
+        "es": "No, pero tengo aquí la cuenta. El monto es de cincuenta euros."
+      },
+      {
+        "speaker": "operatrice",
+        "it": "Verifico i dati. Attenda in linea, per favore.",
+        "es": "Verifico los datos. Espere en línea, por favor."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Certo, grazie.",
+        "es": "Claro, gracias."
+      },
+      {
+        "speaker": "operatrice",
+        "it": "Sì, c'è un doppio addebito. Ma l'ufficio che fa i rimborsi è un altro: Le passo una collega.",
+        "es": "Sí, hay un doble cobro. Pero la oficina que hace los reembolsos es otra: le comunico con una colega."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene. E se cade la linea?",
+        "es": "Bueno. ¿Y si se corta la llamada?"
+      },
+      {
+        "speaker": "operatrice",
+        "it": "Richiami il centralino e chieda l'interno tre. La collega con cui deve parlare è molto gentile.",
+        "es": "Vuelva a llamar a la central y pida el anexo tres. La colega con quien tiene que hablar es muy amable."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Perfetto, La ringrazio. Buona giornata!",
+        "es": "Perfecto, se lo agradezco. ¡Que tenga un buen día!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u38-q1",
+        "promptEs": "¿Por qué llama Elena?",
+        "options": [
+          "Porque le cobraron dos veces una cuenta",
+          "Porque quiere anular un contrato",
+          "Porque no le llegó la cuenta"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "u38-q2",
+        "promptEs": "¿Qué no tiene Elena?",
+        "options": ["La cuenta", "El número de caso", "El monto"],
+        "answer": 1
+      },
+      {
+        "id": "u38-q3",
+        "promptEs": "Si se corta la llamada, ¿qué anexo tiene que pedir?",
+        "options": ["El dos", "El cinco", "El tres"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u38-n1",
+      "titleEs": "Che: la persona que llama",
+      "bodyEs": "Che une dos ideas, como nuestro «que»: la persona che chiama, la fattura che ho ricevuto. Sirve para personas y para cosas, en singular y en plural, y nunca cambia. No lo confundas con chi, que es «quién»: chi parla? Si es alguien a quien ves, llamas o buscas, tampoco lleva a: la signora che ho visto, «la señora a la que vi». Con una preposición, che no sirve: para eso está cui, más adelante en esta unidad.",
+      "examples": [
+        {
+          "it": "La collega che risponde è gentile.",
+          "es": "La colega que contesta es amable."
+        },
+        {
+          "it": "Ecco il contratto che ho firmato.",
+          "es": "Aquí está el contrato que firmé."
+        },
+        {
+          "it": "Ci sono due persone che aspettano.",
+          "es": "Hay dos personas que esperan."
+        }
+      ]
+    },
+    {
+      "id": "u38-n2",
+      "titleEs": "Con cui, a cui, per cui",
+      "bodyEs": "Tras una preposición, «quien» o «el que» se dice cui: la persona con cui parlo, l'ufficio a cui scrivo, il motivo per cui chiamo. Cui no cambia: vale para masculino, femenino, singular y plural, y aquí va sin artículo. La preposición depende del verbo (parlare con, parlare di, scrivere a) y va siempre antes de cui, nunca al final. En textos más formales verás también il quale o la quale: la persona con la quale parlo.",
+      "examples": [
+        {
+          "it": "Il collega con cui lavoro è Marco.",
+          "es": "El colega con quien trabajo es Marco."
+        },
+        {
+          "it": "L'ufficio a cui ho scritto è chiuso.",
+          "es": "La oficina a la que le escribí está cerrada."
+        },
+        {
+          "it": "È il problema di cui parlo sempre.",
+          "es": "Es el problema del que siempre hablo."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u38-l1",
+      "kind": "content",
+      "wordIds": [
+        "u38-w01",
+        "u38-w02",
+        "u38-w03",
+        "u38-w04",
+        "u38-w05",
+        "u38-w06",
+        "u38-w07",
+        "u38-w08",
+        "u38-w09",
+        "u38-w10"
+      ],
+      "phraseIds": ["u38-p01", "u38-p02", "u38-p03", "u38-p04", "u38-p05", "u38-p06"],
+      "noteIds": ["u38-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u38-l2",
+      "kind": "content",
+      "wordIds": [
+        "u38-w11",
+        "u38-w12",
+        "u38-w13",
+        "u38-w14",
+        "u38-w15",
+        "u38-w16",
+        "u38-w17",
+        "u38-w18",
+        "u38-w19",
+        "u38-w20"
+      ],
+      "phraseIds": ["u38-p07", "u38-p08", "u38-p09", "u38-p10", "u38-p11", "u38-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u38-l3",
+      "kind": "content",
+      "wordIds": [
+        "u38-w21",
+        "u38-w22",
+        "u38-w23",
+        "u38-w24",
+        "u38-w25",
+        "u38-w26",
+        "u38-w27",
+        "u38-w28",
+        "u38-w29",
+        "u38-w30"
+      ],
+      "phraseIds": ["u38-p13", "u38-p14", "u38-p15", "u38-p16", "u38-p17", "u38-p18"],
+      "noteIds": ["u38-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u38-l4",
+      "kind": "content",
+      "wordIds": [
+        "u38-w31",
+        "u38-w32",
+        "u38-w33",
+        "u38-w34",
+        "u38-w35",
+        "u38-w36",
+        "u38-w37",
+        "u38-w38",
+        "u38-w39",
+        "u38-w40"
+      ],
+      "phraseIds": ["u38-p19", "u38-p20", "u38-p21", "u38-p22", "u38-p23", "u38-p24", "u38-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u38-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u01-w33": ["parlato"],
+    "u18-w23": ["firmato"],
+    "u18-w12": ["ricevuto"],
+    "u15-w06": ["risponde"],
+    "u20-w12": ["aspetto", "aspettano"],
+    "u15-w24": ["scritto"],
+    "u04-w22": ["pagato"],
+    "u30-w11": ["cade"],
+    "u06-w25": ["chieda"],
+    "u23-w34": ["stessa"]
+  }
+}

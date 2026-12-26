@@ -205,13 +205,15 @@
       "id": "u01-w32",
       "it": "cileno",
       "es": "chileno",
-      "pos": "adj"
+      "pos": "adj",
+      "forms": ["cilena"]
     },
     {
       "id": "u01-w33",
       "it": "parlo",
       "es": "hablo",
-      "pos": "verb"
+      "pos": "verb",
+      "forms": ["parli", "parla"]
     },
     {
       "id": "u01-w34",
@@ -255,7 +257,8 @@
       "id": "u01-w40",
       "it": "benvenuto",
       "es": "bienvenido",
-      "pos": "adj"
+      "pos": "adj",
+      "forms": ["benvenuta"]
     }
   ],
   "phrases": [
@@ -305,7 +308,13 @@
         "¡Nos vemos y gracias!"
       ],
       "wordIds": ["u01-w06", "u01-w07"],
-      "register": "neutral"
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Grazie e arivederci!",
+          "noteEs": "Arrivederci se escribe con r doble: arri-."
+        }
+      ]
     },
     {
       "id": "u01-p05",
@@ -318,7 +327,13 @@
         "¡Nos vemos mañana, buenas noches!"
       ],
       "wordIds": ["u01-w08", "u01-w09"],
-      "register": "neutral"
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Buonanote, a domani!",
+          "noteEs": "Buonanotte lleva dos t."
+        }
+      ]
     },
     {
       "id": "u01-p06",
@@ -588,7 +603,13 @@
       ],
       "wordIds": ["u01-w14", "u01-w16", "u01-w29", "u01-w30"],
       "register": "lei",
-      "noteId": "u01-n2"
+      "noteId": "u01-n2",
+      "traps": [
+        {
+          "it": "Lei sta molto gentile!",
+          "noteEs": "Para decir cómo es alguien se usa essere: Lei è."
+        }
+      ]
     },
     {
       "id": "u01-p19",
@@ -598,7 +619,13 @@
       "acceptsEs": ["¿Tú de dónde eres?", "¿De dónde eres tú?"],
       "wordIds": ["u01-w28", "u01-w31"],
       "register": "tu",
-      "noteId": "u01-n2"
+      "noteId": "u01-n2",
+      "traps": [
+        {
+          "it": "Di dove stai?",
+          "noteEs": "Para el origen se usa essere: di dove sei?"
+        }
+      ]
     },
     {
       "id": "u01-p20",
@@ -608,7 +635,13 @@
       "acceptsEs": ["Yo soy chilena, ¿y usted?", "Soy chilena, ¿y Ud.?", "Yo soy chilena, ¿y Ud.?"],
       "wordIds": ["u01-w16", "u01-w27", "u01-w32"],
       "register": "lei",
-      "noteId": "u01-n2"
+      "noteId": "u01-n2",
+      "traps": [
+        {
+          "it": "Sto cilena, e Lei?",
+          "noteEs": "Para la nacionalidad se usa essere: sono cilena."
+        }
+      ]
     },
     {
       "id": "u01-p21",

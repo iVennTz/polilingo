@@ -1,19 +1,30 @@
+// El contenido real: cumple las reglas de content:check, y el candado trae sus identificadores.
 import { expect, test } from 'vitest';
-import { buildLesson, itemIdsOf } from '../engine/exercises';
-import { makeRng } from '../engine/rng';
+import { emptyHouse, houseStatus } from '../house/unlocks';
+import { contentIds, decide, readAccepted, readPlan } from './files';
 import { loadContent } from './load';
+import { playableIssues } from './playable';
 import { validateCourse } from './validate';
 
 const { course, units } = loadContent();
-test('el contenido real cumple todas las reglas', () => {
-  expect(validateCourse(course, units, { complete: false })).toEqual([]);
-  for (const unit of units) {
-    expect(new Set(unit.dialogue.questions.map((q) => q.answer)).size).toBeGreaterThanOrEqual(2); // la correcta cambia de lugar
-    // Todo sustantivo dice su género, salvo «nipote» (u02-w13): vale para los dos y el esquema solo admite uno. Con uno
-    // puesto, la app diría «Palabra femenina» o «Palabra masculina», y ninguna de las dos es toda la verdad.
-    const noGender = unit.words.filter((w) => w.pos === 'noun' && !w.gender && w.id !== 'u02-w13');
-    expect(noGender.map((w) => w.id)).toEqual([]);
-  }
+const root = process.cwd();
+const plan = readPlan(root);
+test('el contenido real cumple todas las reglas y no deja avisos por decidir', () => {
+  const issues = [
+    ...validateCourse(course, units, { complete: units.length === 40, plan }),
+    ...units.flatMap(playableIssues),
+  ];
+  expect(
+    decide(
+      issues,
+      readAccepted(root),
+      'content',
+      units.map((u) => u.id),
+    ),
+  ).toEqual({ errors: [], undecided: [], stale: [] });
+}, 30_000); // con 40 unidades demoró 3 segundos en el ensayo, y el tope por defecto es 5
+test('el candado trae todos los identificadores, y ninguno más', () => {
+  expect(plan.lock).toEqual(contentIds(units).toSorted());
 });
 test('las dos primeras unidades son las piloto', () => {
   expect(
@@ -29,22 +40,32 @@ test('la unidad de la familia nombra a su gente', () => {
     expect(text).toMatch(new RegExp(`\\b${name}\\b`));
   expect(text.replaceAll('Juan Gabriel', '')).toMatch(/\bGabriel\b/); // Gabriel, el sobrino: aparece también fuera de "Juan Gabriel"
 });
-test('el generador arma todas las lecciones reales y cubre sus palabras y frases', () => {
-  for (const unit of units)
-    for (const lesson of unit.lessons)
-      for (const seed of [1, 2, 3, 4, 5]) {
-        const xs = buildLesson(lesson, { unit, pool: unit.words, rng: makeRng(seed), listen: true, speak: true });
-        expect(xs).toHaveLength(lesson.kind === 'content' ? 15 : 12);
-        if (lesson.kind === 'content') expect(xs.filter((x) => x.kind === 'fill')).toHaveLength(2);
-        for (const x of xs) if (x.kind === 'order') expect(x.solution.length).toBeGreaterThanOrEqual(3);
-        const seen = new Set(xs.flatMap(itemIdsOf));
-        for (const id of [...lesson.wordIds, ...lesson.phraseIds]) expect(seen.has(id)).toBe(true);
-      }
+
+// Un lugar de la casa que el curso ya enseña se llama igual que en el curso: la casa no le cambia la palabra.
+const meanings = (es: string) =>
+  es
+    .replace(/\([^)]*\)/g, '')
+    .split(',')
+    .map((meaning) => meaning.trim().toLowerCase());
+test('los lugares de la casa usan la palabra italiana que enseña el curso', () => {
+  const taught = units.flatMap((unit) => unit.words);
+  const renamed = loadContent().house.plan.rooms.flatMap(({ nameEs, nameIt }) => {
+    const words = taught.filter((word) => meanings(word.es).includes(nameEs.toLowerCase())).map((word) => word.it);
+    return words.length === 0 || words.includes(nameIt.toLowerCase()) ? [] : [{ nameEs, nameIt, words }];
+  });
+  expect(renamed).toEqual([]);
 });
-test('cada nota está en una lección y la ilustran al menos tres frases', () => {
-  for (const unit of units)
-    for (const note of unit.notes) {
-      expect(unit.lessons.some((l) => l.noteIds.includes(note.id))).toBe(true);
-      expect(unit.phrases.filter((p) => p.noteId === note.id).length).toBeGreaterThanOrEqual(3);
-    }
+
+// Las cajas se abren por unidad terminada o etapa saltada, no por las palabras que enseña el curso: varios muebles se
+// llaman con palabras que no están en él, y por eso la casa los muestra siempre con su traducción.
+test('terminar el curso, haciéndolo o saltándolo, deja todas las cajas por abrir', () => {
+  const house = loadContent().house;
+  const done = units.map(({ id }) => ({ type: 'unitCompleted' as const, unitId: id, day: '2026-12-25' }));
+  const stages = course.stages.map(({ id }) => ({ type: 'stageCompleted' as const, stage: id, day: '2026-12-25' }));
+  const skipped = course.stages.map(({ id }) => ({ type: 'stageSkipped' as const, stage: id, day: '2026-12-25' }));
+  for (const events of [[...done, ...stages], skipped]) {
+    const { furniture } = houseStatus(house.plan, house.map, course, events, emptyHouse);
+    expect(Object.entries(furniture).filter(([, state]) => state !== 'ready')).toEqual([]);
+  }
+  expect(house.plan.furniture.filter(({ nameEs, nameIt }) => !nameEs.trim() || !nameIt.trim())).toEqual([]);
 });

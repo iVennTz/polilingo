@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 2,
+  "settings": {
+    "dailyGoal": 2,
+    "listen": true,
+    "speak": false,
+    "voicePausedUntil": 1797940800000,
+    "onboarded": true
+  },
+  "progress": {
+    "lessons": {
+      "u06-l1": { "day": "2026-12-21", "perfect": false }
+    },
+    "skippedStages": [1]
+  },
+  "memory": {
+    "u01-w01": {
+      "itemId": "u01-w01",
+      "due": "2026-12-24",
+      "last": "2026-12-21",
+      "stability": 2.3065,
+      "stabilityFast": 1.2931,
+      "difficulty": 2.1181,
+      "reps": 1,
+      "lapses": 0,
+      "failed": false
+    }
+  },
+  "streak": {
+    "current": 1,
+    "best": 4,
+    "lastActiveDay": "2026-12-21",
+    "checkedThrough": "2026-12-21",
+    "jokerWeek": null,
+    "jokersUsed": 0
+  },
+  "wallet": { "points": 10, "moves": 60, "spins": 0, "materials": {} },
+  "activity": {
+    "2026-12-21": { "lessons": 1, "reviews": 0, "goalRewarded": false }
+  },
+  "events": [
+    { "type": "stageSkipped", "stage": 1, "day": "2026-12-20", "seq": 1 },
+    { "type": "firstLesson", "day": "2026-12-21", "seq": 2 },
+    { "type": "lessonCompleted", "lessonId": "u06-l1", "unitId": "u06", "day": "2026-12-21", "seq": 3 }
+  ],
+  "activeSession": {
+    "lessonId": "placement",
+    "mode": "placement",
+    "stage": 2,
+    "seed": 1797854400001,
+    "queue": [
+      {
+        "kind": "write",
+        "id": "test2#1",
+        "itemId": "u06-p01",
+        "direction": "es-it",
+        "prompt": "Fui al mercado.",
+        "accepts": ["Sono andata al mercato."],
+        "traps": [{ "it": "Ho andata al mercato.", "noteEs": "Andare va con essere." }]
+      },
+      {
+        "kind": "fill",
+        "id": "test2#2",
+        "itemId": "u07-w01",
+        "before": "",
+        "after": "andata al mercato.",
+        "answer": "sono",
+        "options": ["sono", "ho", "vado", "sei"],
+        "es": "Fui al mercado.",
+        "traps": [{ "it": "ho", "noteEs": "Andare va con essere." }]
+      },
+      {
+        "kind": "listenWrite",
+        "id": "test2#3",
+        "itemId": "u08-p02",
+        "audioText": "Sono andata al mercato.",
+        "accepts": ["Sono andata al mercato."],
+        "traps": [{ "it": "Ho andata al mercato.", "noteEs": "Andare va con essere." }]
+      },
+      {
+        "kind": "choose",
+        "id": "test2#4",
+        "itemId": "u09-w03",
+        "direction": "es-it",
+        "prompt": "pan",
+        "options": ["pane", "sole", "casa", "ciao"],
+        "answer": 0
+      }
+    ],
+    "cursor": 2,
+    "retry": [],
+    "firstTry": { "test2#1": "wrong", "test2#2": "correct" },
+    "phase": "main",
+    "startedAt": 1797854400000,
+    "startedAtPhone": 1797854400000
+  },
+  "lastResult": {
+    "lessonId": "stageTest",
+    "kind": "review",
+    "day": "2026-12-20",
+    "total": 20,
+    "firstTryCorrect": 18,
+    "perfect": false,
+    "gained": { "points": 0, "moves": 50, "spins": 0 },
+    "goalMet": false,
+    "streak": 0,
+    "test": { "stage": 1, "passed": true }
+  },
+  "lastBackupDay": null
+}

@@ -1,0 +1,9 @@
+[project]
+name = "polilingo-contenido"
+version = "0.1.0"
+description = "Comprobaciones del contenido que usan datos de Python: frecuencia y formas conocidas."
+requires-python = ">=3.13,<3.14"
+dependencies = ["simplemma==2.0.0", "wordfreq==3.1.1"]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff==0.17.8"]

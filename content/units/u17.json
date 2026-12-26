@@ -1,0 +1,1184 @@
+{
+  "id": "u17",
+  "stage": 4,
+  "order": 17,
+  "titleEs": "El médico y el cuerpo",
+  "titleIt": "Dal medico",
+  "situationEs": "Le dices al médico dónde te duele.",
+  "words": [
+    {
+      "id": "u17-w01",
+      "it": "mi fa male",
+      "es": "me duele",
+      "pos": "expr",
+      "noteId": "u17-n1"
+    },
+    {
+      "id": "u17-w02",
+      "it": "mi fanno male",
+      "es": "me duelen",
+      "pos": "expr",
+      "noteId": "u17-n1"
+    },
+    {
+      "id": "u17-w03",
+      "it": "testa",
+      "es": "cabeza",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u17-w04",
+      "it": "collo",
+      "es": "cuello",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u17-w05",
+      "it": "gola",
+      "es": "garganta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u17-w06",
+      "it": "schiena",
+      "es": "espalda",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u17-w07",
+      "it": "pancia",
+      "es": "barriga, guata",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u17-w08",
+      "it": "stomaco",
+      "es": "estómago",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u17-w09",
+      "it": "gamba",
+      "es": "pierna",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["gambe"]
+    },
+    {
+      "id": "u17-w10",
+      "it": "piede",
+      "es": "pie",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["piedi"]
+    },
+    {
+      "id": "u17-w11",
+      "it": "medico",
+      "es": "médico",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u17-w12",
+      "it": "dottore",
+      "es": "doctor",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["dottoressa"]
+    },
+    {
+      "id": "u17-w13",
+      "it": "infermiere",
+      "es": "enfermero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u17-w14",
+      "it": "visita",
+      "es": "visita, consulta médica",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u17-w15",
+      "it": "ambulatorio",
+      "es": "consulta (el lugar), consultorio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u17-w16",
+      "it": "esame",
+      "es": "examen",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u17-w17",
+      "it": "sangue",
+      "es": "sangre",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u17-w18",
+      "it": "pressione",
+      "es": "presión",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u17-w19",
+      "it": "cuore",
+      "es": "corazón",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u17-w20",
+      "it": "respirare",
+      "es": "respirar",
+      "pos": "verb"
+    },
+    {
+      "id": "u17-w21",
+      "it": "braccio",
+      "es": "brazo",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u17-n2",
+      "forms": ["braccia"]
+    },
+    {
+      "id": "u17-w22",
+      "it": "mano",
+      "es": "mano",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u17-n2",
+      "forms": ["mani"]
+    },
+    {
+      "id": "u17-w23",
+      "it": "dito",
+      "es": "dedo",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u17-n2",
+      "forms": ["dita"]
+    },
+    {
+      "id": "u17-w24",
+      "it": "ginocchio",
+      "es": "rodilla",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u17-n2"
+    },
+    {
+      "id": "u17-w25",
+      "it": "osso",
+      "es": "hueso",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u17-w26",
+      "it": "orecchio",
+      "es": "oreja, oído",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u17-w27",
+      "it": "labbro",
+      "es": "labio",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u17-n2",
+      "forms": ["labbra"]
+    },
+    {
+      "id": "u17-w28",
+      "it": "occhio",
+      "es": "ojo",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["occhi"]
+    },
+    {
+      "id": "u17-w29",
+      "it": "dente",
+      "es": "diente",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["denti"]
+    },
+    {
+      "id": "u17-w30",
+      "it": "spalla",
+      "es": "hombro",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["spalle"]
+    },
+    {
+      "id": "u17-w31",
+      "it": "mi sento",
+      "es": "me siento (de salud o ánimo)",
+      "pos": "expr"
+    },
+    {
+      "id": "u17-w32",
+      "it": "forte",
+      "es": "fuerte",
+      "pos": "adj"
+    },
+    {
+      "id": "u17-w33",
+      "it": "leggero",
+      "es": "liviano, leve",
+      "pos": "adj"
+    },
+    {
+      "id": "u17-w34",
+      "it": "gonfio",
+      "es": "hinchado",
+      "pos": "adj"
+    },
+    {
+      "id": "u17-w35",
+      "it": "meglio",
+      "es": "mejor (más bien)",
+      "pos": "adv"
+    },
+    {
+      "id": "u17-w36",
+      "it": "peggio",
+      "es": "peor (más mal)",
+      "pos": "adv"
+    },
+    {
+      "id": "u17-w37",
+      "it": "muovere",
+      "es": "mover",
+      "pos": "verb"
+    },
+    {
+      "id": "u17-w38",
+      "it": "salute",
+      "es": "salud",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u17-w39",
+      "it": "cura",
+      "es": "tratamiento",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u17-w40",
+      "it": "controllo",
+      "es": "control",
+      "pos": "noun",
+      "gender": "m"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u17-p01",
+      "it": "Mi fa male la schiena.",
+      "es": "Me duele la espalda.",
+      "acceptsIt": ["La schiena mi fa male.", "Ho mal di schiena.", "Ho male alla schiena."],
+      "acceptsEs": [
+        "A mí me duele la espalda.",
+        "La espalda me duele.",
+        "Yo tengo dolor de espalda.",
+        "Tengo dolor de espalda."
+      ],
+      "wordIds": ["u16-w12", "u17-w01", "u17-w06"],
+      "register": "neutral",
+      "noteId": "u17-n1",
+      "traps": [
+        {
+          "it": "Mi fa male a la schiena.",
+          "noteEs": "Lo que duele va directo, sin a: mi fa male la schiena."
+        }
+      ]
+    },
+    {
+      "id": "u17-p02",
+      "it": "Mi fanno male i piedi e le gambe.",
+      "es": "Me duelen los pies y las piernas.",
+      "acceptsIt": [
+        "Mi fanno male le gambe e i piedi.",
+        "I piedi e le gambe mi fanno male.",
+        "Le gambe e i piedi mi fanno male.",
+        "Ho male ai piedi e alle gambe."
+      ],
+      "acceptsEs": [
+        "A mí me duelen los pies y las piernas.",
+        "Me duelen las piernas y los pies.",
+        "Los pies y las piernas me duelen.",
+        "Las piernas y los pies me duelen."
+      ],
+      "wordIds": ["u16-w12", "u17-w02", "u17-w09", "u17-w10"],
+      "register": "neutral",
+      "noteId": "u17-n1",
+      "traps": [
+        {
+          "it": "Mi fa male i piedi e le gambe.",
+          "noteEs": "Duelen varias cosas, así que el verbo va en plural: mi fanno male."
+        }
+      ]
+    },
+    {
+      "id": "u17-p03",
+      "it": "La testa non mi fa male, la gola sì.",
+      "es": "La cabeza no me duele, la garganta sí.",
+      "acceptsIt": [
+        "La testa non mi fa male, ma la gola sì.",
+        "Non mi fa male la testa, ma la gola sì.",
+        "Non mi fa male la testa, la gola sì."
+      ],
+      "acceptsEs": [
+        "La cabeza no me duele, pero la garganta sí.",
+        "No me duele la cabeza, pero la garganta sí.",
+        "No me duele la cabeza, la garganta sí."
+      ],
+      "wordIds": ["u01-w20", "u01-w36", "u16-w12", "u17-w01", "u17-w03", "u17-w05"],
+      "register": "neutral",
+      "noteId": "u17-n1",
+      "traps": [
+        {
+          "it": "La testa non me fa male, la gola sì.",
+          "noteEs": "«Me», delante del verbo, se dice mi: non mi fa male."
+        }
+      ]
+    },
+    {
+      "id": "u17-p04",
+      "it": "Ho un dolore al collo.",
+      "es": "Tengo un dolor en el cuello.",
+      "acceptsIt": [
+        "Io ho un dolore al collo.",
+        "Io ho dolore al collo.",
+        "Ho dolore al collo.",
+        "Ho male al collo.",
+        "Mi fa male il collo."
+      ],
+      "acceptsEs": [
+        "Yo tengo un dolor en el cuello.",
+        "Yo tengo dolor en el cuello.",
+        "Tengo dolor en el cuello.",
+        "Tengo dolor de cuello.",
+        "Me duele el cuello."
+      ],
+      "wordIds": ["u02-w21", "u16-w13", "u17-w04"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ho un dolore a il collo.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u17-p05",
+      "it": "Mi fa male lo stomaco quando mangio.",
+      "es": "Me duele el estómago cuando como.",
+      "acceptsIt": [
+        "Quando mangio mi fa male lo stomaco.",
+        "Quando mangio, lo stomaco mi fa male.",
+        "Ho mal di stomaco quando mangio.",
+        "Lo stomaco mi fa male quando mangio."
+      ],
+      "acceptsEs": [
+        "A mí me duele el estómago cuando como.",
+        "Cuando como me duele el estómago.",
+        "El estómago me duele cuando como.",
+        "Tengo dolor de estómago cuando como."
+      ],
+      "wordIds": ["u03-w38", "u04-w23", "u16-w12", "u17-w01", "u17-w08"],
+      "register": "neutral",
+      "noteId": "u17-n1",
+      "traps": [
+        {
+          "it": "Mi fa male il stomaco quando mangio.",
+          "noteEs": "Ante un masculino con s más otra consonante, el artículo es lo: lo stomaco."
+        }
+      ]
+    },
+    {
+      "id": "u17-p06",
+      "it": "Dopo cena mi fa male la pancia.",
+      "es": "Después de la cena me duele la barriga.",
+      "acceptsIt": [
+        "Dopo la cena mi fa male la pancia.",
+        "Mi fa male la pancia dopo cena.",
+        "Mi fa male la pancia dopo la cena.",
+        "Dopo cena ho mal di pancia."
+      ],
+      "acceptsEs": [
+        "Después de la cena me duele la guata.",
+        "Después de cenar me duele la barriga.",
+        "Después de cenar me duele la guata.",
+        "Después de la comida me duele la barriga.",
+        "Después de la comida me duele la guata.",
+        "Después de comer me duele la barriga.",
+        "Después de comer me duele la guata.",
+        "Me duele la barriga después de la cena."
+      ],
+      "wordIds": ["u03-w40", "u11-w16", "u16-w12", "u17-w01", "u17-w07"],
+      "register": "neutral",
+      "noteId": "u17-n1",
+      "traps": [
+        {
+          "it": "Dopo di cena mi fa male la pancia.",
+          "noteEs": "Ante un sustantivo, dopo va normalmente sin di: dopo cena."
+        }
+      ]
+    },
+    {
+      "id": "u17-p07",
+      "it": "Domani ho una visita dal medico.",
+      "es": "Mañana tengo una consulta con el médico.",
+      "acceptsIt": [
+        "Io domani ho una visita dal medico.",
+        "Io domani ho una visita dal dottore.",
+        "Io domani ho la visita dal medico.",
+        "Io domani ho la visita dal dottore.",
+        "Domani ho una visita dal dottore.",
+        "Domani ho la visita dal medico.",
+        "Domani ho la visita dal dottore.",
+        "Domani ho una visita con il medico.",
+        "Ho una visita dal medico domani.",
+        "Domani ho una visita medica.",
+        "Domani ho un appuntamento dal medico.",
+        "Io domani ho un appuntamento dal medico.",
+        "Domani ho appuntamento dal medico.",
+        "Io domani ho appuntamento dal medico."
+      ],
+      "acceptsEs": [
+        "Yo mañana tengo consulta con el médico.",
+        "Yo mañana tengo hora con el médico.",
+        "Mañana tengo consulta con el médico.",
+        "Mañana tengo hora con el médico.",
+        "Yo mañana tengo una consulta con el médico.",
+        "Yo mañana tengo una consulta con el doctor.",
+        "Mañana tengo una consulta con el doctor.",
+        "Yo tengo una consulta con el médico mañana.",
+        "Yo tengo hora con el médico mañana.",
+        "Tengo una consulta con el médico mañana.",
+        "Tengo hora con el médico mañana.",
+        "Mañana tengo hora con el doctor.",
+        "Mañana tengo una consulta médica.",
+        "Mañana tengo consulta médica."
+      ],
+      "wordIds": ["u02-w21", "u03-w29", "u17-w11", "u17-w14"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Domani ho una visita con medico.",
+          "noteEs": "Medico lleva artículo: con il medico o dal medico."
+        }
+      ]
+    },
+    {
+      "id": "u17-p08",
+      "it": "Buongiorno, dottore, non sto bene.",
+      "es": "Buenos días, doctor, no me siento bien.",
+      "acceptsIt": [
+        "Buongiorno, dottore, io non sto bene.",
+        "Buongiorno, dottore, io non mi sento bene.",
+        "Buongiorno, dottore, non mi sento bene.",
+        "Dottore, buongiorno, non sto bene."
+      ],
+      "acceptsEs": [
+        "Buenos días, doctor, yo no me siento bien.",
+        "Buenos días, doctor, yo no estoy bien.",
+        "Buenos días, doctor, no estoy bien.",
+        "Doctor, buenos días, no me siento bien."
+      ],
+      "wordIds": ["u01-w02", "u01-w15", "u01-w17", "u01-w36", "u17-w12"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Buongiorno, dottore, non sono bene.",
+          "noteEs": "Con bene, para la salud se usa stare: non sto bene."
+        }
+      ]
+    },
+    {
+      "id": "u17-p09",
+      "it": "La dottoressa è in ambulatorio.",
+      "es": "La doctora está en la consulta.",
+      "acceptsIt": ["La dottoressa è nell'ambulatorio.", "In ambulatorio c'è la dottoressa."],
+      "acceptsEs": [
+        "La doctora está en el consultorio.",
+        "La médica está en la consulta.",
+        "La médica está en el consultorio.",
+        "En la consulta está la doctora.",
+        "En el consultorio está la doctora."
+      ],
+      "wordIds": ["u01-w29", "u17-w12", "u17-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La dottora è in ambulatorio.",
+          "noteEs": "El femenino de dottore es dottoressa."
+        }
+      ]
+    },
+    {
+      "id": "u17-p10",
+      "it": "Devo fare l'esame del sangue.",
+      "es": "Tengo que hacerme el examen de sangre.",
+      "acceptsIt": [
+        "Io devo fare l'esame del sangue.",
+        "Io devo fare gli esami del sangue.",
+        "Io devo fare un esame del sangue.",
+        "Io devo farmi l'esame del sangue.",
+        "Io devo farmi gli esami del sangue.",
+        "Io devo farmi un esame del sangue.",
+        "Devo fare gli esami del sangue.",
+        "Devo fare un esame del sangue.",
+        "Devo farmi l'esame del sangue.",
+        "Devo farmi gli esami del sangue.",
+        "Devo farmi un esame del sangue.",
+        "Io devo fare le analisi del sangue.",
+        "Devo fare le analisi del sangue."
+      ],
+      "acceptsEs": [
+        "Yo tengo que hacerme el examen de sangre.",
+        "Yo tengo que hacer el examen de sangre.",
+        "Yo debo hacerme el examen de sangre.",
+        "Yo debo hacer el examen de sangre.",
+        "Tengo que hacer el examen de sangre.",
+        "Debo hacerme el examen de sangre.",
+        "Debo hacer el examen de sangre.",
+        "Yo tengo que hacerme un examen de sangre.",
+        "Yo tengo que hacerme los exámenes de sangre.",
+        "Yo tengo que hacerme exámenes de sangre.",
+        "Tengo que hacerme un examen de sangre.",
+        "Tengo que hacerme los exámenes de sangre.",
+        "Tengo que hacerme exámenes de sangre."
+      ],
+      "wordIds": ["u11-w11", "u14-w03", "u17-w16", "u17-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo fare l'esame della sangue.",
+          "noteEs": "Sangue es masculino, aunque «sangre» sea femenino: il sangue, del sangue."
+        }
+      ]
+    },
+    {
+      "id": "u17-p11",
+      "it": "La pressione va bene, e anche il cuore.",
+      "es": "La presión está bien, y el corazón también.",
+      "acceptsIt": [
+        "La pressione va bene, anche il cuore.",
+        "La pressione è a posto, e anche il cuore.",
+        "La pressione va bene e anche il cuore."
+      ],
+      "acceptsEs": [
+        "La presión está bien, el corazón también.",
+        "La presión está bien y también el corazón.",
+        "La presión está buena, y el corazón también."
+      ],
+      "wordIds": ["u01-w15", "u02-w11", "u04-w36", "u09-w01", "u17-w18", "u17-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La pressione sta bene, e anche il cuore.",
+          "noteEs": "De un resultado se dice va bene; sta bene se dice sobre todo de una persona."
+        }
+      ]
+    },
+    {
+      "id": "u17-p12",
+      "it": "Adesso può respirare, signora.",
+      "es": "Ahora puede respirar, señora.",
+      "acceptsIt": [
+        "Adesso Lei può respirare, signora.",
+        "Ora Lei può respirare, signora.",
+        "Ora può respirare, signora.",
+        "Signora, adesso Lei può respirare.",
+        "Signora, adesso può respirare.",
+        "Può respirare adesso, signora."
+      ],
+      "acceptsEs": [
+        "Ahora usted puede respirar, señora.",
+        "Señora, ahora usted puede respirar.",
+        "Señora, ahora puede respirar.",
+        "Ya puede respirar, señora.",
+        "Puede respirar ahora, señora.",
+        "Ahora Ud. puede respirar, señora.",
+        "Señora, ahora Ud. puede respirar."
+      ],
+      "wordIds": ["u01-w03", "u04-w30", "u14-w01", "u17-w20"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Adesso può di respirare, signora.",
+          "noteEs": "Potere va directo con el infinitivo, sin di: può respirare."
+        }
+      ]
+    },
+    {
+      "id": "u17-p13",
+      "it": "Mi fanno male le braccia e le spalle.",
+      "es": "Me duelen los brazos y los hombros.",
+      "acceptsIt": [
+        "Mi fanno male le spalle e le braccia.",
+        "Le braccia e le spalle mi fanno male.",
+        "Le spalle e le braccia mi fanno male.",
+        "Ho male alle braccia e alle spalle."
+      ],
+      "acceptsEs": [
+        "A mí me duelen los brazos y los hombros.",
+        "Me duelen los hombros y los brazos.",
+        "Los brazos y los hombros me duelen.",
+        "Los hombros y los brazos me duelen."
+      ],
+      "wordIds": ["u16-w12", "u17-w02", "u17-w21", "u17-w30"],
+      "register": "neutral",
+      "noteId": "u17-n2",
+      "traps": [
+        {
+          "it": "Mi fanno male i bracci e le spalle.",
+          "noteEs": "El plural de braccio, el del cuerpo, es femenino: le braccia."
+        }
+      ]
+    },
+    {
+      "id": "u17-p14",
+      "it": "Ho le mani fredde.",
+      "es": "Tengo las manos frías.",
+      "acceptsIt": ["Io ho le mani fredde.", "Le mie mani sono fredde."],
+      "acceptsEs": [
+        "Yo tengo las manos frías.",
+        "Yo tengo las manos heladas.",
+        "Tengo las manos heladas.",
+        "Tengo frías las manos.",
+        "Tengo heladas las manos.",
+        "Mis manos están frías.",
+        "Mis manos están heladas."
+      ],
+      "wordIds": ["u02-w21", "u04-w20", "u17-w22"],
+      "register": "neutral",
+      "noteId": "u17-n2",
+      "traps": [
+        {
+          "it": "Ho le mane fredde.",
+          "noteEs": "El plural de mano es mani: le mani."
+        }
+      ]
+    },
+    {
+      "id": "u17-p15",
+      "it": "Mi fa male un dito della mano.",
+      "es": "Me duele un dedo de la mano.",
+      "acceptsIt": ["Un dito della mano mi fa male.", "Ho male a un dito della mano."],
+      "acceptsEs": ["A mí me duele un dedo de la mano.", "Un dedo de la mano me duele."],
+      "wordIds": ["u16-w12", "u17-w01", "u17-w22", "u17-w23"],
+      "register": "neutral",
+      "noteId": "u17-n1",
+      "traps": [
+        {
+          "it": "Mi fa male un dito de la mano.",
+          "noteEs": "En italiano, di + la se junta: della."
+        }
+      ]
+    },
+    {
+      "id": "u17-p16",
+      "it": "Il dolore è nell'osso o nel ginocchio?",
+      "es": "¿El dolor está en el hueso o en la rodilla?",
+      "acceptsIt": [
+        "Il dolore è nel ginocchio o nell'osso?",
+        "Il dolore è all'osso o al ginocchio?",
+        "È nell'osso o nel ginocchio il dolore?"
+      ],
+      "acceptsEs": [
+        "¿El dolor está en la rodilla o en el hueso?",
+        "¿El dolor es en el hueso o en la rodilla?",
+        "¿El dolor es en la rodilla o en el hueso?",
+        "¿Está en el hueso o en la rodilla el dolor?"
+      ],
+      "wordIds": ["u01-w29", "u16-w13", "u17-w24", "u17-w25"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il dolore è in l'osso o nel ginocchio?",
+          "noteEs": "En italiano, in + l' se junta: nell'osso."
+        }
+      ]
+    },
+    {
+      "id": "u17-p17",
+      "it": "Mi fanno male gli occhi e un orecchio.",
+      "es": "Me duelen los ojos y un oído.",
+      "acceptsIt": [
+        "Mi fanno male un orecchio e gli occhi.",
+        "Gli occhi e un orecchio mi fanno male.",
+        "Ho male agli occhi e a un orecchio."
+      ],
+      "acceptsEs": [
+        "A mí me duelen los ojos y un oído.",
+        "Me duelen los ojos y una oreja.",
+        "Me duelen un oído y los ojos.",
+        "Los ojos y un oído me duelen."
+      ],
+      "wordIds": ["u16-w12", "u17-w02", "u17-w26", "u17-w28"],
+      "register": "neutral",
+      "noteId": "u17-n1",
+      "traps": [
+        {
+          "it": "Mi fanno male i occhi e un orecchio.",
+          "noteEs": "Ante un masculino que empieza con vocal, el plural es gli: gli occhi."
+        }
+      ]
+    },
+    {
+      "id": "u17-p18",
+      "it": "Questa crema è per le labbra.",
+      "es": "Esta crema es para los labios.",
+      "acceptsIt": ["Questa è una crema per le labbra.", "È per le labbra questa crema."],
+      "acceptsEs": [
+        "Esta crema sirve para los labios.",
+        "Esta es una crema para los labios.",
+        "Es para los labios esta crema."
+      ],
+      "wordIds": ["u01-w29", "u02-w05", "u16-w08", "u17-w27"],
+      "register": "neutral",
+      "noteId": "u17-n2",
+      "traps": [
+        {
+          "it": "Questa crema è per i labbri.",
+          "noteEs": "El plural de labbro, el de la boca, es femenino: le labbra."
+        }
+      ]
+    },
+    {
+      "id": "u17-p19",
+      "it": "Oggi mi sento meglio, grazie.",
+      "es": "Hoy me siento mejor, gracias.",
+      "acceptsIt": [
+        "Io oggi mi sento meglio, grazie.",
+        "Io oggi sto meglio, grazie.",
+        "Oggi sto meglio, grazie.",
+        "Mi sento meglio oggi, grazie.",
+        "Sto meglio oggi, grazie.",
+        "Grazie, oggi mi sento meglio."
+      ],
+      "acceptsEs": [
+        "Yo hoy me siento mejor, gracias.",
+        "Yo hoy estoy mejor, gracias.",
+        "Hoy estoy mejor, gracias.",
+        "Me siento mejor hoy, gracias.",
+        "Estoy mejor hoy, gracias.",
+        "Gracias, hoy me siento mejor."
+      ],
+      "wordIds": ["u01-w06", "u03-w20", "u15-w19", "u17-w31", "u17-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Oggi mi sento più bene, grazie.",
+          "noteEs": "«Mejor», de cómo uno se siente, se dice meglio y no più bene."
+        }
+      ]
+    },
+    {
+      "id": "u17-p20",
+      "it": "Il dolore è forte o leggero?",
+      "es": "¿El dolor es fuerte o leve?",
+      "acceptsIt": [
+        "È forte o leggero il dolore?",
+        "Il dolore è leggero o forte?",
+        "È un dolore forte o leggero?",
+        "Il dolore è forte o lieve?",
+        "È forte o lieve il dolore?"
+      ],
+      "acceptsEs": [
+        "¿El dolor es fuerte o suave?",
+        "¿Es fuerte o leve el dolor?",
+        "¿El dolor es leve o fuerte?",
+        "¿Es un dolor fuerte o leve?"
+      ],
+      "wordIds": ["u01-w29", "u16-w13", "u17-w32", "u17-w33"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il dolore è forte o legero?",
+          "noteEs": "Leggero lleva dos g."
+        }
+      ]
+    },
+    {
+      "id": "u17-p21",
+      "it": "Il ginocchio è gonfio, non posso muovere la gamba.",
+      "es": "La rodilla está hinchada, no puedo mover la pierna.",
+      "acceptsIt": [
+        "Il ginocchio è gonfio, io non posso muovere la gamba.",
+        "Il ginocchio è gonfio, io non riesco a muovere la gamba.",
+        "Il ginocchio è gonfio, non riesco a muovere la gamba.",
+        "Io ho il ginocchio gonfio, non posso muovere la gamba.",
+        "Io ho il ginocchio gonfio, non riesco a muovere la gamba.",
+        "Ho il ginocchio gonfio, non posso muovere la gamba.",
+        "Ho il ginocchio gonfio, non riesco a muovere la gamba."
+      ],
+      "acceptsEs": [
+        "La rodilla está hinchada, yo no puedo mover la pierna.",
+        "Yo tengo la rodilla hinchada, no puedo mover la pierna.",
+        "Tengo la rodilla hinchada, no puedo mover la pierna.",
+        "La rodilla está hinchada y no puedo mover la pierna."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u14-w01", "u17-w09", "u17-w24", "u17-w34", "u17-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il ginocchio sta gonfio, non posso muovere la gamba.",
+          "noteEs": "Con gonfio se usa essere: è gonfio."
+        }
+      ]
+    },
+    {
+      "id": "u17-p22",
+      "it": "Di notte mi sento peggio.",
+      "es": "En la noche me siento peor.",
+      "acceptsIt": [
+        "Io di notte mi sento peggio.",
+        "Io di notte sto peggio.",
+        "Io la notte mi sento peggio.",
+        "Io la notte sto peggio.",
+        "Di notte sto peggio.",
+        "La notte mi sento peggio.",
+        "La notte sto peggio.",
+        "Mi sento peggio di notte.",
+        "Sto peggio di notte."
+      ],
+      "acceptsEs": [
+        "Yo en la noche me siento peor.",
+        "Yo de noche me siento peor.",
+        "Yo por la noche me siento peor.",
+        "De noche me siento peor.",
+        "Por la noche me siento peor.",
+        "Yo en la noche estoy peor.",
+        "Yo de noche estoy peor.",
+        "En la noche estoy peor.",
+        "De noche estoy peor.",
+        "Me siento peor en la noche.",
+        "Me siento peor de noche.",
+        "Me siento peor por la noche.",
+        "Por la noche estoy peor.",
+        "Yo por la noche estoy peor."
+      ],
+      "wordIds": ["u03-w28", "u15-w19", "u17-w31", "u17-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "In la notte mi sento peggio.",
+          "noteEs": "«En la noche» se dice di notte o la notte."
+        }
+      ]
+    },
+    {
+      "id": "u17-p23",
+      "it": "Camminare è ottimo per la salute.",
+      "es": "Caminar es excelente para la salud.",
+      "acceptsIt": [
+        "Per la salute camminare è ottimo.",
+        "È ottimo per la salute camminare.",
+        "Camminare fa molto bene alla salute."
+      ],
+      "acceptsEs": [
+        "Caminar es muy bueno para la salud.",
+        "Caminar es buenísimo para la salud.",
+        "Caminar hace muy bien para la salud.",
+        "Para la salud es excelente caminar.",
+        "Es excelente para la salud caminar."
+      ],
+      "wordIds": ["u01-w29", "u08-w32", "u09-w38", "u17-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Camminare è ottimo per il salute.",
+          "noteEs": "Salute es femenino: la salute."
+        }
+      ]
+    },
+    {
+      "id": "u17-p24",
+      "it": "Dopo la cura c'è un controllo.",
+      "es": "Después del tratamiento hay un control.",
+      "acceptsIt": ["C'è un controllo dopo la cura.", "Dopo la cura c'è una visita di controllo."],
+      "acceptsEs": [
+        "Hay un control después del tratamiento.",
+        "Después del tratamiento hay control.",
+        "Tras el tratamiento hay un control."
+      ],
+      "wordIds": ["u01-w29", "u03-w40", "u05-w03", "u17-w39", "u17-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Dopo della cura c'è un controllo.",
+          "noteEs": "Ante un sustantivo, dopo va normalmente sin di: dopo la cura."
+        }
+      ]
+    },
+    {
+      "id": "u17-p25",
+      "it": "Devo prenotare un altro controllo?",
+      "es": "¿Tengo que pedir hora para otro control?",
+      "acceptsIt": [
+        "Io devo prenotare un altro controllo?",
+        "Io devo fissare un altro controllo?",
+        "Devo fissare un altro controllo?",
+        "Devo prenotare un'altra visita di controllo?"
+      ],
+      "acceptsEs": [
+        "¿Yo tengo que pedir hora para otro control?",
+        "¿Yo tengo que reservar otro control?",
+        "¿Yo tengo que pedir otro control?",
+        "¿Yo tengo que agendar otro control?",
+        "¿Yo debo pedir hora para otro control?",
+        "¿Yo debo reservar otro control?",
+        "¿Yo debo pedir otro control?",
+        "¿Yo debo agendar otro control?",
+        "¿Tengo que reservar otro control?",
+        "¿Tengo que pedir otro control?",
+        "¿Tengo que agendar otro control?",
+        "¿Debo pedir hora para otro control?",
+        "¿Debo reservar otro control?",
+        "¿Debo pedir otro control?",
+        "¿Debo agendar otro control?"
+      ],
+      "wordIds": ["u04-w37", "u14-w03", "u14-w04", "u17-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo prenotare un otro controllo?",
+          "noteEs": "«Otro» se dice un altro."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u17-d",
+    "titleEs": "Me duele la espalda",
+    "lines": [
+      {
+        "speaker": "medico",
+        "it": "Buongiorno, signora. Come sta?",
+        "es": "Buenos días, señora. ¿Cómo está?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno, dottore. Mi fa male la schiena.",
+        "es": "Buenos días, doctor. Me duele la espalda."
+      },
+      {
+        "speaker": "medico",
+        "it": "Da quanto tempo? È un dolore forte?",
+        "es": "¿Desde hace cuánto? ¿Es un dolor fuerte?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Da una settimana. La mattina è forte, dopo mi sento meglio.",
+        "es": "Desde hace una semana. En la mañana es fuerte, después me siento mejor."
+      },
+      {
+        "speaker": "medico",
+        "it": "Le fa male anche qui, sotto la spalla?",
+        "es": "¿También le duele aquí, debajo del hombro?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, un po'. E anche il collo.",
+        "es": "Sí, un poco. Y también el cuello."
+      },
+      {
+        "speaker": "medico",
+        "it": "Può muovere le braccia? E può respirare bene?",
+        "es": "¿Puede mover los brazos? ¿Y puede respirar bien?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "È grave, dottore?",
+        "es": "¿Es grave, doctor?"
+      },
+      {
+        "speaker": "medico",
+        "it": "No, ma è meglio fare un esame del sangue. L'infermiere è qui accanto.",
+        "es": "No, pero es mejor hacer un examen de sangre. El enfermero está aquí al lado."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene, grazie.",
+        "es": "Está bien, gracias."
+      }
+    ],
+    "questions": [
+      {
+        "id": "u17-q1",
+        "promptEs": "¿Desde hace cuánto le duele la espalda a Elena?",
+        "options": ["Desde hace una semana", "Desde hace un mes", "Desde hace tres días"],
+        "answer": 0
+      },
+      {
+        "id": "u17-q2",
+        "promptEs": "¿Cuándo es fuerte el dolor?",
+        "options": ["En la noche", "Después de almuerzo", "En la mañana"],
+        "answer": 2
+      },
+      {
+        "id": "u17-q3",
+        "promptEs": "¿Qué examen tiene que hacerse?",
+        "options": ["Uno del corazón", "Uno de sangre", "Uno de los ojos"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u17-n1",
+      "titleEs": "Mi fa male, mi fanno male",
+      "bodyEs": "Funciona como nuestro «me duele»: lo que duele es el sujeto y va directo, sin a. Si es una sola cosa, se dice mi fa male la testa; si son varias, mi fanno male i piedi. Igual que en español, normalmente basta el artículo: la testa, sin «mi». Para preguntar, con Lei se usa Le: Le fa male qui?, «¿le duele aquí?». Con tu se usa ti: ti fa male?, «¿te duele?».",
+      "examples": [
+        {
+          "it": "Mi fa male il collo.",
+          "es": "Me duele el cuello."
+        },
+        {
+          "it": "Mi fanno male i denti.",
+          "es": "Me duelen los dientes."
+        },
+        {
+          "it": "Le fa male la gamba?",
+          "es": "¿Le duele la pierna?"
+        }
+      ]
+    },
+    {
+      "id": "u17-n2",
+      "titleEs": "Il braccio y le braccia, la mano y le mani",
+      "bodyEs": "Algunas partes del cuerpo son masculinas en singular y femeninas en plural, con -a al final: il braccio, le braccia; il dito, le dita; il labbro, le labbra; il ginocchio, le ginocchia; l'osso, le ossa. Algunas tienen además un plural en -i: i ginocchi también es correcto, y i bracci se dice de una lámpara, no de una persona. Mano es femenina, como en español, y en plural es le mani. Otras son regulares: gli occhi, i denti.",
+      "examples": [
+        {
+          "it": "Mi fanno male le dita.",
+          "es": "Me duelen los dedos."
+        },
+        {
+          "it": "Può muovere le braccia?",
+          "es": "¿Puede mover los brazos?"
+        },
+        {
+          "it": "Mi lavo le mani.",
+          "es": "Me lavo las manos."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u17-l1",
+      "kind": "content",
+      "wordIds": [
+        "u17-w01",
+        "u17-w02",
+        "u17-w03",
+        "u17-w04",
+        "u17-w05",
+        "u17-w06",
+        "u17-w07",
+        "u17-w08",
+        "u17-w09",
+        "u17-w10"
+      ],
+      "phraseIds": ["u17-p01", "u17-p02", "u17-p03", "u17-p04", "u17-p05", "u17-p06"],
+      "noteIds": ["u17-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u17-l2",
+      "kind": "content",
+      "wordIds": [
+        "u17-w11",
+        "u17-w12",
+        "u17-w13",
+        "u17-w14",
+        "u17-w15",
+        "u17-w16",
+        "u17-w17",
+        "u17-w18",
+        "u17-w19",
+        "u17-w20"
+      ],
+      "phraseIds": ["u17-p07", "u17-p08", "u17-p09", "u17-p10", "u17-p11", "u17-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u17-l3",
+      "kind": "content",
+      "wordIds": [
+        "u17-w21",
+        "u17-w22",
+        "u17-w23",
+        "u17-w24",
+        "u17-w25",
+        "u17-w26",
+        "u17-w27",
+        "u17-w28",
+        "u17-w29",
+        "u17-w30"
+      ],
+      "phraseIds": ["u17-p13", "u17-p14", "u17-p15", "u17-p16", "u17-p17", "u17-p18"],
+      "noteIds": ["u17-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u17-l4",
+      "kind": "content",
+      "wordIds": [
+        "u17-w31",
+        "u17-w32",
+        "u17-w33",
+        "u17-w34",
+        "u17-w35",
+        "u17-w36",
+        "u17-w37",
+        "u17-w38",
+        "u17-w39",
+        "u17-w40"
+      ],
+      "phraseIds": ["u17-p19", "u17-p20", "u17-p21", "u17-p22", "u17-p23", "u17-p24", "u17-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u17-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u04-w20": ["fredde"],
+    "u04-w23": ["mangio"]
+  }
+}

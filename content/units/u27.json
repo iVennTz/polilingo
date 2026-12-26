@@ -1,0 +1,1215 @@
+{
+  "id": "u27",
+  "stage": 6,
+  "order": 27,
+  "titleEs": "El pasado II",
+  "titleIt": "Sono andata…",
+  "situationEs": "Cuentas a dónde fuiste y con quién.",
+  "words": [
+    {
+      "id": "u27-w01",
+      "it": "sono andata",
+      "es": "fui (a un lugar)",
+      "pos": "expr",
+      "noteId": "u27-n1",
+      "forms": ["siamo andate", "siamo andati", "è andata"]
+    },
+    {
+      "id": "u27-w02",
+      "it": "sono stata",
+      "es": "estuve",
+      "pos": "expr",
+      "noteId": "u27-n1",
+      "forms": ["è stato", "è stata"]
+    },
+    {
+      "id": "u27-w03",
+      "it": "tornare",
+      "es": "volver",
+      "pos": "verb",
+      "forms": ["tornata", "tornate", "tornati"]
+    },
+    {
+      "id": "u27-w04",
+      "it": "restare",
+      "es": "quedarse",
+      "pos": "verb"
+    },
+    {
+      "id": "u27-w05",
+      "it": "entrare",
+      "es": "entrar",
+      "pos": "verb",
+      "forms": ["entrata", "entrati"]
+    },
+    {
+      "id": "u27-w06",
+      "it": "nascere",
+      "es": "nacer",
+      "pos": "verb",
+      "forms": ["nata"]
+    },
+    {
+      "id": "u27-w07",
+      "it": "diventare",
+      "es": "volverse, llegar a ser",
+      "pos": "verb",
+      "forms": ["diventato"]
+    },
+    {
+      "id": "u27-w08",
+      "it": "già",
+      "es": "ya",
+      "pos": "adv"
+    },
+    {
+      "id": "u27-w09",
+      "it": "ancora",
+      "es": "todavía, otra vez",
+      "pos": "adv"
+    },
+    {
+      "id": "u27-w10",
+      "it": "appena",
+      "es": "recién, apenas",
+      "pos": "adv"
+    },
+    {
+      "id": "u27-w11",
+      "it": "andare a trovare",
+      "es": "ir a ver (a alguien)",
+      "pos": "expr",
+      "forms": ["andiamo a trovare"]
+    },
+    {
+      "id": "u27-w12",
+      "it": "accompagnare",
+      "es": "acompañar",
+      "pos": "verb",
+      "forms": ["accompagno"]
+    },
+    {
+      "id": "u27-w13",
+      "it": "da sola",
+      "es": "sola, sin compañía",
+      "pos": "expr"
+    },
+    {
+      "id": "u27-w14",
+      "it": "aereo",
+      "es": "avión",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u27-w15",
+      "it": "aeroporto",
+      "es": "aeropuerto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u27-w16",
+      "it": "volo",
+      "es": "vuelo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u27-w17",
+      "it": "nave",
+      "es": "barco",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u27-w18",
+      "it": "traghetto",
+      "es": "ferry",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u27-w19",
+      "it": "lungomare",
+      "es": "costanera",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u27-w20",
+      "it": "in giro",
+      "es": "por ahí, dando vueltas",
+      "pos": "expr"
+    },
+    {
+      "id": "u27-w21",
+      "it": "mi sono alzata",
+      "es": "me levanté",
+      "pos": "expr",
+      "noteId": "u27-n2"
+    },
+    {
+      "id": "u27-w22",
+      "it": "mi sono addormentata",
+      "es": "me quedé dormida",
+      "pos": "expr",
+      "noteId": "u27-n2"
+    },
+    {
+      "id": "u27-w23",
+      "it": "mi sono divertita",
+      "es": "lo pasé bien",
+      "pos": "expr",
+      "noteId": "u27-n2",
+      "forms": ["ti sei divertita"]
+    },
+    {
+      "id": "u27-w24",
+      "it": "mi sono annoiata",
+      "es": "me aburrí",
+      "pos": "expr",
+      "noteId": "u27-n2"
+    },
+    {
+      "id": "u27-w25",
+      "it": "mi sono fermata",
+      "es": "me detuve, me quedé",
+      "pos": "expr",
+      "noteId": "u27-n2",
+      "forms": ["ci siamo fermate"]
+    },
+    {
+      "id": "u27-w26",
+      "it": "ci siamo viste",
+      "es": "nos vimos (entre mujeres)",
+      "pos": "expr",
+      "noteId": "u27-n2"
+    },
+    {
+      "id": "u27-w27",
+      "it": "di corsa",
+      "es": "corriendo, a la rápida",
+      "pos": "expr"
+    },
+    {
+      "id": "u27-w28",
+      "it": "alba",
+      "es": "amanecer",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u27-w29",
+      "it": "tramonto",
+      "es": "puesta de sol",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u27-w30",
+      "it": "insomma",
+      "es": "en fin",
+      "pos": "adv"
+    },
+    {
+      "id": "u27-w31",
+      "it": "fuori",
+      "es": "afuera",
+      "pos": "adv"
+    },
+    {
+      "id": "u27-w32",
+      "it": "dappertutto",
+      "es": "por todas partes",
+      "pos": "adv"
+    },
+    {
+      "id": "u27-w33",
+      "it": "gita",
+      "es": "excursión, paseo (de un día)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u27-w34",
+      "it": "affollato",
+      "es": "lleno de gente",
+      "pos": "adj"
+    },
+    {
+      "id": "u27-w35",
+      "it": "cominciare",
+      "es": "empezar",
+      "pos": "verb",
+      "forms": ["comincia"]
+    },
+    {
+      "id": "u27-w36",
+      "it": "continuare",
+      "es": "continuar",
+      "pos": "verb",
+      "forms": ["continuato"]
+    },
+    {
+      "id": "u27-w37",
+      "it": "riuscire",
+      "es": "lograr",
+      "pos": "verb",
+      "forms": ["riuscita"]
+    },
+    {
+      "id": "u27-w38",
+      "it": "strano",
+      "es": "raro, extraño",
+      "pos": "adj"
+    },
+    {
+      "id": "u27-w39",
+      "it": "noioso",
+      "es": "aburrido",
+      "pos": "adj"
+    },
+    {
+      "id": "u27-w40",
+      "it": "per fortuna",
+      "es": "por suerte",
+      "pos": "expr"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u27-p01",
+      "it": "Ieri sono andata al mercato.",
+      "es": "Ayer fui al mercado.",
+      "acceptsIt": [
+        "Ieri io sono andata al mercato.",
+        "Io ieri sono andata al mercato.",
+        "Sono andata al mercato ieri.",
+        "Io sono andata al mercato ieri."
+      ],
+      "acceptsEs": [
+        "Ayer yo fui al mercado.",
+        "Ayer yo fui a la feria.",
+        "Yo ayer fui al mercado.",
+        "Yo ayer fui a la feria.",
+        "Ayer fui a la feria.",
+        "Fui al mercado ayer.",
+        "Fui a la feria ayer.",
+        "Yo fui al mercado ayer.",
+        "Yo fui a la feria ayer."
+      ],
+      "wordIds": ["u01-w27", "u06-w27", "u26-w01", "u27-w01"],
+      "register": "neutral",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "Ieri ho andata al mercato.",
+          "noteEs": "Andare forma el pasado con essere: sono andata."
+        }
+      ]
+    },
+    {
+      "id": "u27-p02",
+      "it": "Sei già tornata?",
+      "es": "¿Ya volviste?",
+      "acceptsIt": [
+        "Tu sei già tornata?",
+        "Sei già tornato?",
+        "Tu sei già tornato?",
+        "Sei tornata già?",
+        "Tu sei tornata già?",
+        "Sei già rientrata?",
+        "Tu sei già rientrata?"
+      ],
+      "acceptsEs": [
+        "¿Tú ya volviste?",
+        "¿Ya volviste tú?",
+        "¿Ya regresaste?",
+        "¿Tú ya regresaste?",
+        "¿Volviste ya?",
+        "¿Tú volviste ya?",
+        "¿Ya has vuelto?",
+        "¿Tú ya has vuelto?",
+        "¿Ya estás de vuelta?",
+        "¿Tú ya estás de vuelta?"
+      ],
+      "wordIds": ["u01-w28", "u27-w03", "u27-w08"],
+      "register": "tu",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "Hai già tornata?",
+          "noteEs": "Tornare forma el pasado con essere: sei tornata."
+        }
+      ]
+    },
+    {
+      "id": "u27-p03",
+      "it": "Sono stata in centro con Anna.",
+      "es": "Estuve en el centro con Anna.",
+      "acceptsIt": [
+        "Io sono stata in centro con Anna.",
+        "Sono stata con Anna in centro.",
+        "Io sono stata con Anna in centro.",
+        "Con Anna sono stata in centro.",
+        "Con Anna io sono stata in centro."
+      ],
+      "acceptsEs": [
+        "Yo estuve en el centro con Anna.",
+        "Estuve con Anna en el centro.",
+        "Yo estuve con Anna en el centro."
+      ],
+      "wordIds": ["u01-w27", "u09-w22", "u27-w02"],
+      "register": "neutral",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "Ho stata in centro con Anna.",
+          "noteEs": "Essere forma el pasado con essere: sono stata."
+        }
+      ]
+    },
+    {
+      "id": "u27-p04",
+      "it": "Marta è appena entrata.",
+      "es": "Marta acaba de entrar.",
+      "acceptsIt": ["È appena entrata Marta."],
+      "acceptsEs": ["Marta recién entró.", "Marta entró recién.", "Recién entró Marta.", "Acaba de entrar Marta."],
+      "wordIds": ["u01-w29", "u27-w05", "u27-w10"],
+      "register": "neutral",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "Marta ha appena entrata.",
+          "noteEs": "Entrare forma el pasado con essere: è entrata."
+        }
+      ]
+    },
+    {
+      "id": "u27-p05",
+      "it": "Voglio restare ancora un po'.",
+      "es": "Quiero quedarme un poco más.",
+      "acceptsIt": [
+        "Io voglio restare ancora un po'.",
+        "Voglio rimanere ancora un po'.",
+        "Io voglio rimanere ancora un po'.",
+        "Voglio restare un altro po'.",
+        "Io voglio restare un altro po'.",
+        "Voglio restare un po' di più.",
+        "Io voglio restare un po' di più."
+      ],
+      "acceptsEs": [
+        "Yo quiero quedarme un poco más.",
+        "Me quiero quedar un poco más.",
+        "Yo me quiero quedar un poco más.",
+        "Quiero quedarme otro poco.",
+        "Yo quiero quedarme otro poco.",
+        "Quiero quedarme un rato más.",
+        "Yo quiero quedarme un rato más.",
+        "Quiero quedarme todavía un poco.",
+        "Yo quiero quedarme todavía un poco."
+      ],
+      "wordIds": ["u01-w34", "u14-w02", "u27-w04", "u27-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Voglio restarmi ancora un po'.",
+          "noteEs": "«Quedarse» es restare, sin mi: voglio restare."
+        }
+      ]
+    },
+    {
+      "id": "u27-p06",
+      "it": "Sono nata in Cile.",
+      "es": "Nací en Chile.",
+      "acceptsIt": ["Io sono nata in Cile."],
+      "acceptsEs": ["Yo nací en Chile."],
+      "wordIds": ["u01-w27", "u27-w06"],
+      "register": "neutral",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "Ho nata in Cile.",
+          "noteEs": "Nascere forma el pasado con essere: sono nata."
+        }
+      ]
+    },
+    {
+      "id": "u27-p07",
+      "it": "Domenica andiamo a trovare Bruna.",
+      "es": "El domingo vamos a ver a Bruna.",
+      "acceptsIt": [
+        "Domenica noi andiamo a trovare Bruna.",
+        "Noi domenica andiamo a trovare Bruna.",
+        "Andiamo a trovare Bruna domenica.",
+        "Noi andiamo a trovare Bruna domenica."
+      ],
+      "acceptsEs": [
+        "El domingo nosotros vamos a ver a Bruna.",
+        "El domingo nosotras vamos a ver a Bruna.",
+        "Nosotros el domingo vamos a ver a Bruna.",
+        "Nosotras el domingo vamos a ver a Bruna.",
+        "Vamos a ver a Bruna el domingo.",
+        "Nosotros vamos a ver a Bruna el domingo.",
+        "Nosotras vamos a ver a Bruna el domingo.",
+        "El domingo vamos a visitar a Bruna.",
+        "El domingo nosotros vamos a visitar a Bruna.",
+        "El domingo nosotras vamos a visitar a Bruna.",
+        "Vamos a visitar a Bruna el domingo.",
+        "Nosotros vamos a visitar a Bruna el domingo.",
+        "Nosotras vamos a visitar a Bruna el domingo."
+      ],
+      "wordIds": ["u03-w37", "u07-w10", "u09-w01", "u27-w11"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Domenica andiamo a trovare a Bruna.",
+          "noteEs": "En italiano, a quien vas a ver va sin a: andiamo a trovare Bruna."
+        }
+      ]
+    },
+    {
+      "id": "u27-p08",
+      "it": "Ti accompagno all'aeroporto.",
+      "es": "Te acompaño al aeropuerto.",
+      "acceptsIt": [
+        "Io ti accompagno all'aeroporto.",
+        "Ti accompagno io all'aeroporto.",
+        "Ti accompagno in aeroporto.",
+        "Io ti accompagno in aeroporto."
+      ],
+      "acceptsEs": [
+        "Yo te acompaño al aeropuerto.",
+        "Te acompaño yo al aeropuerto.",
+        "Te llevo al aeropuerto.",
+        "Yo te llevo al aeropuerto.",
+        "Te voy a dejar al aeropuerto.",
+        "Yo te voy a dejar al aeropuerto."
+      ],
+      "wordIds": ["u27-w12", "u27-w15"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Te accompagno all'aeroporto.",
+          "noteEs": "Antes del verbo, «te» se dice ti: ti accompagno."
+        }
+      ]
+    },
+    {
+      "id": "u27-p09",
+      "it": "Ho preso l'aereo da sola.",
+      "es": "Tomé el avión sola.",
+      "acceptsIt": [
+        "Io ho preso l'aereo da sola.",
+        "Ho preso da sola l'aereo.",
+        "Io ho preso da sola l'aereo.",
+        "Ho preso l'aereo sola.",
+        "Io ho preso l'aereo sola."
+      ],
+      "acceptsEs": [
+        "Yo tomé el avión sola.",
+        "Tomé sola el avión.",
+        "Yo tomé sola el avión.",
+        "Tomé el avión yo sola.",
+        "Me tomé el avión sola.",
+        "Yo me tomé el avión sola."
+      ],
+      "wordIds": ["u02-w21", "u26-w23", "u27-w13", "u27-w14"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ho preso il aereo da sola.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'aereo."
+        }
+      ]
+    },
+    {
+      "id": "u27-p10",
+      "it": "Il traghetto è partito in ritardo.",
+      "es": "El ferry salió con atraso.",
+      "acceptsIt": ["È partito in ritardo il traghetto."],
+      "acceptsEs": [
+        "El ferry salió atrasado.",
+        "El ferry salió con retraso.",
+        "El ferry salió tarde.",
+        "El ferry partió con atraso.",
+        "El ferry partió atrasado.",
+        "El ferry partió con retraso.",
+        "El ferry partió tarde.",
+        "El transbordador salió con atraso."
+      ],
+      "wordIds": ["u01-w29", "u10-w21", "u10-w26", "u27-w18"],
+      "register": "neutral",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "Il traghetto ha partito in ritardo.",
+          "noteEs": "Partire forma el pasado con essere: è partito."
+        }
+      ]
+    },
+    {
+      "id": "u27-p11",
+      "it": "La nave è arrivata al porto.",
+      "es": "El barco llegó al puerto.",
+      "acceptsIt": ["La nave è arrivata in porto."],
+      "acceptsEs": ["El barco ha llegado al puerto.", "El barco llegó a puerto."],
+      "wordIds": ["u01-w29", "u04-w25", "u09-w24", "u10-w22", "u27-w17"],
+      "register": "neutral",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "La nave è arrivato al porto.",
+          "noteEs": "Con essere, el participio concuerda: la nave è arrivata."
+        }
+      ]
+    },
+    {
+      "id": "u27-p12",
+      "it": "Siamo andate in giro per il lungomare.",
+      "es": "Anduvimos dando vueltas por la costanera.",
+      "acceptsIt": [
+        "Siamo andate in giro sul lungomare.",
+        "Siamo andati in giro per il lungomare.",
+        "Siamo andati in giro sul lungomare.",
+        "Noi siamo andate in giro per il lungomare.",
+        "Noi siamo andate in giro sul lungomare.",
+        "Noi siamo andati in giro per il lungomare.",
+        "Noi siamo andati in giro sul lungomare.",
+        "Siamo state in giro per il lungomare.",
+        "Siamo state in giro sul lungomare.",
+        "Siamo stati in giro per il lungomare.",
+        "Siamo stati in giro sul lungomare.",
+        "Noi siamo state in giro per il lungomare.",
+        "Noi siamo state in giro sul lungomare.",
+        "Noi siamo stati in giro per il lungomare.",
+        "Noi siamo stati in giro sul lungomare.",
+        "Abbiamo fatto un giro sul lungomare.",
+        "Noi abbiamo fatto un giro sul lungomare."
+      ],
+      "acceptsEs": [
+        "Nosotras anduvimos dando vueltas por la costanera.",
+        "Nosotros anduvimos dando vueltas por la costanera.",
+        "Dimos vueltas por la costanera.",
+        "Nosotras dimos vueltas por la costanera.",
+        "Nosotros dimos vueltas por la costanera.",
+        "Salimos a dar vueltas por la costanera.",
+        "Nosotras salimos a dar vueltas por la costanera.",
+        "Nosotros salimos a dar vueltas por la costanera.",
+        "Paseamos por la costanera.",
+        "Nosotras paseamos por la costanera.",
+        "Nosotros paseamos por la costanera.",
+        "Anduvimos por la costanera.",
+        "Nosotras anduvimos por la costanera.",
+        "Nosotros anduvimos por la costanera."
+      ],
+      "wordIds": ["u02-w32", "u09-w07", "u27-w01", "u27-w19", "u27-w20"],
+      "register": "neutral",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "Abbiamo andate in giro per il lungomare.",
+          "noteEs": "Andare forma el pasado con essere: siamo andate."
+        }
+      ]
+    },
+    {
+      "id": "u27-p13",
+      "it": "Stamattina mi sono alzata tardi.",
+      "es": "Esta mañana me levanté tarde.",
+      "acceptsIt": [
+        "Stamattina io mi sono alzata tardi.",
+        "Io stamattina mi sono alzata tardi.",
+        "Mi sono alzata tardi stamattina.",
+        "Io mi sono alzata tardi stamattina.",
+        "Questa mattina mi sono alzata tardi.",
+        "Questa mattina io mi sono alzata tardi."
+      ],
+      "acceptsEs": [
+        "Esta mañana yo me levanté tarde.",
+        "Yo esta mañana me levanté tarde.",
+        "Me levanté tarde esta mañana.",
+        "Yo me levanté tarde esta mañana.",
+        "Hoy en la mañana me levanté tarde.",
+        "Hoy en la mañana yo me levanté tarde."
+      ],
+      "wordIds": ["u01-w27", "u11-w06", "u26-w03", "u27-w21"],
+      "register": "neutral",
+      "noteId": "u27-n2",
+      "traps": [
+        {
+          "it": "Stamattina mi ho alzata tardi.",
+          "noteEs": "Alzarsi es reflexivo, y los reflexivos forman el pasado con essere: mi sono alzata."
+        }
+      ]
+    },
+    {
+      "id": "u27-p14",
+      "it": "Mi sono addormentata in treno.",
+      "es": "Me quedé dormida en el tren.",
+      "acceptsIt": [
+        "Io mi sono addormentata in treno.",
+        "Mi sono addormentata sul treno.",
+        "Io mi sono addormentata sul treno.",
+        "In treno mi sono addormentata.",
+        "In treno io mi sono addormentata."
+      ],
+      "acceptsEs": [
+        "Yo me quedé dormida en el tren.",
+        "Me dormí en el tren.",
+        "Yo me dormí en el tren.",
+        "En el tren me quedé dormida.",
+        "En el tren yo me quedé dormida."
+      ],
+      "wordIds": ["u01-w27", "u10-w01", "u27-w22"],
+      "register": "neutral",
+      "noteId": "u27-n2",
+      "traps": [
+        {
+          "it": "Mi ho addormentata in treno.",
+          "noteEs": "Addormentarsi es reflexivo, y los reflexivos forman el pasado con essere: mi sono addormentata."
+        }
+      ]
+    },
+    {
+      "id": "u27-p15",
+      "it": "Alla festa mi sono divertita molto.",
+      "es": "En la fiesta lo pasé muy bien.",
+      "acceptsIt": [
+        "Alla festa mi sono divertita tanto.",
+        "Alla festa io mi sono divertita molto.",
+        "Alla festa io mi sono divertita tanto.",
+        "Mi sono divertita molto alla festa.",
+        "Mi sono divertita tanto alla festa.",
+        "Io mi sono divertita molto alla festa.",
+        "Io mi sono divertita tanto alla festa."
+      ],
+      "acceptsEs": [
+        "En la fiesta yo lo pasé muy bien.",
+        "Lo pasé muy bien en la fiesta.",
+        "Yo lo pasé muy bien en la fiesta.",
+        "En la fiesta la pasé muy bien.",
+        "En la fiesta yo la pasé muy bien.",
+        "En la fiesta me divertí mucho.",
+        "En la fiesta yo me divertí mucho.",
+        "Me divertí mucho en la fiesta.",
+        "Yo me divertí mucho en la fiesta.",
+        "La pasé muy bien en la fiesta.",
+        "Yo la pasé muy bien en la fiesta."
+      ],
+      "wordIds": ["u01-w14", "u01-w27", "u25-w08", "u27-w23"],
+      "register": "neutral",
+      "noteId": "u27-n2",
+      "traps": [
+        {
+          "it": "Alla festa mi ho divertita molto.",
+          "noteEs": "Divertirsi es reflexivo, y los reflexivos forman el pasado con essere: mi sono divertita."
+        }
+      ]
+    },
+    {
+      "id": "u27-p16",
+      "it": "Ci siamo viste all'alba.",
+      "es": "Nos vimos al amanecer.",
+      "acceptsIt": [
+        "Noi ci siamo viste all'alba.",
+        "Ci siamo visti all'alba.",
+        "Noi ci siamo visti all'alba.",
+        "All'alba ci siamo viste.",
+        "All'alba noi ci siamo viste."
+      ],
+      "acceptsEs": [
+        "Nosotras nos vimos al amanecer.",
+        "Nosotros nos vimos al amanecer.",
+        "Al amanecer nos vimos.",
+        "Al amanecer nosotras nos vimos.",
+        "Al amanecer nosotros nos vimos.",
+        "Nos vimos al alba.",
+        "Nosotras nos vimos al alba.",
+        "Nosotros nos vimos al alba.",
+        "Nos juntamos al amanecer.",
+        "Nosotras nos juntamos al amanecer.",
+        "Nosotros nos juntamos al amanecer."
+      ],
+      "wordIds": ["u02-w32", "u27-w26", "u27-w28"],
+      "register": "neutral",
+      "noteId": "u27-n2",
+      "traps": [
+        {
+          "it": "Ci abbiamo viste all'alba.",
+          "noteEs": "Cuando nos vemos unas a otras, el pasado va con essere: ci siamo viste."
+        }
+      ]
+    },
+    {
+      "id": "u27-p17",
+      "it": "Al tramonto il mare è diventato rosso.",
+      "es": "Al atardecer el mar se puso rojo.",
+      "acceptsIt": ["Il mare è diventato rosso al tramonto.", "Al tramonto il mare si è fatto rosso."],
+      "acceptsEs": [
+        "El mar se puso rojo al atardecer.",
+        "Con la puesta de sol el mar se puso rojo.",
+        "En la puesta de sol el mar se puso rojo.",
+        "Al atardecer el mar se volvió rojo.",
+        "El mar se volvió rojo al atardecer."
+      ],
+      "wordIds": ["u01-w29", "u12-w12", "u13-w02", "u27-w07", "u27-w29"],
+      "register": "neutral",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "Al tramonto il mare ha diventato rosso.",
+          "noteEs": "Diventare forma el pasado con essere: è diventato."
+        }
+      ]
+    },
+    {
+      "id": "u27-p18",
+      "it": "Insomma, sono uscita di corsa.",
+      "es": "En fin, salí corriendo.",
+      "acceptsIt": [
+        "Insomma, io sono uscita di corsa.",
+        "Sono uscita di corsa, insomma.",
+        "Io sono uscita di corsa, insomma."
+      ],
+      "acceptsEs": [
+        "En fin, yo salí corriendo.",
+        "En fin, salí a la rápida.",
+        "En fin, yo salí a la rápida.",
+        "En fin, salí apurada.",
+        "En fin, yo salí apurada.",
+        "Salí corriendo, en fin.",
+        "Yo salí corriendo, en fin."
+      ],
+      "wordIds": ["u01-w27", "u10-w39", "u11-w12", "u27-w27", "u27-w30"],
+      "register": "neutral",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "Insomma, ho uscita di corsa.",
+          "noteEs": "Uscire forma el pasado con essere: sono uscita."
+        }
+      ]
+    },
+    {
+      "id": "u27-p19",
+      "it": "Mi sono annoiata, il museo è noioso.",
+      "es": "Me aburrí, el museo es aburrido.",
+      "acceptsIt": ["Io mi sono annoiata, il museo è noioso."],
+      "acceptsEs": [
+        "Yo me aburrí, el museo es aburrido.",
+        "Me aburrí, el museo es fome.",
+        "Yo me aburrí, el museo es fome."
+      ],
+      "wordIds": ["u01-w27", "u01-w29", "u09-w28", "u27-w24", "u27-w39"],
+      "register": "neutral",
+      "noteId": "u27-n2",
+      "traps": [
+        {
+          "it": "Mi ho annoiata, il museo è noioso.",
+          "noteEs": "Annoiarsi es reflexivo, y los reflexivos forman el pasado con essere: mi sono annoiata."
+        }
+      ]
+    },
+    {
+      "id": "u27-p20",
+      "it": "Mi sono fermata due giorni a Nervi.",
+      "es": "Me quedé dos días en Nervi.",
+      "acceptsIt": [
+        "Io mi sono fermata due giorni a Nervi.",
+        "Io mi sono fermata 2 giorni a Nervi.",
+        "Mi sono fermata 2 giorni a Nervi.",
+        "Mi sono fermata a Nervi due giorni.",
+        "Mi sono fermata a Nervi 2 giorni.",
+        "Mi sono fermata a Nervi per due giorni.",
+        "Mi sono fermata a Nervi per 2 giorni.",
+        "Io mi sono fermata a Nervi due giorni.",
+        "Io mi sono fermata a Nervi 2 giorni.",
+        "Io mi sono fermata a Nervi per due giorni.",
+        "Io mi sono fermata a Nervi per 2 giorni.",
+        "Mi sono fermata per due giorni a Nervi.",
+        "Mi sono fermata per 2 giorni a Nervi.",
+        "Io mi sono fermata per due giorni a Nervi.",
+        "Io mi sono fermata per 2 giorni a Nervi."
+      ],
+      "acceptsEs": [
+        "Yo me quedé dos días en Nervi.",
+        "Yo me quedé 2 días en Nervi.",
+        "Me quedé 2 días en Nervi.",
+        "Me quedé en Nervi dos días.",
+        "Me quedé en Nervi 2 días.",
+        "Me quedé en Nervi por dos días.",
+        "Me quedé en Nervi por 2 días.",
+        "Yo me quedé en Nervi dos días.",
+        "Yo me quedé en Nervi 2 días.",
+        "Yo me quedé en Nervi por dos días.",
+        "Yo me quedé en Nervi por 2 días.",
+        "Me quedé por dos días en Nervi.",
+        "Me quedé por 2 días en Nervi.",
+        "Yo me quedé por dos días en Nervi.",
+        "Yo me quedé por 2 días en Nervi."
+      ],
+      "wordIds": ["u01-w27", "u03-w03", "u03-w23", "u10-w09", "u27-w25"],
+      "register": "neutral",
+      "noteId": "u27-n2",
+      "traps": [
+        {
+          "it": "Mi sono fermata due giorni in Nervi.",
+          "noteEs": "Con Nervi, como con las ciudades, se usa a: a Nervi."
+        }
+      ]
+    },
+    {
+      "id": "u27-p21",
+      "it": "Fuori c'è gente dappertutto.",
+      "es": "Afuera hay gente por todas partes.",
+      "acceptsIt": [
+        "C'è gente dappertutto, fuori.",
+        "Fuori c'è gente ovunque.",
+        "Fuori c'è gente da tutte le parti.",
+        "Fuori dappertutto c'è gente."
+      ],
+      "acceptsEs": [
+        "Afuera hay gente en todas partes.",
+        "Afuera hay gente por todos lados.",
+        "Afuera hay gente en todos lados.",
+        "Hay gente por todas partes afuera.",
+        "Hay gente en todas partes afuera.",
+        "Hay gente por todos lados afuera.",
+        "Hay gente en todos lados afuera."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u23-w33", "u27-w31", "u27-w32"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Fuori ci sono gente dappertutto.",
+          "noteEs": "Gente es singular: c'è gente."
+        }
+      ]
+    },
+    {
+      "id": "u27-p22",
+      "it": "Il treno è affollato, ma la gita comincia bene!",
+      "es": "El tren está lleno de gente, ¡pero el paseo empieza bien!",
+      "acceptsIt": [
+        "Il treno è affollato, però la gita comincia bene!",
+        "Il treno è pieno di gente, ma la gita comincia bene!",
+        "Il treno è pieno di gente, però la gita comincia bene!",
+        "Il treno è affollato, ma la gita inizia bene!",
+        "Il treno è affollato, però la gita inizia bene!"
+      ],
+      "acceptsEs": [
+        "El tren está lleno de gente, ¡pero el paseo comienza bien!",
+        "El tren está lleno de gente, ¡pero el paseo parte bien!",
+        "El tren está lleno de gente, ¡pero la excursión empieza bien!",
+        "El tren está lleno de gente, ¡pero la excursión comienza bien!",
+        "El tren está lleno de gente, ¡pero la excursión parte bien!",
+        "El tren va lleno de gente, ¡pero el paseo empieza bien!",
+        "El tren va lleno de gente, ¡pero el paseo comienza bien!",
+        "El tren va lleno de gente, ¡pero el paseo parte bien!",
+        "El tren va lleno de gente, ¡pero la excursión empieza bien!",
+        "El tren va lleno de gente, ¡pero la excursión comienza bien!",
+        "El tren va lleno de gente, ¡pero la excursión parte bien!",
+        "El tren está lleno, ¡pero el paseo empieza bien!",
+        "El tren está lleno, ¡pero la excursión empieza bien!",
+        "El tren va lleno, ¡pero el paseo empieza bien!",
+        "El tren va lleno, ¡pero la excursión empieza bien!"
+      ],
+      "wordIds": ["u01-w15", "u01-w29", "u10-w01", "u27-w33", "u27-w34", "u27-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il treno sta affollato, ma la gita comincia bene!",
+          "noteEs": "Para decir cómo está el tren se usa essere: è affollato."
+        }
+      ]
+    },
+    {
+      "id": "u27-p23",
+      "it": "Non sono riuscita a dormire.",
+      "es": "No logré dormir.",
+      "acceptsIt": ["Io non sono riuscita a dormire.", "Non ho potuto dormire.", "Io non ho potuto dormire."],
+      "acceptsEs": [
+        "Yo no logré dormir.",
+        "No pude dormir.",
+        "Yo no pude dormir.",
+        "No conseguí dormir.",
+        "Yo no conseguí dormir."
+      ],
+      "wordIds": ["u01-w27", "u01-w36", "u11-w29", "u27-w37"],
+      "register": "neutral",
+      "noteId": "u27-n1",
+      "traps": [
+        {
+          "it": "Non ho riuscita a dormire.",
+          "noteEs": "Riuscire forma el pasado con essere: non sono riuscita."
+        }
+      ]
+    },
+    {
+      "id": "u27-p24",
+      "it": "Che strano, il bar è già chiuso!",
+      "es": "¡Qué raro, el bar ya está cerrado!",
+      "acceptsIt": [
+        "Che strano, è già chiuso il bar!",
+        "Strano, il bar è già chiuso!",
+        "Che strano, il bar ha già chiuso!"
+      ],
+      "acceptsEs": [
+        "¡Qué extraño, el bar ya está cerrado!",
+        "¡Qué raro, ya está cerrado el bar!",
+        "¡Qué extraño, ya está cerrado el bar!",
+        "¡Qué raro, el bar ya cerró!",
+        "¡Qué extraño, el bar ya cerró!"
+      ],
+      "wordIds": ["u01-w29", "u04-w01", "u07-w26", "u27-w08", "u27-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Che strano, il bar sta già chiuso!",
+          "noteEs": "Para decir que está cerrado se usa essere: è chiuso."
+        }
+      ]
+    },
+    {
+      "id": "u27-p25",
+      "it": "Per fortuna il volo non è in ritardo.",
+      "es": "Por suerte el vuelo no está atrasado.",
+      "acceptsIt": [
+        "Il volo per fortuna non è in ritardo.",
+        "Il volo non è in ritardo, per fortuna.",
+        "Fortunatamente il volo non è in ritardo."
+      ],
+      "acceptsEs": [
+        "Por suerte el vuelo no viene atrasado.",
+        "Por suerte el vuelo no viene con atraso.",
+        "Por suerte el vuelo no está con atraso.",
+        "Por suerte el vuelo no está retrasado.",
+        "Por suerte el vuelo no tiene atraso.",
+        "Por suerte el vuelo no lleva atraso.",
+        "El vuelo por suerte no está atrasado.",
+        "El vuelo no está atrasado, por suerte.",
+        "Afortunadamente el vuelo no está atrasado."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u10-w26", "u25-w37", "u27-w16", "u27-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Per fortuna il volo non è con ritardo.",
+          "noteEs": "«Estar atrasado» se dice essere in ritardo."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u27-d",
+    "titleEs": "Un domingo en Nervi",
+    "lines": [
+      {
+        "speaker": "Anna",
+        "it": "Ciao, Elena! Cosa hai fatto domenica?",
+        "es": "¡Hola, Elena! ¿Qué hiciste el domingo?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sono andata a Nervi con Marta, in treno.",
+        "es": "Fui a Nervi con Marta, en tren."
+      },
+      {
+        "speaker": "Anna",
+        "it": "Che bello! A che ora siete partite?",
+        "es": "¡Qué lindo! ¿A qué hora salieron?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Alle nove. Mi sono alzata tardi e sono uscita di corsa!",
+        "es": "A las nueve. ¡Me levanté tarde y salí corriendo!"
+      },
+      {
+        "speaker": "Anna",
+        "it": "E il lungomare? È bello?",
+        "es": "¿Y la costanera? ¿Es linda?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Bellissimo! Abbiamo camminato un'ora, e dopo abbiamo continuato fino al porto.",
+        "es": "¡Lindísima! Caminamos una hora, y después seguimos hasta el puerto."
+      },
+      {
+        "speaker": "Anna",
+        "it": "La domenica c'è sempre gente dappertutto!",
+        "es": "¡Los domingos siempre hay gente por todas partes!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Questa volta no, per fortuna! Ci siamo fermate al bar e abbiamo preso un gelato.",
+        "es": "¡Esta vez no, por suerte! Paramos en el bar y nos comimos un helado."
+      },
+      {
+        "speaker": "Anna",
+        "it": "E a che ora siete tornate?",
+        "es": "¿Y a qué hora volvieron?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Alle sette, dopo il tramonto. Insomma, mi sono divertita molto!",
+        "es": "A las siete, después de la puesta de sol. En fin, ¡lo pasé muy bien!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u27-q1",
+        "promptEs": "¿Cómo fueron a Nervi?",
+        "options": ["En auto", "En tren", "En ferry"],
+        "answer": 1
+      },
+      {
+        "id": "u27-q2",
+        "promptEs": "¿A qué hora volvieron?",
+        "options": ["A las siete", "A las nueve", "A las ocho"],
+        "answer": 0
+      },
+      {
+        "id": "u27-q3",
+        "promptEs": "¿Qué comieron en el bar?",
+        "options": ["Una focaccia", "Un sándwich", "Un helado"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u27-n1",
+      "titleEs": "El pasado con essere",
+      "bodyEs": "Muchos verbos que dicen a dónde se va, qué pasa o qué cambia hacen el pasado con essere, no con avere: sono andata, è arrivato, è nata. También essere y restare: sono stata, sono restata. Entonces el participio concuerda con el sujeto: Marco è andato, Anna è andata, Marco e Anna sono andati, Anna e Marta sono andate. No todos los de movimiento son así: camminare lleva avere, ho camminato.",
+      "examples": [
+        {
+          "it": "Anna è arrivata tardi.",
+          "es": "Anna llegó tarde."
+        },
+        {
+          "it": "Siamo tornati a piedi.",
+          "es": "Volvimos a pie."
+        },
+        {
+          "it": "I bambini sono entrati.",
+          "es": "Los niños entraron."
+        }
+      ]
+    },
+    {
+      "id": "u27-n2",
+      "titleEs": "Mi sono alzata: los reflexivos en pasado",
+      "bodyEs": "Los verbos reflexivos hacen el pasado con essere, nunca con avere: mi sono alzata, ti sei alzata, si è alzata, ci siamo alzate, vi siete alzate, si sono alzate. El pronombre va delante de essere, y el participio normalmente concuerda con el sujeto: Marco si è alzato, Anna si è alzata. Para negar, non va primero: non mi sono divertita.",
+      "examples": [
+        {
+          "it": "Marco si è svegliato presto.",
+          "es": "Marco se despertó temprano."
+        },
+        {
+          "it": "Ti sei divertita?",
+          "es": "¿Lo pasaste bien?"
+        },
+        {
+          "it": "Ci siamo fermate al bar.",
+          "es": "Paramos en el bar."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u27-l1",
+      "kind": "content",
+      "wordIds": [
+        "u27-w01",
+        "u27-w02",
+        "u27-w03",
+        "u27-w04",
+        "u27-w05",
+        "u27-w06",
+        "u27-w07",
+        "u27-w08",
+        "u27-w09",
+        "u27-w10"
+      ],
+      "phraseIds": ["u27-p01", "u27-p02", "u27-p03", "u27-p04", "u27-p05", "u27-p06"],
+      "noteIds": ["u27-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u27-l2",
+      "kind": "content",
+      "wordIds": [
+        "u27-w11",
+        "u27-w12",
+        "u27-w13",
+        "u27-w14",
+        "u27-w15",
+        "u27-w16",
+        "u27-w17",
+        "u27-w18",
+        "u27-w19",
+        "u27-w20"
+      ],
+      "phraseIds": ["u27-p07", "u27-p08", "u27-p09", "u27-p10", "u27-p11", "u27-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u27-l3",
+      "kind": "content",
+      "wordIds": [
+        "u27-w21",
+        "u27-w22",
+        "u27-w23",
+        "u27-w24",
+        "u27-w25",
+        "u27-w26",
+        "u27-w27",
+        "u27-w28",
+        "u27-w29",
+        "u27-w30"
+      ],
+      "phraseIds": ["u27-p13", "u27-p14", "u27-p15", "u27-p16", "u27-p17", "u27-p18"],
+      "noteIds": ["u27-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u27-l4",
+      "kind": "content",
+      "wordIds": [
+        "u27-w31",
+        "u27-w32",
+        "u27-w33",
+        "u27-w34",
+        "u27-w35",
+        "u27-w36",
+        "u27-w37",
+        "u27-w38",
+        "u27-w39",
+        "u27-w40"
+      ],
+      "phraseIds": ["u27-p19", "u27-p20", "u27-p21", "u27-p22", "u27-p23", "u27-p24", "u27-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u27-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u01-w27": ["siete"],
+    "u09-w38": ["camminato"],
+    "u10-w21": ["partito", "partite"],
+    "u10-w22": ["arrivata"],
+    "u11-w01": ["si è svegliato"],
+    "u11-w12": ["uscita"]
+  }
+}

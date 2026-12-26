@@ -1,0 +1,1308 @@
+{
+  "id": "u10",
+  "stage": 2,
+  "order": 10,
+  "titleEs": "Bus, metro y tren",
+  "titleIt": "Autobus, metro e treno",
+  "situationEs": "Compras un boleto y preguntas por el andén.",
+  "words": [
+    {
+      "id": "u10-w01",
+      "it": "treno",
+      "es": "tren",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u10-n1",
+      "forms": ["treni"]
+    },
+    {
+      "id": "u10-w02",
+      "it": "autobus",
+      "es": "bus, micro",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u10-n1"
+    },
+    {
+      "id": "u10-w03",
+      "it": "metropolitana",
+      "es": "metro (transporte)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u10-w04",
+      "it": "macchina",
+      "es": "auto",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u10-n1"
+    },
+    {
+      "id": "u10-w05",
+      "it": "bicicletta",
+      "es": "bicicleta",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u10-n1"
+    },
+    {
+      "id": "u10-w06",
+      "it": "a piedi",
+      "es": "a pie",
+      "pos": "expr",
+      "noteId": "u10-n1"
+    },
+    {
+      "id": "u10-w07",
+      "it": "biglietto",
+      "es": "boleto, pasaje",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u10-w08",
+      "it": "binario",
+      "es": "andén, vía",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u10-w09",
+      "it": "fermata",
+      "es": "paradero",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u10-w10",
+      "it": "funicolare",
+      "es": "funicular",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u10-w11",
+      "it": "salire",
+      "es": "subir",
+      "pos": "verb",
+      "forms": ["salgo"]
+    },
+    {
+      "id": "u10-w12",
+      "it": "scendere",
+      "es": "bajar",
+      "pos": "verb",
+      "forms": ["scendo", "scende"]
+    },
+    {
+      "id": "u10-w13",
+      "it": "timbrare",
+      "es": "validar (el boleto)",
+      "pos": "verb",
+      "forms": ["timbro"]
+    },
+    {
+      "id": "u10-w14",
+      "it": "andata e ritorno",
+      "es": "ida y vuelta",
+      "pos": "expr"
+    },
+    {
+      "id": "u10-w15",
+      "it": "biglietteria",
+      "es": "boletería",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u10-w16",
+      "it": "posto",
+      "es": "asiento, lugar",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u10-w17",
+      "it": "autista",
+      "es": "chofer",
+      "pos": "noun"
+    },
+    {
+      "id": "u10-w18",
+      "it": "controllore",
+      "es": "inspector (de boletos)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u10-w19",
+      "it": "abbonamento",
+      "es": "abono, pase",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u10-w20",
+      "it": "carrozza",
+      "es": "vagón",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u10-w21",
+      "it": "partire",
+      "es": "partir, salir de viaje",
+      "pos": "verb",
+      "forms": ["parte"]
+    },
+    {
+      "id": "u10-w22",
+      "it": "arrivare",
+      "es": "llegar",
+      "pos": "verb",
+      "forms": ["arriva", "arriviamo"]
+    },
+    {
+      "id": "u10-w23",
+      "it": "partenza",
+      "es": "salida, partida",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u10-w24",
+      "it": "arrivo",
+      "es": "llegada",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u10-w25",
+      "it": "orario",
+      "es": "horario",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u10-w26",
+      "it": "in ritardo",
+      "es": "con atraso",
+      "pos": "expr"
+    },
+    {
+      "id": "u10-w27",
+      "it": "fra poco",
+      "es": "dentro de poco",
+      "pos": "expr",
+      "noteId": "u10-n2"
+    },
+    {
+      "id": "u10-w28",
+      "it": "ogni",
+      "es": "cada",
+      "pos": "other"
+    },
+    {
+      "id": "u10-w29",
+      "it": "quindici",
+      "es": "quince",
+      "pos": "other"
+    },
+    {
+      "id": "u10-w30",
+      "it": "mezz'ora",
+      "es": "media hora",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u10-n2"
+    },
+    {
+      "id": "u10-w31",
+      "it": "ultimo",
+      "es": "último",
+      "pos": "adj"
+    },
+    {
+      "id": "u10-w32",
+      "it": "diretto",
+      "es": "directo",
+      "pos": "adj"
+    },
+    {
+      "id": "u10-w33",
+      "it": "sciopero",
+      "es": "huelga, paro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u10-w34",
+      "it": "pieno",
+      "es": "lleno",
+      "pos": "adj"
+    },
+    {
+      "id": "u10-w35",
+      "it": "coincidenza",
+      "es": "combinación (de trenes), coincidencia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u10-w36",
+      "it": "prossimo",
+      "es": "próximo",
+      "pos": "adj",
+      "forms": ["prossima"]
+    },
+    {
+      "id": "u10-w37",
+      "it": "veloce",
+      "es": "rápido",
+      "pos": "adj"
+    },
+    {
+      "id": "u10-w38",
+      "it": "traffico",
+      "es": "tráfico, taco",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u10-w39",
+      "it": "uscita",
+      "es": "salida (por donde se sale)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u10-w40",
+      "it": "informazione",
+      "es": "información",
+      "pos": "noun",
+      "gender": "f"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u10-p01",
+      "it": "Vado in treno, non in macchina.",
+      "es": "Voy en tren, no en auto.",
+      "acceptsIt": [
+        "Vado in treno, non in auto.",
+        "Vado in treno, e non in macchina.",
+        "Vado in treno, e non in auto.",
+        "Io vado in treno, non in macchina.",
+        "Io vado in treno, non in auto.",
+        "Io vado in treno, e non in macchina.",
+        "Io vado in treno, e non in auto.",
+        "Vado con il treno, non con la macchina.",
+        "Io vado con il treno, non con la macchina."
+      ],
+      "acceptsEs": [
+        "Voy en tren, no en coche.",
+        "Yo voy en tren, no en auto.",
+        "Yo voy en tren, no en coche.",
+        "Voy en tren y no en auto.",
+        "Yo voy en tren y no en auto."
+      ],
+      "wordIds": ["u01-w36", "u09-w01", "u10-w01", "u10-w04"],
+      "register": "neutral",
+      "noteId": "u10-n1",
+      "traps": [
+        {
+          "it": "Vado in il treno, non in macchina.",
+          "noteEs": "«En tren» va sin artículo: in treno."
+        }
+      ]
+    },
+    {
+      "id": "u10-p02",
+      "it": "Andiamo a piedi o in autobus?",
+      "es": "¿Vamos a pie o en bus?",
+      "acceptsIt": [
+        "Andiamo a piedi o con l'autobus?",
+        "Noi andiamo a piedi o in autobus?",
+        "Noi andiamo a piedi o con l'autobus?",
+        "Andiamo in autobus o a piedi?",
+        "Noi andiamo in autobus o a piedi?"
+      ],
+      "acceptsEs": [
+        "¿Vamos a pie o en micro?",
+        "¿Vamos caminando o en bus?",
+        "¿Vamos caminando o en micro?",
+        "¿Nosotros vamos a pie o en bus?",
+        "¿Nosotros vamos a pie o en micro?",
+        "¿Nosotros vamos caminando o en bus?",
+        "¿Nosotros vamos caminando o en micro?",
+        "¿Nosotras vamos a pie o en bus?",
+        "¿Nosotras vamos a pie o en micro?",
+        "¿Nosotras vamos caminando o en bus?",
+        "¿Nosotras vamos caminando o en micro?",
+        "¿Vamos en bus o a pie?",
+        "¿Vamos en micro o a pie?",
+        "¿Nosotros vamos en bus o a pie?",
+        "¿Nosotros vamos en micro o a pie?",
+        "¿Nosotras vamos en bus o a pie?",
+        "¿Nosotras vamos en micro o a pie?"
+      ],
+      "wordIds": ["u09-w01", "u10-w02", "u10-w06"],
+      "register": "neutral",
+      "noteId": "u10-n1",
+      "traps": [
+        {
+          "it": "Andiamo in piedi o in autobus?",
+          "noteEs": "In piedi es «de pie»; «a pie» se dice a piedi."
+        }
+      ]
+    },
+    {
+      "id": "u10-p03",
+      "it": "Un biglietto per la metropolitana, per favore.",
+      "es": "Un boleto de metro, por favor.",
+      "acceptsIt": [
+        "Un biglietto della metropolitana, per favore.",
+        "Un biglietto della metro, per favore.",
+        "Un biglietto per la metro, per favore.",
+        "Per favore, un biglietto per la metropolitana."
+      ],
+      "acceptsEs": [
+        "Un boleto para el metro, por favor.",
+        "Un boleto del metro, por favor.",
+        "Un pasaje de metro, por favor.",
+        "Un pasaje para el metro, por favor.",
+        "Un pasaje del metro, por favor.",
+        "Un ticket de metro, por favor.",
+        "Por favor, un boleto de metro."
+      ],
+      "wordIds": ["u01-w21", "u10-w03", "u10-w07"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Un billetto per la metropolitana, per favore.",
+          "noteEs": "«Boleto» se escribe con gl: biglietto."
+        }
+      ]
+    },
+    {
+      "id": "u10-p04",
+      "it": "Il treno è al binario cinque.",
+      "es": "El tren está en el andén cinco.",
+      "acceptsIt": [
+        "Il treno è al binario 5.",
+        "Il treno è sul binario cinque.",
+        "Il treno è sul binario 5.",
+        "Al binario cinque c'è il treno.",
+        "Al binario 5 c'è il treno."
+      ],
+      "acceptsEs": [
+        "El tren está en el andén 5.",
+        "El tren está en la vía cinco.",
+        "El tren está en la vía 5.",
+        "En el andén cinco está el tren.",
+        "En el andén 5 está el tren."
+      ],
+      "wordIds": ["u01-w29", "u03-w06", "u10-w01", "u10-w08"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il treno è a il binario cinque.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u10-p05",
+      "it": "Dov'è la fermata dell'autobus?",
+      "es": "¿Dónde está el paradero del bus?",
+      "acceptsIt": [
+        "Dov'è la fermata del bus?",
+        "Dove si trova la fermata dell'autobus?",
+        "Dove si trova la fermata del bus?",
+        "La fermata dell'autobus dov'è?"
+      ],
+      "acceptsEs": [
+        "¿Dónde está el paradero de la micro?",
+        "¿Dónde está la parada del bus?",
+        "¿Dónde está la parada de la micro?",
+        "¿Dónde queda el paradero del bus?",
+        "¿Dónde queda el paradero de la micro?",
+        "¿Dónde queda la parada del bus?",
+        "¿Dónde queda la parada de la micro?",
+        "¿El paradero del bus dónde está?"
+      ],
+      "wordIds": ["u01-w29", "u01-w31", "u10-w02", "u10-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Dov'è la fermata del autobus?",
+          "noteEs": "En singular, ante vocal, del pasa a dell': dell'autobus."
+        }
+      ]
+    },
+    {
+      "id": "u10-p06",
+      "it": "Vengo in bicicletta o con la funicolare.",
+      "es": "Vengo en bicicleta o en funicular.",
+      "acceptsIt": [
+        "Vengo in bicicletta o in funicolare.",
+        "Vengo in bici o con la funicolare.",
+        "Vengo in bici o in funicolare.",
+        "Io vengo in bicicletta o con la funicolare.",
+        "Io vengo in bicicletta o in funicolare.",
+        "Io vengo in bici o con la funicolare.",
+        "Io vengo in bici o in funicolare.",
+        "Vengo con la funicolare o in bicicletta.",
+        "Io vengo con la funicolare o in bicicletta."
+      ],
+      "acceptsEs": [
+        "Vengo en bicicleta o en el funicular.",
+        "Vengo en bici o en funicular.",
+        "Vengo en bici o en el funicular.",
+        "Yo vengo en bicicleta o en funicular.",
+        "Yo vengo en bicicleta o en el funicular.",
+        "Yo vengo en bici o en funicular.",
+        "Yo vengo en bici o en el funicular.",
+        "Vengo en funicular o en bicicleta.",
+        "Yo vengo en funicular o en bicicleta.",
+        "Voy en bicicleta o en funicular.",
+        "Yo voy en bicicleta o en funicular."
+      ],
+      "wordIds": ["u09-w02", "u10-w05", "u10-w10"],
+      "register": "neutral",
+      "noteId": "u10-n1",
+      "traps": [
+        {
+          "it": "Vengo in bicicletta o con il funicolare.",
+          "noteEs": "Funicolare es femenino en italiano: la funicolare."
+        }
+      ]
+    },
+    {
+      "id": "u10-p07",
+      "it": "Un biglietto andata e ritorno, per favore.",
+      "es": "Un pasaje de ida y vuelta, por favor.",
+      "acceptsIt": [
+        "Un biglietto di andata e ritorno, per favore.",
+        "Per favore, un biglietto andata e ritorno.",
+        "Per favore, un biglietto di andata e ritorno."
+      ],
+      "acceptsEs": [
+        "Un pasaje ida y vuelta, por favor.",
+        "Un boleto de ida y vuelta, por favor.",
+        "Un boleto ida y vuelta, por favor.",
+        "Un ticket de ida y vuelta, por favor.",
+        "Un ticket ida y vuelta, por favor.",
+        "Por favor, un pasaje de ida y vuelta.",
+        "Por favor, un boleto de ida y vuelta."
+      ],
+      "wordIds": ["u01-w21", "u10-w07", "u10-w14"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Un biglietto ida e ritorno, per favore.",
+          "noteEs": "«Ida» se dice andata: andata e ritorno."
+        }
+      ]
+    },
+    {
+      "id": "u10-p08",
+      "it": "Prima di salire timbro il biglietto.",
+      "es": "Antes de subir valido el boleto.",
+      "acceptsIt": [
+        "Prima di salire io timbro il biglietto.",
+        "Io prima di salire timbro il biglietto.",
+        "Timbro il biglietto prima di salire.",
+        "Io timbro il biglietto prima di salire.",
+        "Prima di salire convalido il biglietto.",
+        "Prima di salire io convalido il biglietto."
+      ],
+      "acceptsEs": [
+        "Antes de subir valido el pasaje.",
+        "Antes de subir yo valido el boleto.",
+        "Antes de subir yo valido el pasaje.",
+        "Yo antes de subir valido el boleto.",
+        "Yo antes de subir valido el pasaje.",
+        "Antes de subir timbro el boleto.",
+        "Antes de subir timbro el pasaje.",
+        "Antes de subir yo timbro el boleto.",
+        "Antes de subir yo timbro el pasaje.",
+        "Valido el boleto antes de subir.",
+        "Valido el pasaje antes de subir.",
+        "Yo valido el boleto antes de subir.",
+        "Yo valido el pasaje antes de subir."
+      ],
+      "wordIds": ["u03-w39", "u10-w07", "u10-w11", "u10-w13"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Prima salire timbro il biglietto.",
+          "noteEs": "Ante un infinitivo, prima lleva di: prima di salire."
+        }
+      ]
+    },
+    {
+      "id": "u10-p09",
+      "it": "Il controllore è nella carrozza due.",
+      "es": "El inspector está en el vagón dos.",
+      "acceptsIt": [
+        "Il controllore è nella carrozza 2.",
+        "Il controllore è in carrozza due.",
+        "Il controllore è in carrozza 2.",
+        "Nella carrozza due c'è il controllore.",
+        "Nella carrozza 2 c'è il controllore."
+      ],
+      "acceptsEs": [
+        "El inspector está en el vagón 2.",
+        "El inspector está en el coche dos.",
+        "El inspector está en el coche 2.",
+        "El inspector está en el carro dos.",
+        "El inspector está en el carro 2.",
+        "El revisor está en el vagón dos.",
+        "El revisor está en el vagón 2.",
+        "El revisor está en el coche dos.",
+        "El revisor está en el coche 2.",
+        "El revisor está en el carro dos.",
+        "El revisor está en el carro 2.",
+        "En el vagón dos está el inspector.",
+        "En el vagón 2 está el inspector."
+      ],
+      "wordIds": ["u01-w29", "u03-w03", "u10-w18", "u10-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il controllore è in la carrozza due.",
+          "noteEs": "En italiano, in + la se junta: nella."
+        }
+      ]
+    },
+    {
+      "id": "u10-p10",
+      "it": "C'è un posto dietro l'autista.",
+      "es": "Hay un asiento detrás del chofer.",
+      "acceptsIt": ["C'è un posto dietro all'autista.", "Dietro l'autista c'è un posto."],
+      "acceptsEs": [
+        "Hay un asiento atrás del chofer.",
+        "Hay un lugar detrás del chofer.",
+        "Hay un lugar atrás del chofer.",
+        "Hay un puesto detrás del chofer.",
+        "Hay un puesto atrás del chofer.",
+        "Hay un asiento detrás del conductor.",
+        "Hay un asiento atrás del conductor.",
+        "Detrás del chofer hay un asiento."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u09-w16", "u10-w16", "u10-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è un posto dietro il autista.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'autista."
+        }
+      ]
+    },
+    {
+      "id": "u10-p11",
+      "it": "Scusi, scende qui?",
+      "es": "Disculpe, ¿se baja aquí?",
+      "acceptsIt": [
+        "Scusi, scende qua?",
+        "Scusi, Lei scende qui?",
+        "Scusi, Lei scende qua?",
+        "Mi scusi, scende qui?",
+        "Mi scusi, scende qua?",
+        "Mi scusi, Lei scende qui?",
+        "Mi scusi, Lei scende qua?",
+        "Scusi, scende Lei qui?",
+        "Scusi, qui scende?"
+      ],
+      "acceptsEs": [
+        "Disculpe, ¿usted se baja aquí?",
+        "Disculpe, ¿baja aquí?",
+        "Disculpe, ¿usted baja aquí?",
+        "Perdone, ¿se baja aquí?",
+        "Perdone, ¿usted se baja aquí?",
+        "Perdone, ¿baja aquí?",
+        "Perdone, ¿usted baja aquí?",
+        "Perdón, ¿se baja aquí?",
+        "Perdón, ¿usted se baja aquí?",
+        "Perdón, ¿baja aquí?",
+        "Perdón, ¿usted baja aquí?",
+        "Disculpe, ¿se baja usted aquí?",
+        "Disculpe, ¿baja usted aquí?",
+        "Disculpe, ¿aquí se baja?",
+        "Disculpe, ¿se baja acá?",
+        "Disculpe, ¿Ud. se baja aquí?",
+        "Disculpe, ¿usted se baja acá?",
+        "Disculpe, ¿baja acá?",
+        "Disculpe, ¿Ud. baja aquí?",
+        "Disculpe, ¿usted baja acá?",
+        "Perdone, ¿se baja acá?",
+        "Perdone, ¿Ud. se baja aquí?",
+        "Perdone, ¿usted se baja acá?",
+        "Perdone, ¿baja acá?",
+        "Perdone, ¿Ud. baja aquí?",
+        "Perdone, ¿usted baja acá?",
+        "Perdón, ¿se baja acá?",
+        "Perdón, ¿Ud. se baja aquí?",
+        "Perdón, ¿usted se baja acá?",
+        "Perdón, ¿baja acá?",
+        "Perdón, ¿Ud. baja aquí?",
+        "Perdón, ¿usted baja acá?",
+        "Disculpe, ¿se baja Ud. aquí?",
+        "Disculpe, ¿se baja usted acá?",
+        "Disculpe, ¿baja Ud. aquí?",
+        "Disculpe, ¿baja usted acá?",
+        "Disculpe, ¿acá se baja?",
+        "Disculpe, ¿Ud. se baja acá?",
+        "Disculpe, ¿Ud. baja acá?",
+        "Perdone, ¿Ud. se baja acá?",
+        "Perdone, ¿Ud. baja acá?",
+        "Perdón, ¿Ud. se baja acá?",
+        "Perdón, ¿Ud. baja acá?",
+        "Disculpe, ¿se baja Ud. acá?",
+        "Disculpe, ¿baja Ud. acá?"
+      ],
+      "wordIds": ["u01-w22", "u05-w16", "u10-w12"],
+      "register": "lei"
+    },
+    {
+      "id": "u10-p12",
+      "it": "Compro l'abbonamento in biglietteria.",
+      "es": "Compro el pase en la boletería.",
+      "acceptsIt": [
+        "Compro l'abbonamento alla biglietteria.",
+        "Compro un abbonamento in biglietteria.",
+        "Compro un abbonamento alla biglietteria.",
+        "Io compro l'abbonamento in biglietteria.",
+        "Io compro l'abbonamento alla biglietteria.",
+        "Io compro un abbonamento in biglietteria.",
+        "Io compro un abbonamento alla biglietteria.",
+        "In biglietteria compro l'abbonamento.",
+        "In biglietteria io compro l'abbonamento."
+      ],
+      "acceptsEs": [
+        "Compro el abono en la boletería.",
+        "Compro un pase en la boletería.",
+        "Compro un abono en la boletería.",
+        "Yo compro el pase en la boletería.",
+        "Yo compro el abono en la boletería.",
+        "Yo compro un pase en la boletería.",
+        "Yo compro un abono en la boletería.",
+        "Compro el pase en la taquilla.",
+        "Compro el abono en la taquilla.",
+        "Yo compro el pase en la taquilla.",
+        "Yo compro el abono en la taquilla.",
+        "En la boletería compro el pase.",
+        "En la boletería compro el abono.",
+        "En la boletería yo compro el pase.",
+        "En la boletería yo compro el abono."
+      ],
+      "wordIds": ["u07-w11", "u10-w15", "u10-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Compro il abbonamento in biglietteria.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'abbonamento."
+        }
+      ]
+    },
+    {
+      "id": "u10-p13",
+      "it": "Il treno parte fra poco.",
+      "es": "El tren sale dentro de poco.",
+      "acceptsIt": [
+        "Il treno parte tra poco.",
+        "Il treno parte a breve.",
+        "Fra poco parte il treno.",
+        "Tra poco parte il treno.",
+        "Il treno fra poco parte.",
+        "Il treno tra poco parte."
+      ],
+      "acceptsEs": [
+        "El tren sale en un rato.",
+        "El tren sale pronto.",
+        "El tren parte dentro de poco.",
+        "El tren parte en un rato.",
+        "El tren parte pronto.",
+        "Dentro de poco sale el tren.",
+        "Dentro de poco parte el tren."
+      ],
+      "wordIds": ["u10-w01", "u10-w21", "u10-w27"],
+      "register": "neutral",
+      "noteId": "u10-n2"
+    },
+    {
+      "id": "u10-p14",
+      "it": "C'è un autobus ogni quindici minuti.",
+      "es": "Hay un bus cada quince minutos.",
+      "acceptsIt": [
+        "C'è un autobus ogni 15 minuti.",
+        "C'è un bus ogni quindici minuti.",
+        "C'è un bus ogni 15 minuti.",
+        "Ogni quindici minuti c'è un autobus.",
+        "Ogni 15 minuti c'è un autobus.",
+        "C'è un autobus ogni quarto d'ora.",
+        "Passa un autobus ogni quindici minuti.",
+        "Passa un autobus ogni 15 minuti."
+      ],
+      "acceptsEs": [
+        "Hay un bus cada 15 minutos.",
+        "Hay una micro cada quince minutos.",
+        "Hay una micro cada 15 minutos.",
+        "Cada quince minutos hay un bus.",
+        "Cada quince minutos hay una micro.",
+        "Cada 15 minutos hay un bus.",
+        "Cada 15 minutos hay una micro.",
+        "Hay un bus cada cuarto de hora.",
+        "Pasa un bus cada quince minutos.",
+        "Pasa un bus cada 15 minutos.",
+        "Pasa una micro cada quince minutos.",
+        "Pasa una micro cada 15 minutos."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u09-w20", "u10-w02", "u10-w28", "u10-w29"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è un autobus cada quindici minuti.",
+          "noteEs": "«Cada» se dice ogni."
+        }
+      ]
+    },
+    {
+      "id": "u10-p15",
+      "it": "Il treno è in ritardo di mezz'ora.",
+      "es": "El tren viene con media hora de atraso.",
+      "acceptsIt": [
+        "Il treno ha mezz'ora di ritardo.",
+        "Il treno è in ritardo di trenta minuti.",
+        "Il treno è in ritardo di 30 minuti.",
+        "Il treno ha un ritardo di mezz'ora.",
+        "Il treno viaggia con mezz'ora di ritardo."
+      ],
+      "acceptsEs": [
+        "El tren viene con media hora de retraso.",
+        "El tren está con media hora de atraso.",
+        "El tren está con media hora de retraso.",
+        "El tren va con media hora de atraso.",
+        "El tren tiene media hora de atraso.",
+        "El tren tiene media hora de retraso.",
+        "El tren está atrasado media hora.",
+        "El tren está media hora atrasado."
+      ],
+      "wordIds": ["u01-w29", "u10-w01", "u10-w26", "u10-w30"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il treno è con ritardo di mezz'ora.",
+          "noteEs": "Con essere, «con atraso» se dice in ritardo: è in ritardo."
+        }
+      ]
+    },
+    {
+      "id": "u10-p16",
+      "it": "L'orario è dalle otto alle dieci.",
+      "es": "El horario es de ocho a diez.",
+      "acceptsIt": [
+        "L'orario è dalle otto alle 10.",
+        "L'orario è dalle 8 alle dieci.",
+        "L'orario è dalle 8 alle 10.",
+        "L'orario va dalle otto alle dieci.",
+        "L'orario va dalle otto alle 10.",
+        "L'orario va dalle 8 alle dieci.",
+        "L'orario va dalle 8 alle 10."
+      ],
+      "acceptsEs": [
+        "El horario es de 8 a 10.",
+        "El horario es de las ocho a las diez.",
+        "El horario es de las 8 a las 10.",
+        "El horario es desde las ocho hasta las diez.",
+        "El horario es desde las 8 hasta las 10.",
+        "El horario va de ocho a diez.",
+        "El horario va de 8 a 10."
+      ],
+      "wordIds": ["u01-w29", "u03-w09", "u03-w12", "u10-w25"],
+      "register": "neutral",
+      "noteId": "u10-n2",
+      "traps": [
+        {
+          "it": "L'orario è da le otto alle dieci.",
+          "noteEs": "En italiano, da + le se junta: dalle."
+        }
+      ]
+    },
+    {
+      "id": "u10-p17",
+      "it": "Il treno da Genova arriva fra mezz'ora.",
+      "es": "El tren de Génova llega en media hora.",
+      "acceptsIt": [
+        "Il treno da Genova arriva fra trenta minuti.",
+        "Il treno da Genova arriva fra 30 minuti.",
+        "Il treno da Genova arriva tra mezz'ora.",
+        "Il treno da Genova arriva tra trenta minuti.",
+        "Il treno da Genova arriva tra 30 minuti.",
+        "Fra mezz'ora arriva il treno da Genova.",
+        "Tra mezz'ora arriva il treno da Genova."
+      ],
+      "acceptsEs": [
+        "El tren de Génova llega dentro de media hora.",
+        "El tren desde Génova llega en media hora.",
+        "El tren desde Génova llega dentro de media hora.",
+        "En media hora llega el tren de Génova.",
+        "Dentro de media hora llega el tren de Génova.",
+        "El tren que viene de Génova llega en media hora.",
+        "El tren de Génova llega en treinta minutos.",
+        "El tren de Génova llega en 30 minutos."
+      ],
+      "wordIds": ["u10-w01", "u10-w22", "u10-w30"],
+      "register": "neutral",
+      "noteId": "u10-n2",
+      "traps": [
+        {
+          "it": "Il treno da Genova arriva dentro de mezz'ora.",
+          "noteEs": "«Dentro de», con un tiempo, se dice fra o tra."
+        }
+      ]
+    },
+    {
+      "id": "u10-p18",
+      "it": "Partenza alle nove, arrivo alle undici.",
+      "es": "Salida a las nueve, llegada a las once.",
+      "acceptsIt": [
+        "Partenza alle nove, arrivo alle 11.",
+        "Partenza alle 9, arrivo alle undici.",
+        "Partenza alle 9, arrivo alle 11.",
+        "Partenza alle nove e arrivo alle undici.",
+        "Partenza alle nove e arrivo alle 11.",
+        "Partenza alle 9 e arrivo alle undici.",
+        "Partenza alle 9 e arrivo alle 11.",
+        "La partenza è alle nove, l'arrivo alle undici.",
+        "La partenza è alle nove, l'arrivo alle 11.",
+        "La partenza è alle 9, l'arrivo alle undici.",
+        "La partenza è alle 9, l'arrivo alle 11."
+      ],
+      "acceptsEs": [
+        "Salida a las nueve, llegada a las 11.",
+        "Salida a las 9, llegada a las once.",
+        "Salida a las 9, llegada a las 11.",
+        "Salida a las nueve y llegada a las once.",
+        "Salida a las nueve y llegada a las 11.",
+        "Salida a las 9 y llegada a las once.",
+        "Salida a las 9 y llegada a las 11.",
+        "Partida a las nueve, llegada a las once.",
+        "Partida a las nueve, llegada a las 11.",
+        "Partida a las 9, llegada a las once.",
+        "Partida a las 9, llegada a las 11.",
+        "La salida es a las nueve, la llegada a las once.",
+        "La salida es a las nueve, la llegada a las 11.",
+        "La salida es a las 9, la llegada a las once.",
+        "La salida es a las 9, la llegada a las 11."
+      ],
+      "wordIds": ["u03-w11", "u03-w13", "u10-w23", "u10-w24"],
+      "register": "neutral"
+    },
+    {
+      "id": "u10-p19",
+      "it": "Scusi, vorrei un'informazione.",
+      "es": "Disculpe, quisiera hacer una consulta.",
+      "acceptsIt": [
+        "Scusi, io vorrei un'informazione.",
+        "Mi scusi, vorrei un'informazione.",
+        "Mi scusi, io vorrei un'informazione.",
+        "Scusi, vorrei chiedere un'informazione.",
+        "Scusi, vorrei delle informazioni.",
+        "Scusi, io vorrei chiedere un'informazione.",
+        "Scusi, io vorrei delle informazioni."
+      ],
+      "acceptsEs": [
+        "Disculpe, yo quisiera hacer una consulta.",
+        "Perdone, quisiera hacer una consulta.",
+        "Perdone, yo quisiera hacer una consulta.",
+        "Perdón, quisiera hacer una consulta.",
+        "Perdón, yo quisiera hacer una consulta.",
+        "Disculpe, quisiera una información.",
+        "Disculpe, quisiera información.",
+        "Disculpe, quisiera pedir información.",
+        "Disculpe, quisiera pedir una información.",
+        "Disculpe, quisiera hacer una pregunta.",
+        "Disculpe, yo quisiera una información.",
+        "Disculpe, yo quisiera información.",
+        "Disculpe, yo quisiera pedir información.",
+        "Disculpe, yo quisiera pedir una información.",
+        "Disculpe, yo quisiera hacer una pregunta.",
+        "Disculpe, querría hacer una consulta.",
+        "Disculpe, yo querría hacer una consulta."
+      ],
+      "wordIds": ["u01-w22", "u06-w01", "u10-w40"],
+      "register": "lei"
+    },
+    {
+      "id": "u10-p20",
+      "it": "Il treno diretto è più veloce.",
+      "es": "El tren directo es más rápido.",
+      "acceptsIt": ["È più veloce il treno diretto.", "Il treno diretto è più rapido."],
+      "acceptsEs": ["Es más rápido el tren directo.", "El tren directo es más veloz."],
+      "wordIds": ["u01-w29", "u06-w36", "u10-w01", "u10-w32", "u10-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il treno diretto è mas veloce.",
+          "noteEs": "«Más» se dice più."
+        }
+      ]
+    },
+    {
+      "id": "u10-p21",
+      "it": "Domani c'è lo sciopero dei treni.",
+      "es": "Mañana hay huelga de trenes.",
+      "acceptsIt": [
+        "Domani c'è uno sciopero dei treni.",
+        "Domani c'è sciopero dei treni.",
+        "C'è lo sciopero dei treni domani.",
+        "C'è uno sciopero dei treni domani."
+      ],
+      "acceptsEs": [
+        "Mañana hay huelga de los trenes.",
+        "Mañana hay paro de trenes.",
+        "Mañana hay paro de los trenes.",
+        "Mañana hay una huelga de trenes.",
+        "Mañana hay un paro de trenes.",
+        "Hay huelga de trenes mañana.",
+        "Hay paro de trenes mañana."
+      ],
+      "wordIds": ["u01-w29", "u03-w29", "u05-w03", "u10-w01", "u10-w33"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Domani c'è il sciopero dei treni.",
+          "noteEs": "Ante un masculino con s más otra consonante, el artículo es lo: lo sciopero."
+        }
+      ]
+    },
+    {
+      "id": "u10-p22",
+      "it": "L'autobus è pieno e c'è traffico.",
+      "es": "El bus está lleno y hay tráfico.",
+      "acceptsIt": [
+        "L'autobus è pieno e c'è molto traffico.",
+        "L'autobus è pieno e c'è il traffico.",
+        "Il bus è pieno e c'è traffico.",
+        "C'è traffico e l'autobus è pieno."
+      ],
+      "acceptsEs": [
+        "El bus está lleno y hay taco.",
+        "La micro está llena y hay tráfico.",
+        "La micro está llena y hay taco.",
+        "El bus va lleno y hay tráfico.",
+        "El bus va lleno y hay taco.",
+        "Hay tráfico y el bus está lleno.",
+        "Hay taco y el bus está lleno."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u10-w02", "u10-w34", "u10-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "L'autobus è pieno e c'è trafico.",
+          "noteEs": "Traffico lleva dos f."
+        }
+      ]
+    },
+    {
+      "id": "u10-p23",
+      "it": "A che ora è l'ultimo treno?",
+      "es": "¿A qué hora es el último tren?",
+      "acceptsIt": [
+        "A che ora parte l'ultimo treno?",
+        "A che ora passa l'ultimo treno?",
+        "L'ultimo treno a che ora è?",
+        "Quando è l'ultimo treno?"
+      ],
+      "acceptsEs": [
+        "¿A qué hora sale el último tren?",
+        "¿A qué hora parte el último tren?",
+        "¿A qué hora pasa el último tren?",
+        "¿El último tren a qué hora es?",
+        "¿Cuándo es el último tren?"
+      ],
+      "wordIds": ["u01-w29", "u03-w18", "u10-w01", "u10-w31"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "A che ora è il ultimo treno?",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'ultimo treno."
+        }
+      ]
+    },
+    {
+      "id": "u10-p24",
+      "it": "Scendo alla prossima fermata.",
+      "es": "Me bajo en el próximo paradero.",
+      "acceptsIt": [
+        "Io scendo alla prossima fermata.",
+        "Scendo alla prossima.",
+        "Io scendo alla prossima.",
+        "Alla prossima fermata scendo.",
+        "Alla prossima fermata io scendo."
+      ],
+      "acceptsEs": [
+        "Me bajo en la próxima parada.",
+        "Yo me bajo en el próximo paradero.",
+        "Yo me bajo en la próxima parada.",
+        "Bajo en el próximo paradero.",
+        "Bajo en la próxima parada.",
+        "Yo bajo en el próximo paradero.",
+        "Yo bajo en la próxima parada.",
+        "En el próximo paradero me bajo.",
+        "En el próximo paradero yo me bajo.",
+        "En la próxima parada me bajo.",
+        "En la próxima parada yo me bajo."
+      ],
+      "wordIds": ["u10-w09", "u10-w12", "u10-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Scendo a la prossima fermata.",
+          "noteEs": "En italiano, a + la se junta: alla."
+        }
+      ]
+    },
+    {
+      "id": "u10-p25",
+      "it": "La coincidenza è al binario tre, accanto all'uscita.",
+      "es": "La combinación está en el andén tres, al lado de la salida.",
+      "acceptsIt": [
+        "La coincidenza è al binario tre, di fianco all'uscita.",
+        "La coincidenza è al binario tre, vicino all'uscita.",
+        "La coincidenza è al binario 3, accanto all'uscita.",
+        "La coincidenza è al binario 3, di fianco all'uscita.",
+        "La coincidenza è al binario 3, vicino all'uscita.",
+        "La coincidenza è sul binario tre, accanto all'uscita.",
+        "La coincidenza è sul binario tre, di fianco all'uscita.",
+        "La coincidenza è sul binario tre, vicino all'uscita.",
+        "La coincidenza è sul binario 3, accanto all'uscita.",
+        "La coincidenza è sul binario 3, di fianco all'uscita.",
+        "La coincidenza è sul binario 3, vicino all'uscita."
+      ],
+      "acceptsEs": [
+        "La combinación está en el andén 3, al lado de la salida.",
+        "La combinación está en la vía tres, al lado de la salida.",
+        "La combinación está en la vía 3, al lado de la salida.",
+        "La conexión está en el andén tres, al lado de la salida.",
+        "La conexión está en el andén 3, al lado de la salida.",
+        "La conexión está en la vía tres, al lado de la salida.",
+        "La conexión está en la vía 3, al lado de la salida.",
+        "La combinación está en el andén tres, junto a la salida.",
+        "La combinación está en el andén 3, junto a la salida.",
+        "La combinación sale del andén tres, al lado de la salida.",
+        "La combinación sale del andén 3, al lado de la salida."
+      ],
+      "wordIds": ["u01-w29", "u03-w04", "u05-w20", "u10-w08", "u10-w35", "u10-w39"],
+      "register": "neutral"
+    }
+  ],
+  "dialogue": {
+    "id": "u10-d",
+    "titleEs": "En la boletería de la estación",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno. Un biglietto per Milano, per favore.",
+        "es": "Buenos días. Un pasaje a Milán, por favor."
+      },
+      {
+        "speaker": "impiegato",
+        "it": "Solo andata o andata e ritorno?",
+        "es": "¿Solo ida o ida y vuelta?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Andata e ritorno. Quando parte il prossimo treno?",
+        "es": "Ida y vuelta. ¿Cuándo sale el próximo tren?"
+      },
+      {
+        "speaker": "impiegato",
+        "it": "Fra mezz'ora. È diretto.",
+        "es": "En media hora. Es directo."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene. Quanto pago?",
+        "es": "Ya. ¿Cuánto es?"
+      },
+      {
+        "speaker": "impiegato",
+        "it": "Cinquanta euro. Ecco il biglietto.",
+        "es": "Cincuenta euros. Aquí tiene el pasaje."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie. Da quale binario parte?",
+        "es": "Gracias. ¿De qué andén sale?"
+      },
+      {
+        "speaker": "impiegato",
+        "it": "Dal binario sette, accanto al bar.",
+        "es": "Del andén siete, al lado del bar."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie, arrivederci!",
+        "es": "¡Gracias, hasta luego!"
+      },
+      {
+        "speaker": "impiegato",
+        "it": "Prego. Buon viaggio!",
+        "es": "De nada. ¡Buen viaje!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u10-q1",
+        "promptEs": "¿Qué pasaje compra Elena?",
+        "options": ["De ida y vuelta", "Solo de ida", "Un pase mensual"],
+        "answer": 0
+      },
+      {
+        "id": "u10-q2",
+        "promptEs": "¿Cuándo sale el próximo tren?",
+        "options": ["En quince minutos", "En media hora", "En una hora"],
+        "answer": 1
+      },
+      {
+        "id": "u10-q3",
+        "promptEs": "¿De qué andén sale el tren?",
+        "options": ["Del cinco", "Del seis", "Del siete"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u10-n1",
+      "titleEs": "In treno, a piedi, con l'autobus delle nove",
+      "bodyEs": "Para decir en qué viajas se usa normalmente in, sin artículo: in treno, in autobus, in macchina, in bicicletta. «A pie» es a piedi. Si dices cuál, se usa con y el artículo: con il treno delle nove, con l'autobus delle dieci. También sirve prendere: prendo il treno, «tomo el tren».",
+      "examples": [
+        {
+          "it": "Vado in autobus.",
+          "es": "Voy en bus."
+        },
+        {
+          "it": "Vengo con il treno delle otto.",
+          "es": "Vengo en el tren de las ocho."
+        },
+        {
+          "it": "Andiamo a piedi.",
+          "es": "Vamos a pie."
+        }
+      ]
+    },
+    {
+      "id": "u10-n2",
+      "titleEs": "Da… a…, tra y fra",
+      "bodyEs": "Da indica de dónde se sale, y a, adónde se llega: da Genova a Milano. Con las horas, normalmente las dos se juntan con el artículo: dalle otto alle nove. Tra y fra significan lo mismo. Con un tiempo que falta son «dentro de»: fra dieci minuti, tra mezz'ora. Con dos lugares o dos cosas son «entre»: fra Genova e Milano.",
+      "examples": [
+        {
+          "it": "Il treno va da Genova a Roma.",
+          "es": "El tren va de Génova a Roma."
+        },
+        {
+          "it": "Sono qui dalle tre alle quattro.",
+          "es": "Estoy aquí de tres a cuatro."
+        },
+        {
+          "it": "Arriviamo tra un'ora.",
+          "es": "Llegamos en una hora."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u10-l1",
+      "kind": "content",
+      "wordIds": [
+        "u10-w01",
+        "u10-w02",
+        "u10-w03",
+        "u10-w04",
+        "u10-w05",
+        "u10-w06",
+        "u10-w07",
+        "u10-w08",
+        "u10-w09",
+        "u10-w10"
+      ],
+      "phraseIds": ["u10-p01", "u10-p02", "u10-p03", "u10-p04", "u10-p05", "u10-p06"],
+      "noteIds": ["u10-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u10-l2",
+      "kind": "content",
+      "wordIds": [
+        "u10-w11",
+        "u10-w12",
+        "u10-w13",
+        "u10-w14",
+        "u10-w15",
+        "u10-w16",
+        "u10-w17",
+        "u10-w18",
+        "u10-w19",
+        "u10-w20"
+      ],
+      "phraseIds": ["u10-p07", "u10-p08", "u10-p09", "u10-p10", "u10-p11", "u10-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u10-l3",
+      "kind": "content",
+      "wordIds": [
+        "u10-w21",
+        "u10-w22",
+        "u10-w23",
+        "u10-w24",
+        "u10-w25",
+        "u10-w26",
+        "u10-w27",
+        "u10-w28",
+        "u10-w29",
+        "u10-w30"
+      ],
+      "phraseIds": ["u10-p13", "u10-p14", "u10-p15", "u10-p16", "u10-p17", "u10-p18"],
+      "noteIds": ["u10-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u10-l4",
+      "kind": "content",
+      "wordIds": [
+        "u10-w31",
+        "u10-w32",
+        "u10-w33",
+        "u10-w34",
+        "u10-w35",
+        "u10-w36",
+        "u10-w37",
+        "u10-w38",
+        "u10-w39",
+        "u10-w40"
+      ],
+      "phraseIds": ["u10-p19", "u10-p20", "u10-p21", "u10-p22", "u10-p23", "u10-p24", "u10-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u10-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u04-w39": ["buon"]
+  }
+}

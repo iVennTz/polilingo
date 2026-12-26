@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 4,
+  "settings": {
+    "dailyGoal": 3,
+    "listen": false,
+    "speak": true,
+    "voicePausedUntil": 0,
+    "onboarded": true
+  },
+  "progress": {
+    "lessons": {
+      "u06-l1": {
+        "day": "2026-12-21",
+        "perfect": true
+      },
+      "u06-l2": {
+        "day": "2026-12-22",
+        "perfect": false
+      }
+    },
+    "skippedStages": [1]
+  },
+  "memory": {
+    "u06-w01": {
+      "itemId": "u06-w01",
+      "due": "2026-12-25",
+      "last": "2026-12-22",
+      "stability": 2.3065,
+      "stabilityFast": 1.2931,
+      "difficulty": 2.1181,
+      "reps": 2,
+      "lapses": 1,
+      "failed": true
+    }
+  },
+  "streak": {
+    "current": 2,
+    "best": 4,
+    "lastActiveDay": "2026-12-22",
+    "checkedThrough": "2026-12-22",
+    "jokerWeek": null,
+    "jokersUsed": 0,
+    "bonusUsed": 1
+  },
+  "wallet": {
+    "points": 20,
+    "moves": 71,
+    "spins": 1,
+    "materials": {
+      "paint": 3,
+      "wood": 5,
+      "fabric": 1,
+      "plant": 4,
+      "tile": 2
+    }
+  },
+  "activity": {
+    "2026-12-21": {
+      "lessons": 1,
+      "reviews": 0,
+      "goalRewarded": false
+    },
+    "2026-12-22": {
+      "lessons": 1,
+      "reviews": 1,
+      "goalRewarded": false
+    }
+  },
+  "events": [
+    {
+      "type": "stageSkipped",
+      "stage": 1,
+      "day": "2026-12-20",
+      "seq": 1
+    },
+    {
+      "type": "firstLesson",
+      "day": "2026-12-21",
+      "seq": 2
+    },
+    {
+      "type": "lessonCompleted",
+      "lessonId": "u06-l1",
+      "unitId": "u06",
+      "day": "2026-12-21",
+      "seq": 3
+    },
+    {
+      "type": "lessonCompleted",
+      "lessonId": "u06-l2",
+      "unitId": "u06",
+      "day": "2026-12-22",
+      "seq": 4
+    }
+  ],
+  "activeSession": null,
+  "lastResult": null,
+  "lastBackupDay": "2026-12-22",
+  "house": {
+    "openedBoxes": ["tmp-perchero", "tmp-refrigerador", "tmp-mueble-que-ya-no-esta"],
+    "owned": ["planta-albahaca", "planta-romero", "planta-cactus"],
+    "placed": {
+      "tmp-punto-que-ya-no-esta": "planta-albahaca",
+      "tmp-punto-cocina": "planta-romero"
+    }
+  },
+  "houseMode": "list",
+  "games": {
+    "match": {
+      "level": 4,
+      "active": {
+        "level": {
+          "id": 4,
+          "cols": 7,
+          "rows": 8,
+          "moves": 20,
+          "pieces": ["basil", "lemon", "focaccia", "tile", "shell"],
+          "goals": [
+            {
+              "kind": "collect",
+              "piece": "tile",
+              "count": 28
+            },
+            {
+              "kind": "score",
+              "points": 1940
+            }
+          ]
+        },
+        "board": {
+          "cols": 7,
+          "rows": 8,
+          "pieces": ["basil", "lemon", "focaccia", "tile", "shell"],
+          "cells": [
+            {
+              "piece": "tile",
+              "special": "lineH"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "tile"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "tile"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "lemon"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "lemon"
+            },
+            {
+              "piece": "lemon",
+              "special": "lineV"
+            },
+            {
+              "piece": "tile"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "lemon"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "tile"
+            },
+            {
+              "piece": "basil",
+              "special": "burst"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "focaccia"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "focaccia"
+            },
+            {
+              "piece": "tile"
+            },
+            {
+              "piece": "shell",
+              "special": "wild"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "focaccia"
+            },
+            {
+              "piece": "lemon"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "lemon"
+            },
+            {
+              "piece": "lemon"
+            },
+            {
+              "piece": "tile"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "focaccia"
+            },
+            {
+              "piece": "focaccia"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "lemon"
+            },
+            {
+              "piece": "focaccia"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "lemon"
+            },
+            {
+              "piece": "tile"
+            },
+            {
+              "piece": "lemon"
+            },
+            {
+              "piece": "focaccia"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "shell"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "basil"
+            },
+            {
+              "piece": "tile"
+            },
+            {
+              "piece": "basil"
+            }
+          ]
+        },
+        "movesLeft": 13,
+        "progress": [12, 640],
+        "score": 640,
+        "rngState": 3803698945
+      },
+      "quiz": {
+        "itemId": "u06-w01",
+        "promptIt": "la cucina",
+        "options": ["la cocina", "la casa", "el mar", "el sol"],
+        "answer": 0
+      },
+      "last": {
+        "level": 3,
+        "won": true,
+        "reward": {
+          "fabric": 6,
+          "plant": 4
+        }
+      }
+    },
+    "hidden": {
+      "active": {
+        "itemId": "u06-w01",
+        "answer": "la cucina",
+        "hintEs": "la cocina",
+        "guessed": ["a", "z"],
+        "misses": 1,
+        "status": "playing"
+      },
+      "solved": 2
+    },
+    "wheel": {
+      "pending": {
+        "kind": "materials",
+        "cost": {
+          "tile": 4
+        }
+      }
+    },
+    "jokerDays": ["2026-12-21", "2026-12-22"]
+  }
+}

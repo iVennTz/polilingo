@@ -1,0 +1,911 @@
+{
+  "id": "u33",
+  "stage": 7,
+  "order": 33,
+  "titleEs": "Opinar y comparar",
+  "titleIt": "Secondo me",
+  "situationEs": "Comparas dos opciones y dices cuál prefieres.",
+  "words": [
+    {
+      "id": "u33-w01",
+      "it": "secondo me",
+      "es": "en mi opinión, para mí",
+      "pos": "expr"
+    },
+    {
+      "id": "u33-w02",
+      "it": "pensare",
+      "es": "pensar",
+      "pos": "verb",
+      "forms": ["pensi"]
+    },
+    {
+      "id": "u33-w03",
+      "it": "preferire",
+      "es": "preferir",
+      "pos": "verb",
+      "forms": ["preferisco", "preferisci"]
+    },
+    {
+      "id": "u33-w04",
+      "it": "confrontare",
+      "es": "comparar",
+      "pos": "verb"
+    },
+    {
+      "id": "u33-w05",
+      "it": "opinione",
+      "es": "opinión",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u33-w06",
+      "it": "differenza",
+      "es": "diferencia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u33-w07",
+      "it": "uguale",
+      "es": "igual",
+      "pos": "adj",
+      "forms": ["uguali"]
+    },
+    {
+      "id": "u33-w08",
+      "it": "utile",
+      "es": "útil",
+      "pos": "adj"
+    },
+    {
+      "id": "u33-w09",
+      "it": "invece",
+      "es": "en cambio",
+      "pos": "adv"
+    },
+    {
+      "id": "u33-w10",
+      "it": "di più",
+      "es": "más (cantidad)",
+      "pos": "expr"
+    },
+    {
+      "id": "u33-w11",
+      "it": "vantaggio",
+      "es": "ventaja",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u33-w12",
+      "it": "svantaggio",
+      "es": "desventaja",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u33-w13",
+      "it": "qualità",
+      "es": "calidad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u33-w14",
+      "it": "marca",
+      "es": "marca",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u33-w15",
+      "it": "scelta",
+      "es": "elección, opción",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u33-w16",
+      "it": "conviene",
+      "es": "conviene",
+      "pos": "verb"
+    },
+    {
+      "id": "u33-w17",
+      "it": "spendere",
+      "es": "gastar",
+      "pos": "verb"
+    },
+    {
+      "id": "u33-w18",
+      "it": "pratico",
+      "es": "práctico",
+      "pos": "adj"
+    },
+    {
+      "id": "u33-w19",
+      "it": "complicato",
+      "es": "complicado",
+      "pos": "adj"
+    },
+    {
+      "id": "u33-w20",
+      "it": "inutile",
+      "es": "inútil",
+      "pos": "adj"
+    },
+    {
+      "id": "u33-w21",
+      "it": "migliore",
+      "es": "mejor (más bueno)",
+      "pos": "adj",
+      "noteId": "u33-n2"
+    },
+    {
+      "id": "u33-w22",
+      "it": "peggiore",
+      "es": "peor (más malo)",
+      "pos": "adj",
+      "noteId": "u33-n2"
+    },
+    {
+      "id": "u33-w23",
+      "it": "il più",
+      "es": "el más",
+      "pos": "expr",
+      "noteId": "u33-n2"
+    },
+    {
+      "id": "u33-w24",
+      "it": "maggiore",
+      "es": "mayor (más grande)",
+      "pos": "adj"
+    },
+    {
+      "id": "u33-w25",
+      "it": "minore",
+      "es": "menor",
+      "pos": "adj"
+    },
+    {
+      "id": "u33-w26",
+      "it": "perfetto",
+      "es": "perfecto",
+      "pos": "adj"
+    },
+    {
+      "id": "u33-w27",
+      "it": "unico",
+      "es": "único",
+      "pos": "adj"
+    },
+    {
+      "id": "u33-w28",
+      "it": "famoso",
+      "es": "famoso",
+      "pos": "adj",
+      "forms": ["famosa"]
+    },
+    {
+      "id": "u33-w29",
+      "it": "normale",
+      "es": "normal",
+      "pos": "adj"
+    },
+    {
+      "id": "u33-w30",
+      "it": "soprattutto",
+      "es": "sobre todo",
+      "pos": "adv"
+    },
+    {
+      "id": "u33-w31",
+      "it": "hai ragione",
+      "es": "tienes razón",
+      "pos": "expr"
+    },
+    {
+      "id": "u33-w32",
+      "it": "hai torto",
+      "es": "no tienes razón",
+      "pos": "expr"
+    },
+    {
+      "id": "u33-w33",
+      "it": "convincere",
+      "es": "convencer",
+      "pos": "verb"
+    },
+    {
+      "id": "u33-w34",
+      "it": "discutere",
+      "es": "discutir, conversar (un tema)",
+      "pos": "verb"
+    },
+    {
+      "id": "u33-w35",
+      "it": "punto di vista",
+      "es": "punto de vista",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u33-w36",
+      "it": "in realtà",
+      "es": "en realidad",
+      "pos": "expr"
+    },
+    {
+      "id": "u33-w37",
+      "it": "abbastanza",
+      "es": "bastante",
+      "pos": "adv"
+    },
+    {
+      "id": "u33-w38",
+      "it": "piuttosto",
+      "es": "más bien",
+      "pos": "adv"
+    },
+    {
+      "id": "u33-w39",
+      "it": "anzi",
+      "es": "es más, al contrario",
+      "pos": "adv"
+    },
+    {
+      "id": "u33-w40",
+      "it": "cioè",
+      "es": "o sea, es decir",
+      "pos": "adv"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u33-p01",
+      "it": "Secondo me, il treno è più comodo dell'autobus.",
+      "es": "En mi opinión, el tren es más cómodo que el bus.",
+      "acceptsIt": ["Per me, il treno è più comodo dell'autobus.", "Il treno è più comodo dell'autobus, secondo me."],
+      "acceptsEs": [
+        "En mi opinión, el tren es más cómodo que la micro.",
+        "Para mí, el tren es más cómodo que el bus.",
+        "Para mí, el tren es más cómodo que la micro.",
+        "A mi parecer, el tren es más cómodo que el bus.",
+        "A mi parecer, el tren es más cómodo que la micro.",
+        "El tren es más cómodo que el bus, en mi opinión.",
+        "El tren es más cómodo que la micro, en mi opinión."
+      ],
+      "wordIds": ["u01-w29", "u05-w33", "u06-w36", "u10-w01", "u10-w02", "u33-w01"],
+      "register": "neutral",
+      "noteId": "u33-n1",
+      "traps": [
+        {
+          "it": "Secondo me, il treno è più comodo che l'autobus.",
+          "noteEs": "Al comparar dos cosas, nuestro «que» es di: dell'autobus."
+        }
+      ]
+    },
+    {
+      "id": "u33-p02",
+      "it": "Marta è più alta di Anna.",
+      "es": "Marta es más alta que Anna.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u06-w36", "u23-w01"],
+      "register": "neutral",
+      "noteId": "u33-n1",
+      "traps": [
+        {
+          "it": "Marta è più alta che Anna.",
+          "noteEs": "Al comparar dos personas, nuestro «que» es di: più alta di Anna."
+        }
+      ]
+    },
+    {
+      "id": "u33-p03",
+      "it": "Sono uguali, qual è la differenza?",
+      "es": "Son iguales, ¿cuál es la diferencia?",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w27", "u01-w29", "u06-w29", "u33-w06", "u33-w07"],
+      "register": "neutral"
+    },
+    {
+      "id": "u33-p04",
+      "it": "Preferisco il blu, Anna invece il rosso.",
+      "es": "Yo prefiero el azul, Anna en cambio el rojo.",
+      "acceptsIt": [
+        "Io preferisco il blu, Anna invece il rosso.",
+        "Preferisco il blu, Anna invece preferisce il rosso.",
+        "Io preferisco il blu, Anna invece preferisce il rosso.",
+        "Preferisco il blu, invece Anna il rosso.",
+        "Io preferisco il blu, invece Anna il rosso."
+      ],
+      "acceptsEs": [
+        "Yo prefiero el azul, en cambio Anna el rojo.",
+        "Prefiero el azul, Anna en cambio el rojo.",
+        "Prefiero el azul, en cambio Anna el rojo.",
+        "Yo prefiero el azul, Anna en cambio prefiere el rojo.",
+        "Yo prefiero el azul, en cambio Anna prefiere el rojo.",
+        "Prefiero el azul, Anna en cambio prefiere el rojo.",
+        "Prefiero el azul, en cambio Anna prefiere el rojo."
+      ],
+      "wordIds": ["u13-w02", "u13-w06", "u33-w03", "u33-w09"],
+      "register": "neutral"
+    },
+    {
+      "id": "u33-p05",
+      "it": "Questo è utile, ma quello mi piace di più.",
+      "es": "Este es útil, pero ese me gusta más.",
+      "acceptsIt": [
+        "Questo è utile, però quello mi piace di più.",
+        "Questo è utile, ma mi piace di più quello.",
+        "Questo è utile, però mi piace di più quello."
+      ],
+      "acceptsEs": [
+        "Este es útil, pero eso me gusta más.",
+        "Este es útil, pero aquel me gusta más.",
+        "Esto es útil, pero ese me gusta más.",
+        "Esto es útil, pero eso me gusta más.",
+        "Esto es útil, pero aquel me gusta más.",
+        "Este es útil, pero me gusta más ese.",
+        "Este es útil, pero me gusta más eso.",
+        "Este es útil, pero me gusta más aquel.",
+        "Esto es útil, pero me gusta más ese.",
+        "Esto es útil, pero me gusta más eso.",
+        "Esto es útil, pero me gusta más aquel."
+      ],
+      "wordIds": ["u01-w29", "u06-w36", "u08-w21", "u08-w22", "u24-w01", "u33-w08", "u33-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Questo è utile, ma quello me piace di più.",
+          "noteEs": "En italiano es mi piace, con mi, no «me»."
+        }
+      ]
+    },
+    {
+      "id": "u33-p06",
+      "it": "Voglio confrontare i prezzi e sentire la tua opinione.",
+      "es": "Quiero comparar los precios y escuchar tu opinión.",
+      "acceptsIt": ["Io voglio confrontare i prezzi e sentire la tua opinione."],
+      "acceptsEs": [
+        "Quiero comparar los precios y oír tu opinión.",
+        "Yo quiero comparar los precios y escuchar tu opinión.",
+        "Yo quiero comparar los precios y oír tu opinión."
+      ],
+      "wordIds": ["u02-w29", "u07-w35", "u14-w02", "u15-w19", "u33-w04", "u33-w05"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Voglio confrontare i prezzi e sentire tua opinione.",
+          "noteEs": "Aquí el posesivo lleva artículo: la tua opinione."
+        }
+      ]
+    },
+    {
+      "id": "u33-p07",
+      "it": "Questo divano è più pratico che bello.",
+      "es": "Este sofá es más práctico que lindo.",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "Este sofá es más práctico que bonito.",
+        "Este sillón es más práctico que lindo.",
+        "Este sillón es más práctico que bonito."
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u05-w14", "u06-w36", "u08-w21", "u33-w18"],
+      "register": "neutral",
+      "noteId": "u33-n1",
+      "traps": [
+        {
+          "it": "Questo divano è più pratico di bello.",
+          "noteEs": "Al comparar dos cualidades de una misma cosa va che: più pratico che bello."
+        }
+      ]
+    },
+    {
+      "id": "u33-p08",
+      "it": "È una buona marca, la qualità è ottima.",
+      "es": "Es una buena marca, la calidad es excelente.",
+      "acceptsIt": [],
+      "acceptsEs": ["Es una buena marca, la calidad es muy buena.", "Es una buena marca, la calidad es óptima."],
+      "wordIds": ["u01-w29", "u04-w39", "u08-w32", "u33-w13", "u33-w14"],
+      "register": "neutral"
+    },
+    {
+      "id": "u33-p09",
+      "it": "Conviene spendere un po' di più.",
+      "es": "Conviene gastar un poco más.",
+      "acceptsIt": ["Ti conviene spendere un po' di più."],
+      "acceptsEs": [
+        "Conviene gastar un poquito más.",
+        "Te conviene gastar un poco más.",
+        "Te conviene gastar un poquito más."
+      ],
+      "wordIds": ["u01-w34", "u06-w36", "u33-w10", "u33-w16", "u33-w17"],
+      "register": "neutral"
+    },
+    {
+      "id": "u33-p10",
+      "it": "Ogni scelta ha un vantaggio e uno svantaggio.",
+      "es": "Cada opción tiene una ventaja y una desventaja.",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "Cada elección tiene una ventaja y una desventaja.",
+        "Toda opción tiene una ventaja y una desventaja.",
+        "Toda elección tiene una ventaja y una desventaja."
+      ],
+      "wordIds": ["u02-w25", "u03-w02", "u10-w28", "u33-w11", "u33-w12", "u33-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ogni scelta ha un vantaggio e un svantaggio.",
+          "noteEs": "Ante un masculino que empieza con s más otra consonante va uno: uno svantaggio."
+        }
+      ]
+    },
+    {
+      "id": "u33-p11",
+      "it": "Il tuo telefono è più complicato del mio.",
+      "es": "Tu teléfono es más complicado que el mío.",
+      "acceptsIt": ["Il tuo cellulare è più complicato del mio."],
+      "acceptsEs": ["Tu celular es más complicado que el mío."],
+      "wordIds": ["u01-w29", "u02-w01", "u02-w29", "u06-w36", "u15-w03", "u33-w19"],
+      "register": "tu",
+      "noteId": "u33-n1",
+      "traps": [
+        {
+          "it": "Il tuo telefono è più complicato che il mio.",
+          "noteEs": "Al comparar dos cosas, nuestro «que» es di, y di + il se junta: del mio."
+        }
+      ]
+    },
+    {
+      "id": "u33-p12",
+      "it": "È inutile confrontare i prezzi, sono uguali.",
+      "es": "Es inútil comparar los precios, son iguales.",
+      "acceptsIt": [],
+      "acceptsEs": ["No sirve de nada comparar los precios, son iguales."],
+      "wordIds": ["u01-w27", "u01-w29", "u07-w35", "u33-w04", "u33-w07", "u33-w20"],
+      "register": "neutral"
+    },
+    {
+      "id": "u33-p13",
+      "it": "È il ristorante migliore della città.",
+      "es": "Es el mejor restaurante de la ciudad.",
+      "acceptsIt": ["È il miglior ristorante della città.", "È il migliore ristorante della città."],
+      "acceptsEs": ["Es el mejor restorán de la ciudad."],
+      "wordIds": ["u01-w29", "u09-w21", "u14-w06", "u33-w21"],
+      "register": "neutral",
+      "noteId": "u33-n2",
+      "traps": [
+        {
+          "it": "È il ristorante più migliore della città.",
+          "noteEs": "Migliore ya quiere decir «más bueno»: no lleva più."
+        }
+      ]
+    },
+    {
+      "id": "u33-p14",
+      "it": "Il caffè peggiore è quello dell'ufficio.",
+      "es": "El peor café es el de la oficina.",
+      "acceptsIt": ["Il peggior caffè è quello dell'ufficio.", "Il peggiore caffè è quello dell'ufficio."],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u04-w02", "u08-w22", "u19-w11", "u33-w22"],
+      "register": "neutral",
+      "noteId": "u33-n2",
+      "traps": [
+        {
+          "it": "Il caffè peggiore è il dell'ufficio.",
+          "noteEs": "«El de la oficina» se dice con quello: quello dell'ufficio."
+        }
+      ]
+    },
+    {
+      "id": "u33-p15",
+      "it": "Marco è il più simpatico di tutti.",
+      "es": "Marco es el más simpático de todos.",
+      "acceptsIt": [],
+      "acceptsEs": ["Marco es el más agradable de todos."],
+      "wordIds": ["u01-w29", "u02-w31", "u02-w33", "u06-w36", "u33-w23"],
+      "register": "neutral",
+      "noteId": "u33-n2"
+    },
+    {
+      "id": "u33-p16",
+      "it": "Genova è famosa soprattutto per il pesto.",
+      "es": "Génova es famosa sobre todo por el pesto.",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u08-w05", "u33-w28", "u33-w30"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Genova è famoso soprattutto per il pesto.",
+          "noteEs": "Las ciudades son normalmente femeninas: Genova è famosa."
+        }
+      ]
+    },
+    {
+      "id": "u33-p17",
+      "it": "Il vantaggio maggiore è il prezzo.",
+      "es": "La mayor ventaja es el precio.",
+      "acceptsIt": [
+        "Il maggior vantaggio è il prezzo.",
+        "Il vantaggio più grande è il prezzo.",
+        "Il prezzo è il vantaggio maggiore."
+      ],
+      "acceptsEs": [
+        "La ventaja mayor es el precio.",
+        "La ventaja más grande es el precio.",
+        "El precio es la mayor ventaja."
+      ],
+      "wordIds": ["u01-w29", "u07-w35", "u33-w11", "u33-w24"],
+      "register": "neutral",
+      "noteId": "u33-n2",
+      "traps": [
+        {
+          "it": "La vantaggio maggiore è il prezzo.",
+          "noteEs": "Vantaggio es masculino, aunque «ventaja» sea femenino: il vantaggio."
+        }
+      ]
+    },
+    {
+      "id": "u33-p18",
+      "it": "È normale, nessuno è perfetto!",
+      "es": "Es normal, ¡nadie es perfecto!",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u20-w35", "u33-w26", "u33-w29"],
+      "register": "neutral"
+    },
+    {
+      "id": "u33-p19",
+      "it": "Hai ragione, in realtà è piuttosto caro.",
+      "es": "Tienes razón, en realidad es más bien caro.",
+      "acceptsIt": ["Tu hai ragione, in realtà è piuttosto caro."],
+      "acceptsEs": [
+        "Tienes razón, en realidad es bastante caro.",
+        "Tú tienes razón, en realidad es más bien caro.",
+        "Tú tienes razón, en realidad es bastante caro."
+      ],
+      "wordIds": ["u01-w29", "u02-w22", "u06-w34", "u33-w31", "u33-w36", "u33-w38"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Tieni ragione, in realtà è piuttosto caro.",
+          "noteEs": "«Tener razón» se dice con avere: hai ragione."
+        }
+      ]
+    },
+    {
+      "id": "u33-p20",
+      "it": "Secondo me hai torto.",
+      "es": "En mi opinión, no tienes razón.",
+      "acceptsIt": [
+        "Secondo me tu hai torto.",
+        "Per me hai torto.",
+        "Per me tu hai torto.",
+        "Hai torto, secondo me.",
+        "Tu hai torto, secondo me."
+      ],
+      "acceptsEs": [
+        "En mi opinión, estás equivocado.",
+        "En mi opinión, estás equivocada.",
+        "En mi opinión, tú no tienes razón.",
+        "En mi opinión, tú estás equivocado.",
+        "En mi opinión, tú estás equivocada.",
+        "Para mí, no tienes razón.",
+        "Para mí, estás equivocado.",
+        "Para mí, estás equivocada.",
+        "Para mí, tú no tienes razón.",
+        "Para mí, tú estás equivocado.",
+        "Para mí, tú estás equivocada.",
+        "No tienes razón, en mi opinión.",
+        "Tú no tienes razón, en mi opinión.",
+        "Creo que no tienes razón.",
+        "Creo que estás equivocado.",
+        "Creo que estás equivocada.",
+        "Creo que tú no tienes razón.",
+        "Creo que tú estás equivocado.",
+        "Creo que tú estás equivocada."
+      ],
+      "wordIds": ["u02-w22", "u33-w01", "u33-w32"],
+      "register": "tu"
+    },
+    {
+      "id": "u33-p21",
+      "it": "Non mi puoi convincere, è inutile discutere.",
+      "es": "No me puedes convencer, es inútil discutir.",
+      "acceptsIt": [
+        "Tu non mi puoi convincere, è inutile discutere.",
+        "Non puoi convincermi, è inutile discutere.",
+        "Tu non puoi convincermi, è inutile discutere."
+      ],
+      "acceptsEs": [
+        "Tú no me puedes convencer, es inútil discutir.",
+        "No puedes convencerme, es inútil discutir.",
+        "Tú no puedes convencerme, es inútil discutir."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u14-w01", "u33-w20", "u33-w33", "u33-w34"],
+      "register": "tu"
+    },
+    {
+      "id": "u33-p22",
+      "it": "Dal mio punto di vista, l'unico problema è il prezzo.",
+      "es": "Desde mi punto de vista, el único problema es el precio.",
+      "acceptsIt": ["L'unico problema è il prezzo, dal mio punto di vista."],
+      "acceptsEs": [
+        "Desde mi punto de vista, el precio es el único problema.",
+        "El único problema es el precio, desde mi punto de vista."
+      ],
+      "wordIds": ["u01-w29", "u02-w01", "u07-w35", "u29-w18", "u32-w25", "u33-w27", "u33-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Dal mio punto di vista, l'unica problema è il prezzo.",
+          "noteEs": "Problema termina en a, pero es masculino: l'unico problema."
+        }
+      ]
+    },
+    {
+      "id": "u33-p23",
+      "it": "È comodo, anzi, comodissimo!",
+      "es": "Es cómodo, es más, ¡comodísimo!",
+      "acceptsIt": ["È comodo, anzi, è comodissimo!"],
+      "acceptsEs": [
+        "Es cómodo, es más, ¡muy cómodo!",
+        "Es cómodo, es más, ¡es comodísimo!",
+        "Es cómodo, es más, ¡es muy cómodo!",
+        "Es cómodo, mejor dicho, ¡comodísimo!",
+        "Es cómodo, mejor dicho, ¡muy cómodo!",
+        "Es cómodo, mejor dicho, ¡es comodísimo!",
+        "Es cómodo, mejor dicho, ¡es muy cómodo!"
+      ],
+      "wordIds": ["u01-w29", "u05-w33", "u33-w39"],
+      "register": "neutral"
+    },
+    {
+      "id": "u33-p24",
+      "it": "Sto abbastanza bene, cioè, sto meglio di ieri.",
+      "es": "Estoy bastante bien, o sea, estoy mejor que ayer.",
+      "acceptsIt": [
+        "Sto abbastanza bene, cioè, io sto meglio di ieri.",
+        "Io sto abbastanza bene, cioè, sto meglio di ieri.",
+        "Io sto abbastanza bene, cioè, io sto meglio di ieri."
+      ],
+      "acceptsEs": [
+        "Estoy bastante bien, o sea, yo estoy mejor que ayer.",
+        "Estoy bastante bien, es decir, estoy mejor que ayer.",
+        "Estoy bastante bien, es decir, yo estoy mejor que ayer.",
+        "Yo estoy bastante bien, o sea, estoy mejor que ayer.",
+        "Yo estoy bastante bien, o sea, yo estoy mejor que ayer.",
+        "Yo estoy bastante bien, es decir, estoy mejor que ayer.",
+        "Yo estoy bastante bien, es decir, yo estoy mejor que ayer."
+      ],
+      "wordIds": ["u01-w15", "u01-w17", "u17-w35", "u26-w01", "u33-w37", "u33-w40"],
+      "register": "neutral",
+      "noteId": "u33-n1",
+      "traps": [
+        {
+          "it": "Sto abbastanza bene, cioè, sto più bene di ieri.",
+          "noteEs": "Con stare, «mejor» es meglio: sto meglio. No se dice «più bene»."
+        }
+      ]
+    },
+    {
+      "id": "u33-p25",
+      "it": "Zia Ximena, la tua torta è la migliore!",
+      "es": "Tía Ximena, ¡tu torta es la mejor!",
+      "acceptsIt": [],
+      "acceptsEs": [],
+      "wordIds": ["u01-w29", "u02-w14", "u02-w29", "u25-w12", "u33-w21"],
+      "register": "tu",
+      "noteId": "u33-n2"
+    }
+  ],
+  "dialogue": {
+    "id": "u33-d",
+    "titleEs": "Dos sofás",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "it": "Allora, quale preferisci? Quello verde o quello grigio?",
+        "es": "Entonces, ¿cuál prefieres? ¿El verde o el gris?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Secondo me, il verde è più bello. Tu che cosa pensi?",
+        "es": "En mi opinión, el verde es más lindo. ¿Tú qué piensas?"
+      },
+      {
+        "speaker": "Marco",
+        "it": "Io preferisco il grigio: è molto più comodo.",
+        "es": "Yo prefiero el gris: es mucho más cómodo."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Davvero? Per me sono uguali.",
+        "es": "¿De verdad? Para mí son iguales."
+      },
+      {
+        "speaker": "Marco",
+        "it": "No, no! La qualità del grigio è migliore. E il prezzo?",
+        "es": "¡No, no! La calidad del gris es mejor. ¿Y el precio?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Il verde è più caro, ma il grigio è troppo grande per il mio salotto.",
+        "es": "El verde es más caro, pero el gris es demasiado grande para mi living."
+      },
+      {
+        "speaker": "Marco",
+        "it": "Hai ragione. È un salotto piuttosto piccolo.",
+        "es": "Tienes razón. Es un living más bien chico."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Allora prendo il verde!",
+        "es": "¡Entonces me llevo el verde!"
+      },
+      {
+        "speaker": "Marco",
+        "it": "Perfetto! Adesso prendiamo un caffè?",
+        "es": "¡Perfecto! ¿Ahora nos tomamos un café?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u33-q1",
+        "promptEs": "¿Por qué Marco prefiere el sofá gris?",
+        "options": ["Porque es más cómodo", "Porque es más lindo", "Porque es más chico"],
+        "answer": 0
+      },
+      {
+        "id": "u33-q2",
+        "promptEs": "¿Qué problema tiene el gris para Elena?",
+        "options": ["El color", "La marca", "El tamaño"],
+        "answer": 2
+      },
+      {
+        "id": "u33-q3",
+        "promptEs": "¿Cuál de los dos es más caro?",
+        "options": ["El gris", "El verde", "Cuestan lo mismo"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u33-n1",
+      "titleEs": "Più di y più che",
+      "bodyEs": "«Más… que» se dice più… di cuando se compara una cualidad de dos personas o cosas: Marta è più alta di Anna. Di se junta con el artículo: più comodo dell'autobus. Va che cuando se comparan dos cualidades de lo mismo, dos cantidades, dos verbos o algo con preposición: più pratico che bello, più caffè che tè. Con meno, «menos», es igual: meno caro di quello. Ojo con el comparativo de bene: es meglio, no «più bene».",
+      "examples": [
+        {
+          "it": "Il treno è più veloce dell'autobus.",
+          "es": "El tren es más rápido que el bus."
+        },
+        {
+          "it": "Questa borsa è meno cara di quella.",
+          "es": "Esta cartera es menos cara que esa."
+        },
+        {
+          "it": "Il quadro è più grande che bello.",
+          "es": "El cuadro es más grande que lindo."
+        }
+      ]
+    },
+    {
+      "id": "u33-n2",
+      "titleEs": "Migliore, peggiore, il più",
+      "bodyEs": "Migliore es «mejor» y peggiore, «peor», cuando describen un sustantivo, también con essere: la qualità è migliore. Con verbos como stare o parlare van meglio y peggio: sto meglio. También se dice più buono, sobre todo de la comida. «El más… de» es il più… di, y di se junta con el artículo: il più famoso della città. El artículo no se repite: il ristorante più famoso, il ristorante migliore. Maggiore y minore son «mayor» y «menor».",
+      "examples": [
+        {
+          "it": "È la scelta migliore.",
+          "es": "Es la mejor opción."
+        },
+        {
+          "it": "È il quartiere più bello della città.",
+          "es": "Es el barrio más lindo de la ciudad."
+        },
+        {
+          "it": "Il prezzo è il problema minore.",
+          "es": "El precio es el problema menor."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u33-l1",
+      "kind": "content",
+      "wordIds": [
+        "u33-w01",
+        "u33-w02",
+        "u33-w03",
+        "u33-w04",
+        "u33-w05",
+        "u33-w06",
+        "u33-w07",
+        "u33-w08",
+        "u33-w09",
+        "u33-w10"
+      ],
+      "phraseIds": ["u33-p01", "u33-p02", "u33-p03", "u33-p04", "u33-p05", "u33-p06"],
+      "noteIds": ["u33-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u33-l2",
+      "kind": "content",
+      "wordIds": [
+        "u33-w11",
+        "u33-w12",
+        "u33-w13",
+        "u33-w14",
+        "u33-w15",
+        "u33-w16",
+        "u33-w17",
+        "u33-w18",
+        "u33-w19",
+        "u33-w20"
+      ],
+      "phraseIds": ["u33-p07", "u33-p08", "u33-p09", "u33-p10", "u33-p11", "u33-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u33-l3",
+      "kind": "content",
+      "wordIds": [
+        "u33-w21",
+        "u33-w22",
+        "u33-w23",
+        "u33-w24",
+        "u33-w25",
+        "u33-w26",
+        "u33-w27",
+        "u33-w28",
+        "u33-w29",
+        "u33-w30"
+      ],
+      "phraseIds": ["u33-p13", "u33-p14", "u33-p15", "u33-p16", "u33-p17", "u33-p18"],
+      "noteIds": ["u33-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u33-l4",
+      "kind": "content",
+      "wordIds": [
+        "u33-w31",
+        "u33-w32",
+        "u33-w33",
+        "u33-w34",
+        "u33-w35",
+        "u33-w36",
+        "u33-w37",
+        "u33-w38",
+        "u33-w39",
+        "u33-w40"
+      ],
+      "phraseIds": ["u33-p19", "u33-p20", "u33-p21", "u33-p22", "u33-p23", "u33-p24", "u33-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u33-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u05-w33": ["comodissimo"],
+    "u06-w34": ["cara"],
+    "u07-w35": ["prezzi"]
+  }
+}

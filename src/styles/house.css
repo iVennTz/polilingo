@@ -1,0 +1,374 @@
+/* La Casa. Va aparte de base.css y usa sus mismos valores (DESIGN.md): pizarra y cal, y color solo para "toca aquí". */
+
+/* Las secciones en una sola fila, sean las que sean. Con la letra muy grande vuelven las dos columnas de base.css. */
+@container not (max-width: 17rem) {
+  #root .tab-bar {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-template-columns: none;
+  }
+}
+
+/* Justo antes de eso, cuatro columnas iguales partían «Aprender»: cada una toma el ancho de su nombre. */
+@container (17rem < width <= 19rem) {
+  #root .tab-bar {
+    grid-auto-columns: auto;
+  }
+}
+
+/* ---- La historia ---- */
+
+.story {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.story > div {
+  flex: 1 1 10rem;
+}
+
+.story-lead {
+  font-size: var(--size-unit);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* ---- El plano ---- */
+
+/* La letra del dibujo va en sus propias unidades: crece con él y nunca se sale de su lugar. */
+.plan {
+  display: block;
+  width: 100%;
+  max-width: 24rem;
+  margin-inline: auto;
+}
+
+/* Angosto o con letra grande, el plano va de lado a lado: sus nombres no bajan de 17 px. */
+@container (max-width: 21rem) {
+  .plan {
+    width: auto;
+    margin-inline: calc(-1 * var(--side));
+  }
+}
+
+.plan-room {
+  cursor: pointer;
+}
+
+.plan-room polygon {
+  fill: var(--color-surface);
+  stroke: var(--color-control);
+  stroke-width: var(--border);
+  vector-effect: non-scaling-stroke;
+}
+
+.plan text {
+  fill: var(--color-text);
+  font-weight: 700;
+}
+
+.plan-room-closed polygon {
+  fill: var(--color-recess);
+}
+
+.plan-room-closed text {
+  fill: var(--color-muted);
+  font-weight: 400;
+}
+
+.plan-room-ready polygon {
+  stroke: var(--color-primary);
+  stroke-width: calc(var(--border) * 2);
+}
+
+.plan-mark path {
+  fill: none;
+  stroke: var(--color-muted);
+  stroke-width: 1.9px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.plan-mark-box path {
+  stroke: var(--color-primary);
+}
+
+.plan .plan-mark-box text {
+  fill: var(--color-primary);
+}
+
+/* El anillo del foco no rodea bien un dibujo: se marca su borde. */
+.plan-room:focus-visible {
+  outline: none;
+}
+
+.plan-room:focus-visible polygon {
+  stroke: var(--color-text);
+  stroke-width: 3px;
+}
+
+/* ---- La casa en 3D ---- */
+
+.house-3d {
+  width: 100%;
+  max-width: 28rem;
+  aspect-ratio: 1;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--color-recess); /* el fondo de la escena: al llegar no parpadea */
+}
+
+.house-3d canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---- Los lugares ---- */
+
+.room {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space);
+  padding-block: var(--space-4);
+  border-top: var(--border) solid var(--color-line);
+}
+
+/* El nombre italiano va al lado y, si no cabe, baja sin sangría. */
+.room h3 {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-2);
+}
+
+.room-it {
+  color: var(--color-muted);
+  font-weight: 400;
+}
+
+.room-locked {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.things {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+/* Lo puesto mide lo mismo que su caja: al abrirla, lo de abajo no se corre. */
+.thing {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 3.5rem;
+  padding: var(--space-1) var(--space-3);
+  border: var(--border) solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  line-height: 1.3;
+}
+
+.thing-it {
+  font-weight: 700;
+}
+
+/* Una caja lista es un vano que se abre: borde y letra azul mar. */
+.button.open-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 3.5rem;
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+  font-weight: 700;
+  text-align: left;
+}
+
+.box-tag {
+  margin-left: auto;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-vano);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: 1rem;
+}
+
+/* ---- Decorar: los puntos de un lugar abierto, como una lista de ajustes ---- */
+
+.decor-head {
+  margin: var(--space-2) 0 0;
+  color: var(--color-muted);
+  font-size: var(--font-base);
+  font-weight: 700;
+}
+
+.decor-points {
+  padding: 0;
+  list-style: none;
+  border: var(--border) solid var(--color-control);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.decor-points li + li {
+  border-top: var(--border) solid var(--color-line);
+}
+
+.decor-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space);
+  width: 100%;
+  min-height: 3.5rem;
+  padding: var(--space-2) var(--space-4);
+  border: 0;
+  border-radius: var(--radius);
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.decor-row:active {
+  background: var(--color-recess);
+}
+
+/* Lo puesto va a la derecha; si no cabe, baja. */
+.decor-value {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.decor-empty {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.decor-row .icon {
+  color: var(--color-muted);
+}
+
+/* ---- La hoja de un punto: sube desde abajo ---- */
+
+dialog.sheet {
+  width: 100%;
+  max-width: 30rem;
+  max-height: 90dvh;
+  margin: auto auto 0;
+  padding: var(--space-4) var(--side);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+dialog.sheet[open] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space);
+}
+
+dialog.sheet h2 {
+  font-size: var(--size-unit);
+}
+
+/* El texto de la hoja es de lectura, no la pregunta de un diálogo. */
+dialog.sheet p {
+  font-size: var(--font-base);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.sheet > .button {
+  flex: none;
+}
+
+.sheet-body {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.sheet-body h2 {
+  margin: 0 0 var(--space-2);
+}
+
+/* Con la letra grande usa toda la pantalla: así bajo las frases se alcanza a ver el primer objeto. */
+@container (max-width: 17rem) {
+  dialog.sheet {
+    max-height: 100dvh;
+  }
+}
+
+.decor-items {
+  margin-top: var(--space);
+  padding: 0;
+  list-style: none;
+}
+
+.decor-items li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space);
+  padding-block: var(--space);
+  border-top: var(--border) solid var(--color-line);
+}
+
+.decor-name {
+  display: flex;
+  flex: 1 1 9rem;
+  flex-direction: column;
+}
+
+.decor-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.swatch {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: var(--border) solid var(--color-control);
+  border-radius: 50%;
+}
+
+.decor-items .button {
+  min-width: 7rem;
+}
+
+.decor-note {
+  color: var(--color-muted);
+}
+
+.decor-short {
+  flex-basis: 100%;
+}
+
+/* Va bajo la explicación, a la derecha, como los demás botones de la hoja. */
+.decor-play {
+  flex-basis: 100%;
+  text-align: right;
+}
+
+/* Vacía sigue en la página, para que el lector de pantalla anuncie lo que entra, pero no ocupa lugar. */
+.decor-short:empty {
+  position: absolute;
+}
+
+dialog.sheet .decor-short p {
+  font-weight: 700;
+}

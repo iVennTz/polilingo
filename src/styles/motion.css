@@ -1,0 +1,203 @@
+/* Las duraciones y las curvas de la app: nadie fija las suyas fuera de aquí. */
+:root {
+  --dur-fast: 120ms; /* apretar, pintar el estado de un control */
+  --dur-base: 220ms; /* la hoja de corrección que sube */
+  --dur-slow: 420ms; /* los vanos que se pintan */
+  --dur-wait: 300ms; /* la pausa antes de que algo aparezca */
+  --stagger: 40ms; /* entre un vano y el siguiente */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1); /* llega rápido y se asienta */
+  /* Un resorte que pasa apenas un 4 % de largo: para las piezas y las celebraciones, no para los controles. */
+  --ease-spring: linear(
+    0,
+    0.089,
+    0.28,
+    0.492,
+    0.681,
+    0.827,
+    0.928,
+    0.991,
+    1.024,
+    1.037,
+    1.038,
+    1.032,
+    1.024,
+    1.016,
+    1.009,
+    1.005,
+    1.001,
+    1,
+    0.999,
+    0.999,
+    1
+  );
+}
+
+/* Solo opacidad, `scale` y `translate` en vertical. Nada se repite, y lo que entra responde desde el primer cuadro. */
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 var(--from-y, 8px);
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    scale: 0.95;
+  }
+}
+
+/* Los vanos del resultado se pintan de izquierda a derecha. */
+@keyframes paint {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+/* ---- Apretar ---- */
+.button {
+  transition: scale var(--dur-fast) var(--ease-out);
+}
+
+.button:active {
+  scale: 0.97;
+}
+
+/* ---- Entradas: la pantalla, el ejercicio que sigue y la hoja de corrección ---- */
+.screen {
+  animation: rise var(--dur-base) var(--ease-out);
+}
+
+.turn {
+  --from-y: 16px;
+  animation: rise var(--dur-base) var(--ease-out);
+}
+
+.feedback {
+  --from-y: 24px;
+  animation: rise var(--dur-base) var(--ease-out);
+}
+
+/* Bien: Poli llega con un resorte corto. Con error, solo aparece: nunca una sacudida. */
+.feedback-body > .poli {
+  animation: pop var(--dur-base) var(--ease-spring);
+}
+
+.feedback-wrong .feedback-body > .poli {
+  animation: appear var(--dur-base) var(--ease-out);
+}
+
+/* ---- El avance y el diálogo ---- */
+.progress progress::-webkit-progress-value {
+  transition: inline-size var(--dur-base) var(--ease-out);
+}
+
+dialog[open] {
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    scale var(--dur-base) var(--ease-out);
+}
+
+@starting-style {
+  dialog[open] {
+    opacity: 0;
+    scale: 0.97;
+  }
+}
+
+/* ---- Fin de la lección: cuatro grupos, en orden. Las salidas están desde el principio. ---- */
+.result {
+  animation: none;
+}
+
+.result > .poli {
+  animation: pop var(--dur-slow) var(--ease-spring) backwards;
+}
+
+.headline,
+.gains,
+.today {
+  animation: rise var(--dur-slow) var(--ease-out) backwards;
+}
+
+.headline {
+  animation-delay: var(--stagger);
+}
+
+.gains {
+  animation-delay: calc(var(--stagger) * 2);
+}
+
+.today,
+.streak-line,
+.slots::before {
+  animation-delay: calc(var(--stagger) * 3);
+}
+
+.streak-line {
+  transform-origin: left;
+  animation-name: pop;
+  animation-duration: var(--dur-slow);
+  animation-timing-function: var(--ease-out);
+  animation-fill-mode: backwards;
+}
+
+.slots::before {
+  animation-name: paint;
+  animation-duration: var(--dur-slow);
+  animation-timing-function: var(--ease-out);
+  animation-fill-mode: backwards;
+}
+
+/* El aviso de carga espera: si la app abre rápido, no alcanza a verse. */
+.booting {
+  animation: appear var(--dur-base) var(--ease-out) var(--dur-wait) backwards;
+}
+
+/* Con movimiento reducido nada dura más de 120 ms y nada se escalona ni espera. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-base: var(--dur-fast);
+    --dur-slow: var(--dur-fast);
+    --dur-wait: 0ms;
+    --stagger: 0ms;
+  }
+}
+
+/* Con movimiento reducido todo lo anterior queda en un fundido corto. */
+@media (prefers-reduced-motion: reduce) {
+  .screen,
+  .turn,
+  .feedback,
+  .feedback-body > .poli,
+  .result > .poli,
+  .headline,
+  .gains,
+  .today,
+  .streak-line {
+    animation-name: appear;
+  }
+
+  .slots::before {
+    animation: none;
+  }
+
+  .button,
+  .progress progress::-webkit-progress-value {
+    transition: none;
+  }
+
+  .button:active {
+    scale: none;
+  }
+
+  dialog[open] {
+    transition-property: opacity;
+  }
+}

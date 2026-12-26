@@ -1,0 +1,1406 @@
+{
+  "id": "u22",
+  "stage": 5,
+  "order": 22,
+  "titleEs": "Invitar y quedar",
+  "titleIt": "Inviti",
+  "situationEs": "Invitas a alguien y acuerdan la hora.",
+  "words": [
+    {
+      "id": "u22-w01",
+      "it": "ti va di",
+      "es": "te gustaría, tienes ganas de",
+      "pos": "expr",
+      "noteId": "u22-n1"
+    },
+    {
+      "id": "u22-w02",
+      "it": "volentieri",
+      "es": "con gusto",
+      "pos": "adv",
+      "noteId": "u22-n1"
+    },
+    {
+      "id": "u22-w03",
+      "it": "purtroppo",
+      "es": "lamentablemente",
+      "pos": "adv",
+      "noteId": "u22-n1"
+    },
+    {
+      "id": "u22-w04",
+      "it": "invitare",
+      "es": "invitar",
+      "pos": "verb"
+    },
+    {
+      "id": "u22-w05",
+      "it": "invito",
+      "es": "invitación",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u22-w06",
+      "it": "accettare",
+      "es": "aceptar",
+      "pos": "verb"
+    },
+    {
+      "id": "u22-w07",
+      "it": "libero",
+      "es": "libre",
+      "pos": "adj",
+      "forms": ["libera"]
+    },
+    {
+      "id": "u22-w08",
+      "it": "impegnato",
+      "es": "ocupado (con compromisos)",
+      "pos": "adj",
+      "forms": ["impegnata"]
+    },
+    {
+      "id": "u22-w09",
+      "it": "d'accordo",
+      "es": "de acuerdo",
+      "pos": "expr",
+      "noteId": "u22-n1"
+    },
+    {
+      "id": "u22-w10",
+      "it": "idea",
+      "es": "idea",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u22-w11",
+      "it": "programma",
+      "es": "programa, plan",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["programmi"]
+    },
+    {
+      "id": "u22-w12",
+      "it": "impegno",
+      "es": "compromiso",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u22-w13",
+      "it": "fine settimana",
+      "es": "fin de semana",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u22-w14",
+      "it": "aperitivo",
+      "es": "aperitivo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u22-w15",
+      "it": "puntuale",
+      "es": "puntual",
+      "pos": "adj"
+    },
+    {
+      "id": "u22-w16",
+      "it": "confermare",
+      "es": "confirmar",
+      "pos": "verb"
+    },
+    {
+      "id": "u22-w17",
+      "it": "spostare",
+      "es": "cambiar de lugar o de hora",
+      "pos": "verb"
+    },
+    {
+      "id": "u22-w18",
+      "it": "rimandare",
+      "es": "postergar",
+      "pos": "verb"
+    },
+    {
+      "id": "u22-w19",
+      "it": "verso",
+      "es": "hacia, como a (una hora)",
+      "pos": "other"
+    },
+    {
+      "id": "u22-w20",
+      "it": "scusa",
+      "es": "disculpa",
+      "pos": "expr"
+    },
+    {
+      "id": "u22-w21",
+      "it": "da me",
+      "es": "en mi casa",
+      "pos": "expr",
+      "noteId": "u22-n2"
+    },
+    {
+      "id": "u22-w22",
+      "it": "da te",
+      "es": "en tu casa",
+      "pos": "expr",
+      "noteId": "u22-n2"
+    },
+    {
+      "id": "u22-w23",
+      "it": "dai miei",
+      "es": "donde mis papás",
+      "pos": "expr",
+      "noteId": "u22-n2"
+    },
+    {
+      "id": "u22-w24",
+      "it": "passare",
+      "es": "pasar",
+      "pos": "verb",
+      "forms": ["passo"]
+    },
+    {
+      "id": "u22-w25",
+      "it": "ospite",
+      "es": "invitado",
+      "pos": "noun"
+    },
+    {
+      "id": "u22-w26",
+      "it": "fiore",
+      "es": "flor",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u22-w27",
+      "it": "citofono",
+      "es": "citófono",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u22-w28",
+      "it": "accomodati",
+      "es": "pasa, toma asiento",
+      "pos": "expr"
+    },
+    {
+      "id": "u22-w29",
+      "it": "è pronto",
+      "es": "está listo",
+      "pos": "expr"
+    },
+    {
+      "id": "u22-w30",
+      "it": "a tavola!",
+      "es": "¡a la mesa!",
+      "pos": "expr"
+    },
+    {
+      "id": "u22-w31",
+      "it": "che ne dici?",
+      "es": "¿qué te parece?",
+      "pos": "expr"
+    },
+    {
+      "id": "u22-w32",
+      "it": "non vedo l'ora",
+      "es": "no veo la hora",
+      "pos": "expr"
+    },
+    {
+      "id": "u22-w33",
+      "it": "grazie mille",
+      "es": "muchas gracias",
+      "pos": "expr"
+    },
+    {
+      "id": "u22-w34",
+      "it": "magari",
+      "es": "ojalá, quizás",
+      "pos": "adv"
+    },
+    {
+      "id": "u22-w35",
+      "it": "dipende",
+      "es": "depende",
+      "pos": "expr"
+    },
+    {
+      "id": "u22-w36",
+      "it": "avvisare",
+      "es": "avisar",
+      "pos": "verb"
+    },
+    {
+      "id": "u22-w37",
+      "it": "ballare",
+      "es": "bailar",
+      "pos": "verb"
+    },
+    {
+      "id": "u22-w38",
+      "it": "cantare",
+      "es": "cantar",
+      "pos": "verb"
+    },
+    {
+      "id": "u22-w39",
+      "it": "apparecchiare",
+      "es": "poner la mesa",
+      "pos": "verb"
+    },
+    {
+      "id": "u22-w40",
+      "it": "pensiero",
+      "es": "pensamiento, detalle (regalito)",
+      "pos": "noun",
+      "gender": "m"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u22-p01",
+      "it": "Ti va di prendere un caffè?",
+      "es": "¿Te gustaría tomar un café?",
+      "acceptsIt": [
+        "Ti va di bere un caffè?",
+        "A te va di prendere un caffè?",
+        "Ti va un caffè?",
+        "Tu hai voglia di prendere un caffè?",
+        "Tu hai voglia di bere un caffè?",
+        "Hai voglia di prendere un caffè?",
+        "Hai voglia di bere un caffè?",
+        "Tu vuoi prendere un caffè?",
+        "Tu vuoi bere un caffè?",
+        "Vuoi prendere un caffè?",
+        "Vuoi bere un caffè?"
+      ],
+      "acceptsEs": [
+        "¿A ti te gustaría tomar un café?",
+        "¿A ti te gustaría tomarte un café?",
+        "¿Te gustaría tomarte un café?",
+        "¿Tú tienes ganas de tomar un café?",
+        "¿Tú tienes ganas de tomarte un café?",
+        "¿Tienes ganas de tomar un café?",
+        "¿Tienes ganas de tomarte un café?",
+        "¿Te apetece tomar un café?",
+        "¿Te animas a tomar un café?",
+        "¿Quieres tomar un café?",
+        "¿Te apetece un café?",
+        "¿Te tinca tomar un café?",
+        "¿Te tinca tomarte un café?",
+        "¿Te tinca un café?"
+      ],
+      "wordIds": ["u04-w02", "u04-w24", "u09-w01", "u22-w01"],
+      "register": "tu",
+      "noteId": "u22-n1",
+      "traps": [
+        {
+          "it": "Ti va prendere un caffè?",
+          "noteEs": "Ante un infinitivo, ti va lleva di: ti va di prendere."
+        }
+      ]
+    },
+    {
+      "id": "u22-p02",
+      "it": "Volentieri, a che ora?",
+      "es": "Con gusto, ¿a qué hora?",
+      "acceptsIt": ["Con piacere, a che ora?"],
+      "acceptsEs": [
+        "Con mucho gusto, ¿a qué hora?",
+        "Encantada, ¿a qué hora?",
+        "Encantado, ¿a qué hora?",
+        "Feliz, ¿a qué hora?"
+      ],
+      "wordIds": ["u03-w18", "u22-w02"],
+      "register": "neutral",
+      "noteId": "u22-n1"
+    },
+    {
+      "id": "u22-p03",
+      "it": "Purtroppo oggi non posso.",
+      "es": "Lamentablemente hoy no puedo.",
+      "acceptsIt": [
+        "Io purtroppo oggi non posso.",
+        "Purtroppo io non posso oggi.",
+        "Purtroppo non posso oggi.",
+        "Purtroppo oggi io non posso.",
+        "Io oggi purtroppo non posso.",
+        "Oggi purtroppo non posso.",
+        "Io oggi non posso, purtroppo.",
+        "Oggi non posso, purtroppo."
+      ],
+      "acceptsEs": [
+        "Yo lamentablemente hoy no puedo.",
+        "Yo desgraciadamente hoy no puedo.",
+        "Yo por desgracia hoy no puedo.",
+        "Desgraciadamente hoy no puedo.",
+        "Por desgracia hoy no puedo.",
+        "Lamentablemente yo no puedo hoy.",
+        "Lamentablemente no puedo hoy.",
+        "Desgraciadamente yo no puedo hoy.",
+        "Desgraciadamente no puedo hoy.",
+        "Lamentablemente hoy yo no puedo.",
+        "Yo hoy lamentablemente no puedo.",
+        "Hoy lamentablemente no puedo.",
+        "Yo hoy no puedo, lamentablemente.",
+        "Hoy no puedo, lamentablemente."
+      ],
+      "wordIds": ["u01-w36", "u03-w20", "u14-w01", "u22-w03"],
+      "register": "neutral",
+      "noteId": "u22-n1",
+      "traps": [
+        {
+          "it": "Purtroppo oggi no posso.",
+          "noteEs": "Antes de un verbo, «no» se dice non: non posso."
+        }
+      ]
+    },
+    {
+      "id": "u22-p04",
+      "it": "Vorrei invitare Marta a cena.",
+      "es": "Quisiera invitar a Marta a cenar.",
+      "acceptsIt": [
+        "Io vorrei invitare Marta a cena.",
+        "Io vorrei invitare a cena Marta.",
+        "Vorrei invitare a cena Marta."
+      ],
+      "acceptsEs": [
+        "Yo quisiera invitar a Marta a cenar.",
+        "Yo quisiera invitar a Marta a comer.",
+        "Yo quisiera invitar a Marta a la cena.",
+        "Yo querría invitar a Marta a cenar.",
+        "Yo querría invitar a Marta a comer.",
+        "Yo querría invitar a Marta a la cena.",
+        "Quisiera invitar a Marta a comer.",
+        "Quisiera invitar a Marta a la cena.",
+        "Querría invitar a Marta a cenar.",
+        "Querría invitar a Marta a comer.",
+        "Querría invitar a Marta a la cena.",
+        "A mí me gustaría invitar a Marta a cenar.",
+        "A mí me gustaría invitar a Marta a comer.",
+        "Me gustaría invitar a Marta a cenar.",
+        "Me gustaría invitar a Marta a comer."
+      ],
+      "wordIds": ["u06-w01", "u11-w16", "u22-w04"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vorrei invitare a Marta a cena.",
+          "noteEs": "En italiano, a quien invitas va sin a: invitare Marta."
+        }
+      ]
+    },
+    {
+      "id": "u22-p05",
+      "it": "Grazie per l'invito, che bella idea!",
+      "es": "Gracias por la invitación, ¡qué buena idea!",
+      "acceptsIt": [
+        "Grazie per l'invito, che buona idea!",
+        "Grazie per l'invito, che bell'idea!",
+        "Grazie dell'invito, che bella idea!",
+        "Grazie dell'invito, che buona idea!",
+        "Grazie dell'invito, che bell'idea!",
+        "Grazie del tuo invito, che bella idea!",
+        "Grazie per il tuo invito, che bella idea!"
+      ],
+      "acceptsEs": [
+        "Gracias por la invitación, ¡qué linda idea!",
+        "Gracias por la invitación, ¡qué bonita idea!",
+        "Muchas gracias por la invitación, ¡qué buena idea!",
+        "Muchas gracias por la invitación, ¡qué linda idea!",
+        "Muchas gracias por la invitación, ¡qué bonita idea!",
+        "Gracias por invitarme, ¡qué gran idea!",
+        "Gracias por la invitación, ¡qué gran idea!",
+        "Gracias por invitarme, ¡qué buena idea!",
+        "Gracias por tu invitación, ¡qué buena idea!"
+      ],
+      "wordIds": ["u01-w06", "u02-w07", "u22-w05", "u22-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Grazie per il invito, che bella idea!",
+          "noteEs": "En singular, ante vocal, il pasa a l': l'invito."
+        }
+      ]
+    },
+    {
+      "id": "u22-p06",
+      "it": "Sabato sono libera, domenica sono impegnata.",
+      "es": "El sábado estoy libre, el domingo estoy ocupada.",
+      "acceptsIt": [
+        "Io sabato sono libera, domenica sono impegnata.",
+        "Io sabato sono libera, ma domenica sono impegnata.",
+        "Io sabato sono libera, domenica invece sono impegnata.",
+        "Sabato sono libera, ma domenica sono impegnata.",
+        "Sabato sono libera, domenica invece sono impegnata.",
+        "Io sono libera sabato, domenica sono impegnata.",
+        "Io sono libera sabato, ma domenica sono impegnata.",
+        "Sono libera sabato, domenica sono impegnata.",
+        "Sono libera sabato, ma domenica sono impegnata.",
+        "Sabato io sono libera e domenica sono impegnata.",
+        "Sabato sono libera e domenica sono impegnata."
+      ],
+      "acceptsEs": [
+        "Yo el sábado estoy libre, el domingo estoy ocupada.",
+        "Yo el sábado estoy libre, pero el domingo estoy ocupada.",
+        "El sábado estoy libre, pero el domingo estoy ocupada.",
+        "Yo estoy libre el sábado, el domingo estoy ocupada.",
+        "Yo estoy libre el sábado, pero el domingo estoy ocupada.",
+        "Estoy libre el sábado, el domingo estoy ocupada.",
+        "Estoy libre el sábado, pero el domingo estoy ocupada.",
+        "Yo el sábado estoy libre, el domingo tengo un compromiso.",
+        "Yo el sábado estoy libre, el domingo tengo compromisos.",
+        "Yo el sábado estoy libre, pero el domingo tengo un compromiso.",
+        "Yo el sábado estoy libre, pero el domingo tengo compromisos.",
+        "El sábado estoy libre, el domingo tengo un compromiso.",
+        "El sábado estoy libre, el domingo tengo compromisos.",
+        "El sábado estoy libre, pero el domingo tengo un compromiso.",
+        "El sábado estoy libre, pero el domingo tengo compromisos.",
+        "El sábado yo estoy libre y el domingo estoy ocupada.",
+        "El sábado estoy libre y el domingo estoy ocupada."
+      ],
+      "wordIds": ["u01-w27", "u03-w36", "u03-w37", "u22-w07", "u22-w08"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Sabato sono libre, domenica sono impegnata.",
+          "noteEs": "«Libre» se dice libera, si quien habla es mujer."
+        }
+      ]
+    },
+    {
+      "id": "u22-p07",
+      "it": "Che programmi hai per il fine settimana?",
+      "es": "¿Qué planes tienes para el fin de semana?",
+      "acceptsIt": [
+        "Che programmi hai per il weekend?",
+        "Che programmi hai tu per il fine settimana?",
+        "Che programmi hai tu per il weekend?",
+        "Quali programmi hai per il fine settimana?",
+        "Quali programmi hai per il weekend?",
+        "Quali programmi hai tu per il fine settimana?",
+        "Quali programmi hai tu per il weekend?",
+        "Tu che programmi hai per il fine settimana?",
+        "Tu che programmi hai per il weekend?",
+        "Che programma hai per il fine settimana?",
+        "Che piani hai per il fine settimana?",
+        "Per il fine settimana che programmi hai?",
+        "Che programmi hai per la fine settimana?"
+      ],
+      "acceptsEs": [
+        "¿Qué planes tienes tú para el fin de semana?",
+        "¿Qué programas tienes para el fin de semana?",
+        "¿Qué programas tienes tú para el fin de semana?",
+        "¿Qué plan tienes para el fin de semana?",
+        "¿Qué plan tienes tú para el fin de semana?",
+        "¿Qué programa tienes para el fin de semana?",
+        "¿Qué programa tienes tú para el fin de semana?",
+        "¿Tú qué planes tienes para el fin de semana?",
+        "¿Para el fin de semana qué planes tienes?"
+      ],
+      "wordIds": ["u02-w22", "u03-w24", "u22-w11", "u22-w13"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Che programmi hai por il fine settimana?",
+          "noteEs": "«Para» se dice per, no por: per il fine settimana."
+        }
+      ]
+    },
+    {
+      "id": "u22-p08",
+      "it": "Prendiamo un aperitivo verso le sette?",
+      "es": "¿Tomamos un aperitivo como a las siete?",
+      "acceptsIt": [
+        "Prendiamo un aperitivo verso le 7?",
+        "Prendiamo l'aperitivo verso le sette?",
+        "Prendiamo l'aperitivo verso le 7?",
+        "Beviamo un aperitivo verso le sette?",
+        "Beviamo un aperitivo verso le 7?",
+        "Beviamo l'aperitivo verso le sette?",
+        "Beviamo l'aperitivo verso le 7?",
+        "Verso le sette prendiamo un aperitivo?",
+        "Verso le sette prendiamo l'aperitivo?",
+        "Verso le 7 prendiamo un aperitivo?",
+        "Verso le 7 prendiamo l'aperitivo?",
+        "Facciamo un aperitivo verso le sette?",
+        "Facciamo un aperitivo verso le 7?"
+      ],
+      "acceptsEs": [
+        "¿Tomamos un aperitivo como a las 7?",
+        "¿Tomamos un aperitivo a eso de las siete?",
+        "¿Tomamos un aperitivo a eso de las 7?",
+        "¿Tomamos un aperitivo hacia las siete?",
+        "¿Tomamos un aperitivo hacia las 7?",
+        "¿Tomamos un aperitivo cerca de las siete?",
+        "¿Tomamos un aperitivo cerca de las 7?",
+        "¿Nos tomamos un aperitivo como a las siete?",
+        "¿Nos tomamos un aperitivo como a las 7?",
+        "¿Nos tomamos un aperitivo a eso de las siete?",
+        "¿Nos tomamos un aperitivo a eso de las 7?",
+        "¿Nos tomamos un aperitivo hacia las siete?",
+        "¿Nos tomamos un aperitivo hacia las 7?",
+        "¿Nos tomamos un aperitivo cerca de las siete?",
+        "¿Nos tomamos un aperitivo cerca de las 7?",
+        "¿Como a las siete tomamos un aperitivo?",
+        "¿Como a las 7 tomamos un aperitivo?",
+        "¿A eso de las siete tomamos un aperitivo?",
+        "¿A eso de las 7 tomamos un aperitivo?"
+      ],
+      "wordIds": ["u03-w08", "u04-w24", "u22-w14", "u22-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Prendiamo un aperitivo verso la sette?",
+          "noteEs": "Con sette, el artículo va en plural: le sette."
+        }
+      ]
+    },
+    {
+      "id": "u22-p09",
+      "it": "Scusa, ho un altro impegno.",
+      "es": "Disculpa, tengo otro compromiso.",
+      "acceptsIt": [
+        "Scusa, io ho un altro impegno.",
+        "Scusa, io ho già un altro impegno.",
+        "Scusa, ho già un altro impegno.",
+        "Scusami, io ho un altro impegno.",
+        "Scusami, io ho già un altro impegno.",
+        "Scusami, ho un altro impegno.",
+        "Scusami, ho già un altro impegno."
+      ],
+      "acceptsEs": [
+        "Disculpa, yo tengo otro compromiso.",
+        "Perdona, yo tengo otro compromiso.",
+        "Perdona, tengo otro compromiso.",
+        "Perdón, yo tengo otro compromiso.",
+        "Perdón, tengo otro compromiso.",
+        "Discúlpame, yo tengo otro compromiso.",
+        "Discúlpame, tengo otro compromiso.",
+        "Perdóname, yo tengo otro compromiso.",
+        "Perdóname, tengo otro compromiso.",
+        "Disculpa, yo ya tengo otro compromiso.",
+        "Disculpa, ya tengo otro compromiso.",
+        "Perdona, yo ya tengo otro compromiso.",
+        "Perdona, ya tengo otro compromiso."
+      ],
+      "wordIds": ["u02-w21", "u04-w37", "u22-w12", "u22-w20"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Scusa, ho uno altro impegno.",
+          "noteEs": "Ante vocal, el masculino de «un, una» es un, no uno: un altro impegno."
+        }
+      ]
+    },
+    {
+      "id": "u22-p10",
+      "it": "Possiamo spostare la cena a giovedì?",
+      "es": "¿Podemos cambiar la cena para el jueves?",
+      "acceptsIt": [
+        "Possiamo spostare a giovedì la cena?",
+        "La cena possiamo spostarla a giovedì?",
+        "Spostiamo la cena a giovedì?",
+        "Noi possiamo spostare la cena a giovedì?"
+      ],
+      "acceptsEs": [
+        "¿Podemos cambiar la cena al jueves?",
+        "¿Podemos cambiar la comida para el jueves?",
+        "¿Podemos cambiar la comida al jueves?",
+        "¿Podemos mover la cena para el jueves?",
+        "¿Podemos mover la cena al jueves?",
+        "¿Podemos mover la comida para el jueves?",
+        "¿Podemos mover la comida al jueves?",
+        "¿Podemos correr la cena para el jueves?",
+        "¿Podemos correr la cena al jueves?",
+        "¿Podemos correr la comida para el jueves?",
+        "¿Podemos correr la comida al jueves?",
+        "¿Podemos pasar la cena para el jueves?",
+        "¿Podemos pasar la cena al jueves?",
+        "¿Podemos pasar la comida para el jueves?",
+        "¿Podemos pasar la comida al jueves?",
+        "¿Podemos dejar la cena para el jueves?",
+        "¿Podemos dejar la cena al jueves?",
+        "¿Podemos dejar la comida para el jueves?",
+        "¿Podemos dejar la comida al jueves?",
+        "¿Cambiamos la cena para el jueves?",
+        "¿Movemos la cena para el jueves?",
+        "¿Pasamos la cena para el jueves?",
+        "¿Dejamos la cena para el jueves?",
+        "¿Nosotros podemos cambiar la cena para el jueves?",
+        "¿Nosotras podemos cambiar la cena para el jueves?"
+      ],
+      "wordIds": ["u03-w34", "u11-w16", "u14-w01", "u22-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Potiamo spostare la cena a giovedì?",
+          "noteEs": "Con noi, potere es irregular: possiamo."
+        }
+      ]
+    },
+    {
+      "id": "u22-p11",
+      "it": "Devo rimandare l'appuntamento.",
+      "es": "Tengo que postergar la cita.",
+      "acceptsIt": [
+        "Io devo rimandare l'appuntamento.",
+        "Io devo rinviare l'appuntamento.",
+        "Io devo posticipare l'appuntamento.",
+        "Devo rinviare l'appuntamento.",
+        "Devo posticipare l'appuntamento."
+      ],
+      "acceptsEs": [
+        "Yo tengo que postergar la cita.",
+        "Yo tengo que postergar la hora.",
+        "Yo tengo que aplazar la cita.",
+        "Yo tengo que aplazar la hora.",
+        "Yo tengo que posponer la cita.",
+        "Yo tengo que posponer la hora.",
+        "Yo debo postergar la cita.",
+        "Yo debo postergar la hora.",
+        "Yo debo aplazar la cita.",
+        "Yo debo aplazar la hora.",
+        "Yo debo posponer la cita.",
+        "Yo debo posponer la hora.",
+        "Tengo que postergar la hora.",
+        "Tengo que aplazar la cita.",
+        "Tengo que aplazar la hora.",
+        "Tengo que posponer la cita.",
+        "Tengo que posponer la hora.",
+        "Debo postergar la cita.",
+        "Debo postergar la hora.",
+        "Debo aplazar la cita.",
+        "Debo aplazar la hora.",
+        "Debo posponer la cita.",
+        "Debo posponer la hora.",
+        "Yo tengo que dejar la cita para otro día.",
+        "Yo debo dejar la cita para otro día.",
+        "Tengo que dejar la cita para otro día.",
+        "Debo dejar la cita para otro día."
+      ],
+      "wordIds": ["u14-w03", "u19-w14", "u22-w18"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo di rimandare l'appuntamento.",
+          "noteEs": "Dovere va directo con el infinitivo, sin di: devo rimandare."
+        }
+      ]
+    },
+    {
+      "id": "u22-p12",
+      "it": "Marco non è mai puntuale.",
+      "es": "Marco nunca es puntual.",
+      "acceptsIt": ["Marco non arriva mai puntuale.", "Marco non arriva mai in orario."],
+      "acceptsEs": [
+        "Marco no es nunca puntual.",
+        "Marco nunca llega puntual.",
+        "Marco nunca llega a la hora.",
+        "Marco no llega nunca a la hora.",
+        "Marco jamás es puntual."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u11-w23", "u22-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Marco no è mai puntuale.",
+          "noteEs": "Antes de un verbo, «no» se dice non: non è mai."
+        }
+      ]
+    },
+    {
+      "id": "u22-p13",
+      "it": "Vieni a casa mia o andiamo da te?",
+      "es": "¿Vienes a mi casa o vamos a la tuya?",
+      "acceptsIt": [
+        "Tu vieni a casa mia o andiamo da te?",
+        "Tu vieni a casa mia o andiamo a casa tua?",
+        "Vieni a casa mia o andiamo a casa tua?",
+        "Tu vieni da me o andiamo da te?",
+        "Tu vieni da me o andiamo a casa tua?",
+        "Vieni da me o andiamo da te?",
+        "Vieni da me o andiamo a casa tua?",
+        "Vieni tu da me o andiamo da te?",
+        "Vieni tu a casa mia o andiamo da te?"
+      ],
+      "acceptsEs": [
+        "¿Tú vienes a mi casa o vamos a la tuya?",
+        "¿Tú vienes a mi casa o vamos a tu casa?",
+        "¿Vienes a mi casa o vamos a tu casa?",
+        "¿Vienes tú a mi casa o vamos a la tuya?",
+        "¿Vienes donde mí o vamos a la tuya?",
+        "¿Vienes donde mí o vamos donde ti?",
+        "¿Vienes donde mí o vamos a tu casa?",
+        "¿Vienes para mi casa o vamos a la tuya?",
+        "¿Vienes para mi casa o vamos donde ti?",
+        "¿Vienes para mi casa o vamos a tu casa?"
+      ],
+      "wordIds": ["u02-w03", "u05-w01", "u09-w01", "u09-w02", "u22-w22"],
+      "register": "tu",
+      "noteId": "u22-n2",
+      "traps": [
+        {
+          "it": "Vieni a mia casa o andiamo da te?",
+          "noteEs": "Para decir «a mi casa», el posesivo va después y sin artículo: a casa mia."
+        }
+      ]
+    },
+    {
+      "id": "u22-p14",
+      "it": "Stasera la cena è da me.",
+      "es": "Esta noche la cena es en mi casa.",
+      "acceptsIt": [
+        "Stasera la cena è a casa mia.",
+        "Questa sera la cena è da me.",
+        "Questa sera la cena è a casa mia.",
+        "La cena stasera è da me.",
+        "La cena di stasera è da me.",
+        "La cena è da me stasera.",
+        "La cena è da me questa sera."
+      ],
+      "acceptsEs": [
+        "Esta noche la comida es en mi casa.",
+        "Hoy en la noche la cena es en mi casa.",
+        "Hoy en la noche la comida es en mi casa.",
+        "La cena es en mi casa esta noche.",
+        "La cena es en mi casa hoy en la noche.",
+        "La comida es en mi casa esta noche.",
+        "La comida es en mi casa hoy en la noche.",
+        "La cena de esta noche es en mi casa.",
+        "La cena esta noche es en mi casa."
+      ],
+      "wordIds": ["u01-w29", "u11-w16", "u14-w10", "u22-w21"],
+      "register": "neutral",
+      "noteId": "u22-n2",
+      "traps": [
+        {
+          "it": "Stasera la cena è da mi.",
+          "noteEs": "Después de una preposición, «mí» se dice me: da me."
+        }
+      ]
+    },
+    {
+      "id": "u22-p15",
+      "it": "Domenica passo dai miei.",
+      "es": "El domingo paso donde mis papás.",
+      "acceptsIt": [
+        "Io domenica passo dai miei.",
+        "Io domenica passo dai miei genitori.",
+        "Io domenica passo a casa dei miei.",
+        "Domenica passo dai miei genitori.",
+        "Domenica passo a casa dei miei.",
+        "Domenica io passo dai miei.",
+        "Io passo dai miei domenica.",
+        "Passo dai miei domenica."
+      ],
+      "acceptsEs": [
+        "Yo el domingo paso donde mis papás.",
+        "Yo el domingo paso donde mis padres.",
+        "Yo el domingo paso a ver a mis papás.",
+        "Yo el domingo paso a ver a mis padres.",
+        "Yo el domingo paso por la casa de mis papás.",
+        "Yo el domingo paso por la casa de mis padres.",
+        "Yo el domingo paso a la casa de mis papás.",
+        "Yo el domingo paso a la casa de mis padres.",
+        "El domingo paso donde mis padres.",
+        "El domingo paso a ver a mis papás.",
+        "El domingo paso a ver a mis padres.",
+        "El domingo paso por la casa de mis papás.",
+        "El domingo paso por la casa de mis padres.",
+        "El domingo paso a la casa de mis papás.",
+        "El domingo paso a la casa de mis padres.",
+        "El domingo yo paso donde mis papás.",
+        "El domingo yo paso donde mis padres.",
+        "Yo paso donde mis papás el domingo.",
+        "Yo paso donde mis padres el domingo.",
+        "Yo paso a ver a mis papás el domingo.",
+        "Yo paso a ver a mis padres el domingo.",
+        "Paso donde mis papás el domingo.",
+        "Paso donde mis padres el domingo.",
+        "Paso a ver a mis papás el domingo.",
+        "Paso a ver a mis padres el domingo."
+      ],
+      "wordIds": ["u02-w01", "u03-w37", "u22-w23", "u22-w24"],
+      "register": "neutral",
+      "noteId": "u22-n2",
+      "traps": [
+        {
+          "it": "Domenica passo da miei.",
+          "noteEs": "Aquí hace falta el artículo, y da + i se junta: dai miei."
+        }
+      ]
+    },
+    {
+      "id": "u22-p16",
+      "it": "Suona il citofono, è un ospite.",
+      "es": "Suena el citófono, es un invitado.",
+      "acceptsIt": [
+        "Suona il citofono, c'è un ospite.",
+        "Il citofono suona, è un ospite.",
+        "Il citofono suona, c'è un ospite.",
+        "Suonano al citofono, è un ospite.",
+        "Suonano al citofono, c'è un ospite."
+      ],
+      "acceptsEs": [
+        "Suena el citófono, es una visita.",
+        "Suena el citófono, es una invitada.",
+        "Suena el citófono, hay un invitado.",
+        "Suena el citófono, hay una visita.",
+        "Suena el citófono, hay una invitada.",
+        "El citófono suena, es un invitado.",
+        "El citófono suena, es una visita.",
+        "El citófono suena, es una invitada.",
+        "El citófono suena, hay un invitado.",
+        "El citófono suena, hay una visita.",
+        "El citófono suena, hay una invitada.",
+        "Está sonando el citófono, es un invitado.",
+        "Está sonando el citófono, es una visita."
+      ],
+      "wordIds": ["u01-w29", "u15-w36", "u22-w25", "u22-w27"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Suona il citofono, è uno ospite.",
+          "noteEs": "Ante vocal, el masculino de «un, una» es un, no uno: un ospite."
+        }
+      ]
+    },
+    {
+      "id": "u22-p17",
+      "it": "Accomodati, il caffè è pronto!",
+      "es": "Pasa, ¡el café está listo!",
+      "acceptsIt": [
+        "Accomodati, è pronto il caffè!",
+        "Vieni, il caffè è pronto!",
+        "Vieni, è pronto il caffè!",
+        "Entra, il caffè è pronto!",
+        "Entra, è pronto il caffè!"
+      ],
+      "acceptsEs": [
+        "Pasa, ¡ya está el café listo!",
+        "Adelante, ¡el café está listo!",
+        "Adelante, ¡ya está el café listo!",
+        "Toma asiento, ¡el café está listo!",
+        "Toma asiento, ¡ya está el café listo!",
+        "Siéntate, ¡el café está listo!",
+        "Siéntate, ¡ya está el café listo!",
+        "Ponte cómoda, ¡el café está listo!",
+        "Ponte cómoda, ¡ya está el café listo!",
+        "Ponte cómodo, ¡el café está listo!",
+        "Ponte cómodo, ¡ya está el café listo!",
+        "Pasa, ¡está listo el café!",
+        "Adelante, ¡está listo el café!",
+        "Siéntate, ¡está listo el café!",
+        "Pasa, ¡el café ya está listo!",
+        "Pasa, ¡el café ya está!"
+      ],
+      "wordIds": ["u01-w29", "u04-w02", "u15-w09", "u22-w28", "u22-w29"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Accomodati, la caffè è pronto!",
+          "noteEs": "Caffè es masculino: il caffè."
+        }
+      ]
+    },
+    {
+      "id": "u22-p18",
+      "it": "A tavola, è pronto!",
+      "es": "¡A la mesa, está listo!",
+      "acceptsIt": ["Tutti a tavola, è pronto!", "È pronto, a tavola!", "A tavola, è pronto da mangiare!"],
+      "acceptsEs": [
+        "¡A la mesa, está lista la comida!",
+        "¡A la mesa, está servido!",
+        "¡A la mesa, ya está listo!",
+        "¡A la mesa, ya está lista la comida!",
+        "¡A la mesa, ya está servido!",
+        "¡Todos a la mesa, está listo!",
+        "¡Todos a la mesa, está lista la comida!",
+        "¡Todos a la mesa, está servido!",
+        "¡Todos a la mesa, ya está listo!",
+        "¡Todos a la mesa, ya está lista la comida!",
+        "¡Todos a la mesa, ya está servido!",
+        "¡Está listo, a la mesa!",
+        "¡Está servido, a la mesa!",
+        "¡A comer, está listo!"
+      ],
+      "wordIds": ["u01-w29", "u15-w09", "u22-w29", "u22-w30"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Alla tavola, è pronto!",
+          "noteEs": "Para llamar a comer se dice a tavola, sin artículo."
+        }
+      ]
+    },
+    {
+      "id": "u22-p19",
+      "it": "Un aperitivo insieme, che ne dici?",
+      "es": "Un aperitivo juntas, ¿qué te parece?",
+      "acceptsIt": [
+        "Un aperitivo insieme, tu che ne dici?",
+        "Un aperitivo insieme, che ne pensi?",
+        "Un aperitivo insieme, che te ne pare?",
+        "Che ne dici di un aperitivo insieme?"
+      ],
+      "acceptsEs": [
+        "Un aperitivo juntas, ¿qué dices?",
+        "Un aperitivo juntas, ¿qué me dices?",
+        "Un aperitivo juntas, ¿qué opinas?",
+        "Un aperitivo juntas, ¿tú qué dices?",
+        "Un aperitivo juntos, ¿qué te parece?",
+        "Un aperitivo juntos, ¿qué dices?",
+        "Un aperitivo juntos, ¿qué me dices?",
+        "Un aperitivo juntos, ¿qué opinas?",
+        "Un aperitivo juntos, ¿tú qué dices?",
+        "¿Qué te parece un aperitivo juntas?",
+        "¿Qué te parece un aperitivo juntos?"
+      ],
+      "wordIds": ["u02-w34", "u22-w14", "u22-w31"],
+      "register": "tu"
+    },
+    {
+      "id": "u22-p20",
+      "it": "Magari domani, dipende dal lavoro.",
+      "es": "Quizás mañana, depende del trabajo.",
+      "acceptsIt": [
+        "Magari domani, dipende dal mio lavoro.",
+        "Forse domani, dipende dal lavoro.",
+        "Forse domani, dipende dal mio lavoro.",
+        "Domani, magari, dipende dal lavoro."
+      ],
+      "acceptsEs": [
+        "Quizás mañana, depende de mi trabajo.",
+        "Quizá mañana, depende del trabajo.",
+        "Quizá mañana, depende de mi trabajo.",
+        "Tal vez mañana, depende del trabajo.",
+        "Tal vez mañana, depende de mi trabajo.",
+        "A lo mejor mañana, depende del trabajo.",
+        "A lo mejor mañana, depende de mi trabajo.",
+        "Quizás mañana, depende de la pega.",
+        "Quizá mañana, depende de la pega.",
+        "Tal vez mañana, depende de la pega.",
+        "A lo mejor mañana, depende de la pega."
+      ],
+      "wordIds": ["u03-w29", "u11-w35", "u22-w34", "u22-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Magari domani, dipende del lavoro.",
+          "noteEs": "Dipendere va con da: dipende dal lavoro."
+        }
+      ]
+    },
+    {
+      "id": "u22-p21",
+      "it": "Non vedo l'ora di ballare!",
+      "es": "¡No veo la hora de bailar!",
+      "acceptsIt": [
+        "Io non vedo l'ora di ballare!",
+        "Io non vedo l'ora di andare a ballare!",
+        "Non vedo l'ora di andare a ballare!"
+      ],
+      "acceptsEs": [
+        "¡Yo no veo la hora de bailar!",
+        "¡Yo no veo la hora de ir a bailar!",
+        "¡No veo la hora de ir a bailar!",
+        "¡Yo tengo muchas ganas de bailar!",
+        "¡Yo tengo tantas ganas de bailar!",
+        "¡Tengo muchas ganas de bailar!",
+        "¡Tengo tantas ganas de bailar!",
+        "¡Yo me muero de ganas de bailar!",
+        "¡Me muero de ganas de bailar!",
+        "¡Yo no hallo la hora de bailar!",
+        "¡No hallo la hora de bailar!"
+      ],
+      "wordIds": ["u01-w36", "u22-w32", "u22-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Non vedo la ora di ballare!",
+          "noteEs": "En singular, ante vocal, la pasa a l': l'ora."
+        }
+      ]
+    },
+    {
+      "id": "u22-p22",
+      "it": "Grazie mille, è un pensiero gentile!",
+      "es": "Muchas gracias, ¡es un lindo detalle!",
+      "acceptsIt": [
+        "Grazie mille, è un gentile pensiero!",
+        "Grazie mille, è un pensiero molto gentile!",
+        "Grazie mille, è un bel pensiero!",
+        "Mille grazie, è un pensiero gentile!",
+        "Mille grazie, è un gentile pensiero!",
+        "Mille grazie, è un pensiero molto gentile!",
+        "Mille grazie, è un bel pensiero!",
+        "Molte grazie, è un pensiero gentile!",
+        "Molte grazie, è un gentile pensiero!",
+        "Molte grazie, è un pensiero molto gentile!",
+        "Molte grazie, è un bel pensiero!",
+        "Tante grazie, è un pensiero gentile!",
+        "Tante grazie, è un gentile pensiero!",
+        "Tante grazie, è un pensiero molto gentile!",
+        "Tante grazie, è un bel pensiero!"
+      ],
+      "acceptsEs": [
+        "Muchas gracias, ¡es un bonito detalle!",
+        "Mil gracias, ¡es un lindo detalle!",
+        "Mil gracias, ¡es un bonito detalle!",
+        "Muchas gracias, ¡es un detalle muy lindo!",
+        "Muchas gracias, ¡es un detalle muy bonito!",
+        "Muchas gracias, ¡es un detalle muy amable!",
+        "Muchas gracias, ¡es un detalle lindo!",
+        "Muchas gracias, ¡es un detalle bonito!",
+        "Muchas gracias, ¡es un detalle amable!",
+        "Mil gracias, ¡es un detalle muy lindo!",
+        "Mil gracias, ¡es un detalle muy bonito!",
+        "Mil gracias, ¡es un detalle muy amable!",
+        "Mil gracias, ¡es un detalle lindo!",
+        "Mil gracias, ¡es un detalle bonito!",
+        "Mil gracias, ¡es un detalle amable!",
+        "Muchas gracias, ¡qué lindo detalle!",
+        "Muchas gracias, ¡qué bonito detalle!",
+        "Mil gracias, ¡qué lindo detalle!",
+        "Mil gracias, ¡qué bonito detalle!",
+        "Muchas gracias, ¡es un gesto muy lindo!",
+        "Muchas gracias, ¡es un gesto muy amable!",
+        "Mil gracias, ¡es un gesto muy lindo!",
+        "Mil gracias, ¡es un gesto muy amable!"
+      ],
+      "wordIds": ["u01-w06", "u01-w29", "u01-w30", "u18-w40", "u22-w33", "u22-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Grazie mile, è un pensiero gentile!",
+          "noteEs": "Mille lleva dos l."
+        }
+      ]
+    },
+    {
+      "id": "u22-p23",
+      "it": "Puoi avvisare Marta?",
+      "es": "¿Puedes avisarle a Marta?",
+      "acceptsIt": [
+        "Tu puoi avvisare Marta?",
+        "Puoi avvisare tu Marta?",
+        "Marta puoi avvisarla tu?",
+        "Avvisi tu Marta?"
+      ],
+      "acceptsEs": [
+        "¿Tú puedes avisarle a Marta?",
+        "¿Tú puedes avisar a Marta?",
+        "¿Puedes avisar a Marta?",
+        "¿Tú le puedes avisar a Marta?",
+        "¿Le puedes avisar a Marta?",
+        "¿Puedes avisarle tú a Marta?",
+        "¿Puedes avisar tú a Marta?",
+        "¿Le avisas tú a Marta?",
+        "¿Le avisas a Marta?"
+      ],
+      "wordIds": ["u14-w01", "u22-w36"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Puoi avvisare a Marta?",
+          "noteEs": "En italiano, a quien avisas va sin a: avvisare Marta."
+        }
+      ]
+    },
+    {
+      "id": "u22-p24",
+      "it": "Io cucino e tu puoi apparecchiare.",
+      "es": "Yo cocino y tú puedes poner la mesa.",
+      "acceptsIt": [
+        "Io cucino e tu puoi apparecchiare la tavola.",
+        "Io cucino e tu puoi apparecchiare il tavolo.",
+        "Io cucino e puoi apparecchiare la tavola.",
+        "Io cucino e puoi apparecchiare il tavolo.",
+        "Io cucino e puoi apparecchiare.",
+        "Cucino e tu puoi apparecchiare la tavola.",
+        "Cucino e tu puoi apparecchiare il tavolo.",
+        "Cucino e tu puoi apparecchiare.",
+        "Cucino e puoi apparecchiare la tavola.",
+        "Cucino e puoi apparecchiare il tavolo.",
+        "Cucino e puoi apparecchiare.",
+        "Cucino io e tu puoi apparecchiare la tavola.",
+        "Cucino io e tu puoi apparecchiare il tavolo.",
+        "Cucino io e tu puoi apparecchiare.",
+        "Cucino io e puoi apparecchiare la tavola.",
+        "Cucino io e puoi apparecchiare il tavolo.",
+        "Cucino io e puoi apparecchiare.",
+        "Io cucino e puoi apparecchiare tu.",
+        "Cucino e puoi apparecchiare tu."
+      ],
+      "acceptsEs": [
+        "Yo cocino y puedes poner la mesa.",
+        "Cocino y tú puedes poner la mesa.",
+        "Cocino y puedes poner la mesa.",
+        "Cocino yo y tú puedes poner la mesa.",
+        "Cocino yo y puedes poner la mesa.",
+        "Yo cocino y puedes poner la mesa tú.",
+        "Cocino y puedes poner la mesa tú.",
+        "Yo cocino y tú pones la mesa.",
+        "Yo cocino y tú puedes preparar la mesa.",
+        "Cocino y tú pones la mesa.",
+        "Cocino y tú puedes preparar la mesa."
+      ],
+      "wordIds": ["u01-w19", "u11-w14", "u14-w01", "u22-w39"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Io cucino e tu puoi aparecchiare.",
+          "noteEs": "Apparecchiare lleva dos p."
+        }
+      ]
+    },
+    {
+      "id": "u22-p25",
+      "it": "So cantare, ma non so ballare.",
+      "es": "Sé cantar, pero no sé bailar.",
+      "acceptsIt": [
+        "Io so cantare, ma io non so ballare.",
+        "Io so cantare, ma non so ballare.",
+        "Io so cantare, però io non so ballare.",
+        "Io so cantare, però non so ballare.",
+        "So cantare, ma io non so ballare.",
+        "So cantare, però io non so ballare.",
+        "So cantare, però non so ballare.",
+        "Io so cantare, ma ballare no.",
+        "So cantare, ma ballare no."
+      ],
+      "acceptsEs": [
+        "Yo sé cantar, pero yo no sé bailar.",
+        "Yo sé cantar, pero no sé bailar.",
+        "Sé cantar, pero yo no sé bailar.",
+        "Yo sé cantar, pero bailar no.",
+        "Sé cantar, pero bailar no."
+      ],
+      "wordIds": ["u01-w36", "u15-w01", "u22-w37", "u22-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "So cantare, ma no so ballare.",
+          "noteEs": "Antes de un verbo, «no» se dice non: non so."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u22-d",
+    "titleEs": "Una invitación a comer",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Ciao, Marta! Ti va di venire a cena da me venerdì?",
+        "es": "¡Hola, Marta! ¿Te gustaría venir a cenar a mi casa el viernes?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Che bella idea! Purtroppo venerdì sono impegnata: devo lavorare.",
+        "es": "¡Qué buena idea! Lamentablemente el viernes estoy ocupada: tengo que trabajar."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Peccato! E sabato sei libera?",
+        "es": "¡Qué pena! ¿Y el sábado estás libre?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Sabato sì! A che ora?",
+        "es": "¡El sábado sí! ¿A qué hora?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Verso le otto, che ne dici?",
+        "es": "Como a las ocho, ¿qué te parece?"
+      },
+      {
+        "speaker": "Marta",
+        "it": "D'accordo! E cosa porto?",
+        "es": "¡De acuerdo! ¿Y qué llevo?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Magari il dolce. Io faccio le trofie al pesto!",
+        "es": "Quizás el postre. ¡Yo hago trofie al pesto!"
+      },
+      {
+        "speaker": "Marta",
+        "it": "Che buone! Allora porto il gelato. Non vedo l'ora!",
+        "es": "¡Qué ricas! Entonces llevo helado. ¡No veo la hora!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie mille! A sabato, allora.",
+        "es": "¡Muchas gracias! Entonces, hasta el sábado."
+      },
+      {
+        "speaker": "Marta",
+        "it": "A sabato! Un bacio!",
+        "es": "¡Hasta el sábado! ¡Un beso!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u22-q1",
+        "promptEs": "¿Por qué Marta no puede el viernes?",
+        "options": ["Tiene otra cena", "Tiene que trabajar", "Está enferma"],
+        "answer": 1
+      },
+      {
+        "id": "u22-q2",
+        "promptEs": "¿Cuándo van a cenar juntas?",
+        "options": ["El viernes a las ocho", "El sábado a las siete", "El sábado como a las ocho"],
+        "answer": 2
+      },
+      {
+        "id": "u22-q3",
+        "promptEs": "¿Qué va a llevar Marta?",
+        "options": ["Helado", "Una torta", "Pesto"],
+        "answer": 0
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u22-n1",
+      "titleEs": "Invitar y responder: ti va di, volentieri, purtroppo",
+      "bodyEs": "Ti va di con un infinitivo sirve para invitar con confianza: ti va di mangiare da me? Con un sustantivo va sin di: ti va un caffè? Para decir que sí: volentieri!, d'accordo! Para decir que no con amabilidad: purtroppo non posso, mi dispiace; ayuda agregar el motivo: sono impegnata. A quien tratas de Lei le preguntas Le va di.",
+      "examples": [
+        {
+          "it": "Ti va un gelato?",
+          "es": "¿Quieres un helado?"
+        },
+        {
+          "it": "Volentieri, grazie!",
+          "es": "¡Con gusto, gracias!"
+        },
+        {
+          "it": "Mi dispiace, stasera non posso.",
+          "es": "Lo siento, esta noche no puedo."
+        }
+      ]
+    },
+    {
+      "id": "u22-n2",
+      "titleEs": "Da me, da te, dai miei: la casa de alguien",
+      "bodyEs": "Da con una persona es «donde» ella, en su casa: da me, da te, da Marta. Vale para estar y para ir: sono da Marta, vado da Marta. Con un oficio, da se junta con el artículo: dal medico. Dai miei es «donde mis papás»; genitori se sobreentiende. En «a mi casa» o «en mi casa», el posesivo va después y sin artículo: a casa mia, a casa tua. En lo demás va como siempre: la mia casa.",
+      "examples": [
+        {
+          "it": "Marta è da me.",
+          "es": "Marta está en mi casa."
+        },
+        {
+          "it": "Vado dal medico alle nove.",
+          "es": "Voy al médico a las nueve."
+        },
+        {
+          "it": "Andiamo a casa tua?",
+          "es": "¿Vamos a tu casa?"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u22-l1",
+      "kind": "content",
+      "wordIds": [
+        "u22-w01",
+        "u22-w02",
+        "u22-w03",
+        "u22-w04",
+        "u22-w05",
+        "u22-w06",
+        "u22-w07",
+        "u22-w08",
+        "u22-w09",
+        "u22-w10"
+      ],
+      "phraseIds": ["u22-p01", "u22-p02", "u22-p03", "u22-p04", "u22-p05", "u22-p06"],
+      "noteIds": ["u22-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u22-l2",
+      "kind": "content",
+      "wordIds": [
+        "u22-w11",
+        "u22-w12",
+        "u22-w13",
+        "u22-w14",
+        "u22-w15",
+        "u22-w16",
+        "u22-w17",
+        "u22-w18",
+        "u22-w19",
+        "u22-w20"
+      ],
+      "phraseIds": ["u22-p07", "u22-p08", "u22-p09", "u22-p10", "u22-p11", "u22-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u22-l3",
+      "kind": "content",
+      "wordIds": [
+        "u22-w21",
+        "u22-w22",
+        "u22-w23",
+        "u22-w24",
+        "u22-w25",
+        "u22-w26",
+        "u22-w27",
+        "u22-w28",
+        "u22-w29",
+        "u22-w30"
+      ],
+      "phraseIds": ["u22-p13", "u22-p14", "u22-p15", "u22-p16", "u22-p17", "u22-p18"],
+      "noteIds": ["u22-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u22-l4",
+      "kind": "content",
+      "wordIds": [
+        "u22-w31",
+        "u22-w32",
+        "u22-w33",
+        "u22-w34",
+        "u22-w35",
+        "u22-w36",
+        "u22-w37",
+        "u22-w38",
+        "u22-w39",
+        "u22-w40"
+      ],
+      "phraseIds": ["u22-p19", "u22-p20", "u22-p21", "u22-p22", "u22-p23", "u22-p24", "u22-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u22-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u14-w01": ["possiamo"]
+  }
+}

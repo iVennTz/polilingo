@@ -36,12 +36,17 @@ export function ConfirmDialog({
   }, []);
 
   // Se quita lo que hacen, no se deshabilitan: se verían distintos.
-  const cancel = <Button onClick={deaf ? undefined : onCancel}>{cancelLabel}</Button>;
+  // Lo que no pierde nada es lo que más se ve.
+  const cancel = (
+    <Button primary onClick={deaf ? undefined : onCancel}>
+      {cancelLabel}
+    </Button>
+  );
 
   return (
     <dialog ref={dialog} aria-labelledby={questionId} onCancel={onCancel}>
       <p id={questionId}>{question}</p>
-      <div className="actions">
+      <div className="actions dialog-actions">
         {cancelFirst && cancel}
         <Button onClick={deaf ? undefined : onConfirm}>{confirmLabel}</Button>
         {!cancelFirst && cancel}

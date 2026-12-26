@@ -2,7 +2,10 @@
 // esta prueba pide poner al día el archivo.
 import { expect, test } from 'vitest';
 import pkg from '../package.json';
+import { loadAudioIndex } from './content/load';
 import notices from '../public/LICENSES.md?raw';
+import fontLicense from '../node_modules/@fontsource-variable/atkinson-hyperlegible-next/LICENSE?raw';
+import font from '../node_modules/@fontsource-variable/atkinson-hyperlegible-next/package.json';
 import srsKitLicense from '../node_modules/@open-spaced-repetition/srs-kit/LICENSE?raw';
 import srsKit from '../node_modules/@open-spaced-repetition/srs-kit/package.json';
 import idbLicense from '../node_modules/idb/LICENSE?raw';
@@ -57,6 +60,7 @@ const bundled: [{ name: string; version: string }, string][] = [
   [workboxWindow, windowLicense],
   [pwa, pwaLicense],
   [vite, viteCore],
+  [font, fontLicense],
 ];
 const tidy = (text: string) => text.replaceAll('\r\n', '\n').trim();
 
@@ -72,3 +76,18 @@ test.each(bundled.map(([{ name, version }, license]) => ({ name, version, licens
     expect(tidy(notices)).toContain(tidy(license));
   },
 );
+
+/** Lo que tiene que nombrar el aviso de los audios, según la voz con que se hicieron. */
+const voiceNotices: Record<string, string[]> = {
+  'it_IT-paola-medium': ['Piper', 'CC BY 4.0', 'Hi-Fi', 'Bakhturina', 'Lavrukhin', 'Ginsburg', 'Zhang'],
+  if_sara: ['Kokoro-82M', 'Apache 2.0'],
+};
+test('la voz de los audios tiene su aviso, con sus autores; sin voces grabadas no hay aviso', () => {
+  const [, notice] = tidy(notices).split('## Audios en italiano');
+  const voice = loadAudioIndex()?.voice;
+  if (voice === undefined) {
+    expect(notice).toBeUndefined();
+    return;
+  }
+  for (const part of [voice, ...voiceNotices[voice]]) expect(notice).toContain(part);
+});

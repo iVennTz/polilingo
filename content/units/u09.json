@@ -1,0 +1,1197 @@
+{
+  "id": "u09",
+  "stage": 2,
+  "order": 9,
+  "titleEs": "Direcciones a pie",
+  "titleIt": "Per strada",
+  "situationEs": "Preguntas cómo llegar y sigues las indicaciones.",
+  "words": [
+    {
+      "id": "u09-w01",
+      "it": "andare",
+      "es": "ir",
+      "pos": "verb",
+      "noteId": "u09-n1",
+      "forms": ["vado", "va", "andiamo", "vanno"]
+    },
+    {
+      "id": "u09-w02",
+      "it": "venire",
+      "es": "venir",
+      "pos": "verb",
+      "noteId": "u09-n1",
+      "forms": ["vengo", "vieni", "viene"]
+    },
+    {
+      "id": "u09-w03",
+      "it": "strada",
+      "es": "calle, camino",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u09-w04",
+      "it": "dritto",
+      "es": "derecho (sin doblar)",
+      "pos": "adv"
+    },
+    {
+      "id": "u09-w05",
+      "it": "a destra",
+      "es": "a la derecha",
+      "pos": "expr"
+    },
+    {
+      "id": "u09-w06",
+      "it": "a sinistra",
+      "es": "a la izquierda",
+      "pos": "expr"
+    },
+    {
+      "id": "u09-w07",
+      "it": "girare",
+      "es": "doblar, dar vuelta",
+      "pos": "verb",
+      "forms": ["giro", "gira"]
+    },
+    {
+      "id": "u09-w08",
+      "it": "attraversare",
+      "es": "cruzar",
+      "pos": "verb",
+      "forms": ["attraversa"]
+    },
+    {
+      "id": "u09-w09",
+      "it": "incrocio",
+      "es": "cruce",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u09-w10",
+      "it": "semaforo",
+      "es": "semáforo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u09-w11",
+      "it": "vicino",
+      "es": "cerca",
+      "pos": "adv"
+    },
+    {
+      "id": "u09-w12",
+      "it": "lontano",
+      "es": "lejos",
+      "pos": "adv"
+    },
+    {
+      "id": "u09-w13",
+      "it": "angolo",
+      "es": "esquina, rincón",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u09-w14",
+      "it": "chiesa",
+      "es": "iglesia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u09-w15",
+      "it": "davanti",
+      "es": "adelante, delante",
+      "pos": "adv"
+    },
+    {
+      "id": "u09-w16",
+      "it": "dietro",
+      "es": "atrás, detrás",
+      "pos": "adv"
+    },
+    {
+      "id": "u09-w17",
+      "it": "di fronte",
+      "es": "enfrente",
+      "pos": "expr"
+    },
+    {
+      "id": "u09-w18",
+      "it": "fino a",
+      "es": "hasta",
+      "pos": "expr",
+      "forms": ["fino al", "fino alla"]
+    },
+    {
+      "id": "u09-w19",
+      "it": "metro",
+      "es": "metro (cien centímetros)",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["metri"]
+    },
+    {
+      "id": "u09-w20",
+      "it": "minuto",
+      "es": "minuto",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["minuti"]
+    },
+    {
+      "id": "u09-w21",
+      "it": "città",
+      "es": "ciudad",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u09-n2"
+    },
+    {
+      "id": "u09-w22",
+      "it": "centro",
+      "es": "centro",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u09-n2"
+    },
+    {
+      "id": "u09-w23",
+      "it": "piazza",
+      "es": "plaza",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u09-n2"
+    },
+    {
+      "id": "u09-w24",
+      "it": "porto",
+      "es": "puerto",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u09-n2"
+    },
+    {
+      "id": "u09-w25",
+      "it": "spiaggia",
+      "es": "playa",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u09-n2"
+    },
+    {
+      "id": "u09-w26",
+      "it": "montagna",
+      "es": "montaña",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u09-n2"
+    },
+    {
+      "id": "u09-w27",
+      "it": "paese",
+      "es": "país, pueblo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u09-w28",
+      "it": "museo",
+      "es": "museo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u09-w29",
+      "it": "parco",
+      "es": "parque",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u09-w30",
+      "it": "stazione",
+      "es": "estación (de trenes)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u09-w31",
+      "it": "indirizzo",
+      "es": "dirección (de una casa)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u09-w32",
+      "it": "via",
+      "es": "calle (con su nombre)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u09-w33",
+      "it": "quartiere",
+      "es": "barrio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u09-w34",
+      "it": "vicolo",
+      "es": "callejón",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u09-w35",
+      "it": "salita",
+      "es": "subida",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u09-w36",
+      "it": "secondo",
+      "es": "segundo (en orden)",
+      "pos": "adj"
+    },
+    {
+      "id": "u09-w37",
+      "it": "primo",
+      "es": "primero",
+      "pos": "adj"
+    },
+    {
+      "id": "u09-w38",
+      "it": "camminare",
+      "es": "caminar",
+      "pos": "verb"
+    },
+    {
+      "id": "u09-w39",
+      "it": "circa",
+      "es": "aproximadamente",
+      "pos": "adv"
+    },
+    {
+      "id": "u09-w40",
+      "it": "non lo so",
+      "es": "no lo sé",
+      "pos": "expr"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u09-p01",
+      "it": "Vado dritto o giro a destra?",
+      "es": "¿Sigo derecho o doblo a la derecha?",
+      "acceptsIt": [
+        "Vado diritto o giro a destra?",
+        "Io vado dritto o giro a destra?",
+        "Io vado diritto o giro a destra?",
+        "Giro a destra o vado dritto?"
+      ],
+      "acceptsEs": [
+        "¿Sigo derecho o giro a la derecha?",
+        "¿Yo sigo derecho o doblo a la derecha?",
+        "¿Yo sigo derecho o giro a la derecha?",
+        "¿Voy derecho o doblo a la derecha?",
+        "¿Voy derecho o giro a la derecha?",
+        "¿Sigo derecho o doy vuelta a la derecha?",
+        "¿Doblo a la derecha o sigo derecho?"
+      ],
+      "wordIds": ["u09-w01", "u09-w04", "u09-w05", "u09-w07"],
+      "register": "neutral",
+      "noteId": "u09-n1",
+      "traps": [
+        {
+          "it": "Vado dritto o giro a la destra?",
+          "noteEs": "«Doblar a la derecha» va sin artículo: a destra."
+        },
+        {
+          "it": "Vado dritto o giro alla destra?",
+          "noteEs": "«Doblar a la derecha» va sin artículo: a destra."
+        }
+      ]
+    },
+    {
+      "id": "u09-p02",
+      "it": "Al semaforo gira a sinistra.",
+      "es": "En el semáforo doble a la izquierda.",
+      "acceptsIt": [
+        "Al semaforo Lei gira a sinistra.",
+        "Lei al semaforo gira a sinistra.",
+        "Al semaforo giri a sinistra.",
+        "Gira a sinistra al semaforo.",
+        "Lei gira a sinistra al semaforo.",
+        "Giri a sinistra al semaforo.",
+        "Al semaforo svolta a sinistra.",
+        "Al semaforo Lei svolta a sinistra.",
+        "Al semaforo svolti a sinistra."
+      ],
+      "acceptsEs": [
+        "En el semáforo dobla a la izquierda.",
+        "En el semáforo usted dobla a la izquierda.",
+        "En el semáforo gira a la izquierda.",
+        "En el semáforo usted gira a la izquierda.",
+        "En el semáforo gire a la izquierda.",
+        "Dobla a la izquierda en el semáforo.",
+        "Usted dobla a la izquierda en el semáforo.",
+        "Doble a la izquierda en el semáforo.",
+        "Usted en el semáforo dobla a la izquierda.",
+        "En el semáforo Ud. dobla a la izquierda.",
+        "En el semáforo Ud. gira a la izquierda.",
+        "Ud. dobla a la izquierda en el semáforo.",
+        "Ud. en el semáforo dobla a la izquierda."
+      ],
+      "wordIds": ["u09-w06", "u09-w07", "u09-w10"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Al semaforo gira a la sinistra.",
+          "noteEs": "«Doblar a la izquierda» va sin artículo: a sinistra."
+        },
+        {
+          "it": "Al semaforo gira alla sinistra.",
+          "noteEs": "«Doblar a la izquierda» va sin artículo: a sinistra."
+        }
+      ]
+    },
+    {
+      "id": "u09-p03",
+      "it": "Lei attraversa la strada al semaforo.",
+      "es": "Cruce la calle en el semáforo.",
+      "acceptsIt": [
+        "Attraversa la strada al semaforo.",
+        "Attraversi la strada al semaforo.",
+        "Al semaforo attraversa la strada.",
+        "Al semaforo Lei attraversa la strada.",
+        "Al semaforo attraversi la strada."
+      ],
+      "acceptsEs": [
+        "Usted cruza la calle en el semáforo.",
+        "Cruza la calle en el semáforo.",
+        "Atraviese la calle en el semáforo.",
+        "Atraviesa la calle en el semáforo.",
+        "Usted atraviesa la calle en el semáforo.",
+        "En el semáforo cruza la calle.",
+        "En el semáforo usted cruza la calle.",
+        "En el semáforo cruce la calle.",
+        "Ud. cruza la calle en el semáforo.",
+        "Ud. atraviesa la calle en el semáforo.",
+        "En el semáforo Ud. cruza la calle."
+      ],
+      "wordIds": ["u01-w16", "u09-w03", "u09-w08", "u09-w10"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Lei attraversa la strada a il semaforo.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u09-p04",
+      "it": "All'incrocio va a destra o a sinistra?",
+      "es": "En el cruce, ¿va a la derecha o a la izquierda?",
+      "acceptsIt": [
+        "All'incrocio va a destra o sinistra?",
+        "All'incrocio Lei va a destra o a sinistra?",
+        "All'incrocio Lei va a destra o sinistra?",
+        "Lei all'incrocio va a destra o a sinistra?",
+        "Va a destra o a sinistra all'incrocio?",
+        "Lei va a destra o a sinistra all'incrocio?"
+      ],
+      "acceptsEs": [
+        "¿En el cruce usted va a la derecha o a la izquierda?",
+        "¿En el cruce va usted a la derecha o a la izquierda?",
+        "¿En el cruce dobla a la derecha o a la izquierda?",
+        "¿En el cruce usted dobla a la derecha o a la izquierda?",
+        "¿Va a la derecha o a la izquierda en el cruce?",
+        "¿Usted va a la derecha o a la izquierda en el cruce?",
+        "¿En el cruce Ud. va a la derecha o a la izquierda?",
+        "¿En el cruce va Ud. a la derecha o a la izquierda?",
+        "¿En el cruce Ud. dobla a la derecha o a la izquierda?",
+        "¿Ud. va a la derecha o a la izquierda en el cruce?"
+      ],
+      "wordIds": ["u09-w01", "u09-w05", "u09-w06", "u09-w09"],
+      "register": "lei",
+      "noteId": "u09-n1",
+      "traps": [
+        {
+          "it": "Al incrocio va a destra o a sinistra?",
+          "noteEs": "En singular, ante vocal, al pasa a all': all'incrocio."
+        }
+      ]
+    },
+    {
+      "id": "u09-p05",
+      "it": "Vieni al mercato con me?",
+      "es": "¿Vienes al mercado conmigo?",
+      "acceptsIt": [
+        "Tu vieni al mercato con me?",
+        "Vieni con me al mercato?",
+        "Tu vieni con me al mercato?",
+        "Vieni tu al mercato con me?"
+      ],
+      "acceptsEs": [
+        "¿Vienes a la feria conmigo?",
+        "¿Tú vienes al mercado conmigo?",
+        "¿Tú vienes a la feria conmigo?",
+        "¿Vienes conmigo al mercado?",
+        "¿Vienes conmigo a la feria?",
+        "¿Tú vienes conmigo al mercado?",
+        "¿Tú vienes conmigo a la feria?",
+        "¿Vienes tú al mercado conmigo?"
+      ],
+      "wordIds": ["u06-w27", "u09-w02"],
+      "register": "tu",
+      "noteId": "u09-n1",
+      "traps": [
+        {
+          "it": "Vieni al mercato con mi?",
+          "noteEs": "«Conmigo» se dice con me."
+        }
+      ]
+    },
+    {
+      "id": "u09-p06",
+      "it": "Oggi andiamo al supermercato.",
+      "es": "Hoy vamos al supermercado.",
+      "acceptsIt": [
+        "Oggi noi andiamo al supermercato.",
+        "Noi oggi andiamo al supermercato.",
+        "Andiamo al supermercato oggi.",
+        "Noi andiamo al supermercato oggi."
+      ],
+      "acceptsEs": [
+        "Hoy nosotros vamos al supermercado.",
+        "Hoy nosotras vamos al supermercado.",
+        "Nosotros hoy vamos al supermercado.",
+        "Nosotras hoy vamos al supermercado.",
+        "Vamos al supermercado hoy.",
+        "Nosotros vamos al supermercado hoy.",
+        "Nosotras vamos al supermercado hoy.",
+        "Hoy vamos al súper."
+      ],
+      "wordIds": ["u03-w20", "u07-w01", "u09-w01"],
+      "register": "neutral",
+      "noteId": "u09-n1",
+      "traps": [
+        {
+          "it": "Oggi andiamo a il supermercato.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u09-p07",
+      "it": "È vicino o lontano?",
+      "es": "¿Está cerca o lejos?",
+      "acceptsIt": ["È lontano o vicino?", "È vicino o è lontano?"],
+      "acceptsEs": [
+        "¿Está lejos o cerca?",
+        "¿Queda cerca o lejos?",
+        "¿Queda lejos o cerca?",
+        "¿Está cerca o está lejos?",
+        "¿Es cerca o lejos?"
+      ],
+      "wordIds": ["u01-w29", "u09-w11", "u09-w12"],
+      "register": "neutral"
+    },
+    {
+      "id": "u09-p08",
+      "it": "Il bar è all'angolo, di fronte alla chiesa.",
+      "es": "El bar está en la esquina, enfrente de la iglesia.",
+      "acceptsIt": [
+        "Il bar è all'angolo, davanti alla chiesa.",
+        "Il bar è sull'angolo, di fronte alla chiesa.",
+        "Il bar è sull'angolo, davanti alla chiesa.",
+        "Il bar è di fronte alla chiesa, all'angolo."
+      ],
+      "acceptsEs": [
+        "El bar está en la esquina, frente a la iglesia.",
+        "El bar está en la esquina, al frente de la iglesia.",
+        "El bar queda en la esquina, enfrente de la iglesia.",
+        "El bar queda en la esquina, frente a la iglesia.",
+        "El bar queda en la esquina, al frente de la iglesia.",
+        "El bar está enfrente de la iglesia, en la esquina.",
+        "El bar está frente a la iglesia, en la esquina."
+      ],
+      "wordIds": ["u01-w29", "u04-w01", "u09-w13", "u09-w14", "u09-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il bar è all'angolo, di fronte a la chiesa.",
+          "noteEs": "En italiano, a + la se junta: alla."
+        }
+      ]
+    },
+    {
+      "id": "u09-p09",
+      "it": "Va dritto fino alla chiesa.",
+      "es": "Siga derecho hasta la iglesia.",
+      "acceptsIt": [
+        "Lei va dritto fino alla chiesa.",
+        "Vada dritto fino alla chiesa.",
+        "Va sempre dritto fino alla chiesa.",
+        "Va diritto fino alla chiesa."
+      ],
+      "acceptsEs": [
+        "Usted sigue derecho hasta la iglesia.",
+        "Va derecho hasta la iglesia.",
+        "Usted va derecho hasta la iglesia.",
+        "Vaya derecho hasta la iglesia.",
+        "Sigue derecho hasta la iglesia.",
+        "Ud. sigue derecho hasta la iglesia.",
+        "Ud. va derecho hasta la iglesia."
+      ],
+      "wordIds": ["u09-w01", "u09-w04", "u09-w14", "u09-w18"],
+      "register": "lei",
+      "noteId": "u09-n1",
+      "traps": [
+        {
+          "it": "Va dritto fino la chiesa.",
+          "noteEs": "«Hasta» es fino a, y a + la se junta: fino alla."
+        }
+      ]
+    },
+    {
+      "id": "u09-p10",
+      "it": "La panetteria è dietro la chiesa.",
+      "es": "La panadería está detrás de la iglesia.",
+      "acceptsIt": ["La panetteria è dietro alla chiesa.", "Dietro la chiesa c'è la panetteria."],
+      "acceptsEs": [
+        "La panadería está atrás de la iglesia.",
+        "La panadería queda detrás de la iglesia.",
+        "La panadería queda atrás de la iglesia.",
+        "Detrás de la iglesia está la panadería.",
+        "Atrás de la iglesia está la panadería."
+      ],
+      "wordIds": ["u01-w29", "u08-w01", "u09-w14", "u09-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La panetteria è detrás la chiesa.",
+          "noteEs": "«Detrás» se dice dietro."
+        }
+      ]
+    },
+    {
+      "id": "u09-p11",
+      "it": "Davanti al bar c'è un semaforo.",
+      "es": "Delante del bar hay un semáforo.",
+      "acceptsIt": ["C'è un semaforo davanti al bar.", "Di fronte al bar c'è un semaforo."],
+      "acceptsEs": [
+        "Adelante del bar hay un semáforo.",
+        "Frente al bar hay un semáforo.",
+        "Enfrente del bar hay un semáforo.",
+        "Hay un semáforo delante del bar.",
+        "Hay un semáforo frente al bar.",
+        "Hay un semáforo enfrente del bar."
+      ],
+      "wordIds": ["u01-w29", "u04-w01", "u05-w03", "u09-w10", "u09-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Davanti del bar c'è un semaforo.",
+          "noteEs": "Davanti se une con a: davanti al bar."
+        }
+      ]
+    },
+    {
+      "id": "u09-p12",
+      "it": "È a cento metri da qui.",
+      "es": "Está a cien metros de aquí.",
+      "acceptsIt": [
+        "È a cento metri da qua.",
+        "È a 100 metri da qui.",
+        "È a 100 metri da qua.",
+        "Da qui è a cento metri.",
+        "Da qui è a 100 metri."
+      ],
+      "acceptsEs": [
+        "Está a 100 metros de aquí.",
+        "Queda a cien metros de aquí.",
+        "Queda a 100 metros de aquí.",
+        "De aquí está a cien metros.",
+        "De aquí está a 100 metros.",
+        "Está a cien metros de acá.",
+        "Está a 100 metros de acá.",
+        "Queda a cien metros de acá.",
+        "Queda a 100 metros de acá.",
+        "De acá está a cien metros.",
+        "De acá está a 100 metros."
+      ],
+      "wordIds": ["u01-w29", "u05-w16", "u07-w40", "u09-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "È a cento metros da qui.",
+          "noteEs": "El plural de metro es metri."
+        }
+      ]
+    },
+    {
+      "id": "u09-p13",
+      "it": "Vado in centro, non al porto.",
+      "es": "Voy al centro, no al puerto.",
+      "acceptsIt": [
+        "Vado in centro, e non al porto.",
+        "Io vado in centro, non al porto.",
+        "Io vado in centro, e non al porto.",
+        "Non vado al porto, vado in centro.",
+        "Io non vado al porto, vado in centro."
+      ],
+      "acceptsEs": [
+        "Yo voy al centro, no al puerto.",
+        "Voy al centro y no al puerto.",
+        "Yo voy al centro y no al puerto.",
+        "No voy al puerto, voy al centro.",
+        "Yo no voy al puerto, voy al centro."
+      ],
+      "wordIds": ["u01-w36", "u04-w25", "u09-w01", "u09-w22", "u09-w24"],
+      "register": "neutral",
+      "noteId": "u09-n2",
+      "traps": [
+        {
+          "it": "Vado in centro, non a il porto.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u09-p14",
+      "it": "La stazione è in piazza?",
+      "es": "¿La estación está en la plaza?",
+      "acceptsIt": ["È in piazza la stazione?", "La stazione è nella piazza?"],
+      "acceptsEs": [
+        "¿La estación queda en la plaza?",
+        "¿Está en la plaza la estación?",
+        "¿Queda en la plaza la estación?",
+        "¿Está la estación en la plaza?",
+        "¿Queda la estación en la plaza?"
+      ],
+      "wordIds": ["u01-w29", "u09-w23", "u09-w30"],
+      "register": "neutral",
+      "noteId": "u09-n2"
+    },
+    {
+      "id": "u09-p15",
+      "it": "Andiamo in montagna o in spiaggia?",
+      "es": "¿Vamos a la montaña o a la playa?",
+      "acceptsIt": [
+        "Andiamo in spiaggia o in montagna?",
+        "Andiamo in montagna o spiaggia?",
+        "Andiamo in montagna o al mare?",
+        "Noi andiamo in montagna o in spiaggia?",
+        "Noi andiamo in spiaggia o in montagna?",
+        "Noi andiamo in montagna o spiaggia?",
+        "Noi andiamo in montagna o al mare?",
+        "Andiamo al mare o in montagna?",
+        "Noi andiamo al mare o in montagna?"
+      ],
+      "acceptsEs": [
+        "¿Vamos a la playa o a la montaña?",
+        "¿Vamos a la cordillera o a la playa?",
+        "¿Nosotros vamos a la montaña o a la playa?",
+        "¿Nosotros vamos a la playa o a la montaña?",
+        "¿Nosotros vamos a la cordillera o a la playa?",
+        "¿Nosotras vamos a la montaña o a la playa?",
+        "¿Nosotras vamos a la playa o a la montaña?",
+        "¿Nosotras vamos a la cordillera o a la playa?"
+      ],
+      "wordIds": ["u09-w01", "u09-w25", "u09-w26"],
+      "register": "neutral",
+      "noteId": "u09-n2",
+      "traps": [
+        {
+          "it": "Andiamo a la montagna o in spiaggia?",
+          "noteEs": "Con montagna se usa in, sin artículo: in montagna."
+        }
+      ]
+    },
+    {
+      "id": "u09-p16",
+      "it": "Genova è una città con un grande porto.",
+      "es": "Génova es una ciudad con un gran puerto.",
+      "acceptsIt": [
+        "Genova è una città con un porto grande.",
+        "Genova è una città con un gran porto.",
+        "Genova è una città che ha un grande porto."
+      ],
+      "acceptsEs": [
+        "Génova es una ciudad con un puerto grande.",
+        "Génova es una ciudad que tiene un gran puerto.",
+        "Génova es una ciudad que tiene un puerto grande."
+      ],
+      "wordIds": ["u01-w29", "u02-w26", "u04-w25", "u09-w21", "u09-w24"],
+      "register": "neutral"
+    },
+    {
+      "id": "u09-p17",
+      "it": "Il museo è a Genova, in centro.",
+      "es": "El museo está en Génova, en el centro.",
+      "acceptsIt": [
+        "Il museo è in centro, a Genova.",
+        "Il museo è a Genova, nel centro.",
+        "Il museo è nel centro di Genova."
+      ],
+      "acceptsEs": [
+        "El museo queda en Génova, en el centro.",
+        "El museo está en el centro, en Génova.",
+        "El museo está en el centro de Génova."
+      ],
+      "wordIds": ["u01-w29", "u09-w22", "u09-w28"],
+      "register": "neutral",
+      "noteId": "u09-n2",
+      "traps": [
+        {
+          "it": "Il museo è in Genova, in centro.",
+          "noteEs": "Ante el nombre de una ciudad se usa a: a Genova."
+        }
+      ]
+    },
+    {
+      "id": "u09-p18",
+      "it": "Il paese è piccolo, ma ha un parco.",
+      "es": "El pueblo es chico, pero tiene un parque.",
+      "acceptsIt": [
+        "Il paese è piccolo, però ha un parco.",
+        "Il paese è piccolo, ma c'è un parco.",
+        "Il paese è piccolo, però c'è un parco."
+      ],
+      "acceptsEs": [
+        "El pueblo es chico, pero hay un parque.",
+        "El pueblo es pequeño, pero tiene un parque.",
+        "El pueblo es pequeño, pero hay un parque.",
+        "El país es pequeño, pero tiene un parque.",
+        "El país es chico, pero tiene un parque."
+      ],
+      "wordIds": ["u01-w29", "u02-w25", "u02-w28", "u09-w27", "u09-w29"],
+      "register": "neutral"
+    },
+    {
+      "id": "u09-p19",
+      "it": "Qual è l'indirizzo?",
+      "es": "¿Cuál es la dirección?",
+      "acceptsIt": ["L'indirizzo qual è?", "Che indirizzo è?"],
+      "acceptsEs": ["¿La dirección cuál es?", "¿Qué dirección es?"],
+      "wordIds": ["u01-w29", "u06-w29", "u09-w31"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Qual è il indirizzo?",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'indirizzo."
+        }
+      ]
+    },
+    {
+      "id": "u09-p20",
+      "it": "In che via abita, signora?",
+      "es": "¿En qué calle vive, señora?",
+      "acceptsIt": [
+        "In che via abita Lei, signora?",
+        "In che via vive, signora?",
+        "In che via vive Lei, signora?",
+        "In quale via abita, signora?",
+        "In quale via abita Lei, signora?",
+        "In quale via vive, signora?",
+        "In quale via vive Lei, signora?",
+        "Signora, in che via abita?",
+        "Signora, Lei in che via abita?",
+        "Lei in che via abita, signora?"
+      ],
+      "acceptsEs": [
+        "¿En qué calle vive usted, señora?",
+        "¿En qué calle usted vive, señora?",
+        "¿En cuál calle vive, señora?",
+        "¿En cuál calle vive usted, señora?",
+        "¿En cuál calle usted vive, señora?",
+        "Señora, ¿en qué calle vive?",
+        "Señora, ¿en qué calle vive usted?",
+        "¿Usted en qué calle vive, señora?",
+        "¿En qué calle vive Ud., señora?",
+        "¿En qué calle Ud. vive, señora?",
+        "¿En cuál calle vive Ud., señora?",
+        "¿En cuál calle Ud. vive, señora?",
+        "Señora, ¿en qué calle vive Ud.?",
+        "¿Ud. en qué calle vive, señora?"
+      ],
+      "wordIds": ["u01-w03", "u05-w31", "u09-w32"],
+      "register": "lei"
+    },
+    {
+      "id": "u09-p21",
+      "it": "Il primo vicolo a destra.",
+      "es": "El primer callejón a la derecha.",
+      "acceptsIt": [
+        "Il 1° vicolo a destra.",
+        "Il primo vicolo sulla destra.",
+        "A destra, il primo vicolo.",
+        "A destra, il 1° vicolo."
+      ],
+      "acceptsEs": [
+        "El primer pasaje a la derecha.",
+        "El 1er callejón a la derecha.",
+        "El 1er pasaje a la derecha.",
+        "A la derecha, el primer callejón.",
+        "A la derecha, el 1er callejón."
+      ],
+      "wordIds": ["u09-w05", "u09-w34", "u09-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il primer vicolo a destra.",
+          "noteEs": "Primo no se acorta ante el sustantivo: il primo vicolo."
+        }
+      ]
+    },
+    {
+      "id": "u09-p22",
+      "it": "È il secondo semaforo, non il primo.",
+      "es": "Es el segundo semáforo, no el primero.",
+      "acceptsIt": [
+        "È il secondo semaforo, non il 1°.",
+        "È il 2° semaforo, non il primo.",
+        "È il 2° semaforo, non il 1°.",
+        "È il secondo semaforo e non il primo.",
+        "È il secondo semaforo e non il 1°.",
+        "È il 2° semaforo e non il primo.",
+        "È il 2° semaforo e non il 1°.",
+        "Non è il primo semaforo, è il secondo."
+      ],
+      "acceptsEs": [
+        "Es el segundo semáforo, no el 1°.",
+        "Es el 2° semáforo, no el primero.",
+        "Es el 2° semáforo, no el 1°.",
+        "Es el segundo semáforo y no el primero.",
+        "Es el segundo semáforo y no el 1°.",
+        "Es el 2° semáforo y no el primero.",
+        "Es el 2° semáforo y no el 1°.",
+        "No es el primer semáforo, es el segundo."
+      ],
+      "wordIds": ["u01-w29", "u01-w36", "u09-w10", "u09-w36", "u09-w37"],
+      "register": "neutral"
+    },
+    {
+      "id": "u09-p23",
+      "it": "È in salita, ma è bello camminare.",
+      "es": "Es en subida, pero es lindo caminar.",
+      "acceptsIt": [
+        "È in salita, però è bello camminare.",
+        "È in salita, però è piacevole camminare.",
+        "È in salita, ma è piacevole camminare.",
+        "È in salita, ma camminare è bello."
+      ],
+      "acceptsEs": [
+        "Es de subida, pero es lindo caminar.",
+        "Es de subida, pero es bonito caminar.",
+        "Es de subida, pero es agradable caminar.",
+        "Es en subida, pero es bonito caminar.",
+        "Es en subida, pero es agradable caminar.",
+        "Está en subida, pero es lindo caminar.",
+        "Es cuesta arriba, pero es lindo caminar.",
+        "Es en subida, pero caminar es lindo."
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u09-w35", "u09-w38"],
+      "register": "neutral"
+    },
+    {
+      "id": "u09-p24",
+      "it": "Non lo so, circa dieci minuti.",
+      "es": "No sé, unos diez minutos.",
+      "acceptsIt": [
+        "Non lo so, circa 10 minuti.",
+        "Non so, circa dieci minuti.",
+        "Non so, circa 10 minuti.",
+        "Io non lo so, circa dieci minuti.",
+        "Io non lo so, circa 10 minuti.",
+        "Non lo so, dieci minuti circa.",
+        "Non lo so, 10 minuti circa.",
+        "Io non lo so, dieci minuti circa.",
+        "Io non lo so, 10 minuti circa.",
+        "Non lo so, più o meno dieci minuti.",
+        "Non lo so, più o meno 10 minuti.",
+        "Io non lo so, più o meno dieci minuti.",
+        "Io non lo so, più o meno 10 minuti."
+      ],
+      "acceptsEs": [
+        "No lo sé, unos diez minutos.",
+        "No lo sé, unos 10 minutos.",
+        "No lo sé, como diez minutos.",
+        "No lo sé, como 10 minutos.",
+        "No sé, unos 10 minutos.",
+        "No sé, como diez minutos.",
+        "No sé, como 10 minutos.",
+        "Yo no lo sé, unos diez minutos.",
+        "Yo no lo sé, unos 10 minutos.",
+        "Yo no lo sé, como diez minutos.",
+        "Yo no lo sé, como 10 minutos.",
+        "Yo no sé, unos diez minutos.",
+        "Yo no sé, unos 10 minutos.",
+        "Yo no sé, como diez minutos.",
+        "Yo no sé, como 10 minutos.",
+        "No lo sé, aproximadamente diez minutos.",
+        "No lo sé, aproximadamente 10 minutos.",
+        "No lo sé, más o menos diez minutos.",
+        "No lo sé, más o menos 10 minutos.",
+        "No lo sé, alrededor de diez minutos.",
+        "No lo sé, alrededor de 10 minutos.",
+        "No lo sé, cerca de diez minutos.",
+        "No lo sé, cerca de 10 minutos.",
+        "Yo no lo sé, aproximadamente diez minutos.",
+        "Yo no lo sé, aproximadamente 10 minutos.",
+        "Yo no lo sé, más o menos diez minutos.",
+        "Yo no lo sé, más o menos 10 minutos.",
+        "Yo no lo sé, alrededor de diez minutos.",
+        "Yo no lo sé, alrededor de 10 minutos.",
+        "Yo no lo sé, cerca de diez minutos.",
+        "Yo no lo sé, cerca de 10 minutos."
+      ],
+      "wordIds": ["u01-w36", "u03-w12", "u09-w20", "u09-w39", "u09-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "No lo so, circa dieci minuti.",
+          "noteEs": "Ante un verbo, «no» es non: non lo so."
+        }
+      ]
+    },
+    {
+      "id": "u09-p25",
+      "it": "Questo quartiere è molto bello.",
+      "es": "Este barrio es muy lindo.",
+      "acceptsIt": [
+        "Questo quartiere è bellissimo.",
+        "Questo quartiere è molto carino.",
+        "È molto bello questo quartiere."
+      ],
+      "acceptsEs": [
+        "Este barrio es muy bonito.",
+        "Este barrio es muy hermoso.",
+        "Es muy lindo este barrio.",
+        "Es muy bonito este barrio.",
+        "Este barrio es lindísimo."
+      ],
+      "wordIds": ["u01-w14", "u01-w29", "u02-w07", "u08-w21", "u09-w33"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Questo quartiere è muy bello.",
+          "noteEs": "«Muy» se dice molto."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u09-d",
+    "titleEs": "Camino al puerto",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Scusi, signore, per andare al porto?",
+        "es": "Disculpe, señor, ¿para ir al puerto?"
+      },
+      {
+        "speaker": "signore",
+        "it": "Va dritto fino alla chiesa e dopo gira a sinistra.",
+        "es": "Siga derecho hasta la iglesia y después doble a la izquierda."
+      },
+      {
+        "speaker": "Elena",
+        "it": "A sinistra, al semaforo?",
+        "es": "¿A la izquierda, en el semáforo?"
+      },
+      {
+        "speaker": "signore",
+        "it": "No, prima del semaforo. C'è un vicolo accanto alla chiesa.",
+        "es": "No, antes del semáforo. Hay un callejón al lado de la iglesia."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene, il vicolo. È lontano il porto?",
+        "es": "Ya, el callejón. ¿Está lejos el puerto?"
+      },
+      {
+        "speaker": "signore",
+        "it": "No, è vicino. Sono circa dieci minuti.",
+        "es": "No, está cerca. Son unos diez minutos."
+      },
+      {
+        "speaker": "Elena",
+        "it": "E la strada è in salita?",
+        "es": "¿Y el camino es en subida?"
+      },
+      {
+        "speaker": "signore",
+        "it": "No, signora, è in discesa fino al porto.",
+        "es": "No, señora, es en bajada hasta el puerto."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie, Lei è molto gentile!",
+        "es": "¡Gracias, es usted muy amable!"
+      },
+      {
+        "speaker": "signore",
+        "it": "Prego. Buona giornata!",
+        "es": "De nada. ¡Que tenga un buen día!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u09-q1",
+        "promptEs": "¿Dónde está el callejón?",
+        "options": ["Al lado de la iglesia", "Detrás del puerto", "Después del semáforo"],
+        "answer": 0
+      },
+      {
+        "id": "u09-q2",
+        "promptEs": "¿Cuánto falta para llegar al puerto?",
+        "options": ["Unos dos minutos", "Unos veinte minutos", "Unos diez minutos"],
+        "answer": 2
+      },
+      {
+        "id": "u09-q3",
+        "promptEs": "¿Cómo es el camino hasta el puerto?",
+        "options": ["En subida", "En bajada", "Todo plano"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u09-n1",
+      "titleEs": "Andare y venire",
+      "bodyEs": "Andare y venire son irregulares en presente. Andare, «ir»: vado, vai, va, andiamo, andate, vanno. Venire, «venir»: vengo, vieni, viene, veniamo, venite, vengono. Al explicar un camino también se usa el presente: va dritto, «siga derecho». Ojo: para ir adonde está la persona con quien hablas, en italiano se usa venire: vengo da te, «voy a tu casa».",
+      "examples": [
+        {
+          "it": "Vado a casa.",
+          "es": "Voy a la casa."
+        },
+        {
+          "it": "Da dove viene, signora?",
+          "es": "¿De dónde viene, señora?"
+        },
+        {
+          "it": "Vanno al mercato.",
+          "es": "Van al mercado."
+        }
+      ]
+    },
+    {
+      "id": "u09-n2",
+      "titleEs": "A o in para ir y para estar",
+      "bodyEs": "Con una ciudad se usa a: vado a Genova. Con un país o una región, en general, in: vado in Italia, abito in Liguria. Algunos lugares llevan in sin artículo: in centro, in piazza, in montagna, in spiaggia. Otros llevan a con el artículo: al porto, al parco, al museo, alla stazione. Sirven igual para ir y para estar: vado in centro, sono in centro. Conviene aprender cada lugar con su preposición.",
+      "examples": [
+        {
+          "it": "Vado in Italia.",
+          "es": "Voy a Italia."
+        },
+        {
+          "it": "Siamo a Genova.",
+          "es": "Estamos en Génova."
+        },
+        {
+          "it": "Andiamo al parco.",
+          "es": "Vamos al parque."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u09-l1",
+      "kind": "content",
+      "wordIds": [
+        "u09-w01",
+        "u09-w02",
+        "u09-w03",
+        "u09-w04",
+        "u09-w05",
+        "u09-w06",
+        "u09-w07",
+        "u09-w08",
+        "u09-w09",
+        "u09-w10"
+      ],
+      "phraseIds": ["u09-p01", "u09-p02", "u09-p03", "u09-p04", "u09-p05", "u09-p06"],
+      "noteIds": ["u09-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u09-l2",
+      "kind": "content",
+      "wordIds": [
+        "u09-w11",
+        "u09-w12",
+        "u09-w13",
+        "u09-w14",
+        "u09-w15",
+        "u09-w16",
+        "u09-w17",
+        "u09-w18",
+        "u09-w19",
+        "u09-w20"
+      ],
+      "phraseIds": ["u09-p07", "u09-p08", "u09-p09", "u09-p10", "u09-p11", "u09-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u09-l3",
+      "kind": "content",
+      "wordIds": [
+        "u09-w21",
+        "u09-w22",
+        "u09-w23",
+        "u09-w24",
+        "u09-w25",
+        "u09-w26",
+        "u09-w27",
+        "u09-w28",
+        "u09-w29",
+        "u09-w30"
+      ],
+      "phraseIds": ["u09-p13", "u09-p14", "u09-p15", "u09-p16", "u09-p17", "u09-p18"],
+      "noteIds": ["u09-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u09-l4",
+      "kind": "content",
+      "wordIds": [
+        "u09-w31",
+        "u09-w32",
+        "u09-w33",
+        "u09-w34",
+        "u09-w35",
+        "u09-w36",
+        "u09-w37",
+        "u09-w38",
+        "u09-w39",
+        "u09-w40"
+      ],
+      "phraseIds": ["u09-p19", "u09-p20", "u09-p21", "u09-p22", "u09-p23", "u09-p24", "u09-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u09-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u05-w31": ["abita"],
+    "u06-w29": ["qual"]
+  }
+}

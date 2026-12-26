@@ -2,7 +2,9 @@
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import uiAudio from '../../../content/ui-audio.json';
 import { listenOnce, sttSupported, type ListenResult } from '../../speech/stt';
-import { listVoices, speak, ttsReady } from '../../speech/tts';
+import { playClip, type AudioIndex } from '../../speech/audio';
+import { clipUrl } from '../../speech/audio-cache';
+import { listVoices, setAudioIndex, speak, ttsReady } from '../../speech/tts';
 import { openStore } from '../../storage/db';
 import { initialState } from '../../storage/state';
 import { fakeStore, renderApp } from '../../test/render';
@@ -15,11 +17,27 @@ vi.mock('../../speech/tts', async (importOriginal) => ({
   ttsReady: vi.fn(),
   listVoices: vi.fn(),
 }));
+vi.mock('../../speech/audio', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('../../speech/audio')>()),
+  playClip: vi.fn(),
+}));
+vi.mock('../../speech/audio-cache', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('../../speech/audio-cache')>()),
+  clipUrl: vi.fn(),
+  downloadStage: vi.fn(async () => 'ready'),
+}));
 vi.mock('../../speech/stt', () => ({ listenOnce: vi.fn(), sttSupported: vi.fn() }));
 
 const WELCOME: Route = { name: 'welcome' };
 const NO_LISTEN = 'Seguimos sin ejercicios de escuchar. Puedes activarlos después en Yo.';
 const NO_SPEAK = 'Seguimos sin ejercicios de hablar. Puedes activarlos después en Yo.';
+const REPEAT = 'Vas a practicar hablar repitiendo lo que oyes.';
+const REPEAT_CHROME =
+  'Vas a practicar hablar repitiendo lo que oyes. Si abres Polilingo en Chrome, además puede escucharte y corregirte.';
+const INDEX: AudioIndex = {
+  voice: 'prueba',
+  clips: { 'buongiorno, poli': { file: 'audio/ui/a.opus', stage: 0, ms: 900 } },
+};
 const TEN = [
   'Buongiorno, come sta?',
   'Vorrei un caffè, per favore.',
@@ -47,9 +65,9 @@ beforeEach(() => {
   vi.mocked(sttSupported).mockReturnValue(true);
 });
 afterEach(() => {
+  setAudioIndex(null);
   vi.restoreAllMocks();
 });
-
 test('sin bienvenida hecha, aprender lleva a la bienvenida', async () => {
   const { screen } = await renderApp({ state: initialState(), route: { name: 'learn' } });
   await expect.element(screen.getByRole('button', { name: 'Empezar' })).toBeVisible();
@@ -61,31 +79,36 @@ test('la página de prueba de voz se abre sin bienvenida', async () => {
   expect(screen.getByRole('button', { name: 'Decir' }).elements()).toHaveLength(10);
   expect(parseRoute(location.hash)).toEqual({ name: 'voiceTest' });
 });
-test('responder que no escuchó apaga escuchar', async () => {
+test('responder que no escuchó apaga escuchar y lo dice', async () => {
+  setAudioIndex(INDEX);
+  vi.mocked(clipUrl).mockResolvedValue('blob:poli');
+  vi.mocked(playClip).mockResolvedValue('played');
   const { screen, state } = await renderApp({ state: initialState(), route: WELCOME });
   await toListenStep(screen);
-  await expect.poll(() => vi.mocked(speak).mock.calls.map((call) => call[0])).toContain('Buongiorno, Poli');
+  await expect.poll(() => vi.mocked(playClip).mock.calls.length).toBeGreaterThan(0);
+  expect(vi.mocked(clipUrl).mock.calls[0]).toEqual(['buongiorno, poli', INDEX]);
   await screen.getByRole('button', { name: 'No', exact: true }).click();
   await expect.element(screen.getByText(NO_LISTEN)).toBeVisible();
   expect(state().settings).toMatchObject({ listen: false, speak: true, onboarded: false });
+  expect(speak).not.toHaveBeenCalled(); // la voz del teléfono no hizo falta
 });
-test('micrófono negado apaga hablar y deja terminar', async () => {
+test('micrófono negado no apaga hablar, explica que va a repetir y deja terminar', async () => {
   vi.mocked(listenOnce).mockResolvedValue({ ok: false, reason: 'denied' });
   const { screen, state } = await renderApp({ state: initialState(), route: WELCOME });
   await toListenStep(screen);
   await screen.getByRole('button', { name: 'Sí', exact: true }).click();
   await screen.getByRole('button', { name: 'Hablar', exact: true }).click();
-  await expect.element(screen.getByText(NO_SPEAK)).toBeVisible();
-  expect(state().settings).toMatchObject({ listen: true, speak: false, onboarded: false });
+  await expect.element(screen.getByText(REPEAT, { exact: true })).toBeVisible();
+  expect(state().settings).toMatchObject({ listen: true, speak: true, onboarded: false });
   const entries = history.length;
   await screen.getByRole('button', { name: 'Listo' }).click();
   await expect.poll(() => state().settings.onboarded).toBe(true);
-  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
-  expect(history.length).toBe(entries); // Aprender ocupa la entrada de la bienvenida
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'home' });
+  expect(history.length).toBe(entries); // la Casa ocupa la entrada de la bienvenida
 });
-test('con la bienvenida ya hecha, su dirección lleva a Aprender', async () => {
+test('con la bienvenida ya hecha, su dirección lleva a la Casa', async () => {
   const { screen } = await renderApp({ route: WELCOME }); // el estado por defecto ya la trae hecha
-  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'learn' });
+  await expect.poll(() => parseRoute(location.hash)).toEqual({ name: 'home' });
   await expect.element(screen.getByRole('button', { name: 'Empezar' })).not.toBeInTheDocument();
 });
 test('carta vacía muestra el texto neutro', async () => {
@@ -144,15 +167,15 @@ test('la página de prueba de voz tiene un campo para escribir, y lo escrito va 
   await expect.poll(() => writeText.mock.calls.length).toBe(1);
   expect(writeText.mock.calls[0][0]).toContain('buongiorno come stai');
 });
-test('sin reconocimiento de voz explica que hay que abrirla en Chrome', async () => {
+test('sin reconocimiento de voz explica que va a repetir y que en Chrome hay más', async () => {
   vi.mocked(sttSupported).mockReturnValue(false);
   const { screen, state } = await renderApp({ state: initialState(), route: WELCOME });
   await toListenStep(screen);
   await screen.getByRole('button', { name: 'Sí', exact: true }).click();
-  await expect.element(screen.getByText('Para practicar hablar, abre Polilingo en Chrome.')).toBeVisible();
+  await expect.element(screen.getByText(REPEAT_CHROME, { exact: true })).toBeVisible();
   await expect.element(screen.getByRole('button', { name: 'Hablar', exact: true })).not.toBeInTheDocument();
   await screen.getByRole('button', { name: 'Listo' }).click();
-  await expect.poll(() => state().settings).toMatchObject({ listen: true, speak: false, onboarded: true });
+  await expect.poll(() => state().settings).toMatchObject({ listen: true, speak: true, onboarded: true });
   expect(listenOnce).not.toHaveBeenCalled();
 });
 test('ui-audio.json declara los textos fijos que la interfaz dice en voz alta', () => {
@@ -190,7 +213,7 @@ const UNREAD: [string, () => Promise<ReturnType<typeof fakeStore>>][] = [
 test.each(UNREAD)('si lo guardado %s, no hay bienvenida', async (_case, open) => {
   const { screen } = await renderApp({ store: await open(), state: initialState(), route: WELCOME });
   await expect.element(screen.getByRole('button', { name: 'Continuar' })).toBeVisible();
-  expect(parseRoute(location.hash)).toEqual({ name: 'learn' });
+  expect(parseRoute(location.hash)).toEqual({ name: 'home' });
   await expect.element(screen.getByRole('button', { name: 'Empezar' })).not.toBeInTheDocument();
 });
 const NOT_READ = 'No se pudo leer tu avance. La app no lo ha borrado: ciérrala y ábrela de nuevo.';
@@ -202,7 +225,7 @@ test('si la base no se deja abrir, no parece recién instalada: sin bienvenida, 
   const { screen } = await renderApp({ store, state: initial, route: WELCOME });
   await expect.element(screen.getByText(NOT_READ)).toBeVisible();
   await expect.element(screen.getByRole('button', { name: 'Continuar' })).toBeVisible();
-  expect(parseRoute(location.hash)).toEqual({ name: 'learn' });
+  expect(parseRoute(location.hash)).toEqual({ name: 'home' });
   await screen.getByRole('link', { name: 'Yo' }).click();
   await expect.element(screen.getByText(NOT_READ)).toBeVisible();
   await expect.element(screen.getByRole('button', { name: 'Recuperar respaldo' })).toBeDisabled();
@@ -338,4 +361,61 @@ test('al repetir la bienvenida, contestar «Sí» y lograr «Bien» vuelven a en
   await screen.getByRole('button', { name: 'Hablar' }).click();
   await expect.element(screen.getByText('Bien', { exact: true })).toBeVisible();
   await expect.poll(() => state().settings).toMatchObject({ listen: true, speak: true });
+});
+
+test('si el audio grabado no suena, habla el teléfono', async () => {
+  setAudioIndex(INDEX);
+  vi.mocked(clipUrl).mockResolvedValue('/polilingo/audio/ui/a.opus');
+  vi.mocked(playClip).mockResolvedValue('failed');
+  const { screen } = await renderApp({ state: initialState(), route: WELCOME });
+  await toListenStep(screen);
+  await expect.poll(() => vi.mocked(speak).mock.calls.map((call) => call[0])).toContain('Buongiorno, Poli');
+});
+test('sin audios grabados, un «No» también apaga escuchar y lo dice', async () => {
+  const { screen, state } = await renderApp({ state: initialState(), route: WELCOME });
+  await toListenStep(screen);
+  await screen.getByRole('button', { name: 'No', exact: true }).click();
+  await expect.element(screen.getByText(NO_LISTEN)).toBeVisible();
+  expect(state().settings.listen).toBe(false);
+  await screen.getByRole('button', { name: 'Ahora no' }).click();
+  await screen.getByRole('button', { name: 'Listo' }).click();
+  await expect.poll(() => state().settings).toMatchObject({ listen: false, onboarded: true });
+});
+test('sin reconocimiento de voz, «Ahora no» apaga hablar', async () => {
+  vi.mocked(sttSupported).mockReturnValue(false);
+  const { screen, state } = await renderApp({ state: initialState(), route: WELCOME });
+  await toSpeakStep(screen);
+  await screen.getByRole('button', { name: 'Ahora no' }).click();
+  await expect.element(screen.getByText(NO_SPEAK)).toBeVisible();
+  await screen.getByRole('button', { name: 'Listo' }).click();
+  await expect.poll(() => state().settings).toMatchObject({ speak: false, onboarded: true });
+});
+test('tocar «Escuchar otra vez» antes de que empiece a sonar no hace hablar al teléfono', async () => {
+  setAudioIndex(INDEX);
+  vi.mocked(clipUrl).mockResolvedValue('blob:poli');
+  // El primero no alcanza a sonar: lo corta el segundo.
+  const waiting: ((outcome: 'failed') => void)[] = [];
+  vi.mocked(playClip).mockImplementation(() => {
+    waiting.splice(0).forEach((cut) => cut('failed'));
+    return new Promise((resolve) => waiting.push(resolve));
+  });
+  const { screen } = await renderApp({ state: initialState(), route: WELCOME });
+  await toListenStep(screen);
+  await expect.poll(() => waiting.length).toBe(1);
+  const before = vi.mocked(playClip).mock.calls.length;
+  await screen.getByRole('button', { name: 'Escuchar otra vez' }).click();
+  await expect.poll(() => vi.mocked(playClip).mock.calls.length).toBe(before + 1);
+  await new Promise((resolve) => setTimeout(resolve, 50));
+  expect(speak).not.toHaveBeenCalled();
+});
+
+test('la prueba de nivel es opcional y termina la bienvenida', async () => {
+  vi.mocked(sttSupported).mockReturnValue(false);
+  const { screen, state } = await renderApp({ state: initialState(), route: WELCOME });
+  await toSpeakStep(screen);
+  await expect.element(screen.getByRole('button', { name: 'Listo' })).toBeVisible();
+  await screen.getByRole('button', { name: 'Ver cuánto sé (opcional)' }).click();
+  await expect.poll(() => state().activeSession).toMatchObject({ mode: 'placement', stage: 1 });
+  expect(state().settings.onboarded).toBe(true);
+  expect(parseRoute(location.hash)).toEqual({ name: 'placement' });
 });

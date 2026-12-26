@@ -1,0 +1,1136 @@
+{
+  "id": "u12",
+  "stage": 3,
+  "order": 12,
+  "titleEs": "El tiempo y las estaciones",
+  "titleIt": "Che tempo fa?",
+  "situationEs": "Miras el pronóstico y decides qué hacer.",
+  "words": [
+    {
+      "id": "u12-w01",
+      "it": "che tempo fa?",
+      "es": "¿cómo está el tiempo?",
+      "pos": "expr",
+      "noteId": "u12-n1"
+    },
+    {
+      "id": "u12-w02",
+      "it": "fa caldo",
+      "es": "hace calor",
+      "pos": "expr",
+      "noteId": "u12-n1"
+    },
+    {
+      "id": "u12-w03",
+      "it": "fa freddo",
+      "es": "hace frío",
+      "pos": "expr",
+      "noteId": "u12-n1"
+    },
+    {
+      "id": "u12-w04",
+      "it": "sole",
+      "es": "sol",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w05",
+      "it": "piovere",
+      "es": "llover",
+      "pos": "verb",
+      "forms": ["piove"]
+    },
+    {
+      "id": "u12-w06",
+      "it": "nevicare",
+      "es": "nevar",
+      "pos": "verb",
+      "forms": ["nevica"]
+    },
+    {
+      "id": "u12-w07",
+      "it": "pioggia",
+      "es": "lluvia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u12-w08",
+      "it": "vento",
+      "es": "viento",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w09",
+      "it": "nuvola",
+      "es": "nube",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u12-w10",
+      "it": "ombrello",
+      "es": "paraguas",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w11",
+      "it": "previsioni",
+      "es": "pronóstico (del tiempo)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u12-w12",
+      "it": "mare",
+      "es": "mar",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w13",
+      "it": "onda",
+      "es": "ola",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["onde"]
+    },
+    {
+      "id": "u12-w14",
+      "it": "cielo",
+      "es": "cielo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w15",
+      "it": "sereno",
+      "es": "despejado",
+      "pos": "adj"
+    },
+    {
+      "id": "u12-w16",
+      "it": "nuvoloso",
+      "es": "nublado",
+      "pos": "adj"
+    },
+    {
+      "id": "u12-w17",
+      "it": "temporale",
+      "es": "tormenta",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w18",
+      "it": "nebbia",
+      "es": "neblina",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u12-w19",
+      "it": "neve",
+      "es": "nieve",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u12-w20",
+      "it": "umido",
+      "es": "húmedo",
+      "pos": "adj"
+    },
+    {
+      "id": "u12-w21",
+      "it": "stagione",
+      "es": "estación (del año)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u12-w22",
+      "it": "primavera",
+      "es": "primavera",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u12-n2"
+    },
+    {
+      "id": "u12-w23",
+      "it": "estate",
+      "es": "verano",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u12-n2"
+    },
+    {
+      "id": "u12-w24",
+      "it": "autunno",
+      "es": "otoño",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u12-n2"
+    },
+    {
+      "id": "u12-w25",
+      "it": "inverno",
+      "es": "invierno",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u12-n2"
+    },
+    {
+      "id": "u12-w26",
+      "it": "gennaio",
+      "es": "enero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w27",
+      "it": "febbraio",
+      "es": "febrero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w28",
+      "it": "marzo",
+      "es": "marzo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w29",
+      "it": "aprile",
+      "es": "abril",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w30",
+      "it": "maggio",
+      "es": "mayo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w31",
+      "it": "giugno",
+      "es": "junio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w32",
+      "it": "luglio",
+      "es": "julio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w33",
+      "it": "agosto",
+      "es": "agosto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w34",
+      "it": "settembre",
+      "es": "septiembre",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w35",
+      "it": "ottobre",
+      "es": "octubre",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w36",
+      "it": "novembre",
+      "es": "noviembre",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w37",
+      "it": "dicembre",
+      "es": "diciembre",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w38",
+      "it": "anno",
+      "es": "año",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w39",
+      "it": "mese",
+      "es": "mes",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u12-w40",
+      "it": "peccato",
+      "es": "qué pena, lástima",
+      "pos": "expr"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u12-p01",
+      "it": "Che tempo fa oggi?",
+      "es": "¿Cómo está el tiempo hoy?",
+      "acceptsIt": ["Oggi che tempo fa?", "Com'è il tempo oggi?", "Oggi com'è il tempo?"],
+      "acceptsEs": [
+        "¿Cómo está el clima hoy?",
+        "¿Cómo está el día hoy?",
+        "¿Qué tiempo hace hoy?",
+        "¿Hoy cómo está el tiempo?",
+        "¿Hoy qué tiempo hace?"
+      ],
+      "wordIds": ["u03-w20", "u12-w01"],
+      "register": "neutral",
+      "noteId": "u12-n1"
+    },
+    {
+      "id": "u12-p02",
+      "it": "Oggi fa caldo e c'è il sole.",
+      "es": "Hoy hace calor y hay sol.",
+      "acceptsIt": ["Oggi c'è il sole e fa caldo.", "Fa caldo e c'è il sole oggi.", "Oggi fa caldo e c'è sole."],
+      "acceptsEs": [
+        "Hoy hace calor y está soleado.",
+        "Hoy hace calor y hace sol.",
+        "Hoy hay sol y hace calor.",
+        "Hace calor y hay sol hoy."
+      ],
+      "wordIds": ["u01-w29", "u03-w20", "u04-w19", "u05-w03", "u12-w02", "u12-w04"],
+      "register": "neutral",
+      "noteId": "u12-n1",
+      "traps": [
+        {
+          "it": "Oggi fa calore e c'è il sole.",
+          "noteEs": "«Hace calor» se dice fa caldo."
+        }
+      ]
+    },
+    {
+      "id": "u12-p03",
+      "it": "Piove, ecco l'ombrello!",
+      "es": "Está lloviendo, ¡aquí tienes el paraguas!",
+      "acceptsIt": ["Sta piovendo, ecco l'ombrello!"],
+      "acceptsEs": [
+        "Está lloviendo, ¡aquí tiene el paraguas!",
+        "Está lloviendo, ¡aquí está el paraguas!",
+        "Llueve, ¡aquí tienes el paraguas!",
+        "Llueve, ¡aquí tiene el paraguas!",
+        "Llueve, ¡aquí está el paraguas!",
+        "Está lloviendo, ¡acá tienes el paraguas!",
+        "Está lloviendo, ¡acá tiene el paraguas!",
+        "Está lloviendo, ¡acá está el paraguas!",
+        "Llueve, ¡acá tienes el paraguas!",
+        "Llueve, ¡acá tiene el paraguas!",
+        "Llueve, ¡acá está el paraguas!"
+      ],
+      "wordIds": ["u02-w17", "u12-w05", "u12-w10"],
+      "register": "neutral",
+      "noteId": "u12-n1",
+      "traps": [
+        {
+          "it": "Piove, ecco il ombrello!",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'ombrello."
+        }
+      ]
+    },
+    {
+      "id": "u12-p04",
+      "it": "Fa freddo, c'è vento e nevica!",
+      "es": "¡Hace frío, hay viento y está nevando!",
+      "acceptsIt": [
+        "Fa freddo, c'è il vento e nevica!",
+        "Fa freddo, tira vento e nevica!",
+        "Fa freddo, c'è vento e sta nevicando!",
+        "Nevica, fa freddo e c'è vento!"
+      ],
+      "acceptsEs": [
+        "¡Hace frío, hay viento y nieva!",
+        "¡Hace frío, corre viento y está nevando!",
+        "¡Hace frío, corre viento y nieva!"
+      ],
+      "wordIds": ["u01-w29", "u04-w20", "u05-w03", "u12-w03", "u12-w06", "u12-w08"],
+      "register": "neutral",
+      "noteId": "u12-n1",
+      "traps": [
+        {
+          "it": "Fa frio, c'è vento e nevica!",
+          "noteEs": "Freddo se escribe con dos d y con e: fa freddo."
+        }
+      ]
+    },
+    {
+      "id": "u12-p05",
+      "it": "C'è solo una piccola nuvola.",
+      "es": "Hay solo una nube pequeña.",
+      "acceptsIt": [
+        "C'è solo una piccola nube.",
+        "C'è soltanto una piccola nuvola.",
+        "C'è soltanto una piccola nube.",
+        "C'è solo una nuvola piccola."
+      ],
+      "acceptsEs": [
+        "Hay solo una nube chica.",
+        "Solo hay una nube pequeña.",
+        "Solo hay una nube chica.",
+        "Hay solamente una nube pequeña.",
+        "Hay solamente una nube chica.",
+        "Solamente hay una nube pequeña.",
+        "Solamente hay una nube chica.",
+        "Hay solo una pequeña nube.",
+        "Solo hay una pequeña nube.",
+        "Hay una sola nube pequeña."
+      ],
+      "wordIds": ["u01-w29", "u02-w28", "u04-w40", "u05-w03", "u12-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è solo una piccola nuvula.",
+          "noteEs": "Nuvola termina en -ola, con o."
+        }
+      ]
+    },
+    {
+      "id": "u12-p06",
+      "it": "Con la pioggia non esco!",
+      "es": "¡Con la lluvia no salgo!",
+      "acceptsIt": [
+        "Io con la pioggia non esco!",
+        "Con la pioggia io non esco!",
+        "Io non esco con la pioggia!",
+        "Non esco con la pioggia!"
+      ],
+      "acceptsEs": [
+        "¡Yo con la lluvia no salgo!",
+        "¡Yo con lluvia no salgo!",
+        "¡Con lluvia no salgo!",
+        "¡Con la lluvia yo no salgo!",
+        "¡Yo no salgo con la lluvia!",
+        "¡Yo no salgo con lluvia!",
+        "¡No salgo con la lluvia!",
+        "¡No salgo con lluvia!"
+      ],
+      "wordIds": ["u01-w36", "u11-w12", "u12-w07"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Con la piogga non esco!",
+          "noteEs": "Pioggia lleva una i después de las dos g."
+        }
+      ]
+    },
+    {
+      "id": "u12-p07",
+      "it": "Guardo le previsioni per domenica.",
+      "es": "Miro el pronóstico para el domingo.",
+      "acceptsIt": [
+        "Io guardo le previsioni del tempo per domenica.",
+        "Io guardo le previsioni del tempo di domenica.",
+        "Io guardo le previsioni per domenica.",
+        "Io guardo le previsioni di domenica.",
+        "Guardo le previsioni del tempo per domenica.",
+        "Guardo le previsioni del tempo di domenica.",
+        "Guardo le previsioni di domenica."
+      ],
+      "acceptsEs": [
+        "Yo miro el pronóstico del tiempo para el domingo.",
+        "Yo miro el pronóstico del tiempo del domingo.",
+        "Yo miro el pronóstico para el domingo.",
+        "Yo miro el pronóstico del domingo.",
+        "Yo veo el pronóstico del tiempo para el domingo.",
+        "Yo veo el pronóstico del tiempo del domingo.",
+        "Yo veo el pronóstico para el domingo.",
+        "Yo veo el pronóstico del domingo.",
+        "Yo reviso el pronóstico del tiempo para el domingo.",
+        "Yo reviso el pronóstico del tiempo del domingo.",
+        "Yo reviso el pronóstico para el domingo.",
+        "Yo reviso el pronóstico del domingo.",
+        "Miro el pronóstico del tiempo para el domingo.",
+        "Miro el pronóstico del tiempo del domingo.",
+        "Miro el pronóstico del domingo.",
+        "Veo el pronóstico del tiempo para el domingo.",
+        "Veo el pronóstico del tiempo del domingo.",
+        "Veo el pronóstico para el domingo.",
+        "Veo el pronóstico del domingo.",
+        "Reviso el pronóstico del tiempo para el domingo.",
+        "Reviso el pronóstico del tiempo del domingo.",
+        "Reviso el pronóstico para el domingo.",
+        "Reviso el pronóstico del domingo."
+      ],
+      "wordIds": ["u03-w37", "u11-w28", "u12-w11"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Guardo le previsione per domenica.",
+          "noteEs": "En plural, previsione pasa a previsioni."
+        }
+      ]
+    },
+    {
+      "id": "u12-p08",
+      "it": "Il mare oggi è molto bello, che onde!",
+      "es": "El mar está muy lindo hoy, ¡qué olas!",
+      "acceptsIt": [
+        "Oggi il mare è molto bello, che onde!",
+        "Il mare è molto bello oggi, che onde!",
+        "Il mare oggi è bellissimo, che onde!"
+      ],
+      "acceptsEs": [
+        "El mar está muy bonito hoy, ¡qué olas!",
+        "El mar hoy está muy lindo, ¡qué olas!",
+        "El mar hoy está muy bonito, ¡qué olas!",
+        "Hoy el mar está muy lindo, ¡qué olas!",
+        "Hoy el mar está muy bonito, ¡qué olas!"
+      ],
+      "wordIds": ["u01-w14", "u01-w29", "u02-w07", "u03-w20", "u12-w12", "u12-w13"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il mare oggi sta molto bello, che onde!",
+          "noteEs": "Para decir cómo está el mar se usa essere: è bello."
+        }
+      ]
+    },
+    {
+      "id": "u12-p09",
+      "it": "Il cielo è sereno o nuvoloso?",
+      "es": "¿El cielo está despejado o nublado?",
+      "acceptsIt": ["È sereno o nuvoloso il cielo?", "Il cielo è nuvoloso o sereno?"],
+      "acceptsEs": ["¿Está despejado o nublado el cielo?", "¿El cielo está nublado o despejado?"],
+      "wordIds": ["u01-w29", "u12-w14", "u12-w15", "u12-w16"],
+      "register": "neutral",
+      "noteId": "u12-n1",
+      "traps": [
+        {
+          "it": "Il cielo sta sereno o nuvoloso?",
+          "noteEs": "Para decir cómo está el cielo se usa essere: è sereno."
+        }
+      ]
+    },
+    {
+      "id": "u12-p10",
+      "it": "C'è un temporale, chiudo la finestra.",
+      "es": "Hay una tormenta, cierro la ventana.",
+      "acceptsIt": [
+        "C'è un temporale, io chiudo la finestra.",
+        "C'è il temporale, io chiudo la finestra.",
+        "C'è il temporale, chiudo la finestra."
+      ],
+      "acceptsEs": [
+        "Hay una tormenta, yo cierro la ventana.",
+        "Hay tormenta, yo cierro la ventana.",
+        "Hay tormenta, cierro la ventana.",
+        "Hay una tormenta, voy a cerrar la ventana."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u05-w12", "u07-w24", "u12-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è una temporale, chiudo la finestra.",
+          "noteEs": "Temporale es masculino: un temporale."
+        }
+      ]
+    },
+    {
+      "id": "u12-p11",
+      "it": "In montagna c'è la neve.",
+      "es": "En la montaña hay nieve.",
+      "acceptsIt": ["In montagna c'è neve.", "C'è la neve in montagna.", "C'è neve in montagna."],
+      "acceptsEs": ["En la cordillera hay nieve.", "Hay nieve en la montaña.", "Hay nieve en la cordillera."],
+      "wordIds": ["u01-w29", "u05-w03", "u09-w26", "u12-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "In la montagna c'è la neve.",
+          "noteEs": "«En la montaña», en general, se dice in montagna, sin artículo."
+        }
+      ]
+    },
+    {
+      "id": "u12-p12",
+      "it": "È umido e c'è nebbia.",
+      "es": "Está húmedo y hay neblina.",
+      "acceptsIt": [
+        "È umido e c'è la nebbia.",
+        "C'è la nebbia ed è umido.",
+        "C'è nebbia ed è umido.",
+        "C'è umidità e c'è nebbia."
+      ],
+      "acceptsEs": [
+        "Está húmedo y hay niebla.",
+        "Hay neblina y está húmedo.",
+        "Hay niebla y está húmedo.",
+        "Hay humedad y neblina."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u12-w18", "u12-w20"],
+      "register": "neutral",
+      "noteId": "u12-n1",
+      "traps": [
+        {
+          "it": "È umido e è nebbia.",
+          "noteEs": "«Hay neblina» se dice c'è nebbia."
+        }
+      ]
+    },
+    {
+      "id": "u12-p13",
+      "it": "In primavera piove spesso.",
+      "es": "En primavera llueve seguido.",
+      "acceptsIt": ["In primavera spesso piove.", "Piove spesso in primavera."],
+      "acceptsEs": [
+        "En la primavera llueve seguido.",
+        "En la primavera llueve a menudo.",
+        "En la primavera llueve con frecuencia.",
+        "En primavera llueve a menudo.",
+        "En primavera llueve con frecuencia.",
+        "Llueve seguido en primavera.",
+        "Llueve a menudo en primavera."
+      ],
+      "wordIds": ["u11-w21", "u12-w05", "u12-w22"],
+      "register": "neutral",
+      "noteId": "u12-n2",
+      "traps": [
+        {
+          "it": "In la primavera piove spesso.",
+          "noteEs": "Con las estaciones, in va normalmente sin artículo: in primavera."
+        }
+      ]
+    },
+    {
+      "id": "u12-p14",
+      "it": "D'estate andiamo al mare.",
+      "es": "En verano vamos a la playa.",
+      "acceptsIt": [
+        "Noi d'estate andiamo al mare.",
+        "Noi d'estate andiamo in spiaggia.",
+        "Noi in estate andiamo al mare.",
+        "Noi in estate andiamo in spiaggia.",
+        "D'estate andiamo in spiaggia.",
+        "In estate andiamo al mare.",
+        "In estate andiamo in spiaggia.",
+        "D'estate noi andiamo al mare.",
+        "Noi andiamo al mare d'estate.",
+        "Noi andiamo al mare in estate.",
+        "Andiamo al mare d'estate.",
+        "Andiamo al mare in estate."
+      ],
+      "acceptsEs": [
+        "Nosotros en el verano vamos a la playa.",
+        "Nosotros en el verano vamos al mar.",
+        "Nosotros en verano vamos a la playa.",
+        "Nosotros en verano vamos al mar.",
+        "Nosotras en el verano vamos a la playa.",
+        "Nosotras en el verano vamos al mar.",
+        "Nosotras en verano vamos a la playa.",
+        "Nosotras en verano vamos al mar.",
+        "En el verano vamos a la playa.",
+        "En el verano vamos al mar.",
+        "En verano vamos al mar.",
+        "En verano nosotros vamos a la playa.",
+        "En verano nosotras vamos a la playa.",
+        "Nosotros vamos a la playa en el verano.",
+        "Nosotros vamos a la playa en verano.",
+        "Nosotros vamos al mar en el verano.",
+        "Nosotros vamos al mar en verano.",
+        "Nosotras vamos a la playa en el verano.",
+        "Nosotras vamos a la playa en verano.",
+        "Nosotras vamos al mar en el verano.",
+        "Nosotras vamos al mar en verano.",
+        "Vamos a la playa en el verano.",
+        "Vamos a la playa en verano.",
+        "Vamos al mar en el verano.",
+        "Vamos al mar en verano."
+      ],
+      "wordIds": ["u09-w01", "u12-w12", "u12-w23"],
+      "register": "neutral",
+      "noteId": "u12-n2",
+      "traps": [
+        {
+          "it": "D'estate andiamo a il mare.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u12-p15",
+      "it": "A gennaio fa freddo, ad aprile no.",
+      "es": "En enero hace frío, en abril no.",
+      "acceptsIt": [
+        "A gennaio fa freddo, ma ad aprile no.",
+        "A gennaio fa freddo, ma a aprile no.",
+        "A gennaio fa freddo, a aprile no.",
+        "In gennaio fa freddo, ma in aprile no.",
+        "In gennaio fa freddo, in aprile no."
+      ],
+      "acceptsEs": ["En enero hace frío, pero en abril no.", "En enero hace frío, y en abril no."],
+      "wordIds": ["u04-w12", "u04-w20", "u12-w03", "u12-w26", "u12-w29"],
+      "register": "neutral",
+      "noteId": "u12-n2",
+      "traps": [
+        {
+          "it": "Al gennaio fa freddo, ad aprile no.",
+          "noteEs": "Con los meses, a va sin artículo: a gennaio."
+        }
+      ]
+    },
+    {
+      "id": "u12-p16",
+      "it": "In inverno nevica, a volte anche a marzo.",
+      "es": "En invierno nieva, a veces también en marzo.",
+      "acceptsIt": [
+        "In inverno nevica, a volte anche in marzo.",
+        "D'inverno nevica, a volte anche a marzo.",
+        "D'inverno nevica, a volte anche in marzo.",
+        "In inverno nevica, a volte pure a marzo.",
+        "D'inverno nevica, a volte pure a marzo."
+      ],
+      "acceptsEs": [
+        "En el invierno nieva, a veces también en marzo.",
+        "En el invierno nieva, a veces incluso en marzo.",
+        "En el invierno nieva, a veces hasta en marzo.",
+        "En invierno nieva, a veces incluso en marzo.",
+        "En invierno nieva, a veces hasta en marzo."
+      ],
+      "wordIds": ["u02-w11", "u11-w22", "u12-w06", "u12-w25", "u12-w28"],
+      "register": "neutral",
+      "noteId": "u12-n2",
+      "traps": [
+        {
+          "it": "In inverno nevica, a volte anche al marzo.",
+          "noteEs": "Con los meses, a va sin artículo: a marzo."
+        }
+      ]
+    },
+    {
+      "id": "u12-p17",
+      "it": "Che bella stagione, l'autunno!",
+      "es": "¡Qué linda estación el otoño!",
+      "acceptsIt": ["Che bella stagione è l'autunno!", "L'autunno, che bella stagione!"],
+      "acceptsEs": [
+        "¡Qué linda estación es el otoño!",
+        "¡Qué bonita estación es el otoño!",
+        "¡Qué bonita estación el otoño!",
+        "El otoño, ¡qué linda estación!",
+        "El otoño, ¡qué bonita estación!"
+      ],
+      "wordIds": ["u02-w07", "u12-w21", "u12-w24"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Che bella stazione, l'autunno!",
+          "noteEs": "Stazione es la de trenes; la del año es stagione."
+        }
+      ]
+    },
+    {
+      "id": "u12-p18",
+      "it": "Quando vieni, a febbraio o a maggio?",
+      "es": "¿Cuándo vienes, en febrero o en mayo?",
+      "acceptsIt": [
+        "Tu quando vieni, a febbraio o a maggio?",
+        "Tu quando vieni, in febbraio o in maggio?",
+        "Tu quando vieni, a febbraio o maggio?",
+        "Quando vieni, in febbraio o in maggio?",
+        "Quando vieni, a febbraio o maggio?",
+        "Quando vieni tu, a febbraio o a maggio?",
+        "Vieni a febbraio o a maggio?"
+      ],
+      "acceptsEs": [
+        "¿Tú cuándo vienes, en febrero o en mayo?",
+        "¿Tú cuándo vienes, en febrero o mayo?",
+        "¿Cuándo vienes, en febrero o mayo?",
+        "¿Cuándo vienes tú, en febrero o en mayo?",
+        "¿Vienes en febrero o en mayo?"
+      ],
+      "wordIds": ["u03-w38", "u09-w02", "u12-w27", "u12-w30"],
+      "register": "tu",
+      "noteId": "u12-n2",
+      "traps": [
+        {
+          "it": "Quando vieni, al febbraio o a maggio?",
+          "noteEs": "Con los meses, a va sin artículo: a febbraio."
+        }
+      ]
+    },
+    {
+      "id": "u12-p19",
+      "it": "Peccato, domenica piove!",
+      "es": "¡Qué pena, el domingo llueve!",
+      "acceptsIt": ["Che peccato, domenica piove!", "Che peccato, piove domenica!", "Peccato, piove domenica!"],
+      "acceptsEs": [
+        "¡Qué pena, el domingo va a llover!",
+        "¡Qué lástima, el domingo llueve!",
+        "¡Qué lástima, el domingo va a llover!",
+        "¡Lástima, el domingo llueve!",
+        "¡Lástima, el domingo va a llover!",
+        "¡Qué pena, llueve el domingo!",
+        "¡Qué pena, va a llover el domingo!"
+      ],
+      "wordIds": ["u03-w37", "u12-w05", "u12-w40"],
+      "register": "neutral"
+    },
+    {
+      "id": "u12-p20",
+      "it": "A luglio e ad agosto fa molto caldo.",
+      "es": "En julio y en agosto hace mucho calor.",
+      "acceptsIt": [
+        "A luglio e a agosto fa molto caldo.",
+        "A luglio e agosto fa molto caldo.",
+        "In luglio e in agosto fa molto caldo.",
+        "Fa molto caldo a luglio e ad agosto.",
+        "Fa molto caldo a luglio e a agosto.",
+        "Fa molto caldo a luglio e agosto."
+      ],
+      "acceptsEs": [
+        "En julio y agosto hace mucho calor.",
+        "Hace mucho calor en julio y en agosto.",
+        "Hace mucho calor en julio y agosto."
+      ],
+      "wordIds": ["u01-w14", "u04-w19", "u12-w32", "u12-w33"],
+      "register": "neutral",
+      "noteId": "u12-n2",
+      "traps": [
+        {
+          "it": "A luglio e ad agosto fa molta caldo.",
+          "noteEs": "Caldo es masculino: fa molto caldo."
+        }
+      ]
+    },
+    {
+      "id": "u12-p21",
+      "it": "Giugno è un mese bellissimo!",
+      "es": "¡Junio es un mes lindísimo!",
+      "acceptsIt": ["Giugno è un mese molto bello!", "Giugno è un bellissimo mese!"],
+      "acceptsEs": [
+        "¡Junio es un mes bellísimo!",
+        "¡Junio es un mes precioso!",
+        "¡Junio es un mes hermoso!",
+        "¡Junio es un mes muy lindo!",
+        "¡Junio es un mes muy bonito!"
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u12-w31", "u12-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Junio è un mese bellissimo!",
+          "noteEs": "Junio se dice giugno, con g al comienzo y gn en medio."
+        }
+      ]
+    },
+    {
+      "id": "u12-p22",
+      "it": "Ci vediamo a settembre o a ottobre?",
+      "es": "¿Nos vemos en septiembre o en octubre?",
+      "acceptsIt": [
+        "Ci vediamo a settembre o ad ottobre?",
+        "Ci vediamo a settembre o ottobre?",
+        "Ci vediamo in settembre o in ottobre?"
+      ],
+      "acceptsEs": [
+        "¿Nos vemos en septiembre u octubre?",
+        "¿Nos vemos en setiembre o en octubre?",
+        "¿Nos vemos en setiembre u octubre?"
+      ],
+      "wordIds": ["u03-w19", "u12-w34", "u12-w35"],
+      "register": "neutral",
+      "noteId": "u12-n2"
+    },
+    {
+      "id": "u12-p23",
+      "it": "A novembre piove quasi tutti i giorni.",
+      "es": "En noviembre llueve casi todos los días.",
+      "acceptsIt": [
+        "A novembre piove quasi ogni giorno.",
+        "In novembre piove quasi tutti i giorni.",
+        "In novembre piove quasi ogni giorno.",
+        "Piove quasi tutti i giorni a novembre."
+      ],
+      "acceptsEs": [
+        "En noviembre llueve casi cada día.",
+        "En noviembre casi todos los días llueve.",
+        "Llueve casi todos los días en noviembre."
+      ],
+      "wordIds": ["u02-w33", "u11-w24", "u11-w25", "u12-w05", "u12-w36"],
+      "register": "neutral",
+      "noteId": "u12-n2",
+      "traps": [
+        {
+          "it": "A novembre piove quasi tutti giorni.",
+          "noteEs": "Entre tutti y el sustantivo va el artículo: tutti i giorni."
+        }
+      ]
+    },
+    {
+      "id": "u12-p24",
+      "it": "Dicembre è l'ultimo mese dell'anno.",
+      "es": "Diciembre es el último mes del año.",
+      "acceptsIt": ["L'ultimo mese dell'anno è dicembre."],
+      "acceptsEs": ["El último mes del año es diciembre."],
+      "wordIds": ["u01-w29", "u10-w31", "u12-w37", "u12-w38", "u12-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Dicembre è l'ultimo mese del anno.",
+          "noteEs": "En singular, ante vocal, del pasa a dell': dell'anno."
+        }
+      ]
+    },
+    {
+      "id": "u12-p25",
+      "it": "Fra un anno parlo bene l'italiano!",
+      "es": "¡En un año más hablo bien italiano!",
+      "acceptsIt": [
+        "Io fra un anno parlo bene l'italiano!",
+        "Io fra un anno parlo bene italiano!",
+        "Io tra un anno parlo bene l'italiano!",
+        "Io tra un anno parlo bene italiano!",
+        "Fra un anno parlo bene italiano!",
+        "Tra un anno parlo bene l'italiano!",
+        "Tra un anno parlo bene italiano!",
+        "Fra un anno io parlo bene l'italiano!",
+        "Io parlo bene l'italiano fra un anno!",
+        "Parlo bene l'italiano fra un anno!"
+      ],
+      "acceptsEs": [
+        "¡Yo en un año más hablo bien italiano!",
+        "¡Yo en un año más voy a hablar bien italiano!",
+        "¡Yo en un año más hablaré bien italiano!",
+        "¡Yo en un año hablo bien italiano!",
+        "¡Yo en un año voy a hablar bien italiano!",
+        "¡Yo en un año hablaré bien italiano!",
+        "¡Yo dentro de un año hablo bien italiano!",
+        "¡Yo dentro de un año voy a hablar bien italiano!",
+        "¡Yo dentro de un año hablaré bien italiano!",
+        "¡En un año más voy a hablar bien italiano!",
+        "¡En un año más hablaré bien italiano!",
+        "¡En un año hablo bien italiano!",
+        "¡En un año voy a hablar bien italiano!",
+        "¡En un año hablaré bien italiano!",
+        "¡Dentro de un año hablo bien italiano!",
+        "¡Dentro de un año voy a hablar bien italiano!",
+        "¡Dentro de un año hablaré bien italiano!",
+        "¡En un año más yo hablo bien italiano!",
+        "¡En un año más hablo bien el italiano!"
+      ],
+      "wordIds": ["u01-w15", "u01-w33", "u01-w35", "u12-w38"],
+      "register": "neutral"
+    }
+  ],
+  "dialogue": {
+    "id": "u12-d",
+    "titleEs": "¿Playa o museo?",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Marco, andiamo al mare domenica?",
+        "es": "Marco, ¿vamos a la playa el domingo?"
+      },
+      {
+        "speaker": "Marco",
+        "it": "Che bello! Ma che tempo fa domenica?",
+        "es": "¡Qué rico! ¿Pero cómo va a estar el tiempo el domingo?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Guardo le previsioni… La mattina è sereno, ma il pomeriggio c'è un temporale.",
+        "es": "Miro el pronóstico… En la mañana está despejado, pero en la tarde hay tormenta."
+      },
+      {
+        "speaker": "Marco",
+        "it": "Peccato! Fa anche freddo?",
+        "es": "¡Qué pena! ¿También hace frío?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "No, ma c'è molto vento.",
+        "es": "No, pero hay mucho viento."
+      },
+      {
+        "speaker": "Marco",
+        "it": "Allora restiamo in città. Andiamo al museo?",
+        "es": "Entonces quedémonos en la ciudad. ¿Vamos al museo?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Certo! E dopo prendiamo un caffè in centro.",
+        "es": "¡Claro! Y después nos tomamos un café en el centro."
+      },
+      {
+        "speaker": "Marco",
+        "it": "Va bene! Porto io l'ombrello!",
+        "es": "¡Ya! ¡Yo llevo el paraguas!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u12-q1",
+        "promptEs": "¿Cómo va a estar el domingo en la tarde?",
+        "options": ["Con sol", "Con tormenta", "Con nieve"],
+        "answer": 1
+      },
+      {
+        "id": "u12-q2",
+        "promptEs": "¿Adónde deciden ir?",
+        "options": ["Al museo", "A la playa", "A la montaña"],
+        "answer": 0
+      },
+      {
+        "id": "u12-q3",
+        "promptEs": "¿Qué lleva Marco?",
+        "options": ["Un café", "Una foto", "El paraguas"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u12-n1",
+      "titleEs": "El tiempo: fa caldo, c'è il sole, piove",
+      "bodyEs": "Con el calor y el frío se usa fa, como nuestro «hace»: fa caldo, fa freddo. Con el sol, el viento y la neblina se usa c'è: c'è il sole, c'è vento, c'è nebbia. Para decir cómo está el cielo se usa è: è sereno, è nuvoloso. Piove y nevica van solos, y sirven también para lo que pasa en este momento: piove, «está lloviendo». Ojo: «tengo calor» se dice ho caldo.",
+      "examples": [
+        {
+          "it": "Oggi fa freddo.",
+          "es": "Hoy hace frío."
+        },
+        {
+          "it": "C'è vento, ma non piove.",
+          "es": "Hay viento, pero no llueve."
+        },
+        {
+          "it": "È nuvoloso, porto l'ombrello.",
+          "es": "Está nublado, llevo el paraguas."
+        }
+      ]
+    },
+    {
+      "id": "u12-n2",
+      "titleEs": "A maggio, in primavera, d'estate",
+      "bodyEs": "Los meses van con a, sin artículo: a maggio, a luglio. También se dice in maggio. Ante vocal, a puede pasar a ad: ad aprile, ad agosto. Las estaciones van normalmente con in, sin artículo: in primavera, in autunno. Con estate y con inverno también se usa di: d'estate, d'inverno. Los meses son masculinos y se escriben con minúscula. Primavera y estate son femeninos; autunno e inverno, masculinos.",
+      "examples": [
+        {
+          "it": "A maggio fa caldo.",
+          "es": "En mayo hace calor."
+        },
+        {
+          "it": "In autunno piove spesso.",
+          "es": "En otoño llueve seguido."
+        },
+        {
+          "it": "D'inverno vado in montagna.",
+          "es": "En invierno voy a la montaña."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u12-l1",
+      "kind": "content",
+      "wordIds": [
+        "u12-w01",
+        "u12-w02",
+        "u12-w03",
+        "u12-w04",
+        "u12-w05",
+        "u12-w06",
+        "u12-w07",
+        "u12-w08",
+        "u12-w09",
+        "u12-w10"
+      ],
+      "phraseIds": ["u12-p01", "u12-p02", "u12-p03", "u12-p04", "u12-p05", "u12-p06"],
+      "noteIds": ["u12-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u12-l2",
+      "kind": "content",
+      "wordIds": [
+        "u12-w11",
+        "u12-w12",
+        "u12-w13",
+        "u12-w14",
+        "u12-w15",
+        "u12-w16",
+        "u12-w17",
+        "u12-w18",
+        "u12-w19",
+        "u12-w20"
+      ],
+      "phraseIds": ["u12-p07", "u12-p08", "u12-p09", "u12-p10", "u12-p11", "u12-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u12-l3",
+      "kind": "content",
+      "wordIds": [
+        "u12-w21",
+        "u12-w22",
+        "u12-w23",
+        "u12-w24",
+        "u12-w25",
+        "u12-w26",
+        "u12-w27",
+        "u12-w28",
+        "u12-w29",
+        "u12-w30"
+      ],
+      "phraseIds": ["u12-p13", "u12-p14", "u12-p15", "u12-p16", "u12-p17", "u12-p18"],
+      "noteIds": ["u12-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u12-l4",
+      "kind": "content",
+      "wordIds": [
+        "u12-w31",
+        "u12-w32",
+        "u12-w33",
+        "u12-w34",
+        "u12-w35",
+        "u12-w36",
+        "u12-w37",
+        "u12-w38",
+        "u12-w39",
+        "u12-w40"
+      ],
+      "phraseIds": ["u12-p19", "u12-p20", "u12-p21", "u12-p22", "u12-p23", "u12-p24", "u12-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u12-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u02-w07": ["bellissimo"],
+    "u04-w24": ["prendiamo"],
+    "u07-w24": ["chiudo"]
+  }
+}

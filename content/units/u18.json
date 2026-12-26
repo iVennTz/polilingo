@@ -1,0 +1,1223 @@
+{
+  "id": "u18",
+  "stage": 4,
+  "order": 18,
+  "titleEs": "Correo, banco y pagos",
+  "titleIt": "Posta, banca e pagamenti",
+  "situationEs": "Mandas un paquete y haces un pago.",
+  "words": [
+    {
+      "id": "u18-w01",
+      "it": "posta",
+      "es": "correo",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w02",
+      "it": "banca",
+      "es": "banco",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w03",
+      "it": "conto corrente",
+      "es": "cuenta corriente",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w04",
+      "it": "carta",
+      "es": "papel, tarjeta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w05",
+      "it": "lettera",
+      "es": "carta (correspondencia)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w06",
+      "it": "busta",
+      "es": "sobre",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w07",
+      "it": "pacco",
+      "es": "paquete",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w08",
+      "it": "francobollo",
+      "es": "estampilla",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w09",
+      "it": "bolletta",
+      "es": "cuenta (de luz o de gas)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w10",
+      "it": "postino",
+      "es": "cartero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w11",
+      "it": "spedire",
+      "es": "enviar (por correo)",
+      "pos": "verb"
+    },
+    {
+      "id": "u18-w12",
+      "it": "ricevere",
+      "es": "recibir",
+      "pos": "verb"
+    },
+    {
+      "id": "u18-w13",
+      "it": "sportello",
+      "es": "ventanilla",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w14",
+      "it": "impiegato",
+      "es": "empleado, funcionario",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w15",
+      "it": "raccomandata",
+      "es": "carta certificada",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w16",
+      "it": "ricevuta",
+      "es": "recibo, comprobante",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w17",
+      "it": "consegna",
+      "es": "entrega",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w18",
+      "it": "all'estero",
+      "es": "al extranjero, en el extranjero",
+      "pos": "expr"
+    },
+    {
+      "id": "u18-w19",
+      "it": "peso",
+      "es": "peso",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w20",
+      "it": "pesante",
+      "es": "pesado",
+      "pos": "adj"
+    },
+    {
+      "id": "u18-w21",
+      "it": "bisogna",
+      "es": "hay que",
+      "pos": "verb",
+      "noteId": "u18-n2"
+    },
+    {
+      "id": "u18-w22",
+      "it": "si deve",
+      "es": "se debe",
+      "pos": "expr",
+      "noteId": "u18-n2"
+    },
+    {
+      "id": "u18-w23",
+      "it": "firmare",
+      "es": "firmar",
+      "pos": "verb"
+    },
+    {
+      "id": "u18-w24",
+      "it": "firma",
+      "es": "firma",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w25",
+      "it": "versare",
+      "es": "depositar, verter",
+      "pos": "verb"
+    },
+    {
+      "id": "u18-w26",
+      "it": "prelevare",
+      "es": "sacar plata, girar",
+      "pos": "verb"
+    },
+    {
+      "id": "u18-w27",
+      "it": "ritirare",
+      "es": "retirar",
+      "pos": "verb"
+    },
+    {
+      "id": "u18-w28",
+      "it": "bonifico",
+      "es": "transferencia",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w29",
+      "it": "rata",
+      "es": "cuota",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w30",
+      "it": "soldi",
+      "es": "plata, dinero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w31",
+      "it": "bancomat",
+      "es": "cajero automático",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w32",
+      "it": "saldo",
+      "es": "saldo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w33",
+      "it": "commissione",
+      "es": "comisión",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w34",
+      "it": "prestito",
+      "es": "préstamo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u18-w35",
+      "it": "tassa",
+      "es": "impuesto",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u18-w36",
+      "it": "risparmiare",
+      "es": "ahorrar",
+      "pos": "verb"
+    },
+    {
+      "id": "u18-w37",
+      "it": "controllare",
+      "es": "revisar, controlar",
+      "pos": "verb"
+    },
+    {
+      "id": "u18-w38",
+      "it": "gratuito",
+      "es": "gratis, gratuito",
+      "pos": "adj"
+    },
+    {
+      "id": "u18-w39",
+      "it": "mensile",
+      "es": "mensual",
+      "pos": "adj"
+    },
+    {
+      "id": "u18-w40",
+      "it": "mille",
+      "es": "mil",
+      "pos": "other"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u18-p01",
+      "it": "La posta è accanto alla banca.",
+      "es": "El correo está al lado del banco.",
+      "acceptsIt": [
+        "La posta è di fianco alla banca.",
+        "L'ufficio postale è accanto alla banca.",
+        "L'ufficio postale è di fianco alla banca.",
+        "Accanto alla banca c'è la posta."
+      ],
+      "acceptsEs": [
+        "El correo está junto al banco.",
+        "El correo queda al lado del banco.",
+        "El correo queda junto al banco.",
+        "Al lado del banco está el correo."
+      ],
+      "wordIds": ["u01-w29", "u05-w20", "u18-w01", "u18-w02"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La posta è accanto della banca.",
+          "noteEs": "Accanto va con a y no con di: accanto alla banca."
+        }
+      ]
+    },
+    {
+      "id": "u18-p02",
+      "it": "Vorrei pagare con la mia carta.",
+      "es": "Quisiera pagar con mi tarjeta.",
+      "acceptsIt": ["Io vorrei pagare con la mia carta."],
+      "acceptsEs": [
+        "Yo quisiera pagar con mi tarjeta.",
+        "Me gustaría pagar con mi tarjeta.",
+        "A mí me gustaría pagar con mi tarjeta."
+      ],
+      "wordIds": ["u02-w03", "u04-w22", "u06-w01", "u18-w04"],
+      "register": "neutral",
+      "noteId": "u18-n1",
+      "traps": [
+        {
+          "it": "Vorrei pagare con mia carta.",
+          "noteEs": "El posesivo lleva artículo: con la mia carta."
+        }
+      ]
+    },
+    {
+      "id": "u18-p03",
+      "it": "Nella busta c'è una lettera.",
+      "es": "En el sobre hay una carta.",
+      "acceptsIt": [
+        "C'è una lettera nella busta.",
+        "Dentro la busta c'è una lettera.",
+        "C'è una lettera dentro la busta."
+      ],
+      "acceptsEs": [
+        "Hay una carta en el sobre.",
+        "Dentro del sobre hay una carta.",
+        "Adentro del sobre hay una carta.",
+        "Hay una carta dentro del sobre.",
+        "Hay una carta adentro del sobre."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u18-w05", "u18-w06"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "In la busta c'è una lettera.",
+          "noteEs": "En italiano, in + la se junta: nella."
+        }
+      ]
+    },
+    {
+      "id": "u18-p04",
+      "it": "Il postino ha un pacco per Lei.",
+      "es": "El cartero tiene un paquete para usted.",
+      "acceptsIt": ["Il postino ha un pacchetto per Lei."],
+      "acceptsEs": [
+        "El cartero tiene una encomienda para usted.",
+        "El cartero le tiene un paquete.",
+        "El cartero tiene un paquete para Ud.",
+        "El cartero tiene una encomienda para Ud."
+      ],
+      "wordIds": ["u01-w16", "u02-w25", "u18-w07", "u18-w10"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Il postino ha un paco per Lei.",
+          "noteEs": "Pacco lleva dos c."
+        }
+      ]
+    },
+    {
+      "id": "u18-p05",
+      "it": "Un francobollo per questa lettera, per favore.",
+      "es": "Una estampilla para esta carta, por favor.",
+      "acceptsIt": ["Per favore, un francobollo per questa lettera."],
+      "acceptsEs": [
+        "Un sello para esta carta, por favor.",
+        "Por favor, una estampilla para esta carta.",
+        "Por favor, un sello para esta carta."
+      ],
+      "wordIds": ["u01-w21", "u02-w05", "u18-w05", "u18-w08"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Una francobollo per questa lettera, per favore.",
+          "noteEs": "Francobollo es masculino, aunque «estampilla» sea femenino: un francobollo."
+        }
+      ]
+    },
+    {
+      "id": "u18-p06",
+      "it": "Pago la bolletta della luce dal mio conto corrente.",
+      "es": "Pago la cuenta de la luz desde mi cuenta corriente.",
+      "acceptsIt": [
+        "Io pago la bolletta della luce dal mio conto corrente.",
+        "Io pago la bolletta della luce con il mio conto corrente.",
+        "Io pago la bolletta della luce col mio conto corrente.",
+        "Pago la bolletta della luce con il mio conto corrente.",
+        "Pago la bolletta della luce col mio conto corrente.",
+        "Dal mio conto corrente pago la bolletta della luce."
+      ],
+      "acceptsEs": [
+        "Yo pago la cuenta de la luz desde mi cuenta corriente.",
+        "Yo pago la cuenta de la luz con mi cuenta corriente.",
+        "Yo pago la cuenta de luz desde mi cuenta corriente.",
+        "Yo pago la cuenta de luz con mi cuenta corriente.",
+        "Pago la cuenta de la luz con mi cuenta corriente.",
+        "Pago la cuenta de luz desde mi cuenta corriente.",
+        "Pago la cuenta de luz con mi cuenta corriente.",
+        "Desde mi cuenta corriente pago la cuenta de la luz."
+      ],
+      "wordIds": ["u02-w01", "u04-w22", "u04-w31", "u05-w37", "u18-w03", "u18-w09"],
+      "register": "neutral",
+      "noteId": "u18-n1",
+      "traps": [
+        {
+          "it": "Pago la bolletta della luce da mio conto corrente.",
+          "noteEs": "El posesivo lleva artículo, y da + il se junta: dal mio conto."
+        }
+      ]
+    },
+    {
+      "id": "u18-p07",
+      "it": "Vorrei spedire un pacco all'estero.",
+      "es": "Quisiera enviar un paquete al extranjero.",
+      "acceptsIt": [
+        "Io vorrei spedire un pacco all'estero.",
+        "Io vorrei mandare un pacco all'estero.",
+        "Io vorrei inviare un pacco all'estero.",
+        "Vorrei mandare un pacco all'estero.",
+        "Vorrei inviare un pacco all'estero."
+      ],
+      "acceptsEs": [
+        "Yo quisiera enviar un paquete al extranjero.",
+        "Yo quisiera mandar un paquete al extranjero.",
+        "Yo quisiera despachar un paquete al extranjero.",
+        "Quisiera mandar un paquete al extranjero.",
+        "Quisiera despachar un paquete al extranjero.",
+        "Me gustaría enviar un paquete al extranjero.",
+        "Me gustaría mandar un paquete al extranjero.",
+        "Me gustaría despachar un paquete al extranjero.",
+        "Quisiera enviar una encomienda al extranjero.",
+        "Quisiera mandar una encomienda al extranjero."
+      ],
+      "wordIds": ["u06-w01", "u18-w07", "u18-w11", "u18-w18"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Vorrei di spedire un pacco all'estero.",
+          "noteEs": "Vorrei va directo con el infinitivo, sin di."
+        }
+      ]
+    },
+    {
+      "id": "u18-p08",
+      "it": "L'impiegato è allo sportello due.",
+      "es": "El empleado está en la ventanilla dos.",
+      "acceptsIt": [
+        "L'impiegato è allo sportello numero due.",
+        "L'impiegato è allo sportello numero 2.",
+        "L'impiegato è allo sportello 2.",
+        "Allo sportello due c'è l'impiegato.",
+        "Allo sportello 2 c'è l'impiegato."
+      ],
+      "acceptsEs": [
+        "El empleado está en la ventanilla número dos.",
+        "El empleado está en la ventanilla número 2.",
+        "El empleado está en la ventanilla 2.",
+        "El funcionario está en la ventanilla número dos.",
+        "El funcionario está en la ventanilla número 2.",
+        "El funcionario está en la ventanilla dos.",
+        "El funcionario está en la ventanilla 2.",
+        "En la ventanilla dos está el empleado.",
+        "En la ventanilla 2 está el empleado."
+      ],
+      "wordIds": ["u01-w29", "u03-w03", "u18-w13", "u18-w14"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "L'impiegato è al sportello due.",
+          "noteEs": "Ante un masculino con s más otra consonante, a + lo se junta: allo sportello."
+        }
+      ]
+    },
+    {
+      "id": "u18-p09",
+      "it": "Il pacco è pesante, quanto costa la consegna a casa?",
+      "es": "El paquete es pesado, ¿cuánto cuesta la entrega a domicilio?",
+      "acceptsIt": [
+        "Il pacco è pesante, quanto costa la consegna a domicilio?",
+        "Il pacco è pesante, quanto viene la consegna a casa?",
+        "Il pacco è pesante, la consegna a casa quanto costa?",
+        "Il pacco pesa molto, quanto costa la consegna a casa?"
+      ],
+      "acceptsEs": [
+        "El paquete está pesado, ¿cuánto cuesta la entrega a domicilio?",
+        "El paquete pesa mucho, ¿cuánto cuesta la entrega a domicilio?",
+        "El paquete es pesado, ¿cuánto sale la entrega a domicilio?",
+        "El paquete es pesado, ¿cuánto vale la entrega a domicilio?",
+        "El paquete es pesado, ¿cuánto cuesta la entrega en la casa?",
+        "El paquete es pesado, ¿cuánto cuesta la entrega en casa?",
+        "El paquete es pesado, ¿la entrega a domicilio cuánto cuesta?"
+      ],
+      "wordIds": ["u01-w29", "u04-w32", "u05-w01", "u06-w31", "u18-w07", "u18-w17", "u18-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il pacco sta pesante, quanto costa la consegna a casa?",
+          "noteEs": "Con pesante se usa essere: è pesante."
+        }
+      ]
+    },
+    {
+      "id": "u18-p10",
+      "it": "Ecco la ricevuta della raccomandata.",
+      "es": "Aquí tiene el recibo de la carta certificada.",
+      "acceptsIt": [
+        "Questa è la ricevuta della raccomandata.",
+        "Ecco a Lei la ricevuta della raccomandata.",
+        "Ecco qui la ricevuta della raccomandata."
+      ],
+      "acceptsEs": [
+        "Aquí tiene el comprobante de la carta certificada.",
+        "Aquí está el recibo de la carta certificada.",
+        "Aquí está el comprobante de la carta certificada.",
+        "Tenga el recibo de la carta certificada.",
+        "Tenga el comprobante de la carta certificada.",
+        "Este es el recibo de la carta certificada.",
+        "Este es el comprobante de la carta certificada.",
+        "Aquí tiene usted el recibo de la carta certificada.",
+        "Acá tiene el recibo de la carta certificada.",
+        "Acá tiene el comprobante de la carta certificada.",
+        "Acá está el recibo de la carta certificada.",
+        "Acá está el comprobante de la carta certificada.",
+        "Aquí tiene Ud. el recibo de la carta certificada.",
+        "Acá tiene usted el recibo de la carta certificada.",
+        "Acá tiene Ud. el recibo de la carta certificada."
+      ],
+      "wordIds": ["u02-w17", "u18-w15", "u18-w16"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Ecco la ricevuta de la raccomandata.",
+          "noteEs": "En italiano, di + la se junta: della."
+        }
+      ]
+    },
+    {
+      "id": "u18-p11",
+      "it": "Posso ricevere il mio pacco a casa?",
+      "es": "¿Puedo recibir mi paquete en la casa?",
+      "acceptsIt": [
+        "Io posso ricevere il mio pacco a casa mia?",
+        "Io posso ricevere il mio pacco a casa?",
+        "Posso ricevere il mio pacco a casa mia?",
+        "Posso ricevere a casa il mio pacco?"
+      ],
+      "acceptsEs": [
+        "¿Yo puedo recibir mi paquete en la casa?",
+        "¿Yo puedo recibir mi paquete en casa?",
+        "¿Yo puedo recibir mi paquete en mi casa?",
+        "¿Yo puedo recibir mi encomienda en la casa?",
+        "¿Yo puedo recibir mi encomienda en casa?",
+        "¿Yo puedo recibir mi encomienda en mi casa?",
+        "¿Puedo recibir mi paquete en casa?",
+        "¿Puedo recibir mi paquete en mi casa?",
+        "¿Puedo recibir mi encomienda en la casa?",
+        "¿Puedo recibir mi encomienda en casa?",
+        "¿Puedo recibir mi encomienda en mi casa?",
+        "¿Puedo recibir en la casa mi paquete?"
+      ],
+      "wordIds": ["u02-w01", "u05-w01", "u14-w01", "u18-w07", "u18-w12"],
+      "register": "neutral",
+      "noteId": "u18-n1",
+      "traps": [
+        {
+          "it": "Posso ricevere mio pacco a casa?",
+          "noteEs": "El posesivo lleva artículo: il mio pacco."
+        }
+      ]
+    },
+    {
+      "id": "u18-p12",
+      "it": "Scusi, qual è il peso del pacco?",
+      "es": "Disculpe, ¿cuál es el peso del paquete?",
+      "acceptsIt": ["Scusi, quanto pesa il pacco?", "Scusi, il peso del pacco qual è?"],
+      "acceptsEs": [
+        "Disculpe, ¿cuánto pesa el paquete?",
+        "Perdone, ¿cuál es el peso del paquete?",
+        "Perdone, ¿cuánto pesa el paquete?",
+        "Disculpe, ¿cuál es el peso de la encomienda?",
+        "Disculpe, ¿cuánto pesa la encomienda?"
+      ],
+      "wordIds": ["u01-w22", "u01-w29", "u06-w29", "u18-w07", "u18-w19"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Scusi, qual è il peso de il pacco?",
+          "noteEs": "En italiano, di + il se junta: del."
+        }
+      ]
+    },
+    {
+      "id": "u18-p13",
+      "it": "Bisogna firmare qui.",
+      "es": "Hay que firmar aquí.",
+      "acceptsIt": [
+        "Bisogna firmare qua.",
+        "Si deve firmare qui.",
+        "Si deve firmare qua.",
+        "Qui bisogna firmare.",
+        "Qui si deve firmare.",
+        "Qua bisogna firmare.",
+        "Qua si deve firmare."
+      ],
+      "acceptsEs": [
+        "Se debe firmar aquí.",
+        "Se tiene que firmar aquí.",
+        "Aquí hay que firmar.",
+        "Aquí se debe firmar.",
+        "Aquí se tiene que firmar.",
+        "Hay que firmar acá.",
+        "Se debe firmar acá.",
+        "Se tiene que firmar acá.",
+        "Acá hay que firmar.",
+        "Acá se debe firmar.",
+        "Acá se tiene que firmar."
+      ],
+      "wordIds": ["u05-w16", "u18-w21", "u18-w23"],
+      "register": "neutral",
+      "noteId": "u18-n2",
+      "traps": [
+        {
+          "it": "Bisogna di firmare qui.",
+          "noteEs": "Bisogna va directo con el infinitivo, sin di: bisogna firmare."
+        }
+      ]
+    },
+    {
+      "id": "u18-p14",
+      "it": "Dove si deve mettere la firma?",
+      "es": "¿Dónde se debe poner la firma?",
+      "acceptsIt": [
+        "Dove bisogna mettere la firma?",
+        "Dove si mette la firma?",
+        "La firma dove si deve mettere?",
+        "Dove si deve firmare?"
+      ],
+      "acceptsEs": [
+        "¿Dónde hay que poner la firma?",
+        "¿Dónde se tiene que poner la firma?",
+        "¿Dónde se pone la firma?",
+        "¿Dónde va la firma?",
+        "¿La firma dónde se debe poner?",
+        "¿Dónde se debe firmar?"
+      ],
+      "wordIds": ["u07-w08", "u14-w03", "u18-w22", "u18-w24"],
+      "register": "neutral",
+      "noteId": "u18-n2",
+      "traps": [
+        {
+          "it": "Dove se deve mettere la firma?",
+          "noteEs": "El «se» de «se debe» en italiano es si: si deve."
+        }
+      ]
+    },
+    {
+      "id": "u18-p15",
+      "it": "Vorrei versare cento euro sul mio conto.",
+      "es": "Quisiera depositar cien euros en mi cuenta.",
+      "acceptsIt": [
+        "Io vorrei versare cento euro sul mio conto.",
+        "Io vorrei versare cento euro nel mio conto.",
+        "Io vorrei versare 100 euro sul mio conto.",
+        "Io vorrei versare 100 euro nel mio conto.",
+        "Vorrei versare cento euro nel mio conto.",
+        "Vorrei versare 100 euro sul mio conto.",
+        "Vorrei versare 100 euro nel mio conto.",
+        "Io vorrei depositare cento euro sul mio conto.",
+        "Io vorrei depositare 100 euro sul mio conto.",
+        "Io vorrei mettere cento euro sul mio conto.",
+        "Io vorrei mettere 100 euro sul mio conto.",
+        "Vorrei depositare cento euro sul mio conto.",
+        "Vorrei depositare 100 euro sul mio conto.",
+        "Vorrei mettere cento euro sul mio conto.",
+        "Vorrei mettere 100 euro sul mio conto."
+      ],
+      "acceptsEs": [
+        "Yo quisiera depositar cien euros en mi cuenta.",
+        "Yo quisiera depositar 100 euros en mi cuenta.",
+        "Quisiera depositar 100 euros en mi cuenta.",
+        "Me gustaría depositar cien euros en mi cuenta.",
+        "Me gustaría depositar 100 euros en mi cuenta.",
+        "Quisiera poner cien euros en mi cuenta.",
+        "Quisiera poner 100 euros en mi cuenta.",
+        "Quisiera abonar cien euros en mi cuenta.",
+        "Quisiera abonar 100 euros en mi cuenta."
+      ],
+      "wordIds": ["u02-w01", "u04-w31", "u04-w33", "u06-w01", "u07-w40", "u18-w25"],
+      "register": "neutral",
+      "noteId": "u18-n1",
+      "traps": [
+        {
+          "it": "Vorrei versare cento euro su mio conto.",
+          "noteEs": "El posesivo lleva artículo, y su + il se junta: sul mio conto."
+        }
+      ]
+    },
+    {
+      "id": "u18-p16",
+      "it": "Posso prelevare i soldi con la carta?",
+      "es": "¿Puedo sacar plata con la tarjeta?",
+      "acceptsIt": [
+        "Io posso prelevare i soldi con la carta?",
+        "Io posso prelevare soldi con la carta?",
+        "Posso prelevare soldi con la carta?",
+        "Posso ritirare i soldi con la carta?",
+        "Posso prendere i soldi con la carta?",
+        "Con la carta posso prelevare i soldi?"
+      ],
+      "acceptsEs": [
+        "¿Yo puedo sacar plata con la tarjeta?",
+        "¿Yo puedo sacar dinero con la tarjeta?",
+        "¿Yo puedo sacar la plata con la tarjeta?",
+        "¿Yo puedo sacar el dinero con la tarjeta?",
+        "¿Puedo sacar dinero con la tarjeta?",
+        "¿Puedo sacar la plata con la tarjeta?",
+        "¿Puedo sacar el dinero con la tarjeta?",
+        "¿Puedo girar plata con la tarjeta?",
+        "¿Puedo retirar plata con la tarjeta?",
+        "¿Puedo retirar dinero con la tarjeta?",
+        "¿Con la tarjeta puedo sacar plata?"
+      ],
+      "wordIds": ["u14-w01", "u18-w04", "u18-w26", "u18-w30"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Posso prelevare il soldi con la carta?",
+          "noteEs": "Soldi es plural: i soldi."
+        }
+      ]
+    },
+    {
+      "id": "u18-p17",
+      "it": "Si deve ritirare il pacco alla posta.",
+      "es": "Se debe retirar el paquete en el correo.",
+      "acceptsIt": [
+        "Si deve ritirare il pacco in posta.",
+        "Bisogna ritirare il pacco alla posta.",
+        "Bisogna ritirare il pacco in posta.",
+        "Il pacco si deve ritirare alla posta.",
+        "Alla posta si deve ritirare il pacco."
+      ],
+      "acceptsEs": [
+        "Hay que retirar el paquete en el correo.",
+        "Se tiene que retirar el paquete en el correo.",
+        "El paquete se debe retirar en el correo.",
+        "El paquete se tiene que retirar en el correo.",
+        "El paquete hay que retirarlo en el correo.",
+        "Se debe recoger el paquete en el correo.",
+        "Hay que ir a buscar el paquete al correo."
+      ],
+      "wordIds": ["u14-w03", "u18-w01", "u18-w07", "u18-w22", "u18-w27"],
+      "register": "neutral",
+      "noteId": "u18-n2",
+      "traps": [
+        {
+          "it": "Si deve ritirare il pacco a la posta.",
+          "noteEs": "En italiano, a + la se junta: alla."
+        }
+      ]
+    },
+    {
+      "id": "u18-p18",
+      "it": "Pago la rata con un bonifico.",
+      "es": "Pago la cuota con una transferencia.",
+      "acceptsIt": [
+        "Io pago la rata con un bonifico.",
+        "Io pago la rata con bonifico.",
+        "Io pago la rata tramite bonifico.",
+        "Pago la rata con bonifico.",
+        "Pago la rata tramite bonifico."
+      ],
+      "acceptsEs": [
+        "Yo pago la cuota con una transferencia.",
+        "Yo pago la cuota por transferencia.",
+        "Yo pago la cuota con transferencia.",
+        "Yo pago la cuota mediante transferencia.",
+        "Pago la cuota por transferencia.",
+        "Pago la cuota con transferencia.",
+        "Pago la cuota mediante transferencia."
+      ],
+      "wordIds": ["u04-w22", "u18-w28", "u18-w29"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Pago la rata con una bonifico.",
+          "noteEs": "Bonifico es masculino, aunque «transferencia» sea femenino: un bonifico."
+        }
+      ]
+    },
+    {
+      "id": "u18-p19",
+      "it": "Vorrei controllare il mio saldo.",
+      "es": "Quisiera revisar mi saldo.",
+      "acceptsIt": [
+        "Io vorrei controllare il mio saldo.",
+        "Io vorrei vedere il mio saldo.",
+        "Vorrei vedere il mio saldo.",
+        "Vorrei controllare il saldo del mio conto."
+      ],
+      "acceptsEs": [
+        "Yo quisiera revisar mi saldo.",
+        "Yo quisiera ver mi saldo.",
+        "Yo quisiera consultar mi saldo.",
+        "Yo quisiera controlar mi saldo.",
+        "Quisiera ver mi saldo.",
+        "Quisiera consultar mi saldo.",
+        "Quisiera controlar mi saldo.",
+        "Me gustaría revisar mi saldo.",
+        "Me gustaría ver mi saldo.",
+        "Me gustaría consultar mi saldo.",
+        "Me gustaría controlar mi saldo.",
+        "Quisiera revisar el saldo de mi cuenta."
+      ],
+      "wordIds": ["u02-w01", "u06-w01", "u18-w32", "u18-w37"],
+      "register": "neutral",
+      "noteId": "u18-n1",
+      "traps": [
+        {
+          "it": "Vorrei controllare mio saldo.",
+          "noteEs": "El posesivo lleva artículo: il mio saldo."
+        }
+      ]
+    },
+    {
+      "id": "u18-p20",
+      "it": "Al bancomat c'è una commissione di due euro.",
+      "es": "En el cajero hay una comisión de dos euros.",
+      "acceptsIt": [
+        "Al bancomat c'è una commissione di 2 euro.",
+        "C'è una commissione di due euro al bancomat.",
+        "C'è una commissione di 2 euro al bancomat."
+      ],
+      "acceptsEs": [
+        "En el cajero automático hay una comisión de dos euros.",
+        "En el cajero automático hay una comisión de 2 euros.",
+        "En el cajero automático cobran una comisión de dos euros.",
+        "En el cajero automático cobran una comisión de 2 euros.",
+        "En el cajero hay una comisión de 2 euros.",
+        "En el cajero cobran una comisión de dos euros.",
+        "En el cajero cobran una comisión de 2 euros.",
+        "Hay una comisión de dos euros en el cajero automático.",
+        "Hay una comisión de dos euros en el cajero.",
+        "Hay una comisión de 2 euros en el cajero automático.",
+        "Hay una comisión de 2 euros en el cajero."
+      ],
+      "wordIds": ["u01-w29", "u03-w03", "u04-w33", "u05-w03", "u18-w31", "u18-w33"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Al bancomat c'è una comissione di due euro.",
+          "noteEs": "Commissione lleva dos m y dos s."
+        }
+      ]
+    },
+    {
+      "id": "u18-p21",
+      "it": "Il prestito ha una rata mensile.",
+      "es": "El préstamo tiene una cuota mensual.",
+      "acceptsIt": ["Il prestito ha una rata al mese.", "Per il prestito c'è una rata mensile."],
+      "acceptsEs": [
+        "El préstamo tiene una cuota al mes.",
+        "El crédito tiene una cuota mensual.",
+        "El crédito tiene una cuota al mes.",
+        "El préstamo tiene cuota mensual.",
+        "Para el préstamo hay una cuota mensual."
+      ],
+      "wordIds": ["u02-w25", "u18-w29", "u18-w34", "u18-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il prestamo ha una rata mensile.",
+          "noteEs": "«Préstamo» se dice prestito."
+        }
+      ]
+    },
+    {
+      "id": "u18-p22",
+      "it": "Devo pagare anche questa tassa?",
+      "es": "¿Tengo que pagar también este impuesto?",
+      "acceptsIt": [
+        "Io devo pagare anche questa tassa?",
+        "Io devo pagare pure questa tassa?",
+        "Devo pagare pure questa tassa?",
+        "Devo anche pagare questa tassa?",
+        "Anche questa tassa devo pagare?"
+      ],
+      "acceptsEs": [
+        "¿Yo tengo que pagar también este impuesto?",
+        "¿Yo debo pagar también este impuesto?",
+        "¿Debo pagar también este impuesto?",
+        "¿Yo también tengo que pagar este impuesto?",
+        "¿Yo también debo pagar este impuesto?",
+        "¿También tengo que pagar este impuesto?",
+        "¿También debo pagar este impuesto?",
+        "¿Tengo que pagar este impuesto también?",
+        "¿Debo pagar este impuesto también?"
+      ],
+      "wordIds": ["u02-w05", "u02-w11", "u04-w22", "u14-w03", "u18-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo pagare anche questo tassa?",
+          "noteEs": "Tassa es femenino, aunque «impuesto» sea masculino: questa tassa."
+        }
+      ]
+    },
+    {
+      "id": "u18-p23",
+      "it": "Cerco di risparmiare mille euro.",
+      "es": "Trato de ahorrar mil euros.",
+      "acceptsIt": [
+        "Io cerco di risparmiare mille euro.",
+        "Io cerco di risparmiare 1000 euro.",
+        "Io cerco di risparmiare 1.000 euro.",
+        "Cerco di risparmiare 1000 euro.",
+        "Cerco di risparmiare 1.000 euro.",
+        "Provo a risparmiare mille euro.",
+        "Provo a risparmiare 1000 euro.",
+        "Provo a risparmiare 1.000 euro."
+      ],
+      "acceptsEs": [
+        "Yo trato de ahorrar mil euros.",
+        "Yo trato de ahorrar 1000 euros.",
+        "Yo trato de ahorrar 1.000 euros.",
+        "Trato de ahorrar 1000 euros.",
+        "Trato de ahorrar 1.000 euros.",
+        "Yo intento ahorrar mil euros.",
+        "Yo intento ahorrar 1000 euros.",
+        "Yo intento ahorrar 1.000 euros.",
+        "Intento ahorrar mil euros.",
+        "Intento ahorrar 1000 euros.",
+        "Intento ahorrar 1.000 euros.",
+        "Estoy tratando de ahorrar mil euros.",
+        "Estoy tratando de ahorrar 1000 euros.",
+        "Estoy tratando de ahorrar 1.000 euros."
+      ],
+      "wordIds": ["u04-w33", "u07-w09", "u15-w21", "u18-w36", "u18-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Cerco risparmiare mille euro.",
+          "noteEs": "«Tratar de» es cercare di: cerco di risparmiare."
+        }
+      ]
+    },
+    {
+      "id": "u18-p24",
+      "it": "Il primo mese è gratuito.",
+      "es": "El primer mes es gratis.",
+      "acceptsIt": [
+        "Il primo mese è gratis.",
+        "Il 1° mese è gratuito.",
+        "Il 1° mese è gratis.",
+        "È gratuito il primo mese.",
+        "Il primo mese non si paga."
+      ],
+      "acceptsEs": [
+        "El primer mes es gratuito.",
+        "El 1er mes es gratis.",
+        "El 1er mes es gratuito.",
+        "Es gratis el primer mes.",
+        "El primer mes no se paga."
+      ],
+      "wordIds": ["u01-w29", "u09-w37", "u12-w39", "u18-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il primo mes è gratuito.",
+          "noteEs": "«Mes» se dice mese."
+        }
+      ]
+    },
+    {
+      "id": "u18-p25",
+      "it": "C'è un bancomat qui vicino?",
+      "es": "¿Hay un cajero automático por aquí cerca?",
+      "acceptsIt": [
+        "C'è un bancomat vicino a qui?",
+        "C'è un bancomat qua vicino?",
+        "C'è un bancomat da queste parti?",
+        "Qui vicino c'è un bancomat?"
+      ],
+      "acceptsEs": [
+        "¿Hay un cajero automático aquí cerca?",
+        "¿Hay un cajero automático cerca de aquí?",
+        "¿Hay un cajero automático cerca?",
+        "¿Hay algún cajero automático por aquí cerca?",
+        "¿Hay algún cajero automático cerca?",
+        "¿Hay un cajero por aquí cerca?",
+        "¿Hay un cajero cerca?",
+        "¿Por aquí cerca hay un cajero automático?",
+        "¿Hay un cajero automático por acá cerca?",
+        "¿Hay un cajero automático acá cerca?",
+        "¿Hay un cajero automático cerca de acá?",
+        "¿Hay algún cajero automático por acá cerca?",
+        "¿Hay un cajero por acá cerca?",
+        "¿Por acá cerca hay un cajero automático?"
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u05-w16", "u09-w11", "u18-w31"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è una bancomat qui vicino?",
+          "noteEs": "Bancomat es masculino: un bancomat."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u18-d",
+    "titleEs": "Un paquete para Chile",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno. Vorrei spedire questo pacco.",
+        "es": "Buenos días. Quisiera enviar este paquete."
+      },
+      {
+        "speaker": "impiegato",
+        "it": "Certo, signora. Dove va? In Italia o all'estero?",
+        "es": "Claro, señora. ¿Adónde va? ¿Dentro de Italia o al extranjero?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "All'estero, in Cile.",
+        "es": "Al extranjero, a Chile."
+      },
+      {
+        "speaker": "impiegato",
+        "it": "È pesante! Due chili e mezzo. Cosa c'è dentro?",
+        "es": "¡Está pesado! Dos kilos y medio. ¿Qué tiene adentro?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Un libro e una maglia di lana. Quanto costa?",
+        "es": "Un libro y un suéter de lana. ¿Cuánto cuesta?"
+      },
+      {
+        "speaker": "impiegato",
+        "it": "Cinquanta euro. Paga in contanti?",
+        "es": "Cincuenta euros. ¿Paga en efectivo?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "No, con la mia carta. Quando arriva il pacco?",
+        "es": "No, con mi tarjeta. ¿Cuándo llega el paquete?"
+      },
+      {
+        "speaker": "impiegato",
+        "it": "Fra due settimane. Adesso bisogna mettere una firma, qui sotto.",
+        "es": "En dos semanas. Ahora hay que poner una firma, aquí abajo."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Ecco. Va bene così?",
+        "es": "Listo. ¿Está bien así?"
+      },
+      {
+        "speaker": "impiegato",
+        "it": "Sì, grazie. Questa è la ricevuta. Buona giornata!",
+        "es": "Sí, gracias. Este es el comprobante. ¡Que tenga un buen día!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u18-q1",
+        "promptEs": "¿Adónde va el paquete?",
+        "options": ["A Roma", "A Chile", "A Milán"],
+        "answer": 1
+      },
+      {
+        "id": "u18-q2",
+        "promptEs": "¿Qué manda Elena?",
+        "options": ["Un libro y un suéter", "Un libro y café", "Zapatos y un suéter"],
+        "answer": 0
+      },
+      {
+        "id": "u18-q3",
+        "promptEs": "¿Cuándo llega el paquete?",
+        "options": ["En dos días", "En un mes", "En dos semanas"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u18-n1",
+      "titleEs": "Il mio conto, la mia carta",
+      "bodyEs": "En español decimos «mi cuenta»; en italiano normalmente se agrega el artículo: il mio conto, la mia carta, il tuo pacco. Si antes va a, da, di, in o su, esa palabra se junta con el artículo: alla mia banca, dal mio conto, sul mio conto. Con la preposición con, lo corriente es dejarlos separados: con la mia carta. Hay expresiones sin artículo, como a casa mia.",
+      "examples": [
+        {
+          "it": "Il mio conto è in questa banca.",
+          "es": "Mi cuenta está en este banco."
+        },
+        {
+          "it": "Pago con la mia carta.",
+          "es": "Pago con mi tarjeta."
+        },
+        {
+          "it": "La tua lettera è qui.",
+          "es": "Tu carta está aquí."
+        }
+      ]
+    },
+    {
+      "id": "u18-n2",
+      "titleEs": "Bisogna y si deve",
+      "bodyEs": "Los dos dicen que algo hay que hacerlo, sin decir quién. Bisogna es «hay que», y si deve, «se debe» o «se tiene que». Van directo con el infinitivo, sin nada que traduzca nuestro «que»: bisogna firmare, si deve firmare. Bisogna no cambia nunca con la persona. Si deve, en cambio, pasa a si devono con varias cosas: si devono pagare le tasse. Para decir quién tiene que hacerlo se usa dovere: devo firmare, Lei deve firmare. Ojo: ho bisogno di se parece, pero es «necesito».",
+      "examples": [
+        {
+          "it": "Bisogna pagare allo sportello.",
+          "es": "Hay que pagar en la ventanilla."
+        },
+        {
+          "it": "Si deve firmare qui?",
+          "es": "¿Se debe firmar aquí?"
+        },
+        {
+          "it": "Bisogna scrivere anche il codice.",
+          "es": "Hay que escribir también el código."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u18-l1",
+      "kind": "content",
+      "wordIds": [
+        "u18-w01",
+        "u18-w02",
+        "u18-w03",
+        "u18-w04",
+        "u18-w05",
+        "u18-w06",
+        "u18-w07",
+        "u18-w08",
+        "u18-w09",
+        "u18-w10"
+      ],
+      "phraseIds": ["u18-p01", "u18-p02", "u18-p03", "u18-p04", "u18-p05", "u18-p06"],
+      "noteIds": ["u18-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u18-l2",
+      "kind": "content",
+      "wordIds": [
+        "u18-w11",
+        "u18-w12",
+        "u18-w13",
+        "u18-w14",
+        "u18-w15",
+        "u18-w16",
+        "u18-w17",
+        "u18-w18",
+        "u18-w19",
+        "u18-w20"
+      ],
+      "phraseIds": ["u18-p07", "u18-p08", "u18-p09", "u18-p10", "u18-p11", "u18-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u18-l3",
+      "kind": "content",
+      "wordIds": [
+        "u18-w21",
+        "u18-w22",
+        "u18-w23",
+        "u18-w24",
+        "u18-w25",
+        "u18-w26",
+        "u18-w27",
+        "u18-w28",
+        "u18-w29",
+        "u18-w30"
+      ],
+      "phraseIds": ["u18-p13", "u18-p14", "u18-p15", "u18-p16", "u18-p17", "u18-p18"],
+      "noteIds": ["u18-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u18-l4",
+      "kind": "content",
+      "wordIds": [
+        "u18-w31",
+        "u18-w32",
+        "u18-w33",
+        "u18-w34",
+        "u18-w35",
+        "u18-w36",
+        "u18-w37",
+        "u18-w38",
+        "u18-w39",
+        "u18-w40"
+      ],
+      "phraseIds": ["u18-p19", "u18-p20", "u18-p21", "u18-p22", "u18-p23", "u18-p24", "u18-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u18-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u03-w24": ["settimane"]
+  }
+}

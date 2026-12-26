@@ -1,7 +1,7 @@
 // El estado en IndexedDB. Lo guardado que no se puede leer se aparta en otra clave: no se borra ni se pisa. Cada cambio
 // sube un número de revisión, para que una ventana no escriba encima de lo que guardó otra sin haberlo leído.
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
-import { migrate, StateError, type AppState } from './state';
+import { hasProgress, migrate, StateError, type AppState } from './state';
 
 export interface Store {
   load(): Promise<AppState | null>;
@@ -198,10 +198,6 @@ function read(raw: unknown): AppState | StateError['reason'] | undefined {
     if (error instanceof StateError) return error.reason;
     throw error;
   }
-}
-
-function hasProgress(state: AppState): boolean {
-  return Object.keys(state.progress.lessons).length > 0;
 }
 
 function bytes(value: unknown): number {

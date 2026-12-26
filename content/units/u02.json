@@ -11,28 +11,32 @@
       "it": "mio",
       "es": "mi, mío",
       "pos": "adj",
-      "noteId": "u02-n1"
+      "noteId": "u02-n1",
+      "forms": ["miei"]
     },
     {
       "id": "u02-w02",
       "it": "figlio",
       "es": "hijo",
       "pos": "noun",
-      "gender": "m"
+      "gender": "m",
+      "forms": ["figli"]
     },
     {
       "id": "u02-w03",
       "it": "mia",
       "es": "mi, mía",
       "pos": "adj",
-      "noteId": "u02-n1"
+      "noteId": "u02-n1",
+      "forms": ["mie"]
     },
     {
       "id": "u02-w04",
       "it": "sorella",
       "es": "hermana",
       "pos": "noun",
-      "gender": "f"
+      "gender": "f",
+      "forms": ["sorelle"]
     },
     {
       "id": "u02-w05",
@@ -51,7 +55,8 @@
       "id": "u02-w07",
       "it": "bello",
       "es": "lindo",
-      "pos": "adj"
+      "pos": "adj",
+      "forms": ["bella", "bellissima"]
     },
     {
       "id": "u02-w08",
@@ -89,8 +94,9 @@
     {
       "id": "u02-w13",
       "it": "nipote",
-      "es": "sobrina, nieta",
-      "pos": "noun"
+      "es": "sobrino, sobrina, nieto, nieta",
+      "pos": "noun",
+      "forms": ["nipoti"]
     },
     {
       "id": "u02-w14",
@@ -110,13 +116,15 @@
       "id": "u02-w16",
       "it": "affettuoso",
       "es": "cariñoso",
-      "pos": "adj"
+      "pos": "adj",
+      "forms": ["affettuosa"]
     },
     {
       "id": "u02-w17",
       "it": "ecco",
       "es": "aquí tienes, aquí está",
-      "pos": "adv"
+      "pos": "adv",
+      "forms": ["eccoli"]
     },
     {
       "id": "u02-w18",
@@ -197,7 +205,8 @@
       "it": "tuo",
       "es": "tu, tuyo",
       "pos": "adj",
-      "noteId": "u02-n1"
+      "noteId": "u02-n1",
+      "forms": ["tua", "tuoi"]
     },
     {
       "id": "u02-w30",
@@ -210,7 +219,8 @@
       "id": "u02-w31",
       "it": "simpatico",
       "es": "simpático",
-      "pos": "adj"
+      "pos": "adj",
+      "forms": ["simpatica", "simpatici", "simpatiche"]
     },
     {
       "id": "u02-w32",
@@ -297,7 +307,13 @@
       "it": "Questa è Lina, la mia mamma.",
       "es": "Esta es Lina, mi mamá.",
       "acceptsIt": ["Questa è Lina, mia mamma."],
-      "acceptsEs": ["Esta es Lina, mi madre.", "Ella es Lina, mi mamá.", "Ella es Lina, mi madre."],
+      "acceptsEs": [
+        "Esta es Lina, mi madre.",
+        "Ella es Lina, mi mamá.",
+        "Ella es Lina, mi madre.",
+        "Es Lina, mi mamá.",
+        "Es Lina, mi madre."
+      ],
       "wordIds": ["u01-w29", "u02-w03", "u02-w05", "u02-w06"],
       "register": "neutral",
       "noteId": "u02-n1"
@@ -457,7 +473,13 @@
       "acceptsEs": ["Yo tengo un hermano y una hermana."],
       "wordIds": ["u02-w04", "u02-w12", "u02-w21"],
       "register": "neutral",
-      "noteId": "u02-n2"
+      "noteId": "u02-n2",
+      "traps": [
+        {
+          "it": "O un fratello e una sorella.",
+          "noteEs": "«Tengo» se escribe ho, con h: o, sin h, es «o»."
+        }
+      ]
     },
     {
       "id": "u02-p15",
@@ -540,7 +562,13 @@
       "acceptsEs": ["Es grande mi familia."],
       "wordIds": ["u01-w29", "u02-w03", "u02-w08", "u02-w26"],
       "register": "neutral",
-      "noteId": "u02-n1"
+      "noteId": "u02-n1",
+      "traps": [
+        {
+          "it": "Mia famiglia è grande.",
+          "noteEs": "Con famiglia, el posesivo lleva artículo: la mia famiglia."
+        }
+      ]
     },
     {
       "id": "u02-p19",
@@ -568,7 +596,13 @@
       "acceptsEs": ["¡Es simpática tu hija!"],
       "wordIds": ["u01-w29", "u02-w29", "u02-w30", "u02-w31"],
       "register": "tu",
-      "noteId": "u02-n1"
+      "noteId": "u02-n1",
+      "traps": [
+        {
+          "it": "La tua figlia è simpatica!",
+          "noteEs": "Con un solo pariente, normalmente el posesivo va sin artículo: tua figlia."
+        }
+      ]
     },
     {
       "id": "u02-p21",
@@ -600,7 +634,13 @@
       ],
       "wordIds": ["u01-w14", "u01-w27", "u02-w29", "u02-w31", "u02-w36"],
       "register": "tu",
-      "noteId": "u02-n1"
+      "noteId": "u02-n1",
+      "traps": [
+        {
+          "it": "Tuoi genitori sono molto simpatici!",
+          "noteEs": "Con parientes en plural, el posesivo lleva artículo: i tuoi genitori."
+        }
+      ]
     },
     {
       "id": "u02-p24",
@@ -610,7 +650,13 @@
       "acceptsEs": ["Mi primo es siempre amable.", "Mi primo siempre es gentil.", "Mi primo es siempre gentil."],
       "wordIds": ["u01-w29", "u01-w30", "u02-w01", "u02-w37", "u02-w38"],
       "register": "neutral",
-      "noteId": "u02-n1"
+      "noteId": "u02-n1",
+      "traps": [
+        {
+          "it": "Il mio cugino è sempre gentile.",
+          "noteEs": "Con un solo pariente, normalmente el posesivo va sin artículo: mio cugino."
+        }
+      ]
     },
     {
       "id": "u02-p25",

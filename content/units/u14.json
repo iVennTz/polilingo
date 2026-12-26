@@ -1,0 +1,1243 @@
+{
+  "id": "u14",
+  "stage": 3,
+  "order": 14,
+  "titleEs": "El restaurante y la trattoria",
+  "titleIt": "Al ristorante",
+  "situationEs": "Reservas, pides y preguntas por un plato.",
+  "words": [
+    {
+      "id": "u14-w01",
+      "it": "potere",
+      "es": "poder",
+      "pos": "verb",
+      "noteId": "u14-n1",
+      "forms": ["può", "posso"]
+    },
+    {
+      "id": "u14-w02",
+      "it": "volere",
+      "es": "querer",
+      "pos": "verb",
+      "noteId": "u14-n1",
+      "forms": ["vuole", "voglio"]
+    },
+    {
+      "id": "u14-w03",
+      "it": "dovere",
+      "es": "deber, tener que",
+      "pos": "verb",
+      "noteId": "u14-n1",
+      "forms": ["devo", "dobbiamo"]
+    },
+    {
+      "id": "u14-w04",
+      "it": "prenotare",
+      "es": "reservar",
+      "pos": "verb"
+    },
+    {
+      "id": "u14-w05",
+      "it": "consigliare",
+      "es": "recomendar, aconsejar",
+      "pos": "verb",
+      "forms": ["consiglia"]
+    },
+    {
+      "id": "u14-w06",
+      "it": "ristorante",
+      "es": "restaurante",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w07",
+      "it": "trattoria",
+      "es": "restorán de comida casera",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u14-w08",
+      "it": "menù",
+      "es": "menú",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w09",
+      "it": "persona",
+      "es": "persona",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["persone"]
+    },
+    {
+      "id": "u14-w10",
+      "it": "stasera",
+      "es": "esta noche",
+      "pos": "adv"
+    },
+    {
+      "id": "u14-w11",
+      "it": "piatto",
+      "es": "plato",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w12",
+      "it": "antipasto",
+      "es": "entrada (de una comida)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w13",
+      "it": "come primo",
+      "es": "de primero (pasta, arroz o sopa)",
+      "pos": "expr"
+    },
+    {
+      "id": "u14-w14",
+      "it": "come secondo",
+      "es": "de segundo, de fondo",
+      "pos": "expr"
+    },
+    {
+      "id": "u14-w15",
+      "it": "contorno",
+      "es": "acompañamiento",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w16",
+      "it": "pasta",
+      "es": "pasta, fideos",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u14-w17",
+      "it": "riso",
+      "es": "arroz",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w18",
+      "it": "carne",
+      "es": "carne",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u14-w19",
+      "it": "pesce",
+      "es": "pescado",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w20",
+      "it": "frutti di mare",
+      "es": "mariscos",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w21",
+      "it": "qualcosa",
+      "es": "algo",
+      "pos": "other"
+    },
+    {
+      "id": "u14-w22",
+      "it": "da bere",
+      "es": "para beber",
+      "pos": "expr",
+      "noteId": "u14-n2"
+    },
+    {
+      "id": "u14-w23",
+      "it": "da mangiare",
+      "es": "para comer",
+      "pos": "expr",
+      "noteId": "u14-n2"
+    },
+    {
+      "id": "u14-w24",
+      "it": "vino",
+      "es": "vino",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w25",
+      "it": "birra",
+      "es": "cerveza",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u14-w26",
+      "it": "naturale",
+      "es": "sin gas, natural",
+      "pos": "adj"
+    },
+    {
+      "id": "u14-w27",
+      "it": "frizzante",
+      "es": "con gas",
+      "pos": "adj"
+    },
+    {
+      "id": "u14-w28",
+      "it": "forchetta",
+      "es": "tenedor",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u14-w29",
+      "it": "coltello",
+      "es": "cuchillo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w30",
+      "it": "cucchiaio",
+      "es": "cuchara",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w31",
+      "it": "allergico",
+      "es": "alérgico",
+      "pos": "adj",
+      "forms": ["allergica"]
+    },
+    {
+      "id": "u14-w32",
+      "it": "glutine",
+      "es": "gluten",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w33",
+      "it": "vegetariano",
+      "es": "vegetariano",
+      "pos": "adj"
+    },
+    {
+      "id": "u14-w34",
+      "it": "piccante",
+      "es": "picante",
+      "pos": "adj"
+    },
+    {
+      "id": "u14-w35",
+      "it": "crudo",
+      "es": "crudo",
+      "pos": "adj"
+    },
+    {
+      "id": "u14-w36",
+      "it": "cotto",
+      "es": "cocido",
+      "pos": "adj"
+    },
+    {
+      "id": "u14-w37",
+      "it": "tovagliolo",
+      "es": "servilleta",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w38",
+      "it": "gelato",
+      "es": "helado",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w39",
+      "it": "coperto",
+      "es": "cubierto (cobro por persona)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u14-w40",
+      "it": "buon appetito",
+      "es": "buen provecho",
+      "pos": "expr"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u14-p01",
+      "it": "Vorrei prenotare per stasera.",
+      "es": "Quisiera reservar para esta noche.",
+      "acceptsIt": [
+        "Io vorrei prenotare per stasera.",
+        "Io vorrei prenotare per questa sera.",
+        "Vorrei prenotare per questa sera."
+      ],
+      "acceptsEs": [
+        "Yo quisiera reservar para esta noche.",
+        "Yo quisiera reservar para hoy en la noche.",
+        "Quisiera reservar para hoy en la noche.",
+        "Me gustaría reservar para esta noche.",
+        "Me gustaría reservar para hoy en la noche.",
+        "A mí me gustaría reservar para esta noche.",
+        "A mí me gustaría reservar para hoy en la noche."
+      ],
+      "wordIds": ["u06-w01", "u14-w04", "u14-w10"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Vorrei di prenotare per stasera.",
+          "noteEs": "Vorrei va directo con el infinitivo, sin di."
+        }
+      ]
+    },
+    {
+      "id": "u14-p02",
+      "it": "Siamo quattro persone.",
+      "es": "Somos cuatro personas.",
+      "acceptsIt": [
+        "Noi siamo in quattro persone.",
+        "Noi siamo in 4 persone.",
+        "Noi siamo quattro persone.",
+        "Noi siamo 4 persone.",
+        "Siamo in quattro persone.",
+        "Siamo in 4 persone.",
+        "Siamo 4 persone.",
+        "Siamo in quattro.",
+        "Siamo in 4."
+      ],
+      "acceptsEs": [
+        "Nosotros somos cuatro personas.",
+        "Nosotros somos cuatro.",
+        "Nosotros somos 4 personas.",
+        "Nosotros somos 4.",
+        "Nosotras somos cuatro personas.",
+        "Nosotras somos cuatro.",
+        "Nosotras somos 4 personas.",
+        "Nosotras somos 4.",
+        "Somos cuatro.",
+        "Somos 4 personas.",
+        "Somos 4."
+      ],
+      "wordIds": ["u02-w32", "u03-w05", "u14-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Siamo quattro persona.",
+          "noteEs": "Son varias, así que va en plural: persone."
+        }
+      ]
+    },
+    {
+      "id": "u14-p03",
+      "it": "Può portare il menù, per favore?",
+      "es": "¿Puede traer el menú, por favor?",
+      "acceptsIt": [
+        "Lei mi può portare il menù, per favore?",
+        "Lei ci può portare il menù, per favore?",
+        "Lei può portare il menù, per favore?",
+        "Mi può portare il menù, per favore?",
+        "Ci può portare il menù, per favore?",
+        "Lei può portarmi il menù, per favore?",
+        "Lei può portarci il menù, per favore?",
+        "Può portarmi il menù, per favore?",
+        "Può portarci il menù, per favore?",
+        "Per favore, può portare il menù?"
+      ],
+      "acceptsEs": [
+        "¿Usted me puede traer el menú, por favor?",
+        "¿Usted me puede traer la carta, por favor?",
+        "¿Usted nos puede traer el menú, por favor?",
+        "¿Usted nos puede traer la carta, por favor?",
+        "¿Usted puede traer el menú, por favor?",
+        "¿Usted puede traer la carta, por favor?",
+        "¿Me puede traer el menú, por favor?",
+        "¿Me puede traer la carta, por favor?",
+        "¿Nos puede traer el menú, por favor?",
+        "¿Nos puede traer la carta, por favor?",
+        "¿Puede traer la carta, por favor?",
+        "¿Usted puede traerme el menú, por favor?",
+        "¿Usted puede traerme la carta, por favor?",
+        "¿Usted puede traernos el menú, por favor?",
+        "¿Usted puede traernos la carta, por favor?",
+        "¿Puede traerme el menú, por favor?",
+        "¿Puede traerme la carta, por favor?",
+        "¿Puede traernos el menú, por favor?",
+        "¿Puede traernos la carta, por favor?",
+        "Por favor, ¿puede traer el menú?",
+        "¿Ud. me puede traer el menú, por favor?",
+        "¿Ud. me puede traer la carta, por favor?",
+        "¿Ud. nos puede traer el menú, por favor?",
+        "¿Ud. nos puede traer la carta, por favor?",
+        "¿Ud. puede traer el menú, por favor?",
+        "¿Ud. puede traer la carta, por favor?",
+        "¿Ud. puede traerme el menú, por favor?",
+        "¿Ud. puede traerme la carta, por favor?",
+        "¿Ud. puede traernos el menú, por favor?",
+        "¿Ud. puede traernos la carta, por favor?"
+      ],
+      "wordIds": ["u01-w21", "u04-w25", "u14-w01", "u14-w08"],
+      "register": "lei",
+      "noteId": "u14-n1",
+      "traps": [
+        {
+          "it": "Può di portare il menù, per favore?",
+          "noteEs": "Potere va directo con el infinitivo, sin di: può portare."
+        }
+      ]
+    },
+    {
+      "id": "u14-p04",
+      "it": "Cosa mi consiglia?",
+      "es": "¿Qué me recomienda?",
+      "acceptsIt": [
+        "Lei che cosa mi consiglia?",
+        "Lei che cosa ci consiglia?",
+        "Lei cosa mi consiglia?",
+        "Lei cosa ci consiglia?",
+        "Lei che mi consiglia?",
+        "Lei che ci consiglia?",
+        "Che cosa mi consiglia?",
+        "Che cosa ci consiglia?",
+        "Cosa ci consiglia?",
+        "Che mi consiglia?",
+        "Che ci consiglia?",
+        "Cosa mi consiglia Lei?"
+      ],
+      "acceptsEs": [
+        "¿Usted qué me recomienda?",
+        "¿Usted qué me aconseja?",
+        "¿Usted qué nos recomienda?",
+        "¿Usted qué nos aconseja?",
+        "¿Qué me aconseja?",
+        "¿Qué nos recomienda?",
+        "¿Qué nos aconseja?",
+        "¿Qué me recomienda usted?",
+        "¿Ud. qué me recomienda?",
+        "¿Ud. qué me aconseja?",
+        "¿Ud. qué nos recomienda?",
+        "¿Ud. qué nos aconseja?",
+        "¿Qué me recomienda Ud.?"
+      ],
+      "wordIds": ["u06-w24", "u14-w05"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Cosa me consiglia?",
+          "noteEs": "Antes del verbo, «me» se dice mi: mi consiglia."
+        }
+      ]
+    },
+    {
+      "id": "u14-p05",
+      "it": "Al ristorante dobbiamo pagare in contanti?",
+      "es": "¿En el restaurante tenemos que pagar en efectivo?",
+      "acceptsIt": [
+        "Noi al ristorante dobbiamo pagare in contanti?",
+        "Noi nel ristorante dobbiamo pagare in contanti?",
+        "Nel ristorante dobbiamo pagare in contanti?",
+        "Noi dobbiamo pagare in contanti al ristorante?",
+        "Dobbiamo pagare in contanti al ristorante?"
+      ],
+      "acceptsEs": [
+        "¿En el restaurante nosotros tenemos que pagar en efectivo?",
+        "¿En el restaurante nosotros debemos pagar en efectivo?",
+        "¿En el restaurante nosotras tenemos que pagar en efectivo?",
+        "¿En el restaurante nosotras debemos pagar en efectivo?",
+        "¿En el restaurante debemos pagar en efectivo?",
+        "¿Nosotros tenemos que pagar en efectivo en el restaurante?",
+        "¿Nosotros debemos pagar en efectivo en el restaurante?",
+        "¿Nosotras tenemos que pagar en efectivo en el restaurante?",
+        "¿Nosotras debemos pagar en efectivo en el restaurante?",
+        "¿Tenemos que pagar en efectivo en el restaurante?",
+        "¿Debemos pagar en efectivo en el restaurante?"
+      ],
+      "wordIds": ["u04-w22", "u07-w32", "u14-w03", "u14-w06"],
+      "register": "neutral",
+      "noteId": "u14-n1",
+      "traps": [
+        {
+          "it": "Al ristorante dobbiamo di pagare in contanti?",
+          "noteEs": "Dovere va directo con el infinitivo, sin di: dobbiamo pagare."
+        }
+      ]
+    },
+    {
+      "id": "u14-p06",
+      "it": "Vuole prenotare in questa trattoria?",
+      "es": "¿Quiere reservar en esta trattoria?",
+      "acceptsIt": ["Lei vuole prenotare in questa trattoria?", "Vuole prenotare Lei in questa trattoria?"],
+      "acceptsEs": [
+        "¿Usted quiere reservar en este restaurante familiar?",
+        "¿Usted quiere reservar en esta trattoria?",
+        "¿Quiere reservar en este restaurante familiar?",
+        "¿Quiere usted reservar en esta trattoria?",
+        "¿Quiere usted reservar en este restaurante familiar?",
+        "¿Ud. quiere reservar en este restaurante familiar?",
+        "¿Ud. quiere reservar en esta trattoria?",
+        "¿Quiere Ud. reservar en esta trattoria?",
+        "¿Quiere Ud. reservar en este restaurante familiar?",
+        "¿Usted quiere reservar en este restorán de comida casera?",
+        "¿Quiere reservar en este restorán de comida casera?",
+        "¿Quiere usted reservar en este restorán de comida casera?",
+        "¿Ud. quiere reservar en este restorán de comida casera?",
+        "¿Quiere Ud. reservar en este restorán de comida casera?"
+      ],
+      "wordIds": ["u02-w05", "u14-w02", "u14-w04", "u14-w07"],
+      "register": "lei",
+      "noteId": "u14-n1",
+      "traps": [
+        {
+          "it": "Vuole di prenotare in questa trattoria?",
+          "noteEs": "Volere va directo con el infinitivo, sin di: vuole prenotare."
+        }
+      ]
+    },
+    {
+      "id": "u14-p07",
+      "it": "Come primo prendo la pasta al pesto.",
+      "es": "De primero quiero la pasta al pesto.",
+      "acceptsIt": [
+        "Come primo io prendo la pasta al pesto.",
+        "Di primo io prendo la pasta al pesto.",
+        "Di primo prendo la pasta al pesto.",
+        "Per primo io prendo la pasta al pesto.",
+        "Per primo prendo la pasta al pesto.",
+        "Io prendo la pasta al pesto come primo.",
+        "Prendo la pasta al pesto come primo.",
+        "Io come primo prendo la pasta al pesto."
+      ],
+      "acceptsEs": [
+        "Yo de primero quiero la pasta al pesto.",
+        "Yo de primero quiero la pasta con pesto.",
+        "Yo de primero pido la pasta al pesto.",
+        "Yo de primero pido la pasta con pesto.",
+        "Yo de primero tomo la pasta al pesto.",
+        "Yo de primero tomo la pasta con pesto.",
+        "Yo de primero como la pasta al pesto.",
+        "Yo de primero como la pasta con pesto.",
+        "Yo de primero voy a pedir la pasta al pesto.",
+        "Yo de primero voy a pedir la pasta con pesto.",
+        "Yo de primero voy a querer la pasta al pesto.",
+        "Yo de primero voy a querer la pasta con pesto.",
+        "De primero quiero la pasta con pesto.",
+        "De primero pido la pasta al pesto.",
+        "De primero pido la pasta con pesto.",
+        "De primero tomo la pasta al pesto.",
+        "De primero tomo la pasta con pesto.",
+        "De primero como la pasta al pesto.",
+        "De primero como la pasta con pesto.",
+        "De primero voy a pedir la pasta al pesto.",
+        "De primero voy a pedir la pasta con pesto.",
+        "De primero voy a querer la pasta al pesto.",
+        "De primero voy a querer la pasta con pesto.",
+        "De primero yo quiero la pasta al pesto.",
+        "Yo quiero la pasta al pesto de primero.",
+        "Yo pido la pasta al pesto de primero.",
+        "Quiero la pasta al pesto de primero.",
+        "Pido la pasta al pesto de primero."
+      ],
+      "wordIds": ["u04-w24", "u08-w05", "u09-w37", "u14-w13", "u14-w16"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Come primo prendo la pasta a il pesto.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u14-p08",
+      "it": "Come secondo vorrei il pesce.",
+      "es": "De segundo quisiera el pescado.",
+      "acceptsIt": [
+        "Come secondo io vorrei il pesce.",
+        "Di secondo io vorrei il pesce.",
+        "Di secondo vorrei il pesce.",
+        "Per secondo io vorrei il pesce.",
+        "Per secondo vorrei il pesce.",
+        "Io vorrei il pesce come secondo.",
+        "Vorrei il pesce come secondo.",
+        "Io come secondo vorrei il pesce."
+      ],
+      "acceptsEs": [
+        "Yo de segundo quisiera el pescado.",
+        "Yo de segundo quisiera pescado.",
+        "Yo de fondo quisiera el pescado.",
+        "Yo de fondo quisiera pescado.",
+        "De segundo quisiera pescado.",
+        "De fondo quisiera el pescado.",
+        "De fondo quisiera pescado.",
+        "De segundo yo quisiera el pescado.",
+        "De segundo me gustaría el pescado.",
+        "Yo quisiera el pescado de segundo.",
+        "Yo quisiera el pescado de fondo.",
+        "Quisiera el pescado de segundo.",
+        "Quisiera el pescado de fondo."
+      ],
+      "wordIds": ["u06-w01", "u09-w36", "u14-w14", "u14-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Come secondo vorrei il pescado.",
+          "noteEs": "«Pescado» se dice pesce."
+        }
+      ]
+    },
+    {
+      "id": "u14-p09",
+      "it": "Il contorno è riso o insalata?",
+      "es": "¿El acompañamiento es arroz o ensalada?",
+      "acceptsIt": [
+        "Di contorno c'è riso o insalata?",
+        "Come contorno c'è riso o insalata?",
+        "Il contorno è insalata o riso?"
+      ],
+      "acceptsEs": [
+        "¿El agregado es arroz o ensalada?",
+        "¿De acompañamiento hay arroz o ensalada?",
+        "¿El acompañamiento es ensalada o arroz?"
+      ],
+      "wordIds": ["u01-w29", "u06-w18", "u14-w15", "u14-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La contorno è riso o insalata?",
+          "noteEs": "Contorno es masculino: il contorno."
+        }
+      ]
+    },
+    {
+      "id": "u14-p10",
+      "it": "Questo piatto è con la carne?",
+      "es": "¿Este plato es con carne?",
+      "acceptsIt": [
+        "Questo piatto è con carne?",
+        "C'è la carne in questo piatto?",
+        "C'è carne in questo piatto?",
+        "In questo piatto c'è la carne?",
+        "In questo piatto c'è carne?",
+        "Questo piatto ha la carne?"
+      ],
+      "acceptsEs": [
+        "¿Este plato tiene carne?",
+        "¿Este plato lleva carne?",
+        "¿Este plato trae carne?",
+        "¿Este plato viene con carne?",
+        "¿Hay carne en este plato?"
+      ],
+      "wordIds": ["u01-w29", "u08-w21", "u14-w11", "u14-w18"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Questo piatto è con la carna?",
+          "noteEs": "Carne termina en -e, igual que en español."
+        }
+      ]
+    },
+    {
+      "id": "u14-p11",
+      "it": "Un antipasto di frutti di mare per due.",
+      "es": "Una entrada de mariscos para dos.",
+      "acceptsIt": [
+        "Un antipasto di frutti di mare per 2.",
+        "Un antipasto di mare per due.",
+        "Un antipasto di mare per 2.",
+        "Un antipasto di frutti di mare per due persone."
+      ],
+      "acceptsEs": [
+        "Una entrada de mariscos para dos personas.",
+        "Una entrada de mariscos para 2 personas.",
+        "Una entrada de mariscos para 2."
+      ],
+      "wordIds": ["u03-w03", "u12-w12", "u14-w12", "u14-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Un antipasto di frutti del mare per due.",
+          "noteEs": "La expresión es frutti di mare, sin artículo."
+        }
+      ]
+    },
+    {
+      "id": "u14-p12",
+      "it": "La pasta con i frutti di mare è ottima.",
+      "es": "La pasta con mariscos está muy rica.",
+      "acceptsIt": [
+        "La pasta ai frutti di mare è ottima.",
+        "La pasta con frutti di mare è ottima.",
+        "È ottima la pasta con i frutti di mare.",
+        "La pasta con i frutti di mare è buonissima.",
+        "La pasta con i frutti di mare è molto buona."
+      ],
+      "acceptsEs": [
+        "La pasta con los mariscos está muy rica.",
+        "La pasta con los mariscos está excelente.",
+        "La pasta con los mariscos está riquísima.",
+        "La pasta con los mariscos está muy buena.",
+        "La pasta con los mariscos está buenísima.",
+        "La pasta con mariscos está excelente.",
+        "La pasta con mariscos está riquísima.",
+        "La pasta con mariscos está muy buena.",
+        "La pasta con mariscos está buenísima.",
+        "Está muy rica la pasta con mariscos.",
+        "La pasta con mariscos es excelente."
+      ],
+      "wordIds": ["u01-w29", "u08-w32", "u12-w12", "u14-w16", "u14-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La pasta con i frutti di mare sta ottima.",
+          "noteEs": "Para decir cómo está una comida se usa essere: è ottima."
+        }
+      ]
+    },
+    {
+      "id": "u14-p13",
+      "it": "Vuole qualcosa da bere?",
+      "es": "¿Quiere algo para beber?",
+      "acceptsIt": [
+        "Lei vuole qualcosa da bere?",
+        "Lei desidera qualcosa da bere?",
+        "Desidera qualcosa da bere?",
+        "Vuole bere qualcosa?"
+      ],
+      "acceptsEs": [
+        "¿Usted quiere algo para beber?",
+        "¿Usted quiere algo para tomar?",
+        "¿Usted quiere algo de beber?",
+        "¿Usted quiere algo de tomar?",
+        "¿Usted desea algo para beber?",
+        "¿Usted desea algo para tomar?",
+        "¿Usted desea algo de beber?",
+        "¿Usted desea algo de tomar?",
+        "¿Quiere algo para tomar?",
+        "¿Quiere algo de beber?",
+        "¿Quiere algo de tomar?",
+        "¿Desea algo para beber?",
+        "¿Desea algo para tomar?",
+        "¿Desea algo de beber?",
+        "¿Desea algo de tomar?",
+        "¿Quiere usted algo para beber?",
+        "¿Quiere beber algo?",
+        "¿Quiere tomar algo?",
+        "¿Ud. quiere algo para beber?",
+        "¿Ud. quiere algo para tomar?",
+        "¿Ud. quiere algo de beber?",
+        "¿Ud. quiere algo de tomar?",
+        "¿Ud. desea algo para beber?",
+        "¿Ud. desea algo para tomar?",
+        "¿Ud. desea algo de beber?",
+        "¿Ud. desea algo de tomar?",
+        "¿Quiere Ud. algo para beber?"
+      ],
+      "wordIds": ["u06-w21", "u14-w02", "u14-w21", "u14-w22"],
+      "register": "lei",
+      "noteId": "u14-n2",
+      "traps": [
+        {
+          "it": "Vuole qualcosa a bere?",
+          "noteEs": "Tras qualcosa, «para beber» se dice da bere."
+        }
+      ]
+    },
+    {
+      "id": "u14-p14",
+      "it": "Da bere ci sono vino e birra.",
+      "es": "Para beber hay vino y cerveza.",
+      "acceptsIt": [
+        "Da bere c'è vino e birra.",
+        "Da bere ci sono il vino e la birra.",
+        "Da bere c'è il vino e la birra.",
+        "Da bere ci sono birra e vino.",
+        "Ci sono vino e birra da bere."
+      ],
+      "acceptsEs": [
+        "Para tomar hay vino y cerveza.",
+        "De beber hay vino y cerveza.",
+        "De tomar hay vino y cerveza.",
+        "Para beber hay cerveza y vino.",
+        "Hay vino y cerveza para beber.",
+        "Hay vino y cerveza para tomar."
+      ],
+      "wordIds": ["u01-w27", "u05-w04", "u06-w21", "u14-w22", "u14-w24", "u14-w25"],
+      "register": "neutral",
+      "noteId": "u14-n2",
+      "traps": [
+        {
+          "it": "A bere ci sono vino e birra.",
+          "noteEs": "«Para beber», al ofrecer bebidas, se dice da bere."
+        }
+      ]
+    },
+    {
+      "id": "u14-p15",
+      "it": "Acqua naturale o frizzante?",
+      "es": "¿Agua sin gas o con gas?",
+      "acceptsIt": [
+        "L'acqua naturale o frizzante?",
+        "L'acqua frizzante o naturale?",
+        "L'acqua naturale o gassata?",
+        "L'acqua naturale o gasata?",
+        "Acqua frizzante o naturale?",
+        "Acqua naturale o gassata?",
+        "Acqua naturale o gasata?",
+        "Acqua liscia o gassata?",
+        "Acqua liscia o gasata?",
+        "Acqua liscia o frizzante?"
+      ],
+      "acceptsEs": [
+        "¿El agua sin gas o con gas?",
+        "¿El agua natural o con gas?",
+        "¿El agua con o sin gas?",
+        "¿El agua con gas o sin gas?",
+        "¿El agua mineral sin gas o con gas?",
+        "¿Agua natural o con gas?",
+        "¿Agua con o sin gas?",
+        "¿Agua con gas o sin gas?",
+        "¿Agua mineral sin gas o con gas?"
+      ],
+      "wordIds": ["u04-w06", "u14-w26", "u14-w27"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Aqua naturale o frizzante?",
+          "noteEs": "Acqua se escribe con cq."
+        }
+      ]
+    },
+    {
+      "id": "u14-p16",
+      "it": "C'è qualcosa da mangiare senza carne?",
+      "es": "¿Hay algo para comer sin carne?",
+      "acceptsIt": ["C'è qualcosa senza carne da mangiare?", "Da mangiare c'è qualcosa senza carne?"],
+      "acceptsEs": [
+        "¿Hay algo para comer que no tenga carne?",
+        "¿Hay algo de comer sin carne?",
+        "¿Hay algo de comer que no tenga carne?",
+        "¿Hay algo sin carne para comer?",
+        "¿Para comer hay algo sin carne?"
+      ],
+      "wordIds": ["u01-w29", "u04-w14", "u04-w23", "u05-w03", "u14-w18", "u14-w21", "u14-w23"],
+      "register": "lei",
+      "noteId": "u14-n2",
+      "traps": [
+        {
+          "it": "C'è qualcosa a mangiare senza carne?",
+          "noteEs": "Tras qualcosa, «para comer» se dice da mangiare."
+        }
+      ]
+    },
+    {
+      "id": "u14-p17",
+      "it": "Un coltello e una forchetta, per favore.",
+      "es": "Un cuchillo y un tenedor, por favor.",
+      "acceptsIt": ["Una forchetta e un coltello, per favore.", "Per favore, un coltello e una forchetta."],
+      "acceptsEs": ["Un tenedor y un cuchillo, por favor.", "Por favor, un cuchillo y un tenedor."],
+      "wordIds": ["u01-w21", "u14-w28", "u14-w29"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Un coltello e un forchetta, per favore.",
+          "noteEs": "Forchetta es femenino: una forchetta."
+        }
+      ]
+    },
+    {
+      "id": "u14-p18",
+      "it": "Scusi, il cucchiaio non è pulito.",
+      "es": "Disculpe, la cuchara no está limpia.",
+      "acceptsIt": ["Il cucchiaio non è pulito, scusi."],
+      "acceptsEs": ["Perdone, la cuchara no está limpia."],
+      "wordIds": ["u01-w22", "u01-w29", "u01-w36", "u05-w36", "u14-w30"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Scusi, il cucchiaio non sta pulito.",
+          "noteEs": "Para decir cómo está una cosa se usa essere: non è pulito."
+        }
+      ]
+    },
+    {
+      "id": "u14-p19",
+      "it": "Sono allergica al glutine.",
+      "es": "Soy alérgica al gluten.",
+      "acceptsIt": ["Io sono allergica al glutine."],
+      "acceptsEs": ["Yo soy alérgica al gluten.", "Tengo alergia al gluten."],
+      "wordIds": ["u01-w27", "u14-w31", "u14-w32"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Sono allergica a il glutine.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u14-p20",
+      "it": "C'è un piatto vegetariano?",
+      "es": "¿Hay un plato vegetariano?",
+      "acceptsIt": ["C'è qualche piatto vegetariano?", "Avete un piatto vegetariano?", "Ha un piatto vegetariano?"],
+      "acceptsEs": [
+        "¿Hay algún plato vegetariano?",
+        "¿Tienen un plato vegetariano?",
+        "¿Tienen algún plato vegetariano?",
+        "¿Tiene un plato vegetariano?",
+        "¿Tiene algún plato vegetariano?"
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u14-w11", "u14-w33"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "C'è uno piatto vegetariano?",
+          "noteEs": "Uno va solo ante masculinos con z, s más consonante y pocos casos más: un piatto."
+        }
+      ]
+    },
+    {
+      "id": "u14-p21",
+      "it": "La salsa è piccante?",
+      "es": "¿La salsa es picante?",
+      "acceptsIt": ["È piccante la salsa?"],
+      "acceptsEs": ["¿Es picante la salsa?", "¿La salsa está picante?", "¿La salsa pica?", "¿Pica la salsa?"],
+      "wordIds": ["u01-w29", "u08-w11", "u14-w34"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La salsa è picante?",
+          "noteEs": "Piccante lleva dos c."
+        }
+      ]
+    },
+    {
+      "id": "u14-p22",
+      "it": "Il prosciutto è crudo o cotto?",
+      "es": "¿El jamón es crudo o cocido?",
+      "acceptsIt": ["È crudo o cotto il prosciutto?", "Il prosciutto è cotto o crudo?"],
+      "acceptsEs": ["¿El jamón es serrano o cocido?", "¿Es crudo o cocido el jamón?", "¿El jamón es cocido o crudo?"],
+      "wordIds": ["u01-w29", "u08-w19", "u14-w35", "u14-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il prosciutto è crudo o cocido?",
+          "noteEs": "«Cocido» se dice cotto."
+        }
+      ]
+    },
+    {
+      "id": "u14-p23",
+      "it": "Può portare un altro tovagliolo?",
+      "es": "¿Puede traer otra servilleta?",
+      "acceptsIt": [
+        "Lei mi può portare un altro tovagliolo?",
+        "Lei ci può portare un altro tovagliolo?",
+        "Lei può portare un altro tovagliolo?",
+        "Mi può portare un altro tovagliolo?",
+        "Ci può portare un altro tovagliolo?",
+        "Lei può portarmi un altro tovagliolo?",
+        "Lei può portarci un altro tovagliolo?",
+        "Può portarmi un altro tovagliolo?",
+        "Può portarci un altro tovagliolo?"
+      ],
+      "acceptsEs": [
+        "¿Usted me puede traer otra servilleta?",
+        "¿Usted nos puede traer otra servilleta?",
+        "¿Usted puede traer otra servilleta?",
+        "¿Me puede traer otra servilleta?",
+        "¿Nos puede traer otra servilleta?",
+        "¿Usted puede traerme otra servilleta?",
+        "¿Usted puede traernos otra servilleta?",
+        "¿Puede traerme otra servilleta?",
+        "¿Puede traernos otra servilleta?",
+        "¿Ud. me puede traer otra servilleta?",
+        "¿Ud. nos puede traer otra servilleta?",
+        "¿Ud. puede traer otra servilleta?",
+        "¿Ud. puede traerme otra servilleta?",
+        "¿Ud. puede traernos otra servilleta?"
+      ],
+      "wordIds": ["u04-w25", "u04-w37", "u14-w01", "u14-w37"],
+      "register": "lei",
+      "noteId": "u14-n1",
+      "traps": [
+        {
+          "it": "Può portare altro tovagliolo?",
+          "noteEs": "Aquí altro lleva artículo: un altro tovagliolo."
+        }
+      ]
+    },
+    {
+      "id": "u14-p24",
+      "it": "Dobbiamo pagare anche il coperto?",
+      "es": "¿Tenemos que pagar también el cubierto?",
+      "acceptsIt": [
+        "Noi dobbiamo pagare anche il coperto?",
+        "Noi dobbiamo pagare pure il coperto?",
+        "Dobbiamo pagare pure il coperto?",
+        "Noi dobbiamo anche pagare il coperto?",
+        "Dobbiamo anche pagare il coperto?"
+      ],
+      "acceptsEs": [
+        "¿Nosotros tenemos que pagar también el cubierto?",
+        "¿Nosotros debemos pagar también el cubierto?",
+        "¿Nosotras tenemos que pagar también el cubierto?",
+        "¿Nosotras debemos pagar también el cubierto?",
+        "¿Debemos pagar también el cubierto?",
+        "¿Nosotros también tenemos que pagar el cubierto?",
+        "¿Nosotros también debemos pagar el cubierto?",
+        "¿Nosotras también tenemos que pagar el cubierto?",
+        "¿Nosotras también debemos pagar el cubierto?",
+        "¿También tenemos que pagar el cubierto?",
+        "¿También debemos pagar el cubierto?"
+      ],
+      "wordIds": ["u02-w11", "u04-w22", "u14-w03", "u14-w39"],
+      "register": "neutral",
+      "noteId": "u14-n1",
+      "traps": [
+        {
+          "it": "Dobbiamo di pagare anche il coperto?",
+          "noteEs": "Dovere va directo con el infinitivo, sin di: dobbiamo pagare."
+        }
+      ]
+    },
+    {
+      "id": "u14-p25",
+      "it": "Buon appetito! E dopo, un gelato!",
+      "es": "¡Buen provecho! Y después, ¡un helado!",
+      "acceptsIt": ["Buon appetito! E poi un gelato!"],
+      "acceptsEs": [
+        "¡Buen provecho! ¡Y luego un helado!",
+        "¡Provecho! ¡Y después un helado!",
+        "¡Provecho! ¡Y luego un helado!"
+      ],
+      "wordIds": ["u03-w40", "u04-w39", "u14-w38", "u14-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Buon apetito! E dopo, un gelato!",
+          "noteEs": "Appetito lleva dos p."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u14-d",
+    "titleEs": "En la trattoria",
+    "lines": [
+      {
+        "speaker": "cameriere",
+        "it": "Buonasera, signora! Ha una prenotazione?",
+        "es": "¡Buenas noches, señora! ¿Tiene una reserva?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, sono Elena: un tavolo per due alle otto. La mia amica arriva fra poco.",
+        "es": "Sí, soy Elena: una mesa para dos a las ocho. Mi amiga llega dentro de poco."
+      },
+      {
+        "speaker": "cameriere",
+        "it": "Ecco il tavolo e il menù. Vuole qualcosa da bere?",
+        "es": "Esta es la mesa, y aquí tiene el menú. ¿Quiere algo para beber?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Acqua naturale, grazie. Scusi, cosa sono i pansoti?",
+        "es": "Agua sin gas, gracias. Disculpe, ¿qué son los pansoti?"
+      },
+      {
+        "speaker": "cameriere",
+        "it": "Sono una pasta ligure, con la verdura dentro e la salsa di noci.",
+        "es": "Son una pasta de Liguria, con verdura adentro y salsa de nueces."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Non c'è la carne?",
+        "es": "¿No tiene carne?"
+      },
+      {
+        "speaker": "cameriere",
+        "it": "No, è un piatto vegetariano, molto buono!",
+        "es": "No, es un plato vegetariano, ¡muy rico!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Allora, come primo prendo i pansoti.",
+        "es": "Entonces, de primero quiero los pansoti."
+      },
+      {
+        "speaker": "cameriere",
+        "it": "Ottimo! E come secondo?",
+        "es": "¡Excelente! ¿Y de segundo?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Vorrei il pesce, con un'insalata. Grazie!",
+        "es": "Quisiera el pescado, con una ensalada. ¡Gracias!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u14-q1",
+        "promptEs": "¿Para cuántas personas es la mesa?",
+        "options": ["Una", "Dos", "Cuatro"],
+        "answer": 1
+      },
+      {
+        "id": "u14-q2",
+        "promptEs": "¿Qué llevan adentro los pansoti?",
+        "options": ["Carne", "Pescado", "Verdura"],
+        "answer": 2
+      },
+      {
+        "id": "u14-q3",
+        "promptEs": "¿Qué pide Elena de segundo?",
+        "options": ["Pescado", "Carne", "Pasta al pesto"],
+        "answer": 0
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u14-n1",
+      "titleEs": "Potere, volere y dovere",
+      "bodyEs": "Los tres van directo con otro verbo en infinitivo: posso pagare, voglio mangiare, devo prenotare. Dovere es «deber» y también «tener que», pero sin nada que traduzca ese «que». Son irregulares: posso, puoi, può, possiamo; voglio, vuoi, vuole, vogliamo; devo, devi, deve, dobbiamo. Con Lei se usan può, vuole y deve. Para pedir algo con cortesía, vorrei suena mejor que voglio.",
+      "examples": [
+        {
+          "it": "Posso pagare in contanti?",
+          "es": "¿Puedo pagar en efectivo?"
+        },
+        {
+          "it": "Stasera voglio mangiare il pesce.",
+          "es": "Esta noche quiero comer pescado."
+        },
+        {
+          "it": "Devo prenotare un tavolo.",
+          "es": "Tengo que reservar una mesa."
+        }
+      ]
+    },
+    {
+      "id": "u14-n2",
+      "titleEs": "Da bere, da mangiare, da Marco",
+      "bodyEs": "Da seguido de un infinitivo muchas veces es «para»: qualcosa da bere, «algo para beber». Aquí no sirve a. En el menú y al pedir se usa igual: da bere, una birra. Con una persona, da muchas veces es «donde», en su casa o en su negocio: da Marco, «donde Marco». Si hay artículo, se juntan: dalla mia amica, «donde mi amiga».",
+      "examples": [
+        {
+          "it": "C'è qualcosa da mangiare?",
+          "es": "¿Hay algo para comer?"
+        },
+        {
+          "it": "Da bere, una birra, per favore.",
+          "es": "Para beber, una cerveza, por favor."
+        },
+        {
+          "it": "Stasera mangiamo da Marco.",
+          "es": "Esta noche comemos donde Marco."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u14-l1",
+      "kind": "content",
+      "wordIds": [
+        "u14-w01",
+        "u14-w02",
+        "u14-w03",
+        "u14-w04",
+        "u14-w05",
+        "u14-w06",
+        "u14-w07",
+        "u14-w08",
+        "u14-w09",
+        "u14-w10"
+      ],
+      "phraseIds": ["u14-p01", "u14-p02", "u14-p03", "u14-p04", "u14-p05", "u14-p06"],
+      "noteIds": ["u14-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u14-l2",
+      "kind": "content",
+      "wordIds": [
+        "u14-w11",
+        "u14-w12",
+        "u14-w13",
+        "u14-w14",
+        "u14-w15",
+        "u14-w16",
+        "u14-w17",
+        "u14-w18",
+        "u14-w19",
+        "u14-w20"
+      ],
+      "phraseIds": ["u14-p07", "u14-p08", "u14-p09", "u14-p10", "u14-p11", "u14-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u14-l3",
+      "kind": "content",
+      "wordIds": [
+        "u14-w21",
+        "u14-w22",
+        "u14-w23",
+        "u14-w24",
+        "u14-w25",
+        "u14-w26",
+        "u14-w27",
+        "u14-w28",
+        "u14-w29",
+        "u14-w30"
+      ],
+      "phraseIds": ["u14-p13", "u14-p14", "u14-p15", "u14-p16", "u14-p17", "u14-p18"],
+      "noteIds": ["u14-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u14-l4",
+      "kind": "content",
+      "wordIds": [
+        "u14-w31",
+        "u14-w32",
+        "u14-w33",
+        "u14-w34",
+        "u14-w35",
+        "u14-w36",
+        "u14-w37",
+        "u14-w38",
+        "u14-w39",
+        "u14-w40"
+      ],
+      "phraseIds": ["u14-p19", "u14-p20", "u14-p21", "u14-p22", "u14-p23", "u14-p24", "u14-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u14-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u04-w23": ["mangiamo"]
+  }
+}

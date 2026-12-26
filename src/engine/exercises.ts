@@ -1,5 +1,5 @@
 // Tipos de ejercicio y generador de lecciones desde el contenido de una unidad.
-import type { DialogueQuestion, LessonPlan, Phrase, Unit, Word } from '../content/schema';
+import type { DialogueQuestion, LessonPlan, Phrase, Trap, Unit, Word } from '../content/schema';
 import { normalize, tokens } from './normalize';
 import type { Rng } from './rng';
 
@@ -33,10 +33,19 @@ export type Exercise = (
       answer: string;
       options: string[];
       es: string;
+      traps?: Trap[]; // `it` es lo que la trampa pone en el espacio, y está entre las alternativas
     }
-  | { kind: 'write'; id: string; itemId: string; direction: Direction; prompt: string; accepts: string[] }
+  | {
+      kind: 'write';
+      id: string;
+      itemId: string;
+      direction: Direction;
+      prompt: string;
+      accepts: string[];
+      traps?: Trap[]; // solo de español a italiano
+    }
   | { kind: 'listenChoose'; id: string; itemId: string; audioText: string; options: string[]; answer: number }
-  | { kind: 'listenWrite'; id: string; itemId: string; audioText: string; accepts: string[] }
+  | { kind: 'listenWrite'; id: string; itemId: string; audioText: string; accepts: string[]; traps?: Trap[] }
   | { kind: 'speak'; id: string; itemId: string; target: string; es: string }
   | { kind: 'dialogue'; id: string; dialogueId: string; question: DialogueQuestion }
 ) & { noteId?: string }; // la nota de gramática de su palabra o frase; 'match' y 'dialogue' no la llevan
@@ -201,13 +210,14 @@ export function buildOne(
   if (!phrase) return null;
   const common = { id, itemId, noteId: phrase.noteId };
   const italian = [phrase.it, ...phrase.acceptsIt];
+  const traps = phrase.traps?.length ? { traps: phrase.traps } : {};
   if (kind === 'order') return solutionOf(phrase).length < ORDER_MIN_WORDS ? null : orderExercise(phrase, ctx, id);
   if (kind === 'write') {
     return direction === 'es-it'
-      ? { ...common, kind, direction, prompt: phrase.es, accepts: italian }
+      ? { ...common, kind, direction, prompt: phrase.es, accepts: italian, ...traps }
       : { ...common, kind, direction, prompt: phrase.it, accepts: [phrase.es, ...phrase.acceptsEs] };
   }
-  if (kind === 'listenWrite') return { ...common, kind, audioText: phrase.it, accepts: italian };
+  if (kind === 'listenWrite') return { ...common, kind, audioText: phrase.it, accepts: italian, ...traps };
   return { ...common, kind, target: phrase.it, es: phrase.es };
 }
 
@@ -257,9 +267,54 @@ function listenChooseExercise(word: Word, ctx: BuildContext, id: string): Exerci
 function fillExercise(word: Word, ctx: BuildContext, id: string): Exercise | null {
   const gaps = gapsFor(word, ctx.unit);
   if (gaps.length === 0) return null;
-  const { before, after, es } = gaps[ctx.rng.int(gaps.length)];
-  const { options } = optionsFor(word, 'it', ctx);
-  return { kind: 'fill', id, itemId: word.id, noteId: word.noteId, before, after, answer: word.it, options, es };
+  const { before, after, phrase } = gaps[ctx.rng.int(gaps.length)];
+  const traps = gapTraps(phrase, before, word.it);
+  return {
+    kind: 'fill',
+    id,
+    itemId: word.id,
+    noteId: word.noteId,
+    before,
+    after,
+    answer: word.it,
+    options: withTraps(optionsFor(word, 'it', ctx).options, word.it, traps),
+    es: phrase.es,
+    ...(traps.length ? { traps } : {}),
+  };
+}
+
+/**
+ * Lo que las trampas de la frase ponen en el espacio. Una calza si, fuera del espacio, dice lo mismo que la frase; las
+ * que se equivocan en otra parte no sirven aquí.
+ */
+function gapTraps(phrase: Phrase, before: string, answer: string): Trap[] {
+  const words = wordsOf(phrase.it);
+  const at = wordsOf(before).length;
+  const head = words.slice(0, at).join(' ');
+  const tail = words.slice(at + 1);
+  const found = new Map<string, Trap>();
+  for (const { it, noteEs } of phrase.traps ?? []) {
+    const wrong = wordsOf(it);
+    const end = wrong.length - tail.length;
+    if (end <= at || wrong.slice(0, at).join(' ') !== head || wrong.slice(end).join(' ') !== tail.join(' ')) continue;
+    const middle = wrong.slice(at, end).join(' ');
+    if (middle !== normalize(answer) && !found.has(middle)) found.set(middle, { it: middle, noteEs });
+  }
+  return [...found.values()].slice(0, DISTRACTOR_OPTIONS);
+}
+
+/** Cada trampa entra en el lugar de otra alternativa; si ya estaba entre ellas, se queda donde está. */
+function withTraps(options: string[], answer: string, traps: Trap[]): string[] {
+  const out = [...options];
+  const isTrap = (option: string) => traps.some((trap) => trap.it === normalize(option));
+  for (const trap of traps) {
+    let at = out.findIndex((option) => normalize(option) === trap.it);
+    if (at < 0) at = out.findIndex((option) => option !== answer && !isTrap(option));
+    // Con muy pocas palabras de donde sacar alternativas, no queda ninguna que reemplazar.
+    if (at < 0) out.push(trap.it);
+    else out[at] = trap.it;
+  }
+  return out;
 }
 
 function orderExercise(phrase: Phrase, ctx: BuildContext, id: string): Exercise {
@@ -312,7 +367,11 @@ function canBuild(words: string[], bank: string[]): boolean {
  * La respuesta y tres alternativas tomadas de `pool`, desordenadas. Ninguna alternativa traduce igual que la
  * respuesta, y entran primero las del mismo tipo de palabra.
  */
-function optionsFor(word: Word, side: 'it' | 'es', ctx: BuildContext): { options: string[]; answer: number } {
+export function optionsFor(
+  word: Word,
+  side: 'it' | 'es',
+  ctx: Pick<BuildContext, 'pool' | 'rng'>,
+): { options: string[]; answer: number } {
   const translation = normalize(word.es);
   // El filtro también deja fuera a la propia palabra.
   const rivals = ctx.rng
@@ -324,18 +383,19 @@ function optionsFor(word: Word, side: 'it' | 'es', ctx: BuildContext): { options
 }
 
 /** Las frases de la lección de la palabra que la traen como un token, partidas a cada lado de ella. */
-function gapsFor(word: Word, unit: Unit): { before: string; after: string; es: string }[] {
+function gapsFor(word: Word, unit: Unit): { before: string; after: string; phrase: Phrase }[] {
   const lesson = unit.lessons.find((l) => l.kind === 'content' && l.wordIds.includes(word.id));
   const target = normalize(word.it);
   return unit.phrases
     .filter((phrase) => lesson?.phraseIds.includes(phrase.id))
-    .flatMap(({ it, es }) => {
+    .flatMap((phrase) => {
+      const { it } = phrase;
       const found = [...it.matchAll(/\S+/g)].find((match) => normalize(match[0]) === target);
       if (!found) return [];
       const [start, end] = bareRange(found[0]);
       const before = it.slice(0, found.index + start).trim();
       const after = it.slice(found.index + end).trim();
-      return [{ before, after, es }];
+      return [{ before, after, phrase }];
     });
 }
 

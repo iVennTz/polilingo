@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "settings": {
+    "dailyGoal": 1,
+    "listen": true,
+    "speak": true,
+    "voicePausedUntil": 0,
+    "onboarded": true
+  },
+  "progress": {
+    "lessons": {
+      "u01-l1": {
+        "day": "2026-12-20",
+        "perfect": true
+      },
+      "u01-l2": {
+        "day": "2026-12-21",
+        "perfect": false
+      }
+    },
+    "skippedStages": []
+  },
+  "memory": {
+    "u01-w01": {
+      "itemId": "u01-w01",
+      "due": "2026-12-21",
+      "last": "2026-12-20",
+      "stability": 1,
+      "stabilityFast": 1,
+      "difficulty": 5,
+      "reps": 1,
+      "lapses": 0,
+      "failed": false
+    }
+  },
+  "streak": {
+    "current": 0,
+    "best": 0,
+    "lastActiveDay": null,
+    "checkedThrough": null,
+    "jokerWeek": null,
+    "jokersUsed": 0
+  },
+  "wallet": {
+    "points": 20,
+    "moves": 23,
+    "spins": 0,
+    "materials": {}
+  },
+  "activity": {
+    "2026-12-20": {
+      "lessons": 1,
+      "reviews": 0,
+      "goalRewarded": true
+    },
+    "2026-12-21": {
+      "lessons": 1,
+      "reviews": 0,
+      "goalRewarded": true
+    }
+  },
+  "events": [],
+  "activeSession": null,
+  "lastResult": null,
+  "lastBackupDay": null
+}

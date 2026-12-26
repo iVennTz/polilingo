@@ -1,0 +1,1401 @@
+{
+  "id": "u25",
+  "stage": 5,
+  "order": 25,
+  "titleEs": "Fiestas y tradiciones",
+  "titleIt": "Feste e tradizioni",
+  "situationEs": "Preparas una fiesta y saludas a todos.",
+  "words": [
+    {
+      "id": "u25-w01",
+      "it": "madre",
+      "es": "madre",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u25-n1"
+    },
+    {
+      "id": "u25-w02",
+      "it": "padre",
+      "es": "padre",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u25-n1"
+    },
+    {
+      "id": "u25-w03",
+      "it": "zio",
+      "es": "tío",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u25-n1"
+    },
+    {
+      "id": "u25-w04",
+      "it": "papà",
+      "es": "papá",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w05",
+      "it": "matrimonio",
+      "es": "matrimonio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w06",
+      "it": "parente",
+      "es": "pariente",
+      "pos": "noun"
+    },
+    {
+      "id": "u25-w07",
+      "it": "nostro",
+      "es": "nuestro",
+      "pos": "adj",
+      "noteId": "u25-n1",
+      "forms": ["nostra"]
+    },
+    {
+      "id": "u25-w08",
+      "it": "festa",
+      "es": "fiesta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u25-w09",
+      "it": "compleanno",
+      "es": "cumpleaños",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w10",
+      "it": "festeggiare",
+      "es": "celebrar",
+      "pos": "verb"
+    },
+    {
+      "id": "u25-w11",
+      "it": "preparare",
+      "es": "preparar",
+      "pos": "verb",
+      "forms": ["prepara", "preparo"]
+    },
+    {
+      "id": "u25-w12",
+      "it": "torta",
+      "es": "torta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u25-w13",
+      "it": "candela",
+      "es": "vela",
+      "pos": "noun",
+      "gender": "f",
+      "forms": ["candele"]
+    },
+    {
+      "id": "u25-w14",
+      "it": "palloncino",
+      "es": "globo",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["palloncini"]
+    },
+    {
+      "id": "u25-w15",
+      "it": "biglietto d'auguri",
+      "es": "tarjeta de saludo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w16",
+      "it": "brindare",
+      "es": "brindar",
+      "pos": "verb"
+    },
+    {
+      "id": "u25-w17",
+      "it": "spumante",
+      "es": "espumante",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w18",
+      "it": "arrosto",
+      "es": "carne al horno",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w19",
+      "it": "tradizione",
+      "es": "tradición",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u25-w20",
+      "it": "pandolce",
+      "es": "pan de Pascua genovés (el de Navidad)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w21",
+      "it": "Natale",
+      "es": "Navidad",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u25-n2"
+    },
+    {
+      "id": "u25-w22",
+      "it": "Pasqua",
+      "es": "Pascua de Resurrección",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u25-n2"
+    },
+    {
+      "id": "u25-w23",
+      "it": "Capodanno",
+      "es": "Año Nuevo",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u25-n2"
+    },
+    {
+      "id": "u25-w24",
+      "it": "vigilia",
+      "es": "víspera, Nochebuena",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u25-w25",
+      "it": "Befana",
+      "es": "Befana (la viejita que trae dulces el 6 de enero)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u25-w26",
+      "it": "Ferragosto",
+      "es": "feriado del 15 de agosto",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u25-n2"
+    },
+    {
+      "id": "u25-w27",
+      "it": "tanti auguri",
+      "es": "muchas felicidades",
+      "pos": "expr",
+      "noteId": "u25-n2"
+    },
+    {
+      "id": "u25-w28",
+      "it": "augurare",
+      "es": "desear (algo a alguien)",
+      "pos": "verb",
+      "forms": ["auguro"]
+    },
+    {
+      "id": "u25-w29",
+      "it": "albero",
+      "es": "árbol",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w30",
+      "it": "presepe",
+      "es": "pesebre",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w31",
+      "it": "buone feste",
+      "es": "felices fiestas",
+      "pos": "expr"
+    },
+    {
+      "id": "u25-w32",
+      "it": "mezzanotte",
+      "es": "medianoche",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u25-w33",
+      "it": "fuochi d'artificio",
+      "es": "fuegos artificiales",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w34",
+      "it": "cioccolato",
+      "es": "chocolate",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u25-w35",
+      "it": "scambiare",
+      "es": "intercambiar",
+      "pos": "verb"
+    },
+    {
+      "id": "u25-w36",
+      "it": "abbracciare",
+      "es": "abrazar",
+      "pos": "verb"
+    },
+    {
+      "id": "u25-w37",
+      "it": "fortuna",
+      "es": "suerte",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u25-w38",
+      "it": "allegria",
+      "es": "alegría",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u25-w39",
+      "it": "messa",
+      "es": "misa",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u25-w40",
+      "it": "emozionato",
+      "es": "emocionado",
+      "pos": "adj",
+      "forms": ["emozionata"]
+    },
+    {
+      "id": "u25-w41",
+      "it": "marito",
+      "es": "marido, esposo",
+      "pos": "noun",
+      "gender": "m",
+      "noteId": "u25-n1"
+    },
+    {
+      "id": "u25-w42",
+      "it": "moglie",
+      "es": "esposa",
+      "pos": "noun",
+      "gender": "f",
+      "noteId": "u25-n1"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u25-p01",
+      "it": "Giulia aspetta suo padre e sua madre.",
+      "es": "Giulia espera a su padre y a su madre.",
+      "acceptsIt": [
+        "Giulia aspetta sua madre e suo padre.",
+        "Giulia sta aspettando suo padre e sua madre.",
+        "Giulia sta aspettando sua madre e suo padre.",
+        "Giulia aspetta suo papà e sua mamma.",
+        "Giulia aspetta il suo papà e la sua mamma.",
+        "Giulia aspetta i suoi genitori."
+      ],
+      "acceptsEs": [
+        "Giulia espera a su papá y a su mamá.",
+        "Giulia espera a su madre y a su padre.",
+        "Giulia espera a su mamá y a su papá.",
+        "Giulia está esperando a su padre y a su madre.",
+        "Giulia está esperando a su papá y a su mamá.",
+        "Giulia está esperando a su madre y a su padre.",
+        "Giulia está esperando a su mamá y a su papá.",
+        "Giulia espera a su padre y su madre.",
+        "Giulia espera a su papá y su mamá.",
+        "Giulia espera a sus papás.",
+        "Giulia espera a sus padres.",
+        "Giulia está esperando a sus papás.",
+        "Giulia está esperando a sus padres."
+      ],
+      "wordIds": ["u19-w01", "u20-w12", "u25-w01", "u25-w02"],
+      "register": "neutral",
+      "noteId": "u25-n1",
+      "traps": [
+        {
+          "it": "Giulia aspetta a suo padre e a sua madre.",
+          "noteEs": "En italiano, a quien esperas va sin a: aspetta suo padre."
+        },
+        {
+          "it": "Giulia aspetta il suo padre e la sua madre.",
+          "noteEs": "Con un solo pariente, el posesivo normalmente va sin artículo: suo padre, sua madre."
+        }
+      ]
+    },
+    {
+      "id": "u25-p02",
+      "it": "Voglio invitare tuo zio e le tue sorelle.",
+      "es": "Quiero invitar a tu tío y a tus hermanas.",
+      "acceptsIt": [
+        "Io voglio invitare tuo zio e le tue sorelle.",
+        "Io voglio invitare le tue sorelle e tuo zio.",
+        "Voglio invitare le tue sorelle e tuo zio."
+      ],
+      "acceptsEs": [
+        "Yo quiero invitar a tu tío y a tus hermanas.",
+        "Yo quiero invitar a tu tío y tus hermanas.",
+        "Yo quiero invitar a tus hermanas y a tu tío.",
+        "Yo quiero invitar a tus hermanas y tu tío.",
+        "Quiero invitar a tu tío y tus hermanas.",
+        "Quiero invitar a tus hermanas y a tu tío.",
+        "Quiero invitar a tus hermanas y tu tío."
+      ],
+      "wordIds": ["u02-w04", "u02-w29", "u14-w02", "u22-w04", "u25-w03"],
+      "register": "tu",
+      "noteId": "u25-n1",
+      "traps": [
+        {
+          "it": "Voglio invitare tuo zio e tue sorelle.",
+          "noteEs": "En plural, el posesivo lleva artículo también con la familia: le tue sorelle."
+        },
+        {
+          "it": "Voglio invitare il tuo zio e le tue sorelle.",
+          "noteEs": "Con un solo pariente, el posesivo normalmente va sin artículo: tuo zio."
+        }
+      ]
+    },
+    {
+      "id": "u25-p03",
+      "it": "La moglie di Carlo è parente di Anna.",
+      "es": "La esposa de Carlo es pariente de Anna.",
+      "acceptsIt": ["La moglie di Carlo è una parente di Anna."],
+      "acceptsEs": [
+        "La esposa de Carlo es parienta de Anna.",
+        "La esposa de Carlo es una pariente de Anna.",
+        "La señora de Carlo es pariente de Anna.",
+        "La señora de Carlo es parienta de Anna.",
+        "La señora de Carlo es una pariente de Anna.",
+        "La mujer de Carlo es pariente de Anna.",
+        "La mujer de Carlo es parienta de Anna.",
+        "La mujer de Carlo es una pariente de Anna."
+      ],
+      "wordIds": ["u01-w29", "u25-w06", "u25-w42"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La moglie di Carlo è pariente di Anna.",
+          "noteEs": "«Pariente» se dice parente, sin i."
+        }
+      ]
+    },
+    {
+      "id": "u25-p04",
+      "it": "La nostra festa è sabato sera.",
+      "es": "Nuestra fiesta es el sábado en la noche.",
+      "acceptsIt": [
+        "Sabato sera è la nostra festa.",
+        "La festa nostra è sabato sera.",
+        "Sabato sera c'è la nostra festa."
+      ],
+      "acceptsEs": [
+        "Nuestra fiesta es el sábado por la noche.",
+        "El sábado en la noche es nuestra fiesta.",
+        "El sábado por la noche es nuestra fiesta.",
+        "La fiesta nuestra es el sábado en la noche."
+      ],
+      "wordIds": ["u01-w29", "u03-w27", "u03-w36", "u25-w07", "u25-w08"],
+      "register": "neutral",
+      "noteId": "u25-n1",
+      "traps": [
+        {
+          "it": "Nostra festa è sabato sera.",
+          "noteEs": "Con las cosas, el posesivo normalmente lleva artículo: la nostra festa."
+        }
+      ]
+    },
+    {
+      "id": "u25-p05",
+      "it": "Oggi è il mio compleanno!",
+      "es": "¡Hoy es mi cumpleaños!",
+      "acceptsIt": [
+        "È oggi il mio compleanno!",
+        "È il mio compleanno oggi!",
+        "Io oggi compio gli anni!",
+        "Oggi compio gli anni!"
+      ],
+      "acceptsEs": [
+        "¡Mi cumpleaños es hoy!",
+        "¡Hoy yo estoy de cumpleaños!",
+        "¡Hoy yo cumplo años!",
+        "¡Hoy estoy de cumpleaños!",
+        "¡Hoy cumplo años!",
+        "¡Yo estoy de cumpleaños hoy!",
+        "¡Estoy de cumpleaños hoy!"
+      ],
+      "wordIds": ["u01-w29", "u02-w01", "u03-w20", "u25-w09"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Oggi è mio compleanno!",
+          "noteEs": "Aquí el posesivo lleva artículo: il mio compleanno."
+        }
+      ]
+    },
+    {
+      "id": "u25-p06",
+      "it": "Dobbiamo festeggiare il matrimonio di Marta.",
+      "es": "Tenemos que celebrar el matrimonio de Marta.",
+      "acceptsIt": [
+        "Noi dobbiamo festeggiare il matrimonio di Marta.",
+        "Noi dobbiamo festeggiare le nozze di Marta.",
+        "Noi dobbiamo celebrare il matrimonio di Marta.",
+        "Noi dobbiamo celebrare le nozze di Marta.",
+        "Dobbiamo festeggiare le nozze di Marta.",
+        "Dobbiamo celebrare il matrimonio di Marta.",
+        "Dobbiamo celebrare le nozze di Marta.",
+        "Bisogna festeggiare il matrimonio di Marta."
+      ],
+      "acceptsEs": [
+        "Nosotras tenemos que celebrar el matrimonio de Marta.",
+        "Nosotras tenemos que festejar el matrimonio de Marta.",
+        "Nosotras debemos celebrar el matrimonio de Marta.",
+        "Nosotras debemos festejar el matrimonio de Marta.",
+        "Nosotros tenemos que celebrar el matrimonio de Marta.",
+        "Nosotros tenemos que festejar el matrimonio de Marta.",
+        "Nosotros debemos celebrar el matrimonio de Marta.",
+        "Nosotros debemos festejar el matrimonio de Marta.",
+        "Tenemos que festejar el matrimonio de Marta.",
+        "Debemos celebrar el matrimonio de Marta.",
+        "Debemos festejar el matrimonio de Marta.",
+        "Tenemos que celebrar la boda de Marta.",
+        "Tenemos que celebrar el casamiento de Marta.",
+        "Tenemos que festejar la boda de Marta.",
+        "Tenemos que festejar el casamiento de Marta.",
+        "Debemos celebrar la boda de Marta.",
+        "Debemos celebrar el casamiento de Marta.",
+        "Debemos festejar la boda de Marta.",
+        "Debemos festejar el casamiento de Marta.",
+        "Hay que celebrar el matrimonio de Marta."
+      ],
+      "wordIds": ["u14-w03", "u25-w05", "u25-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Dobbiamo festegiare il matrimonio di Marta.",
+          "noteEs": "Festeggiare lleva dos g."
+        }
+      ]
+    },
+    {
+      "id": "u25-p07",
+      "it": "Chi prepara la torta?",
+      "es": "¿Quién prepara la torta?",
+      "acceptsIt": ["Chi fa la torta?", "La torta chi la prepara?", "La torta chi la fa?"],
+      "acceptsEs": [
+        "¿Quién hace la torta?",
+        "¿Quién va a preparar la torta?",
+        "¿Quién va a hacer la torta?",
+        "¿La torta quién la prepara?",
+        "¿La torta quién la hace?"
+      ],
+      "wordIds": ["u02-w09", "u25-w11", "u25-w12"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Quien prepara la torta?",
+          "noteEs": "«Quién» se dice chi."
+        }
+      ]
+    },
+    {
+      "id": "u25-p08",
+      "it": "Il marito di Bruna prepara l'arrosto.",
+      "es": "El marido de Bruna prepara la carne al horno.",
+      "acceptsIt": ["Il marito di Bruna fa l'arrosto.", "Il marito di Bruna cucina l'arrosto."],
+      "acceptsEs": [
+        "El marido de Bruna prepara carne al horno.",
+        "El marido de Bruna hace la carne al horno.",
+        "El marido de Bruna hace carne al horno.",
+        "El marido de Bruna cocina la carne al horno.",
+        "El marido de Bruna cocina carne al horno.",
+        "El esposo de Bruna prepara la carne al horno.",
+        "El esposo de Bruna prepara carne al horno.",
+        "El esposo de Bruna hace la carne al horno.",
+        "El esposo de Bruna hace carne al horno.",
+        "El esposo de Bruna cocina la carne al horno.",
+        "El esposo de Bruna cocina carne al horno.",
+        "El marido de Bruna prepara el asado al horno.",
+        "El marido de Bruna hace el asado al horno.",
+        "El marido de Bruna cocina el asado al horno.",
+        "El esposo de Bruna prepara el asado al horno.",
+        "El esposo de Bruna hace el asado al horno.",
+        "El esposo de Bruna cocina el asado al horno."
+      ],
+      "wordIds": ["u25-w11", "u25-w18", "u25-w41"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il marito di Bruna prepara lo arrosto.",
+          "noteEs": "Ante un masculino singular que empieza con vocal, el artículo es l': l'arrosto."
+        }
+      ]
+    },
+    {
+      "id": "u25-p09",
+      "it": "Mancano le candele e i palloncini.",
+      "es": "Faltan las velas y los globos.",
+      "acceptsIt": [
+        "Mancano i palloncini e le candele.",
+        "Le candele e i palloncini mancano.",
+        "Mancano candele e palloncini."
+      ],
+      "acceptsEs": [
+        "Faltan los globos y las velas.",
+        "Faltan velas y globos.",
+        "Faltan globos y velas.",
+        "Nos faltan las velas y los globos."
+      ],
+      "wordIds": ["u19-w23", "u25-w13", "u25-w14"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Manca le candele e i palloncini.",
+          "noteEs": "Con varias cosas se dice mancano, como «faltan»."
+        }
+      ]
+    },
+    {
+      "id": "u25-p10",
+      "it": "Voglio brindare con lo spumante.",
+      "es": "Quiero brindar con espumante.",
+      "acceptsIt": [
+        "Io voglio brindare con lo spumante.",
+        "Io voglio brindare con uno spumante.",
+        "Io voglio brindare con spumante.",
+        "Voglio brindare con uno spumante.",
+        "Voglio brindare con spumante.",
+        "Io voglio fare un brindisi con lo spumante.",
+        "Voglio fare un brindisi con lo spumante."
+      ],
+      "acceptsEs": [
+        "Yo quiero brindar con espumante.",
+        "Yo quiero brindar con el espumante.",
+        "Yo quiero brindar con un espumante.",
+        "Yo quiero hacer un brindis con espumante.",
+        "Yo quiero hacer un brindis con el espumante.",
+        "Yo quiero hacer un brindis con un espumante.",
+        "Quiero brindar con el espumante.",
+        "Quiero brindar con un espumante.",
+        "Quiero hacer un brindis con espumante.",
+        "Quiero hacer un brindis con el espumante.",
+        "Quiero hacer un brindis con un espumante.",
+        "Yo quiero brindar con champaña.",
+        "Yo quiero brindar con champán.",
+        "Quiero brindar con champaña.",
+        "Quiero brindar con champán."
+      ],
+      "wordIds": ["u14-w02", "u25-w16", "u25-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Voglio brindare con il spumante.",
+          "noteEs": "Ante un masculino con s más otra consonante, el artículo es lo: lo spumante."
+        }
+      ]
+    },
+    {
+      "id": "u25-p11",
+      "it": "Scrivo un biglietto d'auguri per Giulia.",
+      "es": "Escribo una tarjeta de saludo para Giulia.",
+      "acceptsIt": [
+        "Io scrivo un biglietto d'auguri per Giulia.",
+        "Io scrivo un biglietto d'auguri a Giulia.",
+        "Io scrivo un biglietto di auguri per Giulia.",
+        "Io scrivo un biglietto di auguri a Giulia.",
+        "Io sto scrivendo un biglietto d'auguri per Giulia.",
+        "Io sto scrivendo un biglietto d'auguri a Giulia.",
+        "Io sto scrivendo un biglietto di auguri per Giulia.",
+        "Io sto scrivendo un biglietto di auguri a Giulia.",
+        "Scrivo un biglietto d'auguri a Giulia.",
+        "Scrivo un biglietto di auguri per Giulia.",
+        "Scrivo un biglietto di auguri a Giulia.",
+        "Sto scrivendo un biglietto d'auguri per Giulia.",
+        "Sto scrivendo un biglietto d'auguri a Giulia.",
+        "Sto scrivendo un biglietto di auguri per Giulia.",
+        "Sto scrivendo un biglietto di auguri a Giulia."
+      ],
+      "acceptsEs": [
+        "Yo escribo una tarjeta de saludo para Giulia.",
+        "Yo escribo una tarjeta de saludos para Giulia.",
+        "Yo escribo una tarjeta de felicitación para Giulia.",
+        "Yo estoy escribiendo una tarjeta de saludo para Giulia.",
+        "Yo estoy escribiendo una tarjeta de saludos para Giulia.",
+        "Yo estoy escribiendo una tarjeta de felicitación para Giulia.",
+        "Escribo una tarjeta de saludos para Giulia.",
+        "Escribo una tarjeta de felicitación para Giulia.",
+        "Estoy escribiendo una tarjeta de saludo para Giulia.",
+        "Estoy escribiendo una tarjeta de saludos para Giulia.",
+        "Estoy escribiendo una tarjeta de felicitación para Giulia.",
+        "Yo le escribo una tarjeta de saludo a Giulia.",
+        "Yo le estoy escribiendo una tarjeta de saludo a Giulia.",
+        "Le escribo una tarjeta de saludo a Giulia.",
+        "Le estoy escribiendo una tarjeta de saludo a Giulia."
+      ],
+      "wordIds": ["u10-w07", "u15-w24", "u25-w15"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Scrivo una biglietto d'auguri per Giulia.",
+          "noteEs": "Biglietto es masculino: un biglietto."
+        }
+      ]
+    },
+    {
+      "id": "u25-p12",
+      "it": "Il pandolce è una tradizione di Genova.",
+      "es": "El pandolce es una tradición de Génova.",
+      "acceptsIt": ["Il pandolce è una tradizione genovese.", "Il pandolce è tradizione di Genova."],
+      "acceptsEs": [
+        "El pandolce es una tradición genovesa.",
+        "El pan de Navidad genovés es una tradición de Génova.",
+        "El pan de Navidad genovés es una tradición genovesa.",
+        "El pan de Navidad es una tradición de Génova.",
+        "El pan de Navidad es una tradición genovesa.",
+        "El pan de Pascua genovés es una tradición de Génova.",
+        "El pan de Pascua genovés es una tradición genovesa."
+      ],
+      "wordIds": ["u01-w29", "u25-w19", "u25-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il pandolce è un tradizione di Genova.",
+          "noteEs": "Tradizione es femenino, como «tradición»: una tradizione."
+        }
+      ]
+    },
+    {
+      "id": "u25-p13",
+      "it": "A Natale facciamo l'albero e il presepe.",
+      "es": "En Navidad armamos el árbol y el pesebre.",
+      "acceptsIt": [
+        "Noi a Natale facciamo l'albero e il presepe.",
+        "Noi a Natale facciamo il presepe e l'albero.",
+        "Noi per Natale facciamo l'albero e il presepe.",
+        "Noi per Natale facciamo il presepe e l'albero.",
+        "A Natale facciamo il presepe e l'albero.",
+        "Per Natale facciamo l'albero e il presepe.",
+        "Per Natale facciamo il presepe e l'albero.",
+        "Noi facciamo l'albero e il presepe a Natale.",
+        "Noi facciamo l'albero e il presepe per Natale.",
+        "Facciamo l'albero e il presepe a Natale.",
+        "Facciamo l'albero e il presepe per Natale."
+      ],
+      "acceptsEs": [
+        "Nosotros en Navidad armamos el árbol y el pesebre.",
+        "Nosotros en Navidad hacemos el árbol y el pesebre.",
+        "Nosotros en Navidad ponemos el árbol y el pesebre.",
+        "Nosotros para la Navidad armamos el árbol y el pesebre.",
+        "Nosotros para la Navidad hacemos el árbol y el pesebre.",
+        "Nosotros para la Navidad ponemos el árbol y el pesebre.",
+        "Nosotros para Navidad armamos el árbol y el pesebre.",
+        "Nosotros para Navidad hacemos el árbol y el pesebre.",
+        "Nosotros para Navidad ponemos el árbol y el pesebre.",
+        "Nosotras en Navidad armamos el árbol y el pesebre.",
+        "Nosotras en Navidad hacemos el árbol y el pesebre.",
+        "Nosotras en Navidad ponemos el árbol y el pesebre.",
+        "Nosotras para la Navidad armamos el árbol y el pesebre.",
+        "Nosotras para la Navidad hacemos el árbol y el pesebre.",
+        "Nosotras para la Navidad ponemos el árbol y el pesebre.",
+        "Nosotras para Navidad armamos el árbol y el pesebre.",
+        "Nosotras para Navidad hacemos el árbol y el pesebre.",
+        "Nosotras para Navidad ponemos el árbol y el pesebre.",
+        "En Navidad hacemos el árbol y el pesebre.",
+        "En Navidad ponemos el árbol y el pesebre.",
+        "Para la Navidad armamos el árbol y el pesebre.",
+        "Para la Navidad hacemos el árbol y el pesebre.",
+        "Para la Navidad ponemos el árbol y el pesebre.",
+        "Para Navidad armamos el árbol y el pesebre.",
+        "Para Navidad hacemos el árbol y el pesebre.",
+        "Para Navidad ponemos el árbol y el pesebre.",
+        "Armamos el árbol y el pesebre en Navidad.",
+        "Armamos el árbol y el pesebre para la Navidad.",
+        "Hacemos el árbol y el pesebre en Navidad.",
+        "Hacemos el árbol y el pesebre para la Navidad.",
+        "Ponemos el árbol y el pesebre en Navidad.",
+        "Ponemos el árbol y el pesebre para la Navidad.",
+        "En Navidad armamos el pesebre y el árbol.",
+        "En Navidad armamos el árbol y el nacimiento."
+      ],
+      "wordIds": ["u11-w11", "u25-w21", "u25-w29", "u25-w30"],
+      "register": "neutral",
+      "noteId": "u25-n2",
+      "traps": [
+        {
+          "it": "In Natale facciamo l'albero e il presepe.",
+          "noteEs": "Con el nombre de la fiesta se usa a: a Natale."
+        }
+      ]
+    },
+    {
+      "id": "u25-p14",
+      "it": "Cosa fai a Capodanno?",
+      "es": "¿Qué haces en Año Nuevo?",
+      "acceptsIt": [
+        "Tu cosa fai a Capodanno?",
+        "Tu cosa fai per Capodanno?",
+        "Tu che cosa fai a Capodanno?",
+        "Tu che cosa fai per Capodanno?",
+        "Tu che fai a Capodanno?",
+        "Tu che fai per Capodanno?",
+        "Cosa fai per Capodanno?",
+        "Che cosa fai a Capodanno?",
+        "Che cosa fai per Capodanno?",
+        "Che fai a Capodanno?",
+        "Che fai per Capodanno?",
+        "Cosa fai tu a Capodanno?",
+        "Che fai tu a Capodanno?",
+        "A Capodanno cosa fai?",
+        "A Capodanno che cosa fai?"
+      ],
+      "acceptsEs": [
+        "¿Tú qué haces en Año Nuevo?",
+        "¿Tú qué haces para el Año Nuevo?",
+        "¿Tú qué haces para Año Nuevo?",
+        "¿Tú qué vas a hacer en Año Nuevo?",
+        "¿Tú qué vas a hacer para el Año Nuevo?",
+        "¿Tú qué vas a hacer para Año Nuevo?",
+        "¿Qué haces para el Año Nuevo?",
+        "¿Qué haces para Año Nuevo?",
+        "¿Qué vas a hacer en Año Nuevo?",
+        "¿Qué vas a hacer para el Año Nuevo?",
+        "¿Qué vas a hacer para Año Nuevo?",
+        "¿Qué haces tú en Año Nuevo?",
+        "¿Qué haces tú para el Año Nuevo?",
+        "¿Qué vas a hacer tú en Año Nuevo?",
+        "¿Qué vas a hacer tú para el Año Nuevo?",
+        "¿En Año Nuevo qué haces?",
+        "¿En Año Nuevo qué vas a hacer?"
+      ],
+      "wordIds": ["u06-w24", "u11-w11", "u25-w23"],
+      "register": "tu",
+      "noteId": "u25-n2"
+    },
+    {
+      "id": "u25-p15",
+      "it": "Tanti auguri, Marta!",
+      "es": "¡Muchas felicidades, Marta!",
+      "acceptsIt": ["Tanti auguri a te, Marta!", "Auguri, Marta!", "Tantissimi auguri, Marta!", "Marta, tanti auguri!"],
+      "acceptsEs": [
+        "¡Felicidades, Marta!",
+        "¡Felicitaciones, Marta!",
+        "¡Muchas felicitaciones, Marta!",
+        "¡Marta, muchas felicidades!",
+        "¡Marta, felicidades!",
+        "¡Feliz cumpleaños, Marta!"
+      ],
+      "wordIds": ["u25-w27"],
+      "register": "neutral",
+      "noteId": "u25-n2",
+      "traps": [
+        {
+          "it": "Tante auguri, Marta!",
+          "noteEs": "Auguri es masculino plural: tanti auguri."
+        }
+      ]
+    },
+    {
+      "id": "u25-p16",
+      "it": "La vigilia mangiamo pesce.",
+      "es": "En Nochebuena comemos pescado.",
+      "acceptsIt": [
+        "Noi la vigilia mangiamo pesce.",
+        "Noi la vigilia mangiamo il pesce.",
+        "Noi alla vigilia mangiamo pesce.",
+        "Noi alla vigilia mangiamo il pesce.",
+        "Noi la vigilia di Natale mangiamo pesce.",
+        "Noi la vigilia di Natale mangiamo il pesce.",
+        "Noi alla vigilia di Natale mangiamo pesce.",
+        "Noi alla vigilia di Natale mangiamo il pesce.",
+        "La vigilia mangiamo il pesce.",
+        "Alla vigilia mangiamo pesce.",
+        "Alla vigilia mangiamo il pesce.",
+        "La vigilia di Natale mangiamo pesce.",
+        "La vigilia di Natale mangiamo il pesce.",
+        "Alla vigilia di Natale mangiamo pesce.",
+        "Alla vigilia di Natale mangiamo il pesce.",
+        "Noi mangiamo pesce la vigilia.",
+        "Noi mangiamo pesce alla vigilia.",
+        "Noi mangiamo il pesce la vigilia.",
+        "Noi mangiamo il pesce alla vigilia.",
+        "Mangiamo pesce la vigilia.",
+        "Mangiamo pesce alla vigilia.",
+        "Mangiamo il pesce la vigilia.",
+        "Mangiamo il pesce alla vigilia."
+      ],
+      "acceptsEs": [
+        "Nosotros en Nochebuena comemos pescado.",
+        "Nosotros en la Nochebuena comemos pescado.",
+        "Nosotros la víspera comemos pescado.",
+        "Nosotros para la Nochebuena comemos pescado.",
+        "Nosotros para Nochebuena comemos pescado.",
+        "Nosotras en Nochebuena comemos pescado.",
+        "Nosotras en la Nochebuena comemos pescado.",
+        "Nosotras la víspera comemos pescado.",
+        "Nosotras para la Nochebuena comemos pescado.",
+        "Nosotras para Nochebuena comemos pescado.",
+        "En la Nochebuena comemos pescado.",
+        "La víspera comemos pescado.",
+        "Para la Nochebuena comemos pescado.",
+        "Para Nochebuena comemos pescado.",
+        "Nosotros comemos pescado en Nochebuena.",
+        "Nosotros comemos pescado en la Nochebuena.",
+        "Nosotros comemos pescado para la Nochebuena.",
+        "Nosotras comemos pescado en Nochebuena.",
+        "Nosotras comemos pescado en la Nochebuena.",
+        "Nosotras comemos pescado para la Nochebuena.",
+        "Comemos pescado en Nochebuena.",
+        "Comemos pescado en la Nochebuena.",
+        "Comemos pescado para la Nochebuena.",
+        "La víspera de Navidad comemos pescado."
+      ],
+      "wordIds": ["u04-w23", "u14-w19", "u25-w24"],
+      "register": "neutral",
+      "noteId": "u25-n2",
+      "traps": [
+        {
+          "it": "La vigilia mangiamo pescado.",
+          "noteEs": "«Pescado» se dice pesce."
+        }
+      ]
+    },
+    {
+      "id": "u25-p17",
+      "it": "La Befana arriva il sei gennaio.",
+      "es": "La Befana llega el seis de enero.",
+      "acceptsIt": [
+        "La Befana arriva il 6 gennaio.",
+        "La Befana viene il sei gennaio.",
+        "La Befana viene il 6 gennaio.",
+        "Il sei gennaio arriva la Befana.",
+        "Il sei gennaio viene la Befana.",
+        "Il 6 gennaio arriva la Befana.",
+        "Il 6 gennaio viene la Befana.",
+        "La Befana arriva il sei di gennaio.",
+        "La Befana arriva il 6 di gennaio."
+      ],
+      "acceptsEs": [
+        "La Befana llega el 6 de enero.",
+        "La Befana viene el seis de enero.",
+        "La Befana viene el 6 de enero.",
+        "El seis de enero llega la Befana.",
+        "El seis de enero viene la Befana.",
+        "El 6 de enero llega la Befana.",
+        "El 6 de enero viene la Befana."
+      ],
+      "wordIds": ["u01-w28", "u10-w22", "u12-w26", "u25-w25"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La Befana arriva il sei de gennaio.",
+          "noteEs": "«De» no es italiano; en las fechas, el mes va normalmente solo: il sei gennaio."
+        }
+      ]
+    },
+    {
+      "id": "u25-p18",
+      "it": "A Ferragosto è tutto chiuso.",
+      "es": "El 15 de agosto está todo cerrado.",
+      "acceptsIt": [
+        "A Ferragosto è chiuso tutto.",
+        "Per Ferragosto è tutto chiuso.",
+        "Per Ferragosto è chiuso tutto.",
+        "A Ferragosto tutto è chiuso.",
+        "È tutto chiuso a Ferragosto."
+      ],
+      "acceptsEs": [
+        "El 15 de agosto todo está cerrado.",
+        "El quince de agosto está todo cerrado.",
+        "El quince de agosto todo está cerrado.",
+        "En Ferragosto está todo cerrado.",
+        "En Ferragosto todo está cerrado.",
+        "Para Ferragosto está todo cerrado.",
+        "Para Ferragosto todo está cerrado.",
+        "Para el 15 de agosto está todo cerrado.",
+        "Para el 15 de agosto todo está cerrado.",
+        "Para el quince de agosto está todo cerrado.",
+        "Para el quince de agosto todo está cerrado.",
+        "Está todo cerrado el 15 de agosto.",
+        "Está todo cerrado el quince de agosto.",
+        "Está todo cerrado en Ferragosto."
+      ],
+      "wordIds": ["u01-w29", "u06-w38", "u07-w26", "u25-w26"],
+      "register": "neutral",
+      "noteId": "u25-n2",
+      "traps": [
+        {
+          "it": "A Ferragosto è tutta chiuso.",
+          "noteEs": "Tutto, con el sentido de «todo», no cambia: è tutto chiuso."
+        }
+      ]
+    },
+    {
+      "id": "u25-p19",
+      "it": "Buone feste a tutti!",
+      "es": "¡Felices fiestas a todos!",
+      "acceptsIt": [
+        "Buone feste a tutti quanti!",
+        "A tutti buone feste!",
+        "Buone feste a tutte!",
+        "Buone feste a tutti voi!"
+      ],
+      "acceptsEs": [
+        "¡Felices fiestas a todas!",
+        "¡Felices fiestas para todos!",
+        "¡Felices fiestas para todas!",
+        "¡A todos, felices fiestas!"
+      ],
+      "wordIds": ["u02-w33", "u04-w39", "u25-w31"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Buoni feste a tutti!",
+          "noteEs": "Feste es femenino plural: buone feste."
+        }
+      ]
+    },
+    {
+      "id": "u25-p20",
+      "it": "A mezzanotte ci sono i fuochi d'artificio.",
+      "es": "A medianoche hay fuegos artificiales.",
+      "acceptsIt": [
+        "A mezzanotte ci sono i fuochi artificiali.",
+        "A mezzanotte ci sono fuochi d'artificio.",
+        "A mezzanotte ci sono fuochi artificiali.",
+        "Ci sono i fuochi d'artificio a mezzanotte."
+      ],
+      "acceptsEs": [
+        "A medianoche son los fuegos artificiales.",
+        "A la medianoche hay fuegos artificiales.",
+        "A la medianoche son los fuegos artificiales.",
+        "A las doce de la noche hay fuegos artificiales.",
+        "A las doce de la noche son los fuegos artificiales.",
+        "A las 12 de la noche hay fuegos artificiales.",
+        "A las 12 de la noche son los fuegos artificiales.",
+        "Hay fuegos artificiales a medianoche.",
+        "Hay fuegos artificiales a la medianoche.",
+        "Hay fuegos artificiales a las doce de la noche.",
+        "Hay fuegos artificiales a las 12 de la noche.",
+        "A medianoche están los fuegos artificiales."
+      ],
+      "wordIds": ["u01-w27", "u05-w04", "u25-w32", "u25-w33"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "A mezzanotte ci sono gli fuochi d'artificio.",
+          "noteEs": "Ante un masculino plural que empieza con f va i: i fuochi."
+        }
+      ]
+    },
+    {
+      "id": "u25-p21",
+      "it": "Dopo la messa c'è il pranzo di Pasqua.",
+      "es": "Después de la misa viene el almuerzo de Pascua de Resurrección.",
+      "acceptsIt": [
+        "Dopo la messa c'è il pranzo pasquale.",
+        "Dopo messa c'è il pranzo di Pasqua.",
+        "Dopo messa c'è il pranzo pasquale.",
+        "Il pranzo di Pasqua è dopo la messa.",
+        "C'è il pranzo di Pasqua dopo la messa."
+      ],
+      "acceptsEs": [
+        "Después de la misa viene el almuerzo de Pascua.",
+        "Después de la misa está el almuerzo de Pascua.",
+        "Después de la misa está el almuerzo de Pascua de Resurrección.",
+        "Después de la misa es el almuerzo de Pascua.",
+        "Después de la misa es el almuerzo de Pascua de Resurrección.",
+        "Después de la misa hay almuerzo de Pascua.",
+        "Después de la misa hay almuerzo de Pascua de Resurrección.",
+        "Después de misa viene el almuerzo de Pascua.",
+        "Después de misa viene el almuerzo de Pascua de Resurrección.",
+        "Después de misa está el almuerzo de Pascua.",
+        "Después de misa está el almuerzo de Pascua de Resurrección.",
+        "Después de misa es el almuerzo de Pascua.",
+        "Después de misa es el almuerzo de Pascua de Resurrección.",
+        "Después de misa hay almuerzo de Pascua.",
+        "Después de misa hay almuerzo de Pascua de Resurrección.",
+        "El almuerzo de Pascua es después de la misa.",
+        "El almuerzo de Pascua de Resurrección es después de la misa."
+      ],
+      "wordIds": ["u01-w29", "u03-w40", "u05-w03", "u11-w15", "u25-w22", "u25-w39"],
+      "register": "neutral",
+      "noteId": "u25-n2",
+      "traps": [
+        {
+          "it": "Dopo la misa c'è il pranzo di Pasqua.",
+          "noteEs": "«Misa» se dice messa."
+        }
+      ]
+    },
+    {
+      "id": "u25-p22",
+      "it": "Sono emozionata, c'è tanta allegria!",
+      "es": "Estoy emocionada, ¡hay mucha alegría!",
+      "acceptsIt": [
+        "Io sono emozionata, c'è tanta allegria!",
+        "Io sono emozionata, c'è molta allegria!",
+        "Io sono molto emozionata, c'è tanta allegria!",
+        "Io sono molto emozionata, c'è molta allegria!",
+        "Sono emozionata, c'è molta allegria!",
+        "Sono molto emozionata, c'è tanta allegria!",
+        "Sono molto emozionata, c'è molta allegria!",
+        "C'è tanta allegria, io sono emozionata!",
+        "C'è tanta allegria, sono emozionata!",
+        "C'è molta allegria, io sono emozionata!",
+        "C'è molta allegria, sono emozionata!"
+      ],
+      "acceptsEs": [
+        "Yo estoy emocionada, ¡hay mucha alegría!",
+        "Yo estoy emocionada, ¡hay tanta alegría!",
+        "Yo estoy emocionada, ¡hay harta alegría!",
+        "Yo estoy muy emocionada, ¡hay mucha alegría!",
+        "Yo estoy muy emocionada, ¡hay tanta alegría!",
+        "Yo estoy muy emocionada, ¡hay harta alegría!",
+        "Estoy emocionada, ¡hay tanta alegría!",
+        "Estoy emocionada, ¡hay harta alegría!",
+        "Estoy muy emocionada, ¡hay mucha alegría!",
+        "Estoy muy emocionada, ¡hay tanta alegría!",
+        "Estoy muy emocionada, ¡hay harta alegría!",
+        "¡Hay mucha alegría, yo estoy emocionada!",
+        "¡Hay mucha alegría, estoy emocionada!",
+        "¡Hay tanta alegría, yo estoy emocionada!",
+        "¡Hay tanta alegría, estoy emocionada!"
+      ],
+      "wordIds": ["u01-w27", "u01-w29", "u05-w03", "u23-w22", "u25-w38", "u25-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Sono emocionata, c'è tanta allegria!",
+          "noteEs": "Emozionata se escribe con z."
+        }
+      ]
+    },
+    {
+      "id": "u25-p23",
+      "it": "Voglio abbracciare Marta.",
+      "es": "Quiero abrazar a Marta.",
+      "acceptsIt": ["Io voglio abbracciare Marta."],
+      "acceptsEs": [
+        "Yo quiero abrazar a Marta.",
+        "Yo quiero darle un abrazo a Marta.",
+        "Yo le quiero dar un abrazo a Marta.",
+        "Quiero darle un abrazo a Marta.",
+        "Le quiero dar un abrazo a Marta."
+      ],
+      "wordIds": ["u14-w02", "u25-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Voglio abbracciare a Marta.",
+          "noteEs": "En italiano, a quien abrazas va sin a: abbracciare Marta."
+        }
+      ]
+    },
+    {
+      "id": "u25-p24",
+      "it": "Ti auguro tanta fortuna!",
+      "es": "¡Te deseo mucha suerte!",
+      "acceptsIt": [
+        "Io ti auguro tanta fortuna!",
+        "Io ti auguro molta fortuna!",
+        "Ti auguro molta fortuna!",
+        "Io ti auguro buona fortuna!",
+        "Ti auguro buona fortuna!"
+      ],
+      "acceptsEs": [
+        "¡Yo te deseo mucha suerte!",
+        "¡Yo te deseo harta suerte!",
+        "¡Te deseo harta suerte!",
+        "¡Yo te deseo buena suerte!",
+        "¡Yo te deseo mucha fortuna!",
+        "¡Te deseo buena suerte!",
+        "¡Te deseo mucha fortuna!"
+      ],
+      "wordIds": ["u23-w22", "u25-w28", "u25-w37"],
+      "register": "tu",
+      "traps": [
+        {
+          "it": "Ti auguro tanto fortuna!",
+          "noteEs": "Fortuna es femenino, y tanto concuerda: tanta fortuna."
+        }
+      ]
+    },
+    {
+      "id": "u25-p25",
+      "it": "Ci possiamo scambiare i regali adesso?",
+      "es": "¿Podemos intercambiar los regalos ahora?",
+      "acceptsIt": [
+        "Noi ci possiamo scambiare i regali adesso?",
+        "Noi ci possiamo scambiare i regali ora?",
+        "Noi possiamo scambiarci i regali adesso?",
+        "Noi possiamo scambiarci i regali ora?",
+        "Noi possiamo scambiare i regali adesso?",
+        "Noi possiamo scambiare i regali ora?",
+        "Ci possiamo scambiare i regali ora?",
+        "Possiamo scambiarci i regali adesso?",
+        "Possiamo scambiarci i regali ora?",
+        "Possiamo scambiare i regali adesso?",
+        "Possiamo scambiare i regali ora?",
+        "Adesso ci possiamo scambiare i regali?",
+        "Adesso possiamo scambiarci i regali?",
+        "Adesso possiamo scambiare i regali?",
+        "Ora ci possiamo scambiare i regali?",
+        "Ora possiamo scambiarci i regali?",
+        "Ora possiamo scambiare i regali?"
+      ],
+      "acceptsEs": [
+        "¿Podemos intercambiar los regalos ya?",
+        "¿Nos podemos intercambiar los regalos ahora?",
+        "¿Nos podemos intercambiar los regalos ya?",
+        "¿Podemos intercambiarnos los regalos ahora?",
+        "¿Ahora podemos intercambiar los regalos?",
+        "¿Podemos darnos los regalos ahora?",
+        "¿Nosotros podemos intercambiar los regalos ahora?",
+        "¿Nosotras podemos intercambiar los regalos ahora?",
+        "¿Nosotros nos podemos intercambiar los regalos ahora?",
+        "¿Nosotras nos podemos intercambiar los regalos ahora?"
+      ],
+      "wordIds": ["u02-w10", "u04-w30", "u14-w01", "u25-w35"],
+      "register": "neutral"
+    }
+  ],
+  "dialogue": {
+    "id": "u25-d",
+    "titleEs": "Una fiesta para Giulia",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "it": "Elena, sabato è il compleanno di Giulia! Cosa manca per la festa?",
+        "es": "Elena, ¡el sábado es el cumpleaños de Giulia! ¿Qué falta para la fiesta?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "La torta! Preparo io la torta, al cioccolato. Tu puoi portare lo spumante?",
+        "es": "¡La torta! Yo preparo la torta, de chocolate. ¿Tú puedes llevar el espumante?"
+      },
+      {
+        "speaker": "Marco",
+        "it": "Va bene! E le candele?",
+        "es": "¡Bueno! ¿Y las velas?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Candele e palloncini sono qui, nella borsa.",
+        "es": "Las velas y los globos están aquí, en el bolso."
+      },
+      {
+        "speaker": "Marco",
+        "it": "Brava! E chi scrive il biglietto d'auguri?",
+        "es": "¡Muy bien! ¿Y quién escribe la tarjeta de saludo?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Scrivi tu il biglietto? Io devo cucinare!",
+        "es": "¿Escribes tú la tarjeta? ¡Yo tengo que cocinar!"
+      },
+      {
+        "speaker": "Marco",
+        "it": "D'accordo. Viene anche Bruna?",
+        "es": "De acuerdo. ¿Viene también Bruna?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, con suo marito. Lui prepara l'arrosto.",
+        "es": "Sí, con su marido. Él prepara la carne al horno."
+      },
+      {
+        "speaker": "Marco",
+        "it": "Che bello! E a che ora è la festa?",
+        "es": "¡Qué bueno! ¿Y a qué hora es la fiesta?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Alle sette. Non vedo l'ora!",
+        "es": "A las siete. ¡No veo la hora!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u25-q1",
+        "promptEs": "¿Qué lleva Marco?",
+        "options": ["Las velas", "El espumante", "La torta"],
+        "answer": 1
+      },
+      {
+        "id": "u25-q2",
+        "promptEs": "¿Quién escribe la tarjeta?",
+        "options": ["Marco", "Elena", "Bruna"],
+        "answer": 0
+      },
+      {
+        "id": "u25-q3",
+        "promptEs": "¿Con quién viene Bruna?",
+        "options": ["Con Anna", "Sola", "Con su marido"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u25-n1",
+      "titleEs": "El posesivo con la familia: mia sorella, le mie sorelle",
+      "bodyEs": "Con un solo pariente, el posesivo normalmente va sin artículo: mia sorella, tuo zio, suo padre. En plural, el artículo vuelve: le mie sorelle, i tuoi zii. También va con loro, «su» de ellos: il loro padre; y cuando el pariente lleva un adjetivo: la mia cara zia. Con mamma y papà se oyen las dos formas: mia mamma, la mia mamma. Con las cosas normalmente hay artículo: la nostra festa.",
+      "examples": [
+        {
+          "it": "Tua sorella è simpatica.",
+          "es": "Tu hermana es simpática."
+        },
+        {
+          "it": "Le tue sorelle sono simpatiche.",
+          "es": "Tus hermanas son simpáticas."
+        },
+        {
+          "it": "Bruna balla con suo marito.",
+          "es": "Bruna baila con su marido."
+        }
+      ]
+    },
+    {
+      "id": "u25-n2",
+      "titleEs": "A Natale, a Pasqua, tanti auguri",
+      "bodyEs": "Para decir cuándo, los nombres de estas fiestas van con a y sin artículo: a Natale, a Pasqua, a Capodanno, a Ferragosto. La vigilia, en cambio, va con artículo: la vigilia. Tanti auguri o auguri sirve en un cumpleaños, un matrimonio y también en las fiestas. Además se dice buon compleanno, buon Natale, buona Pasqua, buon anno y, para Navidad y Año Nuevo a la vez, buone feste. Ojo: en Chile «Pascua» suele ser Navidad; Pasqua es solo la de Resurrección.",
+      "examples": [
+        {
+          "it": "Buon compleanno, Anna!",
+          "es": "¡Feliz cumpleaños, Anna!"
+        },
+        {
+          "it": "Buon Natale a tutti!",
+          "es": "¡Feliz Navidad a todos!"
+        },
+        {
+          "it": "A Pasqua vado a Roma.",
+          "es": "En Pascua de Resurrección voy a Roma."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u25-l1",
+      "kind": "content",
+      "wordIds": [
+        "u25-w01",
+        "u25-w02",
+        "u25-w03",
+        "u25-w04",
+        "u25-w05",
+        "u25-w06",
+        "u25-w07",
+        "u25-w08",
+        "u25-w09",
+        "u25-w10",
+        "u25-w41",
+        "u25-w42"
+      ],
+      "phraseIds": ["u25-p01", "u25-p02", "u25-p03", "u25-p04", "u25-p05", "u25-p06"],
+      "noteIds": ["u25-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u25-l2",
+      "kind": "content",
+      "wordIds": [
+        "u25-w11",
+        "u25-w12",
+        "u25-w13",
+        "u25-w14",
+        "u25-w15",
+        "u25-w16",
+        "u25-w17",
+        "u25-w18",
+        "u25-w19",
+        "u25-w20"
+      ],
+      "phraseIds": ["u25-p07", "u25-p08", "u25-p09", "u25-p10", "u25-p11", "u25-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u25-l3",
+      "kind": "content",
+      "wordIds": [
+        "u25-w21",
+        "u25-w22",
+        "u25-w23",
+        "u25-w24",
+        "u25-w25",
+        "u25-w26",
+        "u25-w27",
+        "u25-w28",
+        "u25-w29",
+        "u25-w30"
+      ],
+      "phraseIds": ["u25-p13", "u25-p14", "u25-p15", "u25-p16", "u25-p17", "u25-p18"],
+      "noteIds": ["u25-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u25-l4",
+      "kind": "content",
+      "wordIds": [
+        "u25-w31",
+        "u25-w32",
+        "u25-w33",
+        "u25-w34",
+        "u25-w35",
+        "u25-w36",
+        "u25-w37",
+        "u25-w38",
+        "u25-w39",
+        "u25-w40"
+      ],
+      "phraseIds": ["u25-p19", "u25-p20", "u25-p21", "u25-p22", "u25-p23", "u25-p24", "u25-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u25-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u02-w10": ["regali"],
+    "u02-w29": ["tue"],
+    "u15-w24": ["scrivo", "scrive", "scrivi"],
+    "u19-w23": ["mancano"],
+    "u20-w12": ["aspetta"],
+    "u22-w37": ["balla"],
+    "u23-w22": ["tanta"]
+  }
+}

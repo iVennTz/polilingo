@@ -12,7 +12,8 @@ const MAX_ALTERNATIVES = 3;
 // Los códigos que no están aquí dan `aborted`.
 const REASONS = new Map<string, ListenReason>([
   ['not-allowed', 'denied'],
-  ['service-not-allowed', 'denied'],
+  // El teléfono no trae el servicio de reconocimiento: no es un permiso que ella haya negado.
+  ['service-not-allowed', 'unsupported'],
   ['network', 'offline'],
   ['no-speech', 'no-speech'],
   ['language-not-supported', 'unsupported'],
@@ -44,8 +45,11 @@ function recognitionConstructor(): RecognitionConstructor | undefined {
   return scope.SpeechRecognition ?? scope.webkitSpeechRecognition;
 }
 
+// Si el reconocimiento dijo que no puede con el italiano, no se vuelve a ofrecer mientras la app esté abierta.
+let noItalian = false;
+
 export function sttSupported(): boolean {
-  return recognitionConstructor() !== undefined;
+  return !noItalian && recognitionConstructor() !== undefined;
 }
 
 /**
@@ -91,7 +95,9 @@ export function listenOnce(signal?: AbortSignal): Promise<ListenResult> {
         finish({ ok: true, alternatives: Array.from(results[resultIndex], (heard) => heard.transcript) });
       });
       recognition.addEventListener('error', ({ error }) => {
-        finish({ ok: false, reason: listenReason(error), detail: error });
+        const reason = listenReason(error);
+        if (reason === 'unsupported') noItalian = true;
+        finish({ ok: false, reason, detail: error });
       });
       recognition.addEventListener('end', () => finish(silence));
       cancel = () => giveUp(aborted);

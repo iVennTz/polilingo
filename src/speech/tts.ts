@@ -1,4 +1,6 @@
-// Escuchar: la voz italiana del teléfono.
+// Escuchar: el audio grabado y, de respaldo, la voz italiana del teléfono.
+import { audioKey, playClip, stopClip, type AudioIndex } from './audio';
+import { clipUrl, ensureClip, releaseClip } from './audio-cache';
 
 export interface VoiceInfo {
   lang: string;
@@ -18,6 +20,17 @@ let finishCurrent: (() => void) | undefined;
 
 // Sube cada vez que se manda callar: lo pedido antes ya no suena.
 let round = 0;
+
+// Los audios grabados. Con null no hay, y todo sale de la voz del teléfono.
+let audioIndex: AudioIndex | null = null;
+
+export function setAudioIndex(index: AudioIndex | null): void {
+  audioIndex = index;
+}
+
+export function getAudioIndex(): AudioIndex | null {
+  return audioIndex;
+}
 
 // Se lee en cada llamada: no todos los navegadores la traen.
 const synthesis = (): SpeechSynthesis | undefined => globalThis.speechSynthesis;
@@ -50,8 +63,13 @@ export function listVoices(timeoutMs = VOICES_TIMEOUT_MS): Promise<VoiceInfo[]> 
   });
 }
 
-export async function ttsReady(): Promise<boolean> {
+export async function hasItalianVoice(): Promise<boolean> {
   return pickItalianVoice(await listVoices()) >= 0;
+}
+
+/** Hay con qué escuchar: audios grabados o voz italiana. */
+export async function ttsReady(): Promise<boolean> {
+  return audioIndex !== null || hasItalianVoice();
 }
 
 /**
@@ -64,11 +82,38 @@ export function voiceStatus(): 'ready' | 'missing' | 'unknown' {
   return pickItalianVoice(voices) >= 0 ? 'ready' : 'missing';
 }
 
-/** Se resuelve cuando el texto termina de sonar, se corta o falla. Sin voz italiana, no habla. */
+/**
+ * Este texto puede sonar ahora: hay voz italiana, o su audio está o se pudo bajar. La voz se mira primero, porque con
+ * mala señal bajar el audio demora. Sin audios grabados, solo cuenta la voz.
+ */
+export async function canSpeak(text: string): Promise<boolean> {
+  if (voiceStatus() === 'ready') return true;
+  // Lo que responda primero que sí.
+  const voice = hasItalianVoice();
+  if (audioIndex === null) return voice;
+  const clip = ensureClip(audioKey(text), audioIndex);
+  return (await Promise.race([voice, clip])) || (await voice) || clip;
+}
+
+/** Se resuelve cuando el texto termina de sonar, se corta o falla. Sin audio ni voz italiana, no suena nada. */
 export async function speak(text: string, opts: { slow?: boolean } = {}): Promise<void> {
+  stopSpeaking();
+  const asked = round;
+  if (audioIndex) {
+    const url = await clipUrl(audioKey(text), audioIndex);
+    if (url) {
+      const outcome = asked === round ? await playClip(url, opts) : 'failed';
+      releaseClip(url);
+      if (outcome === 'played') return;
+    }
+    if (asked !== round) return;
+  }
+  await speakWithPhone(text, asked, opts);
+}
+
+async function speakWithPhone(text: string, asked: number, opts: { slow?: boolean }): Promise<void> {
   const synth = synthesis();
   if (!synth) return;
-  const asked = round;
   await listVoices();
   if (asked !== round) return;
   const voices = synth.getVoices();
@@ -100,6 +145,7 @@ export async function speak(text: string, opts: { slow?: boolean } = {}): Promis
 /** Calla lo que está sonando y descarta lo que estaba por sonar. */
 export function stopSpeaking(): void {
   round += 1;
+  stopClip();
   finishCurrent?.();
   synthesis()?.cancel();
 }

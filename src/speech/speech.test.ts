@@ -22,7 +22,7 @@ test('sin reconocimiento en el navegador', async () => {
 test('cada código de error del navegador va a su motivo', () => {
   const reasons = {
     'not-allowed': 'denied',
-    'service-not-allowed': 'denied',
+    'service-not-allowed': 'unsupported', // el teléfono no trae el servicio: no es un permiso que ella negó
     network: 'offline',
     'no-speech': 'no-speech',
     'language-not-supported': 'unsupported',
@@ -323,4 +323,27 @@ test('callar corta lo que suena y descarta lo que estaba por sonar', async () =>
   synth.emit('voiceschanged');
   await waiting;
   expect(synth.spoken).toHaveLength(1);
+});
+
+test.each(['language-not-supported', 'service-not-allowed'])(
+  'tras "%s" no se vuelve a ofrecer reconocer la voz mientras la app esté abierta',
+  async (error) => {
+    vi.stubGlobal('SpeechRecognition', FakeRecognition);
+    vi.resetModules(); // una app recién abierta: nada recordado de otras pruebas
+    const stt = await import('./stt');
+    expect(stt.sttSupported()).toBe(true);
+    const listened = stt.listenOnce();
+    FakeRecognition.last.emit('error', { error });
+    expect(await listened).toMatchObject({ reason: 'unsupported' });
+    expect(stt.sttSupported()).toBe(false);
+  },
+);
+test('otra falla del reconocimiento no se recuerda', async () => {
+  vi.stubGlobal('SpeechRecognition', FakeRecognition);
+  vi.resetModules();
+  const stt = await import('./stt');
+  const listened = stt.listenOnce();
+  FakeRecognition.last.emit('error', { error: 'network' });
+  await listened;
+  expect(stt.sttSupported()).toBe(true);
 });

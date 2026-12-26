@@ -1,0 +1,1200 @@
+{
+  "id": "u31",
+  "stage": 7,
+  "order": 31,
+  "titleEs": "El futuro y los planes",
+  "titleIt": "Progetti",
+  "situationEs": "Hablas de lo que harás este año.",
+  "words": [
+    {
+      "id": "u31-w01",
+      "it": "andrò",
+      "es": "iré",
+      "pos": "verb",
+      "noteId": "u31-n1"
+    },
+    {
+      "id": "u31-w02",
+      "it": "farò",
+      "es": "haré",
+      "pos": "verb",
+      "noteId": "u31-n1"
+    },
+    {
+      "id": "u31-w03",
+      "it": "avrò",
+      "es": "tendré",
+      "pos": "verb",
+      "noteId": "u31-n1"
+    },
+    {
+      "id": "u31-w04",
+      "it": "sarà",
+      "es": "será",
+      "pos": "verb",
+      "noteId": "u31-n1"
+    },
+    {
+      "id": "u31-w05",
+      "it": "futuro",
+      "es": "futuro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u31-w06",
+      "it": "progetto",
+      "es": "proyecto",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["progetti"]
+    },
+    {
+      "id": "u31-w07",
+      "it": "sogno",
+      "es": "sueño (lo que uno sueña)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u31-w08",
+      "it": "decidere",
+      "es": "decidir",
+      "pos": "verb",
+      "forms": []
+    },
+    {
+      "id": "u31-w09",
+      "it": "organizzare",
+      "es": "organizar",
+      "pos": "verb"
+    },
+    {
+      "id": "u31-w10",
+      "it": "sperare",
+      "es": "esperar (con esperanza)",
+      "pos": "verb",
+      "forms": ["spero"]
+    },
+    {
+      "id": "u31-w11",
+      "it": "desiderio",
+      "es": "deseo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u31-w12",
+      "it": "obiettivo",
+      "es": "objetivo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u31-w13",
+      "it": "occasione",
+      "es": "oportunidad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u31-w14",
+      "it": "esperienza",
+      "es": "experiencia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u31-w15",
+      "it": "corso",
+      "es": "curso (para aprender algo)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u31-w16",
+      "it": "patente",
+      "es": "licencia de conducir",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u31-w17",
+      "it": "migliorare",
+      "es": "mejorar",
+      "pos": "verb"
+    },
+    {
+      "id": "u31-w18",
+      "it": "smettere",
+      "es": "dejar de (hacer algo)",
+      "pos": "verb"
+    },
+    {
+      "id": "u31-w19",
+      "it": "mi iscrivo",
+      "es": "me inscribo",
+      "pos": "expr"
+    },
+    {
+      "id": "u31-w20",
+      "it": "coraggio",
+      "es": "valor, ánimo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u31-w21",
+      "it": "vivere",
+      "es": "vivir (en general)",
+      "pos": "verb"
+    },
+    {
+      "id": "u31-w22",
+      "it": "dopodomani",
+      "es": "pasado mañana",
+      "pos": "adv",
+      "noteId": "u31-n2"
+    },
+    {
+      "id": "u31-w23",
+      "it": "più avanti",
+      "es": "más adelante",
+      "pos": "expr"
+    },
+    {
+      "id": "u31-w24",
+      "it": "al più presto",
+      "es": "lo antes posible",
+      "pos": "expr"
+    },
+    {
+      "id": "u31-w25",
+      "it": "prima o poi",
+      "es": "tarde o temprano",
+      "pos": "expr"
+    },
+    {
+      "id": "u31-w26",
+      "it": "per ora",
+      "es": "por ahora",
+      "pos": "expr"
+    },
+    {
+      "id": "u31-w27",
+      "it": "nel frattempo",
+      "es": "mientras tanto",
+      "pos": "expr"
+    },
+    {
+      "id": "u31-w28",
+      "it": "fissare",
+      "es": "fijar",
+      "pos": "verb",
+      "forms": ["fissiamo"]
+    },
+    {
+      "id": "u31-w29",
+      "it": "agenda",
+      "es": "agenda",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u31-w30",
+      "it": "calendario",
+      "es": "calendario",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u31-w31",
+      "it": "probabilmente",
+      "es": "probablemente",
+      "pos": "adv"
+    },
+    {
+      "id": "u31-w32",
+      "it": "almeno",
+      "es": "al menos, por lo menos",
+      "pos": "adv"
+    },
+    {
+      "id": "u31-w33",
+      "it": "chissà",
+      "es": "quién sabe",
+      "pos": "adv"
+    },
+    {
+      "id": "u31-w34",
+      "it": "vedremo",
+      "es": "ya veremos",
+      "pos": "expr"
+    },
+    {
+      "id": "u31-w35",
+      "it": "mi trasferisco",
+      "es": "me mudo, me traslado",
+      "pos": "expr"
+    },
+    {
+      "id": "u31-w36",
+      "it": "cambiamento",
+      "es": "cambio (en la vida)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u31-w37",
+      "it": "motivo",
+      "es": "motivo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u31-w38",
+      "it": "successo",
+      "es": "éxito",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u31-w39",
+      "it": "promettere",
+      "es": "prometer",
+      "pos": "verb",
+      "forms": ["prometto"]
+    },
+    {
+      "id": "u31-w40",
+      "it": "costruire",
+      "es": "construir",
+      "pos": "verb"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u31-p01",
+      "it": "Quest'estate andrò a Venezia.",
+      "es": "Este verano iré a Venecia.",
+      "acceptsIt": [
+        "Io quest'estate andrò a Venezia.",
+        "Quest'estate io andrò a Venezia.",
+        "Andrò a Venezia quest'estate.",
+        "Io andrò a Venezia quest'estate."
+      ],
+      "acceptsEs": [
+        "Este verano voy a ir a Venecia.",
+        "Yo este verano iré a Venecia.",
+        "Yo este verano voy a ir a Venecia.",
+        "Este verano yo iré a Venecia.",
+        "Este verano yo voy a ir a Venecia.",
+        "Iré a Venecia este verano.",
+        "Voy a ir a Venecia este verano.",
+        "Yo iré a Venecia este verano.",
+        "Yo voy a ir a Venecia este verano."
+      ],
+      "wordIds": ["u08-w21", "u12-w23", "u31-w01"],
+      "register": "neutral",
+      "noteId": "u31-n1",
+      "traps": [
+        {
+          "it": "Quest'estate andarò a Venezia.",
+          "noteEs": "El futuro de andare pierde la segunda a: andrò."
+        }
+      ]
+    },
+    {
+      "id": "u31-p02",
+      "it": "Ho un sogno: farò un viaggio in nave!",
+      "es": "Tengo un sueño: ¡haré un viaje en barco!",
+      "acceptsIt": [
+        "Ho un sogno: io farò un viaggio in nave!",
+        "Io ho un sogno: farò un viaggio in nave!",
+        "Io ho un sogno: io farò un viaggio in nave!"
+      ],
+      "acceptsEs": [
+        "Tengo un sueño: ¡voy a hacer un viaje en barco!",
+        "Tengo un sueño: ¡yo haré un viaje en barco!",
+        "Tengo un sueño: ¡yo voy a hacer un viaje en barco!",
+        "Yo tengo un sueño: ¡haré un viaje en barco!",
+        "Yo tengo un sueño: ¡voy a hacer un viaje en barco!",
+        "Yo tengo un sueño: ¡yo haré un viaje en barco!",
+        "Yo tengo un sueño: ¡yo voy a hacer un viaje en barco!"
+      ],
+      "wordIds": ["u02-w21", "u27-w17", "u29-w01", "u31-w02", "u31-w07"],
+      "register": "neutral",
+      "noteId": "u31-n1",
+      "traps": [
+        {
+          "it": "Ho un sogno: farerò un viaggio in nave!",
+          "noteEs": "El futuro de fare es corto: farò."
+        }
+      ]
+    },
+    {
+      "id": "u31-p03",
+      "it": "Domani sarà una bella giornata.",
+      "es": "Mañana será un lindo día.",
+      "acceptsIt": [
+        "Domani sarà una buona giornata.",
+        "Sarà una bella giornata domani.",
+        "Sarà una buona giornata domani."
+      ],
+      "acceptsEs": [
+        "Mañana será un bonito día.",
+        "Mañana será un buen día.",
+        "Mañana será un día lindo.",
+        "Mañana será un día bonito.",
+        "Mañana va a ser un lindo día.",
+        "Mañana va a ser un bonito día.",
+        "Mañana va a ser un buen día.",
+        "Mañana va a ser un día lindo.",
+        "Mañana va a ser un día bonito.",
+        "Será un lindo día mañana.",
+        "Será un bonito día mañana.",
+        "Será un buen día mañana.",
+        "Va a ser un lindo día mañana.",
+        "Va a ser un bonito día mañana.",
+        "Va a ser un buen día mañana."
+      ],
+      "wordIds": ["u02-w07", "u03-w29", "u11-w20", "u31-w04"],
+      "register": "neutral",
+      "noteId": "u31-n1",
+      "traps": [
+        {
+          "it": "Domani va a essere una bella giornata.",
+          "noteEs": "El futuro no se arma con «ir a»: sarà es «será» y también «va a ser»."
+        }
+      ]
+    },
+    {
+      "id": "u31-p04",
+      "it": "Fra un anno avrò una casa nuova.",
+      "es": "En un año tendré una casa nueva.",
+      "acceptsIt": [
+        "Tra un anno avrò una casa nuova.",
+        "Io fra un anno avrò una casa nuova.",
+        "Io tra un anno avrò una casa nuova.",
+        "Fra un anno io avrò una casa nuova.",
+        "Tra un anno io avrò una casa nuova.",
+        "Avrò una casa nuova fra un anno.",
+        "Avrò una casa nuova tra un anno.",
+        "Io avrò una casa nuova fra un anno.",
+        "Io avrò una casa nuova tra un anno."
+      ],
+      "acceptsEs": [
+        "En un año voy a tener una casa nueva.",
+        "En un año yo tendré una casa nueva.",
+        "En un año yo voy a tener una casa nueva.",
+        "En un año más tendré una casa nueva.",
+        "En un año más voy a tener una casa nueva.",
+        "En un año más yo tendré una casa nueva.",
+        "En un año más yo voy a tener una casa nueva.",
+        "Dentro de un año tendré una casa nueva.",
+        "Dentro de un año voy a tener una casa nueva.",
+        "Dentro de un año yo tendré una casa nueva.",
+        "Dentro de un año yo voy a tener una casa nueva.",
+        "Tendré una casa nueva en un año.",
+        "Tendré una casa nueva en un año más.",
+        "Tendré una casa nueva dentro de un año.",
+        "Voy a tener una casa nueva en un año.",
+        "Voy a tener una casa nueva en un año más.",
+        "Voy a tener una casa nueva dentro de un año.",
+        "Yo tendré una casa nueva en un año.",
+        "Yo tendré una casa nueva en un año más.",
+        "Yo tendré una casa nueva dentro de un año.",
+        "Yo voy a tener una casa nueva en un año.",
+        "Yo voy a tener una casa nueva en un año más.",
+        "Yo voy a tener una casa nueva dentro de un año."
+      ],
+      "wordIds": ["u05-w01", "u05-w34", "u12-w38", "u31-w03"],
+      "register": "neutral",
+      "noteId": "u31-n1"
+    },
+    {
+      "id": "u31-p05",
+      "it": "Ho un progetto per il futuro: organizzare un viaggio.",
+      "es": "Tengo un proyecto para el futuro: organizar un viaje.",
+      "acceptsIt": ["Io ho un progetto per il futuro: organizzare un viaggio."],
+      "acceptsEs": [
+        "Tengo un plan para el futuro: organizar un viaje.",
+        "Yo tengo un proyecto para el futuro: organizar un viaje.",
+        "Yo tengo un plan para el futuro: organizar un viaje."
+      ],
+      "wordIds": ["u02-w21", "u29-w01", "u31-w05", "u31-w06", "u31-w09"],
+      "register": "neutral"
+    },
+    {
+      "id": "u31-p06",
+      "it": "Spero di decidere oggi.",
+      "es": "Espero decidir hoy.",
+      "acceptsIt": ["Io spero di decidere oggi."],
+      "acceptsEs": ["Espero decidirme hoy.", "Yo espero decidir hoy.", "Yo espero decidirme hoy."],
+      "wordIds": ["u03-w20", "u31-w08", "u31-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Spero decidere oggi.",
+          "noteEs": "Sperare lleva di ante un infinitivo: spero di decidere."
+        }
+      ]
+    },
+    {
+      "id": "u31-p07",
+      "it": "Mi iscrivo a un corso di pittura.",
+      "es": "Me inscribo en un curso de pintura.",
+      "acceptsIt": [
+        "Mi iscrivo ad un corso di pittura.",
+        "Io mi iscrivo a un corso di pittura.",
+        "Io mi iscrivo ad un corso di pittura."
+      ],
+      "acceptsEs": [
+        "Me matriculo en un curso de pintura.",
+        "Yo me inscribo en un curso de pintura.",
+        "Yo me matriculo en un curso de pintura.",
+        "Me voy a inscribir en un curso de pintura.",
+        "Yo me voy a inscribir en un curso de pintura."
+      ],
+      "wordIds": ["u24-w06", "u31-w15", "u31-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Mi iscrivo in un corso di pittura.",
+          "noteEs": "Con iscriversi va a, aunque en español digamos «en»: mi iscrivo a un corso."
+        }
+      ]
+    },
+    {
+      "id": "u31-p08",
+      "it": "Quest'anno prenderò la patente.",
+      "es": "Este año sacaré la licencia de conducir.",
+      "acceptsIt": [
+        "Quest'anno farò la patente.",
+        "Io quest'anno prenderò la patente.",
+        "Io quest'anno farò la patente.",
+        "Quest'anno io prenderò la patente.",
+        "Quest'anno io farò la patente.",
+        "Prenderò la patente quest'anno.",
+        "Farò la patente quest'anno.",
+        "Io prenderò la patente quest'anno.",
+        "Io farò la patente quest'anno."
+      ],
+      "acceptsEs": [
+        "Este año sacaré la licencia.",
+        "Este año sacaré mi licencia.",
+        "Este año voy a sacar la licencia de conducir.",
+        "Este año voy a sacar la licencia.",
+        "Este año voy a sacar mi licencia.",
+        "Yo este año sacaré la licencia de conducir.",
+        "Yo este año sacaré la licencia.",
+        "Yo este año sacaré mi licencia.",
+        "Yo este año voy a sacar la licencia de conducir.",
+        "Yo este año voy a sacar la licencia.",
+        "Yo este año voy a sacar mi licencia.",
+        "Este año yo sacaré la licencia de conducir.",
+        "Este año yo sacaré la licencia.",
+        "Este año yo voy a sacar la licencia de conducir.",
+        "Este año yo voy a sacar la licencia.",
+        "Sacaré la licencia de conducir este año.",
+        "Sacaré la licencia este año.",
+        "Voy a sacar la licencia de conducir este año.",
+        "Voy a sacar la licencia este año.",
+        "Yo sacaré la licencia de conducir este año.",
+        "Yo sacaré la licencia este año.",
+        "Yo voy a sacar la licencia de conducir este año.",
+        "Yo voy a sacar la licencia este año."
+      ],
+      "wordIds": ["u04-w24", "u08-w21", "u12-w38", "u31-w16"],
+      "register": "neutral",
+      "noteId": "u31-n1"
+    },
+    {
+      "id": "u31-p09",
+      "it": "È una bella occasione, coraggio!",
+      "es": "Es una buena oportunidad, ¡ánimo!",
+      "acceptsIt": ["È una buona occasione, coraggio!", "È una grande occasione, coraggio!"],
+      "acceptsEs": ["Es una linda oportunidad, ¡ánimo!", "Es una gran oportunidad, ¡ánimo!"],
+      "wordIds": ["u01-w29", "u02-w07", "u31-w13", "u31-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "È una bella ocasione, coraggio!",
+          "noteEs": "Occasione lleva dos c y una sola s."
+        }
+      ]
+    },
+    {
+      "id": "u31-p10",
+      "it": "Voglio migliorare il mio italiano.",
+      "es": "Quiero mejorar mi italiano.",
+      "acceptsIt": ["Io voglio migliorare il mio italiano."],
+      "acceptsEs": ["Yo quiero mejorar mi italiano."],
+      "wordIds": ["u01-w35", "u02-w01", "u14-w02", "u31-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Voglio migliorare mio italiano.",
+          "noteEs": "Aquí el posesivo lleva artículo: il mio italiano."
+        }
+      ]
+    },
+    {
+      "id": "u31-p11",
+      "it": "Devo smettere di comprare scarpe!",
+      "es": "¡Tengo que dejar de comprar zapatos!",
+      "acceptsIt": [
+        "Io devo smettere di comprare scarpe!",
+        "Devo smetterla di comprare scarpe!",
+        "Io devo smetterla di comprare scarpe!"
+      ],
+      "acceptsEs": [
+        "¡Debo dejar de comprar zapatos!",
+        "¡Yo tengo que dejar de comprar zapatos!",
+        "¡Yo debo dejar de comprar zapatos!"
+      ],
+      "wordIds": ["u07-w11", "u13-w23", "u14-w03", "u31-w18"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo smettere comprare scarpe!",
+          "noteEs": "Smettere lleva di, como nuestro «dejar de»."
+        }
+      ]
+    },
+    {
+      "id": "u31-p12",
+      "it": "Il mio obiettivo è fare una nuova esperienza.",
+      "es": "Mi objetivo es tener una experiencia nueva.",
+      "acceptsIt": [
+        "Il mio obiettivo è fare un'esperienza nuova.",
+        "Il mio obiettivo è vivere una nuova esperienza.",
+        "Il mio obiettivo è vivere un'esperienza nuova.",
+        "Fare una nuova esperienza è il mio obiettivo.",
+        "Fare un'esperienza nuova è il mio obiettivo.",
+        "Vivere una nuova esperienza è il mio obiettivo.",
+        "Vivere un'esperienza nuova è il mio obiettivo."
+      ],
+      "acceptsEs": [
+        "Mi objetivo es tener una nueva experiencia.",
+        "Mi objetivo es vivir una experiencia nueva.",
+        "Mi objetivo es vivir una nueva experiencia.",
+        "Mi meta es tener una experiencia nueva.",
+        "Mi meta es tener una nueva experiencia.",
+        "Mi meta es vivir una experiencia nueva.",
+        "Mi meta es vivir una nueva experiencia."
+      ],
+      "wordIds": ["u01-w29", "u02-w01", "u05-w34", "u11-w11", "u31-w12", "u31-w14"],
+      "register": "neutral"
+    },
+    {
+      "id": "u31-p13",
+      "it": "Dopodomani vado dal medico.",
+      "es": "Pasado mañana voy al médico.",
+      "acceptsIt": [
+        "Dopodomani vado dal dottore.",
+        "Io dopodomani vado dal medico.",
+        "Io dopodomani vado dal dottore.",
+        "Dopodomani io vado dal medico.",
+        "Vado dal medico dopodomani.",
+        "Vado dal dottore dopodomani.",
+        "Io vado dal medico dopodomani.",
+        "Io vado dal dottore dopodomani."
+      ],
+      "acceptsEs": [
+        "Pasado mañana voy al doctor.",
+        "Pasado mañana voy a ir al médico.",
+        "Pasado mañana voy a ir al doctor.",
+        "Yo pasado mañana voy al médico.",
+        "Yo pasado mañana voy al doctor.",
+        "Yo pasado mañana voy a ir al médico.",
+        "Yo pasado mañana voy a ir al doctor.",
+        "Pasado mañana yo voy al médico.",
+        "Voy al médico pasado mañana.",
+        "Voy al doctor pasado mañana.",
+        "Voy a ir al médico pasado mañana.",
+        "Voy a ir al doctor pasado mañana.",
+        "Yo voy al médico pasado mañana.",
+        "Yo voy al doctor pasado mañana.",
+        "Yo voy a ir al médico pasado mañana.",
+        "Yo voy a ir al doctor pasado mañana."
+      ],
+      "wordIds": ["u09-w01", "u17-w11", "u31-w22"],
+      "register": "neutral",
+      "noteId": "u31-n2",
+      "traps": [
+        {
+          "it": "Dopodomani vado al medico.",
+          "noteEs": "Para ir donde una persona se usa da: dal medico."
+        }
+      ]
+    },
+    {
+      "id": "u31-p14",
+      "it": "Zia Ximena, ti rispondo al più presto!",
+      "es": "Tía Ximena, ¡te contesto lo antes posible!",
+      "acceptsIt": [
+        "Zia Ximena, ti rispondo appena possibile!",
+        "Zia Ximena, io ti rispondo al più presto!",
+        "Zia Ximena, io ti rispondo appena possibile!"
+      ],
+      "acceptsEs": [
+        "Tía Ximena, ¡te contesto cuanto antes!",
+        "Tía Ximena, ¡te contesto lo más pronto posible!",
+        "Tía Ximena, ¡te contesto apenas pueda!",
+        "Tía Ximena, ¡te respondo lo antes posible!",
+        "Tía Ximena, ¡te respondo cuanto antes!",
+        "Tía Ximena, ¡te respondo lo más pronto posible!",
+        "Tía Ximena, ¡te respondo apenas pueda!",
+        "Tía Ximena, ¡yo te contesto lo antes posible!",
+        "Tía Ximena, ¡yo te contesto cuanto antes!",
+        "Tía Ximena, ¡yo te contesto lo más pronto posible!",
+        "Tía Ximena, ¡yo te contesto apenas pueda!",
+        "Tía Ximena, ¡yo te respondo lo antes posible!",
+        "Tía Ximena, ¡yo te respondo cuanto antes!",
+        "Tía Ximena, ¡yo te respondo lo más pronto posible!",
+        "Tía Ximena, ¡yo te respondo apenas pueda!"
+      ],
+      "wordIds": ["u02-w14", "u06-w36", "u11-w05", "u15-w06", "u31-w24"],
+      "register": "tu",
+      "noteId": "u31-n2"
+    },
+    {
+      "id": "u31-p15",
+      "it": "Per ora abito da un'amica.",
+      "es": "Por ahora vivo en la casa de una amiga.",
+      "acceptsIt": [
+        "Per ora vivo da un'amica.",
+        "Io per ora abito da un'amica.",
+        "Io per ora vivo da un'amica.",
+        "Abito da un'amica per ora.",
+        "Vivo da un'amica per ora.",
+        "Io abito da un'amica per ora.",
+        "Io vivo da un'amica per ora.",
+        "Per ora io abito da un'amica.",
+        "Per ora io vivo da un'amica.",
+        "Per adesso abito da un'amica.",
+        "Per adesso vivo da un'amica.",
+        "Io per adesso abito da un'amica.",
+        "Io per adesso vivo da un'amica."
+      ],
+      "acceptsEs": [
+        "Por ahora vivo en casa de una amiga.",
+        "Por ahora vivo donde una amiga.",
+        "Yo por ahora vivo en la casa de una amiga.",
+        "Yo por ahora vivo en casa de una amiga.",
+        "Yo por ahora vivo donde una amiga.",
+        "Por ahora yo vivo en la casa de una amiga.",
+        "Por ahora yo vivo en casa de una amiga.",
+        "Por ahora yo vivo donde una amiga.",
+        "Vivo en la casa de una amiga por ahora.",
+        "Vivo en casa de una amiga por ahora.",
+        "Vivo donde una amiga por ahora.",
+        "Yo vivo en la casa de una amiga por ahora.",
+        "Yo vivo en casa de una amiga por ahora.",
+        "Yo vivo donde una amiga por ahora.",
+        "Por el momento vivo en la casa de una amiga.",
+        "Por el momento vivo en casa de una amiga.",
+        "Por el momento vivo donde una amiga.",
+        "Yo por el momento vivo en la casa de una amiga.",
+        "Yo por el momento vivo en casa de una amiga.",
+        "Yo por el momento vivo donde una amiga."
+      ],
+      "wordIds": ["u02-w40", "u05-w31", "u31-w26"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Per ora abito dove un'amica.",
+          "noteEs": "«Donde una amiga» se dice con da: da un'amica."
+        }
+      ]
+    },
+    {
+      "id": "u31-p16",
+      "it": "Guardo l'agenda e fissiamo un giorno.",
+      "es": "Miro la agenda y fijamos un día.",
+      "acceptsIt": [
+        "Guardo l'agenda e poi fissiamo un giorno.",
+        "Guardo l'agenda e dopo fissiamo un giorno.",
+        "Io guardo l'agenda e fissiamo un giorno.",
+        "Io guardo l'agenda e poi fissiamo un giorno.",
+        "Io guardo l'agenda e dopo fissiamo un giorno."
+      ],
+      "acceptsEs": [
+        "Miro la agenda y después fijamos un día.",
+        "Miro la agenda y luego fijamos un día.",
+        "Reviso la agenda y fijamos un día.",
+        "Reviso la agenda y después fijamos un día.",
+        "Reviso la agenda y luego fijamos un día.",
+        "Veo la agenda y fijamos un día.",
+        "Veo la agenda y después fijamos un día.",
+        "Veo la agenda y luego fijamos un día.",
+        "Yo miro la agenda y fijamos un día.",
+        "Yo miro la agenda y después fijamos un día.",
+        "Yo miro la agenda y luego fijamos un día.",
+        "Yo reviso la agenda y fijamos un día.",
+        "Yo reviso la agenda y después fijamos un día.",
+        "Yo reviso la agenda y luego fijamos un día.",
+        "Yo veo la agenda y fijamos un día.",
+        "Yo veo la agenda y después fijamos un día.",
+        "Yo veo la agenda y luego fijamos un día."
+      ],
+      "wordIds": ["u03-w23", "u11-w28", "u31-w28", "u31-w29"],
+      "register": "tu",
+      "noteId": "u31-n2"
+    },
+    {
+      "id": "u31-p17",
+      "it": "Prima o poi andrò a vivere al mare.",
+      "es": "Tarde o temprano me iré a vivir a la playa.",
+      "acceptsIt": [
+        "Io prima o poi andrò a vivere al mare.",
+        "Prima o poi io andrò a vivere al mare.",
+        "Andrò a vivere al mare prima o poi.",
+        "Io andrò a vivere al mare prima o poi.",
+        "Prima o dopo andrò a vivere al mare.",
+        "Io prima o dopo andrò a vivere al mare."
+      ],
+      "acceptsEs": [
+        "Tarde o temprano me iré a vivir junto al mar.",
+        "Tarde o temprano me iré a vivir a la costa.",
+        "Tarde o temprano me voy a ir a vivir a la playa.",
+        "Tarde o temprano me voy a ir a vivir junto al mar.",
+        "Tarde o temprano me voy a ir a vivir a la costa.",
+        "Tarde o temprano iré a vivir a la playa.",
+        "Tarde o temprano iré a vivir junto al mar.",
+        "Tarde o temprano iré a vivir a la costa.",
+        "Yo tarde o temprano me iré a vivir a la playa.",
+        "Yo tarde o temprano me iré a vivir junto al mar.",
+        "Yo tarde o temprano me iré a vivir a la costa.",
+        "Yo tarde o temprano me voy a ir a vivir a la playa.",
+        "Yo tarde o temprano me voy a ir a vivir junto al mar.",
+        "Yo tarde o temprano me voy a ir a vivir a la costa.",
+        "Yo tarde o temprano iré a vivir a la playa.",
+        "Yo tarde o temprano iré a vivir junto al mar.",
+        "Yo tarde o temprano iré a vivir a la costa.",
+        "Tarde o temprano yo me iré a vivir a la playa.",
+        "Tarde o temprano yo me iré a vivir junto al mar.",
+        "Me iré a vivir a la playa tarde o temprano.",
+        "Me iré a vivir junto al mar tarde o temprano.",
+        "Yo me iré a vivir a la playa tarde o temprano.",
+        "Yo me iré a vivir junto al mar tarde o temprano."
+      ],
+      "wordIds": ["u03-w39", "u12-w12", "u30-w04", "u31-w01", "u31-w21", "u31-w25"],
+      "register": "neutral",
+      "noteId": "u31-n1"
+    },
+    {
+      "id": "u31-p18",
+      "it": "Viaggerò più avanti, nel frattempo risparmio.",
+      "es": "Viajaré más adelante, mientras tanto ahorro.",
+      "acceptsIt": [
+        "Viaggerò più avanti, nel frattempo io risparmio.",
+        "Viaggerò più avanti, e nel frattempo risparmio.",
+        "Viaggerò più avanti, e nel frattempo io risparmio.",
+        "Io viaggerò più avanti, nel frattempo risparmio.",
+        "Io viaggerò più avanti, nel frattempo io risparmio.",
+        "Io viaggerò più avanti, e nel frattempo risparmio.",
+        "Io viaggerò più avanti, e nel frattempo io risparmio."
+      ],
+      "acceptsEs": [
+        "Viajaré más adelante, y mientras tanto ahorro.",
+        "Voy a viajar más adelante, mientras tanto ahorro.",
+        "Voy a viajar más adelante, y mientras tanto ahorro.",
+        "Yo viajaré más adelante, mientras tanto ahorro.",
+        "Yo viajaré más adelante, y mientras tanto ahorro.",
+        "Yo voy a viajar más adelante, mientras tanto ahorro.",
+        "Yo voy a viajar más adelante, y mientras tanto ahorro.",
+        "Más adelante viajaré, mientras tanto ahorro."
+      ],
+      "wordIds": ["u06-w36", "u18-w36", "u29-w02", "u31-w23", "u31-w27"],
+      "register": "neutral",
+      "noteId": "u31-n1",
+      "traps": [
+        {
+          "it": "Viaggierò più avanti, nel frattempo risparmio.",
+          "noteEs": "Los verbos en -ggiare pierden la i en el futuro: viaggerò."
+        }
+      ]
+    },
+    {
+      "id": "u31-p19",
+      "it": "Probabilmente domani pioverà.",
+      "es": "Probablemente mañana lloverá.",
+      "acceptsIt": ["Domani probabilmente pioverà.", "Domani pioverà probabilmente.", "Probabilmente pioverà domani."],
+      "acceptsEs": [
+        "Probablemente mañana llueva.",
+        "Probablemente mañana va a llover.",
+        "Probablemente mañana vaya a llover.",
+        "Mañana probablemente llueva.",
+        "Mañana probablemente lloverá.",
+        "Mañana probablemente va a llover.",
+        "Probablemente llueva mañana.",
+        "Probablemente lloverá mañana.",
+        "Probablemente va a llover mañana."
+      ],
+      "wordIds": ["u03-w29", "u12-w05", "u31-w31"],
+      "register": "neutral",
+      "noteId": "u31-n1",
+      "traps": [
+        {
+          "it": "Probabilmente domani va a piovere.",
+          "noteEs": "El futuro no se arma con «ir a»: pioverà es también «va a llover»."
+        }
+      ]
+    },
+    {
+      "id": "u31-p20",
+      "it": "Un cambiamento? Chissà, vedremo!",
+      "es": "¿Un cambio? Quién sabe, ¡ya veremos!",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "¿Un cambio? Quién sabe, ¡veremos!",
+        "¿Un cambio? Quién sabe, ¡ya vamos a ver!",
+        "¿Un cambio? Quién sabe, ¡vamos a ver!",
+        "¿Un cambio? A saber, ¡ya veremos!",
+        "¿Un cambio? A saber, ¡veremos!",
+        "¿Un cambio? A saber, ¡ya vamos a ver!",
+        "¿Un cambio? A saber, ¡vamos a ver!"
+      ],
+      "wordIds": ["u31-w33", "u31-w34", "u31-w36"],
+      "register": "neutral"
+    },
+    {
+      "id": "u31-p21",
+      "it": "A maggio mi trasferisco in centro.",
+      "es": "En mayo me mudo al centro.",
+      "acceptsIt": [
+        "In maggio mi trasferisco in centro.",
+        "Io a maggio mi trasferisco in centro.",
+        "Io in maggio mi trasferisco in centro.",
+        "A maggio io mi trasferisco in centro.",
+        "In maggio io mi trasferisco in centro.",
+        "Mi trasferisco in centro a maggio.",
+        "Mi trasferisco in centro in maggio.",
+        "Io mi trasferisco in centro a maggio.",
+        "Io mi trasferisco in centro in maggio."
+      ],
+      "acceptsEs": [
+        "En mayo me traslado al centro.",
+        "En mayo me cambio al centro.",
+        "En mayo me voy a mudar al centro.",
+        "Yo en mayo me mudo al centro.",
+        "Yo en mayo me traslado al centro.",
+        "Yo en mayo me cambio al centro.",
+        "Yo en mayo me voy a mudar al centro.",
+        "En mayo yo me mudo al centro.",
+        "Me mudo al centro en mayo.",
+        "Me traslado al centro en mayo.",
+        "Me cambio al centro en mayo.",
+        "Me voy a mudar al centro en mayo.",
+        "Yo me mudo al centro en mayo.",
+        "Yo me traslado al centro en mayo.",
+        "Yo me cambio al centro en mayo.",
+        "Yo me voy a mudar al centro en mayo."
+      ],
+      "wordIds": ["u09-w22", "u12-w30", "u31-w35"],
+      "register": "neutral",
+      "noteId": "u31-n2"
+    },
+    {
+      "id": "u31-p22",
+      "it": "C'è un motivo per questo cambiamento?",
+      "es": "¿Hay un motivo para este cambio?",
+      "acceptsIt": ["C'è una ragione per questo cambiamento?"],
+      "acceptsEs": [
+        "¿Hay una razón para este cambio?",
+        "¿Hay algún motivo para este cambio?",
+        "¿Hay alguna razón para este cambio?",
+        "¿Este cambio tiene un motivo?"
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u08-w21", "u31-w36", "u31-w37"],
+      "register": "neutral"
+    },
+    {
+      "id": "u31-p23",
+      "it": "Il corso è stato un successo!",
+      "es": "¡El curso fue un éxito!",
+      "acceptsIt": ["Il corso è stato un grande successo!"],
+      "acceptsEs": ["¡El curso fue un gran éxito!", "¡El curso ha sido un éxito!", "¡El curso ha sido un gran éxito!"],
+      "wordIds": ["u01-w29", "u27-w02", "u31-w15", "u31-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il corso ha stato un successo!",
+          "noteEs": "El pasado de essere se forma con essere: è stato."
+        }
+      ]
+    },
+    {
+      "id": "u31-p24",
+      "it": "Prometto di scrivere almeno una volta al mese.",
+      "es": "Prometo escribir al menos una vez al mes.",
+      "acceptsIt": [
+        "Prometto di scrivere almeno 1 volta al mese.",
+        "Io prometto di scrivere almeno una volta al mese.",
+        "Io prometto di scrivere almeno 1 volta al mese.",
+        "Ti prometto di scrivere almeno una volta al mese.",
+        "Ti prometto di scrivere almeno 1 volta al mese.",
+        "Io ti prometto di scrivere almeno una volta al mese.",
+        "Io ti prometto di scrivere almeno 1 volta al mese."
+      ],
+      "acceptsEs": [
+        "Prometo escribir al menos 1 vez al mes.",
+        "Prometo escribir por lo menos una vez al mes.",
+        "Prometo escribir por lo menos 1 vez al mes.",
+        "Yo prometo escribir al menos una vez al mes.",
+        "Yo prometo escribir al menos 1 vez al mes.",
+        "Yo prometo escribir por lo menos una vez al mes.",
+        "Yo prometo escribir por lo menos 1 vez al mes.",
+        "Prometo que voy a escribir al menos una vez al mes.",
+        "Prometo que voy a escribir al menos 1 vez al mes.",
+        "Prometo que voy a escribir por lo menos una vez al mes.",
+        "Prometo que voy a escribir por lo menos 1 vez al mes.",
+        "Yo prometo que voy a escribir al menos una vez al mes.",
+        "Yo prometo que voy a escribir al menos 1 vez al mes.",
+        "Yo prometo que voy a escribir por lo menos una vez al mes.",
+        "Yo prometo que voy a escribir por lo menos 1 vez al mes."
+      ],
+      "wordIds": ["u12-w39", "u15-w24", "u16-w31", "u28-w22", "u31-w32", "u31-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Prometto scrivere almeno una volta al mese.",
+          "noteEs": "Promettere lleva di ante un infinitivo: prometto di scrivere."
+        }
+      ]
+    },
+    {
+      "id": "u31-p25",
+      "it": "Il mio desiderio? Costruire una casa in collina.",
+      "es": "¿Mi deseo? Construir una casa en la colina.",
+      "acceptsIt": ["Il mio desiderio? Costruire una casa sulla collina."],
+      "acceptsEs": [
+        "¿Mi deseo? Construir una casa en el cerro.",
+        "¿Mi deseo? Construir una casa en un cerro.",
+        "¿Mi deseo? Construir una casa en una colina."
+      ],
+      "wordIds": ["u02-w01", "u05-w01", "u28-w32", "u31-w11", "u31-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il mio desiderio? Construire una casa in collina.",
+          "noteEs": "Costruire no lleva la n de «construir»."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u31-d",
+    "titleEs": "Planes en la playa",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Che bella giornata! Allora, Giulia, che progetti hai per quest'anno?",
+        "es": "¡Qué lindo día! Entonces, Giulia, ¿qué planes tienes para este año?"
+      },
+      {
+        "speaker": "Giulia",
+        "it": "A settembre mi iscrivo a un corso di cucina. E tu?",
+        "es": "En septiembre me inscribo en un curso de cocina. ¿Y tú?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Io prenderò la patente!",
+        "es": "¡Yo voy a sacar la licencia!"
+      },
+      {
+        "speaker": "Giulia",
+        "it": "Davvero? Che coraggio, con il traffico di Genova!",
+        "es": "¿De verdad? ¡Qué valiente, con el tráfico de Génova!"
+      },
+      {
+        "speaker": "Elena",
+        "it": "È vero! Ma ho un sogno: andrò in giro per la Liguria in macchina.",
+        "es": "¡Es verdad! Pero tengo un sueño: voy a pasear por Liguria en auto."
+      },
+      {
+        "speaker": "Giulia",
+        "it": "Che bello! E l'italiano?",
+        "es": "¡Qué lindo! ¿Y el italiano?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Studio tutti i giorni. Prima o poi parlerò bene come te!",
+        "es": "Estudio todos los días. ¡Tarde o temprano voy a hablar tan bien como tú!"
+      },
+      {
+        "speaker": "Giulia",
+        "it": "Sei già molto brava! Andiamo a nuotare?",
+        "es": "¡Ya lo haces muy bien! ¿Vamos a nadar?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Adesso? L'acqua sarà fredda…",
+        "es": "¿Ahora? El agua debe estar fría…"
+      },
+      {
+        "speaker": "Giulia",
+        "it": "Un po', ma coraggio! Andiamo!",
+        "es": "Un poco, pero ¡ánimo! ¡Vamos!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u31-q1",
+        "promptEs": "¿Qué va a hacer Giulia en septiembre?",
+        "options": ["Sacar la licencia", "Empezar un curso de cocina", "Viajar en barco"],
+        "answer": 1
+      },
+      {
+        "id": "u31-q2",
+        "promptEs": "¿Para qué quiere la licencia Elena?",
+        "options": ["Para recorrer Liguria en auto", "Para ir al trabajo", "Para llevar a Giulia a la playa"],
+        "answer": 0
+      },
+      {
+        "id": "u31-q3",
+        "promptEs": "¿Qué propone Giulia al final?",
+        "options": ["Estudiar italiano", "Volver a la casa", "Ir a nadar"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u31-n1",
+      "titleEs": "El futuro: andrò, farò, sarà",
+      "bodyEs": "El futuro es una sola palabra, como nuestro «iré». Todos los verbos terminan igual: -ò, -ai, -à, -emo, -ete, -anno. Los verbos en -are normalmente cambian la a por e: parlare, parlerò. Algunos muy usados se acortan o cambian: andare, andrò; avere, avrò; vedere, vedrò; fare, farò; essere, sarò. Las formas de io y de lui o lei llevan tilde: sarò, sarà. Para «voy a hacer» o «va a llover» sirve la misma palabra: farò, pioverà.",
+      "examples": [
+        {
+          "it": "Domani farò una torta.",
+          "es": "Mañana haré una torta."
+        },
+        {
+          "it": "Quest'estate andrò al mare.",
+          "es": "Este verano iré a la playa."
+        },
+        {
+          "it": "La festa sarà sabato.",
+          "es": "La fiesta será el sábado."
+        }
+      ]
+    },
+    {
+      "id": "u31-n2",
+      "titleEs": "El presente para lo cercano",
+      "bodyEs": "Para algo cercano o ya decidido se usa mucho el presente, igual que nosotros: domani vado dal medico, «mañana voy al médico». La palabra de tiempo (domani, dopodomani, a maggio) muestra que es futuro. El futuro se prefiere para predicciones, promesas y planes más lejanos: domani pioverà, prima o poi andrò a Roma. Ojo: vado a comprare il pane existe, pero dice que uno va a un lugar a hacerlo, no que lo hará.",
+      "examples": [
+        {
+          "it": "Dopodomani vado a Roma.",
+          "es": "Pasado mañana voy a Roma."
+        },
+        {
+          "it": "Ti chiamo più tardi.",
+          "es": "Te llamo más tarde."
+        },
+        {
+          "it": "A giugno mi trasferisco.",
+          "es": "En junio me mudo."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u31-l1",
+      "kind": "content",
+      "wordIds": [
+        "u31-w01",
+        "u31-w02",
+        "u31-w03",
+        "u31-w04",
+        "u31-w05",
+        "u31-w06",
+        "u31-w07",
+        "u31-w08",
+        "u31-w09",
+        "u31-w10"
+      ],
+      "phraseIds": ["u31-p01", "u31-p02", "u31-p03", "u31-p04", "u31-p05", "u31-p06"],
+      "noteIds": ["u31-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u31-l2",
+      "kind": "content",
+      "wordIds": [
+        "u31-w11",
+        "u31-w12",
+        "u31-w13",
+        "u31-w14",
+        "u31-w15",
+        "u31-w16",
+        "u31-w17",
+        "u31-w18",
+        "u31-w19",
+        "u31-w20"
+      ],
+      "phraseIds": ["u31-p07", "u31-p08", "u31-p09", "u31-p10", "u31-p11", "u31-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u31-l3",
+      "kind": "content",
+      "wordIds": [
+        "u31-w21",
+        "u31-w22",
+        "u31-w23",
+        "u31-w24",
+        "u31-w25",
+        "u31-w26",
+        "u31-w27",
+        "u31-w28",
+        "u31-w29",
+        "u31-w30"
+      ],
+      "phraseIds": ["u31-p13", "u31-p14", "u31-p15", "u31-p16", "u31-p17", "u31-p18"],
+      "noteIds": ["u31-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u31-l4",
+      "kind": "content",
+      "wordIds": [
+        "u31-w31",
+        "u31-w32",
+        "u31-w33",
+        "u31-w34",
+        "u31-w35",
+        "u31-w36",
+        "u31-w37",
+        "u31-w38",
+        "u31-w39",
+        "u31-w40"
+      ],
+      "phraseIds": ["u31-p19", "u31-p20", "u31-p21", "u31-p22", "u31-p23", "u31-p24", "u31-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u31-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u01-w33": ["parlerò"],
+    "u04-w24": ["prenderò"],
+    "u08-w21": ["quest'"],
+    "u12-w05": ["pioverà"],
+    "u15-w06": ["rispondo"],
+    "u18-w36": ["risparmio"],
+    "u26-w07": ["studio"],
+    "u29-w02": ["viaggerò"]
+  }
+}

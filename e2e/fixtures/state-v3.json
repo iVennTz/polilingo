@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 3,
+  "settings": { "dailyGoal": 2, "listen": false, "speak": false, "voicePausedUntil": 0, "onboarded": true },
+  "progress": {
+    "lessons": {
+      "u01-l1": { "day": "2026-12-20", "perfect": true },
+      "u01-l2": { "day": "2026-12-21", "perfect": false }
+    },
+    "skippedStages": []
+  },
+  "memory": {
+    "u01-w01": {
+      "itemId": "u01-w01",
+      "due": "2026-12-21",
+      "last": "2026-12-20",
+      "stability": 1,
+      "stabilityFast": 1,
+      "difficulty": 5,
+      "reps": 1,
+      "lapses": 0,
+      "failed": false
+    }
+  },
+  "streak": {
+    "current": 0,
+    "best": 0,
+    "lastActiveDay": null,
+    "checkedThrough": null,
+    "jokerWeek": null,
+    "jokersUsed": 0
+  },
+  "wallet": { "points": 20, "moves": 23, "spins": 1, "materials": { "plant": 1, "tile": 4 } },
+  "activity": {
+    "2026-12-20": { "lessons": 1, "reviews": 0, "goalRewarded": false },
+    "2026-12-21": { "lessons": 1, "reviews": 0, "goalRewarded": false }
+  },
+  "events": [
+    { "type": "firstLesson", "day": "2026-12-20", "seq": 1 },
+    { "type": "lessonCompleted", "lessonId": "u01-l1", "unitId": "u01", "day": "2026-12-20", "seq": 2 },
+    { "type": "lessonCompleted", "lessonId": "u01-l2", "unitId": "u01", "day": "2026-12-21", "seq": 3 }
+  ],
+  "activeSession": null,
+  "lastResult": null,
+  "lastBackupDay": null,
+  "house": {
+    "openedBoxes": ["tmp-perchero"],
+    "owned": ["planta-albahaca"],
+    "placed": { "tmp-punto-cocina": "planta-albahaca" }
+  },
+  "houseMode": "list"
+}

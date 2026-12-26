@@ -1,5 +1,5 @@
 // Corrección de respuestas escritas.
-import type { Unit } from '../content/schema';
+import type { Trap, Unit } from '../content/schema';
 import { normalize, stripAccents, tokens } from './normalize';
 
 export type Lang = 'it' | 'es';
@@ -7,6 +7,7 @@ export interface Verdict {
   result: 'correct' | 'almost' | 'wrong';
   expected: string;
   issue?: 'accent' | 'typo' | 'double';
+  note?: string; // por qué está mal, cuando lo escrito es una trampa de la frase
 }
 
 // Una errata solo se perdona en palabras de este largo o más: en las cortas, una letra hace otra palabra.
@@ -15,6 +16,7 @@ const TYPO_MIN_LETTERS = 5;
 const ENDING_LETTERS = 2;
 
 const plain = (text: string) => stripAccents(normalize(text));
+const sameWords = ({ got, want }: { got: string[]; want: string[] }) => got.join(' ') === want.join(' ');
 
 /** Las palabras del curso en ese idioma, sin tildes: escribir otra de ellas no es una errata. */
 export function buildLexicon(units: Unit[], lang: Lang): Set<string> {
@@ -27,9 +29,15 @@ export function buildLexicon(units: Unit[], lang: Lang): Set<string> {
 
 /**
  * Compara lo escrito con las respuestas aceptadas. `lexicon` es el del idioma en que se escribe. Cada regla se prueba
- * contra todas las aceptadas antes de pasar a la siguiente.
+ * contra todas las aceptadas antes de pasar a la siguiente. Las `traps` son los errores típicos de esa frase.
  */
-export function checkText(input: string, accepts: string[], lang: Lang, lexicon: ReadonlySet<string>): Verdict {
+export function checkText(
+  input: string,
+  accepts: string[],
+  lang: Lang,
+  lexicon: ReadonlySet<string>,
+  traps: Trap[] = [],
+): Verdict {
   const wrong: Verdict = { result: 'wrong', expected: accepts[0] };
   const written = normalize(input);
   if (written === '') return wrong;
@@ -38,20 +46,25 @@ export function checkText(input: string, accepts: string[], lang: Lang, lexicon:
   if (exact !== undefined) return { result: 'correct', expected: exact };
 
   // Desde aquí se comparan las palabras sin tildes, contra cada aceptada.
-  const compared = accepts.map((accept) => {
-    const wanted = tokens(normalize(accept));
+  const against = (text: string) => {
+    const wanted = tokens(normalize(text));
     let typed = tokens(written);
     if (lang === 'it')
       typed = typed.map((word, i) => withoutAccentApostrophe(withPoApostrophe(word, wanted[i]), wanted[i]));
-    return { accept, got: typed.map(stripAccents), want: wanted.map(stripAccents) };
-  });
+    return { got: typed.map(stripAccents), want: wanted.map(stripAccents) };
+  };
+  const compared = accepts.map((accept) => ({ accept, ...against(accept) }));
 
-  const unaccented = compared.find(({ got, want }) => got.join(' ') === want.join(' '));
+  const unaccented = compared.find(sameWords);
   if (unaccented) {
     return lang === 'it'
       ? { result: 'almost', expected: unaccented.accept, issue: 'accent' }
       : { result: 'correct', expected: unaccented.accept };
   }
+
+  // La trampa va antes que la doble y la errata: explica ese error en particular.
+  const trap = traps.find((candidate) => sameWords(against(candidate.it)));
+  if (trap) return { ...wrong, note: trap.noteEs };
 
   // Las reglas que siguen solo miran las aceptadas que difieren en una sola palabra.
   const near = compared.flatMap(({ accept, got, want }) => {

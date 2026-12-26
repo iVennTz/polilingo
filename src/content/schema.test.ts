@@ -27,3 +27,21 @@ test('rechaza texto italiano vacío', () => {
   u.phrases[0].it = '  ';
   expect(() => parseUnit(u)).toThrow();
 });
+test('conserva forms, newForms, traps y noVariants, y rechaza una trampa sin explicación o una exclusión sin motivo', () => {
+  const u = makeUnit();
+  u.words[0].forms = ['cilena'];
+  u.newForms = { 'u01-w02': ['prende'] };
+  u.phrases[0].traps = [{ it: 'x', noteEs: 'porque sí' }];
+  u.phrases[0].noVariants = [{ text: 'y', reason: 'suena mal' }];
+  const parsed = parseUnit(u);
+  expect(parsed.words[0].forms).toEqual(['cilena']);
+  expect(parsed.newForms).toEqual({ 'u01-w02': ['prende'] });
+  expect(parsed.phrases[0].traps).toEqual([{ it: 'x', noteEs: 'porque sí' }]);
+  expect(parsed.phrases[0].noVariants).toEqual([{ text: 'y', reason: 'suena mal' }]);
+
+  const trap = makeUnit();
+  expect(() => parseUnit({ ...trap, phrases: [{ ...trap.phrases[0], traps: [{ it: 'x' }] }] })).toThrow();
+  const excluded = makeUnit();
+  excluded.phrases[0].noVariants = [{ text: 'y', reason: ' ' }];
+  expect(() => parseUnit(excluded)).toThrow();
+});

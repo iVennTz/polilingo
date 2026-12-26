@@ -1,13 +1,15 @@
 // Contra `npm run preview`, con el contenido real.
 import { expect, test, type Page } from '@playwright/test';
 import { initialState, type AppState } from '../src/storage/state';
-import { answerCurrent, finishWelcome, playLesson, seedState, waitForSave } from './helpers';
+import { answerCurrent, finishWelcome, phoneVoice, playLesson, seedState, waitForSave } from './helpers';
 
 const HOME = '/polilingo/?debug=1&seed=1';
 const ME = `${HOME}#/yo`;
 const LESSON = `${HOME}#/leccion/u01-l1`;
 const state = (page: Page) => page.evaluate(() => window.__polilingo!.state());
 const currentId = (page: Page) => page.evaluate(() => window.__polilingo!.currentExercise()?.id ?? null);
+
+test.beforeEach(({ page }) => phoneVoice(page));
 
 test('primera vez y una lección completa', async ({ page }) => {
   await page.goto(HOME);
@@ -17,7 +19,7 @@ test('primera vez y una lección completa', async ({ page }) => {
   await expect(page.getByText('Lección terminada')).toBeVisible();
   await expect(page.getByText('15 de 15', { exact: true })).toBeVisible();
   await expect(page.getByText('Racha: 1 día', { exact: true })).toBeVisible();
-  await page.goBack(); // "atrás" desde Resultado: Aprender, y no una lección sin sesión
+  await page.goBack(); // "atrás" desde Resultado: la Casa, y no una lección sin sesión
   await expect(page.getByRole('button', { name: 'Continuar' })).toBeVisible();
 });
 test('un error vuelve al final de la lección', async ({ page }) => {
@@ -48,17 +50,13 @@ test('recargar a mitad de lección retoma en el mismo ejercicio', async ({ page 
   expect(await currentId(page)).toBe(before);
 });
 test('sin internet se puede hacer una lección', async ({ page, context }) => {
-  test.setTimeout(90_000); // cada ejercicio de hablar puede gastar tres intentos de hasta 8 segundos
+  const base = initialState();
+  await seedState(page, { ...base, settings: { ...base.settings, onboarded: true, listen: false, speak: true } });
   await page.goto(HOME);
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
   });
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
-  await finishWelcome(page);
-  await page.goto(ME);
-  await page.getByLabel('Ejercicios de hablar').click(); // hablar encendido; escuchar sigue apagado
-  await expect.poll(async () => (await state(page)).settings).toMatchObject({ listen: false, speak: true });
-  await waitForSave(page);
   await context.setOffline(true);
   await page.reload();
   await page.goto(LESSON);
@@ -119,7 +117,7 @@ test('un estado sembrado antes de arrancar es el que carga la app', async ({ pag
   };
   await seedState(page, seeded); // antes de la primera visita a la app
   await page.goto(HOME);
-  await expect(page.getByRole('button', { name: 'Continuar' })).toBeVisible(); // Aprender: la bienvenida ya venía hecha
+  await expect(page.getByRole('button', { name: 'Continuar' })).toBeVisible(); // la Casa: la bienvenida ya venía hecha
   expect(await state(page)).toMatchObject({
     settings: { onboarded: true },
     progress: { lessons: { 'u01-l1': { day: '2026-12-21', perfect: true } } },

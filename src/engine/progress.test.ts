@@ -1,6 +1,7 @@
 import { expect, test } from 'vitest';
 import { makeCourse, makeUnit } from '../test/fixtures';
-import { completeLesson, emptyProgress, lessonStatus, nextLesson, type ProgressEvent } from './progress';
+import { stagesContent } from '../test/helpers';
+import { completeLesson, emptyProgress, lessonStatus, nextLesson, skipStage, type ProgressEvent } from './progress';
 import { emptyWallet, rewardGoal, rewardLesson, rewardReview } from './rewards';
 
 const a = makeUnit('u01', 1, 1),
@@ -50,4 +51,34 @@ test('una etapa saltada abre la unidad que sigue a cada una de las suyas', () =>
   const skipped = { ...emptyProgress, skippedStages: [1] };
   expect(lessonStatus(course, [a, b], skipped, 'u02-l1')).toBe('open');
   expect(lessonStatus(course, [a, b], skipped, 'u02-l2')).toBe('locked');
+});
+
+test('tras saltar la etapa 1, lo siguiente es la 2, y la 1 vuelve cuando no queda otra', () => {
+  const { course: four, units } = stagesContent;
+  expect(nextLesson(four, units, { ...emptyProgress, skippedStages: [1] })).toBe('u06-l1');
+  expect(nextLesson(four, units, { ...emptyProgress, skippedStages: [1, 2, 3, 4] })).toBe('u01-l1');
+});
+test('una etapa saltada cuenta para terminar el curso, una sola vez', () => {
+  const { course: four, units } = stagesContent;
+  const r = skipStage(four, units, { ...emptyProgress, skippedStages: [1, 2, 3] }, 4, '2026-12-21');
+  expect(r.events.map((x) => x.type)).toEqual(['stageSkipped', 'courseCompleted']);
+  expect(skipStage(four, units, r.progress, 4, '2026-12-21')).toEqual({ progress: r.progress, events: [] });
+  expect(completeLesson(four, units, r.progress, 'u01-l1', true, '2026-12-22').events.map((x) => x.type)).toEqual([
+    'firstLesson',
+    'lessonCompleted',
+  ]);
+});
+test('el curso se completa con la última lección que faltaba, con las otras etapas saltadas', () => {
+  const { course: four, units } = stagesContent;
+  const last = units.slice(15).flatMap((u) => u.lessons.map((l) => l.id));
+  const p = last.slice(0, -1).reduce((done, id) => completeLesson(four, units, done, id, true, '2026-12-21').progress, {
+    ...emptyProgress,
+    skippedStages: [1, 2, 3],
+  });
+  expect(types(completeLesson(four, units, p, last.at(-1)!, true, '2026-12-22').events)).toEqual([
+    'lessonCompleted',
+    'unitCompleted',
+    'stageCompleted',
+    'courseCompleted',
+  ]);
 });

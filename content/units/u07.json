@@ -1,0 +1,1130 @@
+{
+  "id": "u07",
+  "stage": 2,
+  "order": 7,
+  "titleEs": "El supermercado y pagar",
+  "titleIt": "Al supermercato",
+  "situationEs": "Buscas un producto y pagas en la caja.",
+  "words": [
+    {
+      "id": "u07-w01",
+      "it": "supermercato",
+      "es": "supermercado",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u07-w02",
+      "it": "carrello",
+      "es": "carro (del supermercado)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u07-w03",
+      "it": "corsia",
+      "es": "pasillo (del supermercado)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w04",
+      "it": "reparto",
+      "es": "sección",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u07-w05",
+      "it": "frigorifero",
+      "es": "refrigerador",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u07-w06",
+      "it": "scatola",
+      "es": "caja (para guardar cosas)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w07",
+      "it": "bottiglia",
+      "es": "botella",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w08",
+      "it": "mettere",
+      "es": "poner",
+      "pos": "verb",
+      "forms": ["metto"]
+    },
+    {
+      "id": "u07-w09",
+      "it": "cercare",
+      "es": "buscar",
+      "pos": "verb",
+      "forms": ["cerco"]
+    },
+    {
+      "id": "u07-w10",
+      "it": "trovare",
+      "es": "encontrar",
+      "pos": "verb",
+      "forms": ["trovo"]
+    },
+    {
+      "id": "u07-w11",
+      "it": "comprare",
+      "es": "comprar",
+      "pos": "verb",
+      "forms": ["compro"]
+    },
+    {
+      "id": "u07-w12",
+      "it": "fare la spesa",
+      "es": "hacer las compras",
+      "pos": "expr"
+    },
+    {
+      "id": "u07-w13",
+      "it": "lista",
+      "es": "lista",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w14",
+      "it": "prodotto",
+      "es": "producto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u07-w15",
+      "it": "sapone",
+      "es": "jabón",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u07-w16",
+      "it": "detersivo",
+      "es": "detergente",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u07-w17",
+      "it": "spugna",
+      "es": "esponja",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w18",
+      "it": "carta igienica",
+      "es": "papel higiénico",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w19",
+      "it": "spazzatura",
+      "es": "basura",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w20",
+      "it": "fazzoletto",
+      "es": "pañuelo",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["fazzoletti"]
+    },
+    {
+      "id": "u07-w21",
+      "it": "aprire",
+      "es": "abrir",
+      "pos": "verb",
+      "noteId": "u07-n2",
+      "forms": ["apro", "apre"]
+    },
+    {
+      "id": "u07-w22",
+      "it": "finire",
+      "es": "terminar, acabarse",
+      "pos": "verb",
+      "noteId": "u07-n2",
+      "forms": ["finisce"]
+    },
+    {
+      "id": "u07-w23",
+      "it": "pulire",
+      "es": "limpiar",
+      "pos": "verb",
+      "noteId": "u07-n2",
+      "forms": ["pulisco", "pulisci"]
+    },
+    {
+      "id": "u07-w24",
+      "it": "chiudere",
+      "es": "cerrar",
+      "pos": "verb",
+      "forms": ["chiude"]
+    },
+    {
+      "id": "u07-w25",
+      "it": "aperto",
+      "es": "abierto",
+      "pos": "adj"
+    },
+    {
+      "id": "u07-w26",
+      "it": "chiuso",
+      "es": "cerrado",
+      "pos": "adj"
+    },
+    {
+      "id": "u07-w27",
+      "it": "offerta",
+      "es": "oferta",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w28",
+      "it": "sconto",
+      "es": "descuento",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u07-w29",
+      "it": "fila",
+      "es": "fila",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w30",
+      "it": "cliente",
+      "es": "cliente",
+      "pos": "noun"
+    },
+    {
+      "id": "u07-w31",
+      "it": "cassa",
+      "es": "caja (donde se paga)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w32",
+      "it": "in contanti",
+      "es": "en efectivo",
+      "pos": "expr"
+    },
+    {
+      "id": "u07-w33",
+      "it": "carta di credito",
+      "es": "tarjeta de crédito",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w34",
+      "it": "tessera",
+      "es": "tarjeta (de socio)",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w35",
+      "it": "prezzo",
+      "es": "precio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u07-w36",
+      "it": "moneta",
+      "es": "moneda",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w37",
+      "it": "cinquanta",
+      "es": "cincuenta",
+      "pos": "other"
+    },
+    {
+      "id": "u07-w38",
+      "it": "sacchetto",
+      "es": "bolsa (de compras)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u07-w39",
+      "it": "borsa",
+      "es": "cartera, bolso",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u07-w40",
+      "it": "cento",
+      "es": "cien",
+      "pos": "other"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u07-p01",
+      "it": "Scusi, in quale corsia trovo lo zucchero?",
+      "es": "Disculpe, ¿en qué pasillo encuentro el azúcar?",
+      "acceptsIt": [
+        "Scusi, in che corsia trovo lo zucchero?",
+        "Mi scusi, in quale corsia trovo lo zucchero?",
+        "Mi scusi, in che corsia trovo lo zucchero?",
+        "Scusi, in quale corsia è lo zucchero?",
+        "Scusi, in quale corsia si trova lo zucchero?",
+        "Scusi, in che corsia è lo zucchero?",
+        "Scusi, in che corsia si trova lo zucchero?"
+      ],
+      "acceptsEs": [
+        "Disculpe, ¿en qué pasillo está el azúcar?",
+        "Perdone, ¿en qué pasillo encuentro el azúcar?",
+        "Perdone, ¿en qué pasillo está el azúcar?",
+        "Perdón, ¿en qué pasillo encuentro el azúcar?",
+        "Perdón, ¿en qué pasillo está el azúcar?",
+        "Disculpe, ¿en cuál pasillo encuentro el azúcar?",
+        "Disculpe, ¿en cuál pasillo está el azúcar?"
+      ],
+      "wordIds": ["u01-w22", "u04-w13", "u06-w29", "u07-w03", "u07-w10"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Scusi, in quale corsia trovo il zucchero?",
+          "noteEs": "Ante un masculino con z, el artículo es lo: lo zucchero."
+        }
+      ]
+    },
+    {
+      "id": "u07-p02",
+      "it": "Metto la bottiglia nel carrello.",
+      "es": "Pongo la botella en el carro.",
+      "acceptsIt": ["Io metto la bottiglia nel carrello."],
+      "acceptsEs": [
+        "Pongo la botella en el carrito.",
+        "Yo pongo la botella en el carro.",
+        "Yo pongo la botella en el carrito.",
+        "Meto la botella en el carro.",
+        "Meto la botella en el carrito.",
+        "Yo meto la botella en el carro.",
+        "Yo meto la botella en el carrito.",
+        "Dejo la botella en el carro.",
+        "Dejo la botella en el carrito.",
+        "Yo dejo la botella en el carro.",
+        "Yo dejo la botella en el carrito.",
+        "Echo la botella al carro.",
+        "Yo echo la botella al carro."
+      ],
+      "wordIds": ["u07-w02", "u07-w07", "u07-w08"],
+      "register": "neutral",
+      "noteId": "u07-n1",
+      "traps": [
+        {
+          "it": "Metto la bottiglia in il carrello.",
+          "noteEs": "En italiano, in + il se junta: nel."
+        }
+      ]
+    },
+    {
+      "id": "u07-p03",
+      "it": "Il latte è nel frigorifero.",
+      "es": "La leche está en el refrigerador.",
+      "acceptsIt": [
+        "Il latte è in frigorifero.",
+        "Il latte è nel frigo.",
+        "Il latte è in frigo.",
+        "Nel frigorifero c'è il latte."
+      ],
+      "acceptsEs": [
+        "La leche está en el refri.",
+        "La leche está en la nevera.",
+        "La leche está en el frigorífico.",
+        "En el refrigerador está la leche."
+      ],
+      "wordIds": ["u01-w29", "u04-w04", "u07-w05"],
+      "register": "neutral",
+      "noteId": "u07-n1",
+      "traps": [
+        {
+          "it": "La latte è nel frigorifero.",
+          "noteEs": "Latte es masculino en italiano: il latte."
+        }
+      ]
+    },
+    {
+      "id": "u07-p04",
+      "it": "C'è una scatola sullo scaffale.",
+      "es": "Hay una caja en el estante.",
+      "acceptsIt": ["Sullo scaffale c'è una scatola.", "C'è una scatola sopra lo scaffale."],
+      "acceptsEs": [
+        "Hay una caja en la repisa.",
+        "Hay una caja sobre el estante.",
+        "Hay una caja sobre la repisa.",
+        "Hay una caja en la estantería.",
+        "Hay una caja encima del estante.",
+        "Hay una caja arriba del estante.",
+        "En el estante hay una caja.",
+        "En la repisa hay una caja."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u05-w22", "u07-w06"],
+      "register": "neutral",
+      "noteId": "u07-n1",
+      "traps": [
+        {
+          "it": "C'è una scatola su lo scaffale.",
+          "noteEs": "En italiano, su + lo se junta: sullo."
+        }
+      ]
+    },
+    {
+      "id": "u07-p05",
+      "it": "Cerco il reparto dei biscotti.",
+      "es": "Busco la sección de las galletas.",
+      "acceptsIt": [
+        "Cerco il reparto biscotti.",
+        "Io cerco il reparto dei biscotti.",
+        "Io cerco il reparto biscotti.",
+        "Sto cercando il reparto dei biscotti.",
+        "Io sto cercando il reparto dei biscotti."
+      ],
+      "acceptsEs": [
+        "Busco la sección de galletas.",
+        "Yo busco la sección de las galletas.",
+        "Yo busco la sección de galletas.",
+        "Estoy buscando la sección de las galletas.",
+        "Estoy buscando la sección de galletas.",
+        "Yo estoy buscando la sección de las galletas.",
+        "Yo estoy buscando la sección de galletas.",
+        "Ando buscando la sección de las galletas."
+      ],
+      "wordIds": ["u04-w16", "u07-w04", "u07-w09"],
+      "register": "neutral",
+      "noteId": "u07-n1",
+      "traps": [
+        {
+          "it": "Cerco il reparto di i biscotti.",
+          "noteEs": "En italiano, di + i se junta: dei."
+        }
+      ]
+    },
+    {
+      "id": "u07-p06",
+      "it": "Nel supermercato c'è un reparto nuovo.",
+      "es": "En el supermercado hay una sección nueva.",
+      "acceptsIt": [
+        "Nel supermercato c'è un nuovo reparto.",
+        "Al supermercato c'è un reparto nuovo.",
+        "Al supermercato c'è un nuovo reparto.",
+        "C'è un reparto nuovo nel supermercato.",
+        "C'è un reparto nuovo al supermercato.",
+        "C'è un nuovo reparto nel supermercato.",
+        "C'è un nuovo reparto al supermercato."
+      ],
+      "acceptsEs": [
+        "En el supermercado hay una nueva sección.",
+        "Hay una sección nueva en el supermercado.",
+        "Hay una nueva sección en el supermercado."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u05-w34", "u07-w01", "u07-w04"],
+      "register": "neutral",
+      "noteId": "u07-n1",
+      "traps": [
+        {
+          "it": "In il supermercato c'è un reparto nuovo.",
+          "noteEs": "En italiano, in + il se junta: nel."
+        }
+      ]
+    },
+    {
+      "id": "u07-p07",
+      "it": "Ho la lista per fare la spesa.",
+      "es": "Tengo la lista para hacer las compras.",
+      "acceptsIt": ["Ho la lista per la spesa.", "Io ho la lista per fare la spesa.", "Io ho la lista per la spesa."],
+      "acceptsEs": [
+        "Tengo la lista para hacer la compra.",
+        "Tengo la lista para ir de compras.",
+        "Tengo la lista para comprar.",
+        "Yo tengo la lista para hacer las compras.",
+        "Yo tengo la lista para hacer la compra.",
+        "Yo tengo la lista para ir de compras.",
+        "Yo tengo la lista para comprar."
+      ],
+      "wordIds": ["u02-w21", "u07-w12", "u07-w13"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ho la lista per fare la compra.",
+          "noteEs": "«Las compras» de la casa se dicen la spesa: fare la spesa."
+        }
+      ]
+    },
+    {
+      "id": "u07-p08",
+      "it": "Vorrei comprare il detersivo e una spugna.",
+      "es": "Quisiera comprar detergente y una esponja.",
+      "acceptsIt": [
+        "Vorrei comprare detersivo e una spugna.",
+        "Vorrei comprare del detersivo e una spugna.",
+        "Vorrei comprare un detersivo e una spugna.",
+        "Io vorrei comprare il detersivo e una spugna.",
+        "Io vorrei comprare detersivo e una spugna.",
+        "Io vorrei comprare del detersivo e una spugna.",
+        "Io vorrei comprare un detersivo e una spugna.",
+        "Vorrei comprare una spugna e il detersivo.",
+        "Io vorrei comprare una spugna e il detersivo."
+      ],
+      "acceptsEs": [
+        "Quisiera comprar el detergente y una esponja.",
+        "Quisiera comprar un detergente y una esponja.",
+        "Yo quisiera comprar detergente y una esponja.",
+        "Yo quisiera comprar el detergente y una esponja.",
+        "Yo quisiera comprar un detergente y una esponja.",
+        "Querría comprar detergente y una esponja.",
+        "Yo querría comprar detergente y una esponja.",
+        "Me gustaría comprar detergente y una esponja.",
+        "Quisiera comprar una esponja y detergente.",
+        "Yo quisiera comprar una esponja y detergente."
+      ],
+      "wordIds": ["u06-w01", "u07-w11", "u07-w16", "u07-w17"],
+      "register": "neutral"
+    },
+    {
+      "id": "u07-p09",
+      "it": "Il sapone è accanto al detersivo.",
+      "es": "El jabón está al lado del detergente.",
+      "acceptsIt": [
+        "Il sapone è di fianco al detersivo.",
+        "Il sapone è vicino al detersivo.",
+        "Accanto al detersivo c'è il sapone."
+      ],
+      "acceptsEs": ["El jabón está junto al detergente.", "Al lado del detergente está el jabón."],
+      "wordIds": ["u01-w29", "u05-w20", "u07-w15", "u07-w16"],
+      "register": "neutral",
+      "noteId": "u07-n1",
+      "traps": [
+        {
+          "it": "Il sapone è accanto a il detersivo.",
+          "noteEs": "En italiano, a + il se junta: al."
+        }
+      ]
+    },
+    {
+      "id": "u07-p10",
+      "it": "Compro la carta igienica e i fazzoletti.",
+      "es": "Compro papel higiénico y pañuelos.",
+      "acceptsIt": [
+        "Compro carta igienica e fazzoletti.",
+        "Compro i fazzoletti e la carta igienica.",
+        "Io compro la carta igienica e i fazzoletti.",
+        "Io compro carta igienica e fazzoletti.",
+        "Io compro i fazzoletti e la carta igienica."
+      ],
+      "acceptsEs": [
+        "Compro papel higiénico y los pañuelos.",
+        "Compro el papel higiénico y pañuelos.",
+        "Compro el papel higiénico y los pañuelos.",
+        "Compro confort y pañuelos.",
+        "Compro confort y los pañuelos.",
+        "Yo compro papel higiénico y pañuelos.",
+        "Yo compro papel higiénico y los pañuelos.",
+        "Yo compro el papel higiénico y pañuelos.",
+        "Yo compro el papel higiénico y los pañuelos.",
+        "Yo compro confort y pañuelos.",
+        "Yo compro confort y los pañuelos.",
+        "Compro papel higiénico y pañuelos desechables.",
+        "Yo compro papel higiénico y pañuelos desechables."
+      ],
+      "wordIds": ["u07-w11", "u07-w18", "u07-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Compro la carta igienica e i fazoletti.",
+          "noteEs": "Fazzoletti lleva dos z."
+        }
+      ]
+    },
+    {
+      "id": "u07-p11",
+      "it": "Cerco un prodotto per il bagno.",
+      "es": "Busco un producto para el baño.",
+      "acceptsIt": [
+        "Io cerco un prodotto per il bagno.",
+        "Sto cercando un prodotto per il bagno.",
+        "Io sto cercando un prodotto per il bagno."
+      ],
+      "acceptsEs": [
+        "Yo busco un producto para el baño.",
+        "Estoy buscando un producto para el baño.",
+        "Yo estoy buscando un producto para el baño.",
+        "Ando buscando un producto para el baño."
+      ],
+      "wordIds": ["u05-w06", "u07-w09", "u07-w14"],
+      "register": "neutral"
+    },
+    {
+      "id": "u07-p12",
+      "it": "La spazzatura è accanto alla porta.",
+      "es": "La basura está al lado de la puerta.",
+      "acceptsIt": [
+        "La spazzatura è di fianco alla porta.",
+        "La spazzatura è vicino alla porta.",
+        "Accanto alla porta c'è la spazzatura."
+      ],
+      "acceptsEs": ["La basura está junto a la puerta.", "Al lado de la puerta está la basura."],
+      "wordIds": ["u01-w29", "u05-w11", "u05-w20", "u07-w19"],
+      "register": "neutral",
+      "noteId": "u07-n1",
+      "traps": [
+        {
+          "it": "La spazzatura è accanto a la porta.",
+          "noteEs": "En italiano, a + la se junta: alla."
+        }
+      ]
+    },
+    {
+      "id": "u07-p13",
+      "it": "A che ora apre e a che ora chiude?",
+      "es": "¿A qué hora abre y a qué hora cierra?",
+      "acceptsIt": ["A che ora apre e chiude?", "Quando apre e quando chiude?"],
+      "acceptsEs": [
+        "¿A qué hora abre y cierra?",
+        "¿A qué hora abren y a qué hora cierran?",
+        "¿A qué hora abren y cierran?",
+        "¿Cuándo abre y cuándo cierra?"
+      ],
+      "wordIds": ["u03-w18", "u07-w21", "u07-w24"],
+      "register": "neutral",
+      "noteId": "u07-n2"
+    },
+    {
+      "id": "u07-p14",
+      "it": "Oggi è aperto, domani è chiuso.",
+      "es": "Hoy está abierto, mañana está cerrado.",
+      "acceptsIt": [
+        "Oggi è aperto, domani chiuso.",
+        "Oggi è aperto, ma domani è chiuso.",
+        "Oggi è aperto, e domani è chiuso.",
+        "È aperto oggi, domani è chiuso."
+      ],
+      "acceptsEs": [
+        "Hoy está abierto, mañana cerrado.",
+        "Hoy está abierto, pero mañana está cerrado.",
+        "Hoy está abierto y mañana está cerrado."
+      ],
+      "wordIds": ["u01-w29", "u03-w20", "u03-w29", "u07-w25", "u07-w26"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Oggi è aberto, domani è chiuso.",
+          "noteEs": "Aperto se escribe con p."
+        }
+      ]
+    },
+    {
+      "id": "u07-p15",
+      "it": "Il sabato pulisco la casa.",
+      "es": "Los sábados limpio la casa.",
+      "acceptsIt": [
+        "Il sabato io pulisco la casa.",
+        "Io il sabato pulisco la casa.",
+        "Di sabato pulisco la casa.",
+        "Di sabato io pulisco la casa.",
+        "Io di sabato pulisco la casa.",
+        "Pulisco la casa il sabato.",
+        "Pulisco la casa di sabato.",
+        "Io pulisco la casa il sabato.",
+        "Io pulisco la casa di sabato.",
+        "Il sabato pulisco casa.",
+        "Il sabato io pulisco casa.",
+        "Io il sabato pulisco casa."
+      ],
+      "acceptsEs": [
+        "Los sábados yo limpio la casa.",
+        "Yo los sábados limpio la casa.",
+        "Limpio la casa los sábados.",
+        "Yo limpio la casa los sábados.",
+        "Los sábados hago el aseo de la casa.",
+        "Los sábados yo hago el aseo de la casa.",
+        "Yo los sábados hago el aseo de la casa.",
+        "Hago el aseo de la casa los sábados.",
+        "Yo hago el aseo de la casa los sábados."
+      ],
+      "wordIds": ["u03-w36", "u05-w01", "u07-w23"],
+      "register": "neutral",
+      "noteId": "u07-n2",
+      "traps": [
+        {
+          "it": "Il sabato pulo la casa.",
+          "noteEs": "Pulire agrega -isc- con io: pulisco."
+        }
+      ]
+    },
+    {
+      "id": "u07-p16",
+      "it": "L'offerta finisce domani.",
+      "es": "La oferta termina mañana.",
+      "acceptsIt": ["L'offerta termina domani.", "L'offerta scade domani.", "Domani finisce l'offerta."],
+      "acceptsEs": [
+        "La oferta se termina mañana.",
+        "La oferta se acaba mañana.",
+        "La oferta vence mañana.",
+        "Mañana termina la oferta.",
+        "Mañana se acaba la oferta.",
+        "La promoción termina mañana."
+      ],
+      "wordIds": ["u03-w29", "u07-w22", "u07-w27"],
+      "register": "neutral",
+      "noteId": "u07-n2",
+      "traps": [
+        {
+          "it": "La offerta finisce domani.",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'offerta."
+        }
+      ]
+    },
+    {
+      "id": "u07-p17",
+      "it": "C'è uno sconto o un'offerta?",
+      "es": "¿Hay un descuento o una oferta?",
+      "acceptsIt": ["C'è un'offerta o uno sconto?", "C'è qualche sconto o offerta?"],
+      "acceptsEs": [
+        "¿Hay descuento u oferta?",
+        "¿Hay algún descuento o alguna oferta?",
+        "¿Hay algún descuento o una oferta?",
+        "¿Hay algún descuento u oferta?",
+        "¿Hay una oferta o un descuento?"
+      ],
+      "wordIds": ["u01-w29", "u03-w02", "u05-w03", "u07-w27", "u07-w28"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "C'è un sconto o un'offerta?",
+          "noteEs": "Ante un masculino con s más otra consonante va uno: uno sconto."
+        }
+      ]
+    },
+    {
+      "id": "u07-p18",
+      "it": "Il cliente è in fila.",
+      "es": "El cliente está en la fila.",
+      "acceptsIt": ["Il cliente è nella fila.", "Il cliente fa la fila.", "Il cliente sta facendo la fila."],
+      "acceptsEs": [
+        "El cliente está en fila.",
+        "El cliente está haciendo fila.",
+        "El cliente está haciendo la fila.",
+        "El cliente hace fila.",
+        "El cliente hace la fila."
+      ],
+      "wordIds": ["u01-w29", "u07-w29", "u07-w30"],
+      "register": "neutral"
+    },
+    {
+      "id": "u07-p19",
+      "it": "Pago in contanti alla cassa.",
+      "es": "Pago en efectivo en la caja.",
+      "acceptsIt": [
+        "Io pago in contanti alla cassa.",
+        "Pago alla cassa in contanti.",
+        "Io pago alla cassa in contanti."
+      ],
+      "acceptsEs": [
+        "Yo pago en efectivo en la caja.",
+        "Pago en la caja en efectivo.",
+        "Yo pago en la caja en efectivo.",
+        "Pago en efectivo en caja.",
+        "Yo pago en efectivo en caja."
+      ],
+      "wordIds": ["u04-w22", "u07-w31", "u07-w32"],
+      "register": "neutral",
+      "noteId": "u07-n1",
+      "traps": [
+        {
+          "it": "Pago in contanti a la cassa.",
+          "noteEs": "En italiano, a + la se junta: alla."
+        }
+      ]
+    },
+    {
+      "id": "u07-p20",
+      "it": "In contanti o con la carta di credito?",
+      "es": "¿En efectivo o con tarjeta de crédito?",
+      "acceptsIt": [
+        "In contanti o con carta di credito?",
+        "Con la carta di credito o in contanti?",
+        "Contanti o carta di credito?"
+      ],
+      "acceptsEs": [
+        "¿En efectivo o con la tarjeta de crédito?",
+        "¿En efectivo o con una tarjeta de crédito?",
+        "¿Con tarjeta de crédito o en efectivo?",
+        "¿Efectivo o tarjeta de crédito?"
+      ],
+      "wordIds": ["u07-w32", "u07-w33"],
+      "register": "neutral"
+    },
+    {
+      "id": "u07-p21",
+      "it": "Ha la tessera del supermercato?",
+      "es": "¿Tiene la tarjeta del supermercado?",
+      "acceptsIt": ["Lei ha la tessera del supermercato?", "Ha Lei la tessera del supermercato?"],
+      "acceptsEs": [
+        "¿Tiene tarjeta del supermercado?",
+        "¿Usted tiene la tarjeta del supermercado?",
+        "¿Usted tiene tarjeta del supermercado?",
+        "¿Tiene usted la tarjeta del supermercado?",
+        "¿Tiene usted tarjeta del supermercado?",
+        "¿Tiene la tarjeta de socio del supermercado?",
+        "¿Tiene la tarjeta de socia del supermercado?",
+        "¿Usted tiene la tarjeta de socio del supermercado?",
+        "¿Usted tiene la tarjeta de socia del supermercado?",
+        "¿Tiene usted la tarjeta de socio del supermercado?",
+        "¿Tiene usted la tarjeta de socia del supermercado?",
+        "¿Ud. tiene la tarjeta del supermercado?",
+        "¿Ud. tiene tarjeta del supermercado?",
+        "¿Tiene Ud. la tarjeta del supermercado?",
+        "¿Tiene Ud. tarjeta del supermercado?",
+        "¿Ud. tiene la tarjeta de socio del supermercado?",
+        "¿Ud. tiene la tarjeta de socia del supermercado?",
+        "¿Tiene Ud. la tarjeta de socio del supermercado?",
+        "¿Tiene Ud. la tarjeta de socia del supermercado?"
+      ],
+      "wordIds": ["u02-w25", "u07-w01", "u07-w34"],
+      "register": "lei",
+      "noteId": "u07-n1",
+      "traps": [
+        {
+          "it": "Ha la tessera di il supermercato?",
+          "noteEs": "En italiano, di + il se junta: del."
+        }
+      ]
+    },
+    {
+      "id": "u07-p22",
+      "it": "Quanto costa un sacchetto?",
+      "es": "¿Cuánto cuesta una bolsa?",
+      "acceptsIt": ["Quanto costa il sacchetto?", "Quanto viene un sacchetto?", "Un sacchetto quanto costa?"],
+      "acceptsEs": [
+        "¿Cuánto vale una bolsa?",
+        "¿Cuánto sale una bolsa?",
+        "¿Cuánto cuesta la bolsa?",
+        "¿Cuánto vale la bolsa?",
+        "¿Cuánto sale la bolsa?",
+        "¿Una bolsa cuánto cuesta?"
+      ],
+      "wordIds": ["u04-w32", "u06-w31", "u07-w38"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Quanto costa una sacchetto?",
+          "noteEs": "Sacchetto es masculino: un sacchetto."
+        }
+      ]
+    },
+    {
+      "id": "u07-p23",
+      "it": "Sono cinquanta euro, non cento.",
+      "es": "Son cincuenta euros, no cien.",
+      "acceptsIt": [
+        "Sono cinquanta euro, non 100.",
+        "Sono 50 euro, non cento.",
+        "Sono 50 euro, non 100.",
+        "Sono cinquanta euro e non cento.",
+        "Sono cinquanta euro e non 100.",
+        "Sono 50 euro e non cento.",
+        "Sono 50 euro e non 100."
+      ],
+      "acceptsEs": [
+        "Son cincuenta euros, no 100.",
+        "Son 50 euros, no cien.",
+        "Son 50 euros, no 100.",
+        "Son cincuenta euros y no cien.",
+        "Son cincuenta euros y no 100.",
+        "Son 50 euros y no cien.",
+        "Son 50 euros y no 100."
+      ],
+      "wordIds": ["u01-w27", "u01-w36", "u04-w33", "u07-w37", "u07-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Sono cinquanta euros, non cento.",
+          "noteEs": "Euro no cambia en plural: cinquanta euro."
+        }
+      ]
+    },
+    {
+      "id": "u07-p24",
+      "it": "Ho una moneta nella borsa.",
+      "es": "Tengo una moneda en la cartera.",
+      "acceptsIt": [
+        "Ho una moneta in borsa.",
+        "Io ho una moneta nella borsa.",
+        "Io ho una moneta in borsa.",
+        "Nella borsa ho una moneta.",
+        "Nella borsa io ho una moneta."
+      ],
+      "acceptsEs": [
+        "Tengo una moneda en el bolso.",
+        "Yo tengo una moneda en la cartera.",
+        "Yo tengo una moneda en el bolso.",
+        "En la cartera tengo una moneda.",
+        "En la cartera yo tengo una moneda.",
+        "En el bolso tengo una moneda.",
+        "En el bolso yo tengo una moneda."
+      ],
+      "wordIds": ["u02-w21", "u07-w36", "u07-w39"],
+      "register": "neutral",
+      "noteId": "u07-n1",
+      "traps": [
+        {
+          "it": "Ho una moneta in la borsa.",
+          "noteEs": "En italiano, in + la se junta: nella."
+        }
+      ]
+    },
+    {
+      "id": "u07-p25",
+      "it": "Scusi, il prezzo non c'è.",
+      "es": "Disculpe, no está el precio.",
+      "acceptsIt": ["Scusi, non c'è il prezzo.", "Mi scusi, il prezzo non c'è.", "Mi scusi, non c'è il prezzo."],
+      "acceptsEs": [
+        "Disculpe, el precio no está.",
+        "Perdone, no está el precio.",
+        "Perdone, el precio no está.",
+        "Perdón, no está el precio.",
+        "Perdón, el precio no está.",
+        "Disculpe, no hay precio.",
+        "Disculpe, no tiene precio.",
+        "Disculpe, no sale el precio."
+      ],
+      "wordIds": ["u01-w22", "u01-w29", "u01-w36", "u05-w03", "u07-w35"],
+      "register": "lei"
+    }
+  ],
+  "dialogue": {
+    "id": "u07-d",
+    "titleEs": "Del pasillo a la caja",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Scusi, non trovo lo zucchero. Dov'è?",
+        "es": "Disculpe, no encuentro el azúcar. ¿Dónde está?"
+      },
+      {
+        "speaker": "commesso",
+        "it": "È nella corsia quattro, accanto al caffè.",
+        "es": "Está en el pasillo cuatro, al lado del café."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie! E il detersivo è in offerta?",
+        "es": "¡Gracias! ¿Y el detergente está en oferta?"
+      },
+      {
+        "speaker": "commesso",
+        "it": "Sì, c'è uno sconto, ma l'offerta finisce oggi.",
+        "es": "Sí, hay un descuento, pero la oferta termina hoy."
+      },
+      {
+        "speaker": "cassiera",
+        "it": "Buonasera! Ha la tessera del supermercato?",
+        "es": "¡Buenas tardes! ¿Tiene la tarjeta del supermercado?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "No. Vorrei anche un sacchetto, per favore.",
+        "es": "No. Quisiera también una bolsa, por favor."
+      },
+      {
+        "speaker": "cassiera",
+        "it": "Certo. Sono venti euro. Paga in contanti o con la carta?",
+        "es": "Claro. Son veinte euros. ¿Paga en efectivo o con tarjeta?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "In contanti. Ecco cinquanta euro.",
+        "es": "En efectivo. Aquí tiene cincuenta euros."
+      },
+      {
+        "speaker": "cassiera",
+        "it": "Grazie. Ecco il resto, trenta euro.",
+        "es": "Gracias. Aquí tiene el vuelto, treinta euros."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie a Lei, arrivederci!",
+        "es": "¡Gracias a usted, hasta luego!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u07-q1",
+        "promptEs": "¿Qué no encuentra Elena?",
+        "options": ["El café", "El detergente", "El azúcar"],
+        "answer": 2
+      },
+      {
+        "id": "u07-q2",
+        "promptEs": "¿Cuándo termina la oferta?",
+        "options": ["Hoy", "Mañana", "El sábado"],
+        "answer": 0
+      },
+      {
+        "id": "u07-q3",
+        "promptEs": "¿Cómo paga Elena?",
+        "options": ["Con tarjeta de crédito", "En efectivo", "Con la tarjeta del supermercado"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u07-n1",
+      "titleEs": "La preposición se junta con el artículo",
+      "bodyEs": "A, da, di, in y su se juntan con il, lo, la, l', i, gli y le. Con il quedan al, dal, del, nel, sul: nel carrello. Con la, alla, dalla, della, nella, sulla: alla cassa. Con lo, allo, dallo, dello, nello, sullo: sullo scaffale. Con los demás pasa lo mismo: dei, alle, dell'. Con un, uno y una no se juntan: in un sacchetto. En cambio, con y per normalmente van separadas: con la carta, per il bagno.",
+      "examples": [
+        {
+          "it": "Il sapone è nel carrello.",
+          "es": "El jabón está en el carro."
+        },
+        {
+          "it": "Pago alla cassa.",
+          "es": "Pago en la caja."
+        },
+        {
+          "it": "Il prezzo è sullo scaffale.",
+          "es": "El precio está en el estante."
+        }
+      ]
+    },
+    {
+      "id": "u07-n2",
+      "titleEs": "Verbos en -ire en presente",
+      "bodyEs": "En presente, la mayoría de los verbos en -ire sigue uno de dos modelos. Unos van como aprire: apro, apri, apre, apriamo, aprite, aprono. Otros agregan -isc-, salvo con noi y voi, como finire: finisco, finisci, finisce, finiamo, finite, finiscono. Pulire es de los segundos: pulisco. Ante e o i, sc suena como «sh».",
+      "examples": [
+        {
+          "it": "Apro la finestra.",
+          "es": "Abro la ventana."
+        },
+        {
+          "it": "Pulisci il bagno?",
+          "es": "¿Limpias el baño?"
+        },
+        {
+          "it": "L'offerta finisce oggi.",
+          "es": "La oferta termina hoy."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u07-l1",
+      "kind": "content",
+      "wordIds": [
+        "u07-w01",
+        "u07-w02",
+        "u07-w03",
+        "u07-w04",
+        "u07-w05",
+        "u07-w06",
+        "u07-w07",
+        "u07-w08",
+        "u07-w09",
+        "u07-w10"
+      ],
+      "phraseIds": ["u07-p01", "u07-p02", "u07-p03", "u07-p04", "u07-p05", "u07-p06"],
+      "noteIds": ["u07-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u07-l2",
+      "kind": "content",
+      "wordIds": [
+        "u07-w11",
+        "u07-w12",
+        "u07-w13",
+        "u07-w14",
+        "u07-w15",
+        "u07-w16",
+        "u07-w17",
+        "u07-w18",
+        "u07-w19",
+        "u07-w20"
+      ],
+      "phraseIds": ["u07-p07", "u07-p08", "u07-p09", "u07-p10", "u07-p11", "u07-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u07-l3",
+      "kind": "content",
+      "wordIds": [
+        "u07-w21",
+        "u07-w22",
+        "u07-w23",
+        "u07-w24",
+        "u07-w25",
+        "u07-w26",
+        "u07-w27",
+        "u07-w28",
+        "u07-w29",
+        "u07-w30"
+      ],
+      "phraseIds": ["u07-p13", "u07-p14", "u07-p15", "u07-p16", "u07-p17", "u07-p18"],
+      "noteIds": ["u07-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u07-l4",
+      "kind": "content",
+      "wordIds": [
+        "u07-w31",
+        "u07-w32",
+        "u07-w33",
+        "u07-w34",
+        "u07-w35",
+        "u07-w36",
+        "u07-w37",
+        "u07-w38",
+        "u07-w39",
+        "u07-w40"
+      ],
+      "phraseIds": ["u07-p19", "u07-p20", "u07-p21", "u07-p22", "u07-p23", "u07-p24", "u07-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u07-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ],
+  "newForms": {
+    "u01-w31": ["dov'"],
+    "u04-w22": ["paga"]
+  }
+}

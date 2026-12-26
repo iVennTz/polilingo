@@ -1,14 +1,18 @@
 // Yo: la racha, los ajustes y el respaldo.
 import { useRef, useState } from 'react';
-import { BACKUP_MIME, backupFileName, exportBackup, importBackup, type ImportResult } from '../../storage/backup';
-import type { AppState, Settings } from '../../storage/state';
-import { now, today } from '../clock';
+import { USE_RECOGNITION } from '../../engine/spoken';
+import { voiceCredit } from '../../speech/credits';
+import { sttSupported } from '../../speech/stt';
+import { getAudioIndex } from '../../speech/tts';
+import { importBackup, type ImportResult } from '../../storage/backup';
+import { hasProgress, type AppState, type Settings } from '../../storage/state';
 import { BackupReminder } from '../components/BackupReminder';
 import { Button } from '../components/Button';
 import { ConfirmDialog } from '../components/ConfirmDialog';
 import { GoalChoices, lessonsText } from '../components/GoalChoices';
 import { Notice } from '../components/Notice';
 import { useApp } from '../store';
+import { useBackup } from '../useBackup';
 import { daysText } from './LessonResult';
 
 /** Las lecciones hechas: lo que dice cuánto avance hay. */
@@ -21,27 +25,21 @@ const IMPORT_ERRORS: Record<Extract<ImportResult, { ok: false }>['reason'], stri
 };
 
 export function Me() {
-  const { state, persistent, setAside, hadNewerState, unreadable, dispatch, adoptSetAside } = useApp();
+  const { state, persistent, setAside, unreadable, dispatch, adoptSetAside } = useApp();
   const { settings, streak } = state;
   const [error, setError] = useState('');
   // Lo que reemplazaría el avance si ella lo confirma: un respaldo leído o el avance apartado.
   const [replacement, setReplacement] = useState<AppState | 'setAside' | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
-  // Respaldar no depende de poder leer: lo jugado se tiene que poder sacar del teléfono. Pide una lección, para que
-  // nunca salga vacío, y un avance más nuevo no está a la vista.
+  const { canBackUp, saveBackup } = useBackup();
   const done = lessonsDone(state);
-  const canBackUp = done > 0 && !hadNewerState;
+  const progressed = hasProgress(state);
   const incoming = replacement === 'setAside' ? setAside : replacement; // lo que entraría al confirmar
+  const audio = getAudioIndex();
   // Un diálogo que quedó abierto ya no podría guardar lo que reemplace: se cierra.
   if (unreadable && replacement) setReplacement(null);
 
   const change = (patch: Partial<Settings>) => dispatch({ type: 'settingsChanged', patch });
-
-  async function saveBackup() {
-    const day = today();
-    const file = new File([exportBackup(state, new Date(now()))], backupFileName(day), { type: BACKUP_MIME });
-    if (await shareOrDownload(file)) dispatch({ type: 'backupExported', today: day });
-  }
 
   async function read(file: File) {
     setError('');
@@ -58,51 +56,73 @@ export function Me() {
   }
 
   return (
-    <main className="screen">
-      <p>{`Racha: ${daysText(streak.current)}`}</p>
-      <p>{`Mejor racha: ${daysText(streak.best)}`}</p>
+    <main className="screen me">
+      <section className="group">
+        <p className="streak">{`Racha: ${daysText(streak.current)}`}</p>
+        <p className="quiet">{`Mejor racha: ${daysText(streak.best)}`}</p>
+      </section>
 
-      <h2>Meta diaria</h2>
-      <GoalChoices />
+      <section className="group">
+        <h2>Meta diaria</h2>
+        <GoalChoices />
+      </section>
 
-      <Switch label="Ejercicios de escuchar" checked={settings.listen} onChange={(listen) => change({ listen })} />
-      <Switch label="Ejercicios de hablar" checked={settings.speak} onChange={(speak) => change({ speak })} />
+      <section className="group">
+        <Switch label="Ejercicios de escuchar" checked={settings.listen} onChange={(listen) => change({ listen })} />
+        <Switch label="Ejercicios de hablar" checked={settings.speak} onChange={(speak) => change({ speak })} />
+        {settings.speak && !(USE_RECOGNITION && sttSupported()) && (
+          <p className="quiet">Sin reconocimiento de voz, practicas repitiendo.</p>
+        )}
+      </section>
 
-      <BackupReminder />
-      {/* Sin una lección terminada todavía no hay nada que perder. */}
-      {!persistent && done > 0 && <Notice>Este teléfono puede borrar tu avance. Guarda un respaldo.</Notice>}
-      <div className="actions">
-        <Button disabled={!canBackUp} onClick={() => void saveBackup()}>
-          Guardar respaldo
-        </Button>
-        <Button disabled={unreadable} onClick={() => fileInput.current!.click()}>
-          Recuperar respaldo
-        </Button>
-      </div>
-      <input
-        ref={fileInput}
-        type="file"
-        accept=".txt,text/plain"
-        data-testid="backup-file"
-        hidden
-        onChange={(event) => {
-          const file = event.target.files?.[0];
-          // Vacío de nuevo: elegir el mismo archivo otra vez también tiene que avisar.
-          event.target.value = '';
-          if (file) void read(file);
-        }}
-      />
-      {error && <Notice>{error}</Notice>}
-      {setAside && (
-        <>
-          <p>Hay un avance anterior guardado</p>
-          <Button disabled={unreadable} onClick={() => setReplacement('setAside')}>
-            Recuperarlo
+      <section className="group">
+        <Switch
+          label="Ver la casa en modo simple"
+          checked={state.houseMode === 'list'}
+          onChange={(simple) => dispatch({ type: 'houseModeChanged', mode: simple ? 'list' : 'auto' })}
+        />
+      </section>
+
+      <section className="group">
+        <BackupReminder />
+        {/* Sin una lección terminada ni una etapa saltada todavía no hay nada que perder. */}
+        {!persistent && progressed && <Notice>Este teléfono puede borrar tu avance. Guarda un respaldo.</Notice>}
+        <div className="actions">
+          <Button disabled={!canBackUp} onClick={() => void saveBackup()}>
+            Guardar respaldo
           </Button>
-        </>
-      )}
+          <Button disabled={unreadable} onClick={() => fileInput.current!.click()}>
+            Recuperar respaldo
+          </Button>
+        </div>
+        <input
+          ref={fileInput}
+          type="file"
+          accept=".txt,text/plain"
+          data-testid="backup-file"
+          hidden
+          onChange={(event) => {
+            const file = event.target.files?.[0];
+            // Vacío de nuevo: elegir el mismo archivo otra vez también tiene que avisar.
+            event.target.value = '';
+            if (file) void read(file);
+          }}
+        />
+        {error && <Notice>{error}</Notice>}
+        {setAside && (
+          <>
+            <p>Hay un avance anterior guardado</p>
+            <Button disabled={unreadable} onClick={() => setReplacement('setAside')}>
+              Recuperarlo
+            </Button>
+          </>
+        )}
+      </section>
 
-      <p>{`Versión ${__APP_VERSION__}`}</p>
+      <div className="about">
+        <p>{`Versión ${__APP_VERSION__}`}</p>
+        {audio && <p>{voiceCredit(audio.voice)}</p>}
+      </div>
 
       {incoming && (
         <ConfirmDialog
@@ -126,34 +146,7 @@ function Switch({ label, checked, onChange }: { label: string; checked: boolean;
   return (
     <label className="switch">
       <input type="checkbox" role="switch" checked={checked} onChange={(event) => onChange(event.target.checked)} />
-      {label}
+      <span>{label}</span>
     </label>
   );
-}
-
-/**
- * Comparte el archivo y, sin poder compartirlo, lo descarga. Falso si ella cerró la hoja de compartir sin elegir nada:
- * el respaldo no se hizo.
- */
-async function shareOrDownload(file: File): Promise<boolean> {
-  const data = { files: [file] };
-  if (navigator.canShare?.(data)) {
-    try {
-      await navigator.share(data);
-      return true;
-    } catch (error) {
-      if (error instanceof DOMException && error.name === 'AbortError') return false;
-    }
-  }
-  download(file);
-  return true;
-}
-
-function download(file: File): void {
-  const link = document.createElement('a');
-  link.href = URL.createObjectURL(file);
-  link.download = file.name;
-  link.click();
-  // No de inmediato: el navegador puede no haber empezado a leer la dirección.
-  setTimeout(() => URL.revokeObjectURL(link.href), 60_000);
 }

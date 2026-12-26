@@ -1,0 +1,1172 @@
+{
+  "id": "u19",
+  "stage": 4,
+  "order": 19,
+  "titleEs": "Trámites y documentos",
+  "titleIt": "Documenti e uffici",
+  "situationEs": "Pides hora y entregas papeles en una oficina.",
+  "words": [
+    {
+      "id": "u19-w01",
+      "it": "suo",
+      "es": "su, suyo (de usted, de él o de ella)",
+      "pos": "adj",
+      "noteId": "u19-n1",
+      "forms": ["sua"]
+    },
+    {
+      "id": "u19-w02",
+      "it": "documento",
+      "es": "documento",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w03",
+      "it": "nome",
+      "es": "nombre",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w04",
+      "it": "cognome",
+      "es": "apellido",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w05",
+      "it": "data di nascita",
+      "es": "fecha de nacimiento",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w06",
+      "it": "residenza",
+      "es": "residencia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w07",
+      "it": "carta d'identità",
+      "es": "carnet de identidad",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w08",
+      "it": "passaporto",
+      "es": "pasaporte",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w09",
+      "it": "codice fiscale",
+      "es": "código fiscal, parecido al RUT",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w10",
+      "it": "permesso di soggiorno",
+      "es": "permiso de residencia",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w11",
+      "it": "ufficio",
+      "es": "oficina",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w12",
+      "it": "comune",
+      "es": "municipalidad",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w13",
+      "it": "questura",
+      "es": "jefatura de policía",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w14",
+      "it": "appuntamento",
+      "es": "cita, hora (con alguien)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w15",
+      "it": "modulo",
+      "es": "formulario",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w16",
+      "it": "compilare",
+      "es": "llenar (un formulario)",
+      "pos": "verb"
+    },
+    {
+      "id": "u19-w17",
+      "it": "consegnare",
+      "es": "entregar",
+      "pos": "verb"
+    },
+    {
+      "id": "u19-w18",
+      "it": "copia",
+      "es": "copia",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w19",
+      "it": "originale",
+      "es": "original",
+      "pos": "adj"
+    },
+    {
+      "id": "u19-w20",
+      "it": "marca da bollo",
+      "es": "estampilla fiscal",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w21",
+      "it": "Le serve",
+      "es": "usted necesita",
+      "pos": "expr",
+      "noteId": "u19-n2"
+    },
+    {
+      "id": "u19-w22",
+      "it": "mi può dire",
+      "es": "me puede decir",
+      "pos": "expr",
+      "noteId": "u19-n2"
+    },
+    {
+      "id": "u19-w23",
+      "it": "manca",
+      "es": "falta",
+      "pos": "verb",
+      "noteId": "u19-n2"
+    },
+    {
+      "id": "u19-w24",
+      "it": "domanda",
+      "es": "pregunta, solicitud",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w25",
+      "it": "certificato",
+      "es": "certificado",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w26",
+      "it": "servizio",
+      "es": "servicio",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w27",
+      "it": "turno",
+      "es": "turno",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w28",
+      "it": "straniero",
+      "es": "extranjero",
+      "pos": "adj",
+      "forms": ["stranieri"]
+    },
+    {
+      "id": "u19-w29",
+      "it": "cittadino",
+      "es": "ciudadano",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["cittadini"]
+    },
+    {
+      "id": "u19-w30",
+      "it": "traduzione",
+      "es": "traducción",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w31",
+      "it": "scadere",
+      "es": "vencer (un documento)",
+      "pos": "verb",
+      "forms": ["scade"]
+    },
+    {
+      "id": "u19-w32",
+      "it": "scadenza",
+      "es": "vencimiento, plazo",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w33",
+      "it": "valido",
+      "es": "válido",
+      "pos": "adj"
+    },
+    {
+      "id": "u19-w34",
+      "it": "rinnovare",
+      "es": "renovar",
+      "pos": "verb"
+    },
+    {
+      "id": "u19-w35",
+      "it": "entro",
+      "es": "a más tardar, dentro de",
+      "pos": "other"
+    },
+    {
+      "id": "u19-w36",
+      "it": "data",
+      "es": "fecha",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w37",
+      "it": "timbro",
+      "es": "timbre (de una oficina)",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u19-w38",
+      "it": "pratica",
+      "es": "trámite",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u19-w39",
+      "it": "necessario",
+      "es": "necesario",
+      "pos": "adj"
+    },
+    {
+      "id": "u19-w40",
+      "it": "obbligatorio",
+      "es": "obligatorio",
+      "pos": "adj"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u19-p01",
+      "it": "Qual è il suo nome?",
+      "es": "¿Cuál es su nombre?",
+      "acceptsIt": ["Il suo nome qual è?", "Come si chiama Lei?", "Come si chiama?", "Il suo nome?"],
+      "acceptsEs": [
+        "¿Su nombre cuál es?",
+        "¿Cómo se llama usted?",
+        "¿Cómo se llama?",
+        "¿Usted cómo se llama?",
+        "¿Su nombre?",
+        "¿Cómo se llama Ud.?",
+        "¿Ud. cómo se llama?"
+      ],
+      "wordIds": ["u01-w29", "u06-w29", "u19-w01", "u19-w03"],
+      "register": "lei",
+      "noteId": "u19-n1",
+      "traps": [
+        {
+          "it": "Qual è suo nome?",
+          "noteEs": "El posesivo lleva artículo: il suo nome."
+        }
+      ]
+    },
+    {
+      "id": "u19-p02",
+      "it": "Nome e cognome, per favore.",
+      "es": "Nombre y apellido, por favor.",
+      "acceptsIt": [
+        "Per favore, nome e cognome.",
+        "Il suo nome e il suo cognome, per favore.",
+        "Il suo nome e cognome, per favore."
+      ],
+      "acceptsEs": [
+        "Nombre y apellidos, por favor.",
+        "Por favor, nombre y apellido.",
+        "Su nombre y su apellido, por favor.",
+        "Su nombre y apellido, por favor.",
+        "El nombre y el apellido, por favor."
+      ],
+      "wordIds": ["u01-w21", "u19-w03", "u19-w04"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Nome e cogniome, per favore.",
+          "noteEs": "Cognome no lleva i: gn ya suena como nuestra ñ."
+        }
+      ]
+    },
+    {
+      "id": "u19-p03",
+      "it": "La sua carta d'identità, per favore.",
+      "es": "Su carnet de identidad, por favor.",
+      "acceptsIt": ["Per favore, la sua carta d'identità.", "Mi dà la sua carta d'identità, per favore?"],
+      "acceptsEs": [
+        "Su carnet, por favor.",
+        "Su carné de identidad, por favor.",
+        "Su carné, por favor.",
+        "Su cédula de identidad, por favor.",
+        "Su cédula, por favor.",
+        "Por favor, su carnet de identidad.",
+        "Por favor, su carnet.",
+        "Por favor, su cédula de identidad."
+      ],
+      "wordIds": ["u01-w21", "u18-w04", "u19-w01", "u19-w07"],
+      "register": "lei",
+      "noteId": "u19-n1",
+      "traps": [
+        {
+          "it": "Sua carta d'identità, per favore.",
+          "noteEs": "El posesivo lleva artículo: la sua carta d'identità."
+        }
+      ]
+    },
+    {
+      "id": "u19-p04",
+      "it": "Ha il passaporto o il permesso di soggiorno?",
+      "es": "¿Tiene el pasaporte o el permiso de residencia?",
+      "acceptsIt": [
+        "Lei ha il passaporto o il permesso di soggiorno?",
+        "Ha il permesso di soggiorno o il passaporto?",
+        "Ha Lei il passaporto o il permesso di soggiorno?"
+      ],
+      "acceptsEs": [
+        "¿Usted tiene el pasaporte o el permiso de residencia?",
+        "¿Usted tiene el pasaporte o permiso de residencia?",
+        "¿Usted tiene pasaporte o el permiso de residencia?",
+        "¿Usted tiene pasaporte o permiso de residencia?",
+        "¿Tiene el pasaporte o permiso de residencia?",
+        "¿Tiene pasaporte o el permiso de residencia?",
+        "¿Tiene pasaporte o permiso de residencia?",
+        "¿Tiene usted el pasaporte o el permiso de residencia?",
+        "¿Tiene el permiso de residencia o el pasaporte?",
+        "¿Ud. tiene el pasaporte o el permiso de residencia?",
+        "¿Ud. tiene el pasaporte o permiso de residencia?",
+        "¿Ud. tiene pasaporte o el permiso de residencia?",
+        "¿Ud. tiene pasaporte o permiso de residencia?",
+        "¿Tiene Ud. el pasaporte o el permiso de residencia?"
+      ],
+      "wordIds": ["u02-w25", "u19-w08", "u19-w10"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Ha il pasaporto o il permesso di soggiorno?",
+          "noteEs": "Passaporto lleva dos s."
+        }
+      ]
+    },
+    {
+      "id": "u19-p05",
+      "it": "Ecco il mio codice fiscale.",
+      "es": "Aquí está mi código fiscal.",
+      "acceptsIt": [
+        "Questo è il mio codice fiscale.",
+        "Ecco qui il mio codice fiscale.",
+        "Ecco a Lei il mio codice fiscale."
+      ],
+      "acceptsEs": [
+        "Aquí tiene mi código fiscal.",
+        "Este es mi código fiscal.",
+        "Tenga mi código fiscal.",
+        "Acá está mi código fiscal.",
+        "Acá tiene mi código fiscal."
+      ],
+      "wordIds": ["u02-w01", "u02-w17", "u15-w28", "u19-w09"],
+      "register": "neutral",
+      "noteId": "u19-n1",
+      "traps": [
+        {
+          "it": "Ecco mio codice fiscale.",
+          "noteEs": "El posesivo lleva artículo: il mio codice fiscale."
+        }
+      ]
+    },
+    {
+      "id": "u19-p06",
+      "it": "Questo documento è per la residenza?",
+      "es": "¿Este documento es para la residencia?",
+      "acceptsIt": ["È per la residenza questo documento?", "Questo documento serve per la residenza?"],
+      "acceptsEs": [
+        "¿Este documento sirve para la residencia?",
+        "¿Es para la residencia este documento?",
+        "¿Este papel es para la residencia?"
+      ],
+      "wordIds": ["u01-w29", "u08-w21", "u19-w02", "u19-w06"],
+      "register": "neutral"
+    },
+    {
+      "id": "u19-p07",
+      "it": "Ho un appuntamento in Comune alle dieci.",
+      "es": "Tengo hora en la municipalidad a las diez.",
+      "acceptsIt": [
+        "Io ho un appuntamento in Comune alle dieci.",
+        "Io ho un appuntamento in Comune alle 10.",
+        "Io ho un appuntamento al Comune alle dieci.",
+        "Io ho un appuntamento al Comune alle 10.",
+        "Io ho appuntamento in Comune alle dieci.",
+        "Io ho appuntamento in Comune alle 10.",
+        "Io ho appuntamento al Comune alle dieci.",
+        "Io ho appuntamento al Comune alle 10.",
+        "Ho un appuntamento in Comune alle 10.",
+        "Ho un appuntamento al Comune alle dieci.",
+        "Ho un appuntamento al Comune alle 10.",
+        "Ho appuntamento in Comune alle dieci.",
+        "Ho appuntamento in Comune alle 10.",
+        "Ho appuntamento al Comune alle dieci.",
+        "Ho appuntamento al Comune alle 10.",
+        "Io alle dieci ho un appuntamento in Comune.",
+        "Io alle 10 ho un appuntamento in Comune.",
+        "Alle dieci ho un appuntamento in Comune.",
+        "Alle 10 ho un appuntamento in Comune."
+      ],
+      "acceptsEs": [
+        "Yo tengo hora en la municipalidad a las diez.",
+        "Yo tengo hora en la municipalidad a las 10.",
+        "Yo tengo una cita en la municipalidad a las diez.",
+        "Yo tengo una cita en la municipalidad a las 10.",
+        "Yo tengo cita en la municipalidad a las diez.",
+        "Yo tengo cita en la municipalidad a las 10.",
+        "Yo tengo una hora en la municipalidad a las diez.",
+        "Yo tengo una hora en la municipalidad a las 10.",
+        "Tengo hora en la municipalidad a las 10.",
+        "Tengo una cita en la municipalidad a las diez.",
+        "Tengo una cita en la municipalidad a las 10.",
+        "Tengo cita en la municipalidad a las diez.",
+        "Tengo cita en la municipalidad a las 10.",
+        "Tengo una hora en la municipalidad a las diez.",
+        "Tengo una hora en la municipalidad a las 10.",
+        "Yo a las diez tengo hora en la municipalidad.",
+        "Yo a las 10 tengo hora en la municipalidad.",
+        "A las diez tengo hora en la municipalidad.",
+        "A las 10 tengo hora en la municipalidad.",
+        "Tengo hora a las diez en la municipalidad.",
+        "Tengo hora a las 10 en la municipalidad."
+      ],
+      "wordIds": ["u02-w21", "u03-w12", "u19-w12", "u19-w14"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ho una cita in Comune alle dieci.",
+          "noteEs": "«Cita» u «hora», en una oficina o con alguien, se dice appuntamento."
+        }
+      ]
+    },
+    {
+      "id": "u19-p08",
+      "it": "Scusi, l'ufficio della questura è aperto?",
+      "es": "Disculpe, ¿la oficina de la jefatura de policía está abierta?",
+      "acceptsIt": ["Scusi, è aperto l'ufficio della questura?"],
+      "acceptsEs": [
+        "Perdone, ¿la oficina de la jefatura de policía está abierta?",
+        "Disculpe, ¿está abierta la oficina de la jefatura de policía?",
+        "Perdone, ¿está abierta la oficina de la jefatura de policía?",
+        "Disculpe, ¿la oficina de la jefatura está abierta?",
+        "Disculpe, ¿la oficina de la policía está abierta?",
+        "Disculpe, ¿la oficina de la questura está abierta?"
+      ],
+      "wordIds": ["u01-w22", "u01-w29", "u07-w25", "u19-w11", "u19-w13"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Scusi, l'ufficio della questura è aperta?",
+          "noteEs": "Ufficio es masculino, aunque «oficina» sea femenino: è aperto."
+        }
+      ]
+    },
+    {
+      "id": "u19-p09",
+      "it": "Devo compilare questo modulo?",
+      "es": "¿Tengo que llenar este formulario?",
+      "acceptsIt": [
+        "Io devo compilare questo modulo?",
+        "Io devo riempire questo modulo?",
+        "Devo riempire questo modulo?",
+        "Questo modulo devo compilarlo?"
+      ],
+      "acceptsEs": [
+        "¿Yo tengo que llenar este formulario?",
+        "¿Yo tengo que rellenar este formulario?",
+        "¿Yo tengo que completar este formulario?",
+        "¿Yo debo llenar este formulario?",
+        "¿Yo debo rellenar este formulario?",
+        "¿Yo debo completar este formulario?",
+        "¿Tengo que rellenar este formulario?",
+        "¿Tengo que completar este formulario?",
+        "¿Debo llenar este formulario?",
+        "¿Debo rellenar este formulario?",
+        "¿Debo completar este formulario?"
+      ],
+      "wordIds": ["u08-w21", "u14-w03", "u19-w15", "u19-w16"],
+      "register": "neutral"
+    },
+    {
+      "id": "u19-p10",
+      "it": "Devo consegnare l'originale o una copia?",
+      "es": "¿Tengo que entregar el original o una copia?",
+      "acceptsIt": [
+        "Io devo consegnare l'originale o una copia?",
+        "Io devo consegnare l'originale o la copia?",
+        "Devo consegnare l'originale o la copia?",
+        "Devo consegnare una copia o l'originale?",
+        "Devo dare l'originale o una copia?"
+      ],
+      "acceptsEs": [
+        "¿Yo tengo que entregar el original o una copia?",
+        "¿Yo tengo que entregar el original o la copia?",
+        "¿Yo debo entregar el original o una copia?",
+        "¿Yo debo entregar el original o la copia?",
+        "¿Tengo que entregar el original o la copia?",
+        "¿Debo entregar el original o una copia?",
+        "¿Debo entregar el original o la copia?",
+        "¿Tengo que entregar una copia o el original?"
+      ],
+      "wordIds": ["u14-w03", "u19-w17", "u19-w18", "u19-w19"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo consegnare il originale o una copia?",
+          "noteEs": "En singular, ante vocal, el artículo es l': l'originale."
+        }
+      ]
+    },
+    {
+      "id": "u19-p11",
+      "it": "Quanto costa la marca da bollo?",
+      "es": "¿Cuánto cuesta la estampilla fiscal?",
+      "acceptsIt": [
+        "Quanto costa una marca da bollo?",
+        "Quanto viene la marca da bollo?",
+        "La marca da bollo quanto costa?"
+      ],
+      "acceptsEs": [
+        "¿A cuánto está la estampilla fiscal?",
+        "¿Cuánto sale la estampilla fiscal?",
+        "¿Cuánto vale la estampilla fiscal?",
+        "¿La estampilla fiscal cuánto cuesta?",
+        "¿Cuánto cuesta una estampilla fiscal?",
+        "¿Cuánto cuesta el timbre fiscal?"
+      ],
+      "wordIds": ["u04-w32", "u06-w31", "u19-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Quanto costa la marca di bollo?",
+          "noteEs": "La expresión va con da: marca da bollo."
+        }
+      ]
+    },
+    {
+      "id": "u19-p12",
+      "it": "Ha l'appuntamento? L'ufficio è al primo piano.",
+      "es": "¿Tiene hora? La oficina está en el segundo piso.",
+      "acceptsIt": [
+        "Lei ha l'appuntamento? L'ufficio è al primo piano.",
+        "Lei ha l'appuntamento? L'ufficio è al 1° piano.",
+        "Lei ha un appuntamento? L'ufficio è al primo piano.",
+        "Lei ha un appuntamento? L'ufficio è al 1° piano.",
+        "Ha l'appuntamento? L'ufficio è al 1° piano.",
+        "Ha un appuntamento? L'ufficio è al primo piano.",
+        "Ha un appuntamento? L'ufficio è al 1° piano."
+      ],
+      "acceptsEs": [
+        "¿Usted tiene hora? La oficina está en el segundo piso.",
+        "¿Usted tiene hora? La oficina está en el 2° piso.",
+        "¿Usted tiene hora? La oficina queda en el segundo piso.",
+        "¿Usted tiene hora? La oficina queda en el 2° piso.",
+        "¿Usted tiene cita? La oficina está en el segundo piso.",
+        "¿Usted tiene cita? La oficina está en el 2° piso.",
+        "¿Usted tiene cita? La oficina queda en el segundo piso.",
+        "¿Usted tiene cita? La oficina queda en el 2° piso.",
+        "¿Usted tiene una cita? La oficina está en el segundo piso.",
+        "¿Usted tiene una cita? La oficina está en el 2° piso.",
+        "¿Usted tiene una cita? La oficina queda en el segundo piso.",
+        "¿Usted tiene una cita? La oficina queda en el 2° piso.",
+        "¿Tiene hora? La oficina está en el 2° piso.",
+        "¿Tiene hora? La oficina queda en el segundo piso.",
+        "¿Tiene hora? La oficina queda en el 2° piso.",
+        "¿Tiene cita? La oficina está en el segundo piso.",
+        "¿Tiene cita? La oficina está en el 2° piso.",
+        "¿Tiene cita? La oficina queda en el segundo piso.",
+        "¿Tiene cita? La oficina queda en el 2° piso.",
+        "¿Tiene una cita? La oficina está en el segundo piso.",
+        "¿Tiene una cita? La oficina está en el 2° piso.",
+        "¿Tiene una cita? La oficina queda en el segundo piso.",
+        "¿Tiene una cita? La oficina queda en el 2° piso.",
+        "¿Tiene usted hora? La oficina está en el segundo piso.",
+        "¿Ud. tiene hora? La oficina está en el segundo piso.",
+        "¿Ud. tiene hora? La oficina está en el 2° piso.",
+        "¿Ud. tiene hora? La oficina queda en el segundo piso.",
+        "¿Ud. tiene hora? La oficina queda en el 2° piso.",
+        "¿Ud. tiene cita? La oficina está en el segundo piso.",
+        "¿Ud. tiene cita? La oficina está en el 2° piso.",
+        "¿Ud. tiene cita? La oficina queda en el segundo piso.",
+        "¿Ud. tiene cita? La oficina queda en el 2° piso.",
+        "¿Ud. tiene una cita? La oficina está en el segundo piso.",
+        "¿Ud. tiene una cita? La oficina está en el 2° piso.",
+        "¿Ud. tiene una cita? La oficina queda en el segundo piso.",
+        "¿Ud. tiene una cita? La oficina queda en el 2° piso.",
+        "¿Tiene Ud. hora? La oficina está en el segundo piso."
+      ],
+      "wordIds": ["u01-w29", "u02-w25", "u05-w40", "u09-w37", "u19-w11", "u19-w14"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Ha l'appuntamento? L'ufficio è in primo piano.",
+          "noteEs": "El piso donde está algo va con a, no con in."
+        }
+      ]
+    },
+    {
+      "id": "u19-p13",
+      "it": "Le serve un certificato.",
+      "es": "Usted necesita un certificado.",
+      "acceptsIt": [
+        "Le occorre un certificato.",
+        "Lei ha bisogno di un certificato.",
+        "A Lei serve un certificato.",
+        "Ha bisogno di un certificato."
+      ],
+      "acceptsEs": [
+        "A usted le hace falta un certificado.",
+        "Le hace falta un certificado.",
+        "Necesita un certificado.",
+        "Ud. necesita un certificado.",
+        "A Ud. le hace falta un certificado."
+      ],
+      "wordIds": ["u19-w21", "u19-w25"],
+      "register": "lei",
+      "noteId": "u19-n2",
+      "traps": [
+        {
+          "it": "Lei serve un certificato.",
+          "noteEs": "Aquí va Le, «a usted»: Le serve."
+        }
+      ]
+    },
+    {
+      "id": "u19-p14",
+      "it": "Mi può dire quando è il mio turno?",
+      "es": "¿Me puede decir cuándo es mi turno?",
+      "acceptsIt": [
+        "Lei mi può dire quando è il mio turno?",
+        "Lei mi può dire quand'è il mio turno?",
+        "Mi può dire quand'è il mio turno?",
+        "Lei può dirmi quando è il mio turno?",
+        "Può dirmi quando è il mio turno?",
+        "Mi può dire quando tocca a me?"
+      ],
+      "acceptsEs": [
+        "¿Usted me puede decir cuándo es mi turno?",
+        "¿Usted me puede decir cuándo me toca?",
+        "¿Me puede decir cuándo me toca?",
+        "¿Usted puede decirme cuándo es mi turno?",
+        "¿Usted puede decirme cuándo me toca?",
+        "¿Puede decirme cuándo es mi turno?",
+        "¿Puede decirme cuándo me toca?",
+        "¿Me puede decir usted cuándo es mi turno?",
+        "¿Ud. me puede decir cuándo es mi turno?",
+        "¿Ud. me puede decir cuándo me toca?",
+        "¿Ud. puede decirme cuándo es mi turno?",
+        "¿Ud. puede decirme cuándo me toca?",
+        "¿Me puede decir Ud. cuándo es mi turno?"
+      ],
+      "wordIds": ["u01-w29", "u02-w01", "u03-w38", "u14-w01", "u15-w23", "u19-w22", "u19-w27"],
+      "register": "lei",
+      "noteId": "u19-n2",
+      "traps": [
+        {
+          "it": "Mi può dire quando è mio turno?",
+          "noteEs": "El posesivo lleva artículo: il mio turno."
+        }
+      ]
+    },
+    {
+      "id": "u19-p15",
+      "it": "Manca la traduzione del documento.",
+      "es": "Falta la traducción del documento.",
+      "acceptsIt": ["La traduzione del documento manca.", "Non c'è la traduzione del documento."],
+      "acceptsEs": ["La traducción del documento falta.", "No está la traducción del documento."],
+      "wordIds": ["u19-w02", "u19-w23", "u19-w30"],
+      "register": "neutral",
+      "noteId": "u19-n2",
+      "traps": [
+        {
+          "it": "Manca la traduzzione del documento.",
+          "noteEs": "Traduzione lleva una sola z."
+        }
+      ]
+    },
+    {
+      "id": "u19-p16",
+      "it": "Posso fare una domanda?",
+      "es": "¿Puedo hacer una pregunta?",
+      "acceptsIt": [
+        "Io posso fare una domanda?",
+        "Posso farle una domanda?",
+        "Le posso fare una domanda?",
+        "Posso chiedere una cosa?"
+      ],
+      "acceptsEs": [
+        "¿Yo puedo hacer una pregunta?",
+        "¿Puedo hacerle una pregunta?",
+        "¿Le puedo hacer una pregunta?",
+        "¿Puedo preguntar algo?"
+      ],
+      "wordIds": ["u11-w11", "u14-w01", "u19-w24"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Posso fare una pregunta?",
+          "noteEs": "«Pregunta» se dice domanda."
+        }
+      ]
+    },
+    {
+      "id": "u19-p17",
+      "it": "Questo servizio è per i cittadini stranieri.",
+      "es": "Este servicio es para los ciudadanos extranjeros.",
+      "acceptsIt": ["Questo servizio è per cittadini stranieri.", "Questo è un servizio per i cittadini stranieri."],
+      "acceptsEs": [
+        "Este servicio es para ciudadanos extranjeros.",
+        "Este es un servicio para los ciudadanos extranjeros."
+      ],
+      "wordIds": ["u01-w29", "u08-w21", "u19-w26", "u19-w28", "u19-w29"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Questo servizio è per gli cittadini stranieri.",
+          "noteEs": "Gli va ante masculinos en plural que empiezan con vocal, z, s más consonante y pocos casos más; aquí va i: i cittadini."
+        }
+      ]
+    },
+    {
+      "id": "u19-p18",
+      "it": "Mi può dire se manca qualcosa?",
+      "es": "¿Me puede decir si falta algo?",
+      "acceptsIt": [
+        "Lei mi può dire se manca qualcosa?",
+        "Lei può dirmi se manca qualcosa?",
+        "Può dirmi se manca qualcosa?"
+      ],
+      "acceptsEs": [
+        "¿Usted me puede decir si falta algo?",
+        "¿Usted puede decirme si falta algo?",
+        "¿Puede decirme si falta algo?",
+        "¿Me puede decir usted si falta algo?",
+        "¿Ud. me puede decir si falta algo?",
+        "¿Ud. puede decirme si falta algo?",
+        "¿Me puede decir Ud. si falta algo?"
+      ],
+      "wordIds": ["u14-w01", "u14-w21", "u15-w23", "u19-w22", "u19-w23"],
+      "register": "lei",
+      "noteId": "u19-n2",
+      "traps": [
+        {
+          "it": "Mi può dire si manca qualcosa?",
+          "noteEs": "El «si» de «si falta algo» se dice se."
+        }
+      ]
+    },
+    {
+      "id": "u19-p19",
+      "it": "Signora, il suo documento non è valido.",
+      "es": "Señora, su documento no es válido.",
+      "acceptsIt": ["Il suo documento non è valido, signora."],
+      "acceptsEs": [
+        "Señora, su documento no está vigente.",
+        "Señora, su documento no está válido.",
+        "Su documento no es válido, señora.",
+        "Su documento no está vigente, señora."
+      ],
+      "wordIds": ["u01-w03", "u01-w29", "u01-w36", "u19-w01", "u19-w02", "u19-w33"],
+      "register": "lei",
+      "noteId": "u19-n1",
+      "traps": [
+        {
+          "it": "Signora, il tuo documento non è valido.",
+          "noteEs": "A quien tratas de Lei le dices il suo; il tuo es de tú."
+        }
+      ]
+    },
+    {
+      "id": "u19-p20",
+      "it": "Devo rinnovare il passaporto entro maggio.",
+      "es": "Tengo que renovar el pasaporte a más tardar en mayo.",
+      "acceptsIt": [
+        "Io devo rinnovare il mio passaporto entro maggio.",
+        "Io devo rinnovare il passaporto entro maggio.",
+        "Devo rinnovare il mio passaporto entro maggio.",
+        "Io entro maggio devo rinnovare il passaporto.",
+        "Entro maggio devo rinnovare il passaporto."
+      ],
+      "acceptsEs": [
+        "Yo tengo que renovar el pasaporte a más tardar en mayo.",
+        "Yo tengo que renovar mi pasaporte a más tardar en mayo.",
+        "Yo debo renovar el pasaporte a más tardar en mayo.",
+        "Yo debo renovar mi pasaporte a más tardar en mayo.",
+        "Tengo que renovar mi pasaporte a más tardar en mayo.",
+        "Debo renovar el pasaporte a más tardar en mayo.",
+        "Debo renovar mi pasaporte a más tardar en mayo.",
+        "Yo a más tardar en mayo tengo que renovar el pasaporte.",
+        "A más tardar en mayo tengo que renovar el pasaporte.",
+        "Tengo que renovar el pasaporte antes de fines de mayo.",
+        "Tengo que renovar el pasaporte antes de que termine mayo."
+      ],
+      "wordIds": ["u12-w30", "u14-w03", "u19-w08", "u19-w34", "u19-w35"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Devo rinnovare il passaporto entro di maggio.",
+          "noteEs": "Entro va directo, sin di: entro maggio."
+        }
+      ]
+    },
+    {
+      "id": "u19-p21",
+      "it": "La data di scadenza è qui sotto.",
+      "es": "La fecha de vencimiento está aquí abajo.",
+      "acceptsIt": ["La data di scadenza è qua sotto.", "Qui sotto c'è la data di scadenza."],
+      "acceptsEs": [
+        "Aquí abajo está la fecha de vencimiento.",
+        "La fecha de vencimiento está aquí debajo.",
+        "La fecha de vencimiento está acá abajo.",
+        "Acá abajo está la fecha de vencimiento.",
+        "La fecha de vencimiento está acá debajo."
+      ],
+      "wordIds": ["u01-w29", "u05-w16", "u05-w19", "u19-w32", "u19-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "La data de scadenza è qui sotto.",
+          "noteEs": "«De» se dice di: data di scadenza."
+        }
+      ]
+    },
+    {
+      "id": "u19-p22",
+      "it": "Manca il timbro, ma la data c'è.",
+      "es": "Falta el timbre, pero la fecha está.",
+      "acceptsIt": [
+        "Manca il timbro, ma c'è la data.",
+        "La data c'è, ma manca il timbro.",
+        "Non c'è il timbro, ma la data c'è."
+      ],
+      "acceptsEs": [
+        "Falta el timbre, pero está la fecha.",
+        "Falta el timbre, pero la fecha sí está.",
+        "Falta el timbre, pero sí está la fecha.",
+        "La fecha está, pero falta el timbre.",
+        "No está el timbre, pero la fecha sí."
+      ],
+      "wordIds": ["u01-w29", "u05-w03", "u10-w13", "u19-w23", "u19-w36", "u19-w37"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Falta il timbro, ma la data c'è.",
+          "noteEs": "«Falta» se dice manca."
+        }
+      ]
+    },
+    {
+      "id": "u19-p23",
+      "it": "È obbligatorio compilare tutto?",
+      "es": "¿Es obligatorio llenar todo?",
+      "acceptsIt": ["È obbligatorio riempire tutto?", "Compilare tutto è obbligatorio?"],
+      "acceptsEs": [
+        "¿Es obligatorio rellenar todo?",
+        "¿Es obligatorio completar todo?",
+        "¿Es obligatorio llenarlo todo?",
+        "¿Es obligatorio completarlo todo?",
+        "¿Llenar todo es obligatorio?"
+      ],
+      "wordIds": ["u01-w29", "u06-w38", "u19-w16", "u19-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "È obligatorio compilare tutto?",
+          "noteEs": "Obbligatorio lleva dos b."
+        }
+      ]
+    },
+    {
+      "id": "u19-p24",
+      "it": "Per la pratica è necessario un altro certificato.",
+      "es": "Para el trámite es necesario otro certificado.",
+      "acceptsIt": [
+        "È necessario un altro certificato per la pratica.",
+        "Per la pratica serve un altro certificato.",
+        "Per la pratica occorre un altro certificato."
+      ],
+      "acceptsEs": [
+        "Para el trámite se necesita otro certificado.",
+        "Para el trámite hace falta otro certificado.",
+        "Es necesario otro certificado para el trámite.",
+        "Se necesita otro certificado para el trámite.",
+        "Hace falta otro certificado para el trámite."
+      ],
+      "wordIds": ["u01-w29", "u04-w37", "u19-w25", "u19-w38", "u19-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Per la pratica è necessario altro certificato.",
+          "noteEs": "Aquí altro lleva artículo: un altro certificato."
+        }
+      ]
+    },
+    {
+      "id": "u19-p25",
+      "it": "Manca la data di nascita nel modulo.",
+      "es": "Falta la fecha de nacimiento en el formulario.",
+      "acceptsIt": [
+        "Nel modulo manca la data di nascita.",
+        "Manca la data di nascita sul modulo.",
+        "Nel modulo non c'è la data di nascita."
+      ],
+      "acceptsEs": [
+        "En el formulario falta la fecha de nacimiento.",
+        "En el formulario no está la fecha de nacimiento.",
+        "Al formulario le falta la fecha de nacimiento."
+      ],
+      "wordIds": ["u19-w05", "u19-w15", "u19-w23", "u19-w36"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Manca la data di nascimento nel modulo.",
+          "noteEs": "«Fecha de nacimiento» se dice data di nascita."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "u19-d",
+    "titleEs": "Falta una copia",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno, ho un appuntamento alle nove.",
+        "es": "Buenos días, tengo hora a las nueve."
+      },
+      {
+        "speaker": "impiegata",
+        "it": "Buongiorno, signora. Ha il passaporto e il codice fiscale?",
+        "es": "Buenos días, señora. ¿Tiene el pasaporte y el código fiscal?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Sì, ecco. E questo è il modulo per la residenza.",
+        "es": "Sí, aquí están. Y este es el formulario para la residencia."
+      },
+      {
+        "speaker": "impiegata",
+        "it": "Un attimo… La sua firma c'è, e il passaporto scade fra un anno. Ma manca una copia del passaporto.",
+        "es": "Un momento… Su firma está, y el pasaporte vence en un año. Pero falta una copia del pasaporte."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Mi dispiace! Posso fare la copia qui?",
+        "es": "¡Lo siento! ¿Puedo sacar la copia aquí?"
+      },
+      {
+        "speaker": "impiegata",
+        "it": "Qui no, ma c'è un negozio di fronte.",
+        "es": "Aquí no, pero hay una tienda enfrente."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Va bene. Le serve anche l'originale?",
+        "es": "Está bien. ¿Necesita también el original?"
+      },
+      {
+        "speaker": "impiegata",
+        "it": "Sì. E deve consegnare tutto entro le undici: dopo, l'ufficio è chiuso.",
+        "es": "Sí. Y tiene que entregar todo a más tardar a las once: después la oficina está cerrada."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Certo, grazie. A più tardi!",
+        "es": "Por supuesto, gracias. ¡Hasta más tarde!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u19-q1",
+        "promptEs": "¿Qué le falta a Elena?",
+        "options": ["Su firma", "Una copia del pasaporte", "El código fiscal"],
+        "answer": 1
+      },
+      {
+        "id": "u19-q2",
+        "promptEs": "¿Dónde puede sacar la copia?",
+        "options": ["En una tienda de enfrente", "En la misma oficina", "En el correo"],
+        "answer": 0
+      },
+      {
+        "id": "u19-q3",
+        "promptEs": "¿Hasta qué hora puede entregar los papeles?",
+        "options": ["Hasta las nueve", "Hasta las diez", "Hasta las once"],
+        "answer": 2
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u19-n1",
+      "titleEs": "Il suo, la sua: el «su» de usted",
+      "bodyEs": "Suo es «su»: de usted, de él o de ella. Cambia con la cosa y no con la persona: il suo documento, la sua firma. Como mio y tuo, normalmente lleva artículo. Con alguien a quien tratas de Lei va siempre suo, nunca tuo: signora, il suo nome? En una carta formal a veces se escribe con mayúscula, il Suo documento, para mostrar que es de usted.",
+      "examples": [
+        {
+          "it": "La sua firma, per favore.",
+          "es": "Su firma, por favor."
+        },
+        {
+          "it": "Il suo appuntamento è alle undici.",
+          "es": "Su hora es a las once."
+        },
+        {
+          "it": "Qual è la sua data di nascita?",
+          "es": "¿Cuál es su fecha de nacimiento?"
+        }
+      ]
+    },
+    {
+      "id": "u19-n2",
+      "titleEs": "Fórmulas de oficina",
+      "bodyEs": "Le serve es «usted necesita», como «a usted le hace falta». Con varias cosas se dice Le servono. Para hablar de uno mismo: mi serve un certificato. Manca es «falta», y con varias cosas, mancano. Para preguntar con cortesía sirve mi può dire, «¿me puede decir?», y después va lo que quieres saber: mi può dire dove devo firmare? También se dice può dirmi.",
+      "examples": [
+        {
+          "it": "Le serve il permesso di soggiorno.",
+          "es": "Usted necesita el permiso de residencia."
+        },
+        {
+          "it": "Mi può dire l'orario dell'ufficio?",
+          "es": "¿Me puede decir el horario de la oficina?"
+        },
+        {
+          "it": "Manca la marca da bollo.",
+          "es": "Falta la estampilla fiscal."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u19-l1",
+      "kind": "content",
+      "wordIds": [
+        "u19-w01",
+        "u19-w02",
+        "u19-w03",
+        "u19-w04",
+        "u19-w05",
+        "u19-w06",
+        "u19-w07",
+        "u19-w08",
+        "u19-w09",
+        "u19-w10"
+      ],
+      "phraseIds": ["u19-p01", "u19-p02", "u19-p03", "u19-p04", "u19-p05", "u19-p06"],
+      "noteIds": ["u19-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u19-l2",
+      "kind": "content",
+      "wordIds": [
+        "u19-w11",
+        "u19-w12",
+        "u19-w13",
+        "u19-w14",
+        "u19-w15",
+        "u19-w16",
+        "u19-w17",
+        "u19-w18",
+        "u19-w19",
+        "u19-w20"
+      ],
+      "phraseIds": ["u19-p07", "u19-p08", "u19-p09", "u19-p10", "u19-p11", "u19-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u19-l3",
+      "kind": "content",
+      "wordIds": [
+        "u19-w21",
+        "u19-w22",
+        "u19-w23",
+        "u19-w24",
+        "u19-w25",
+        "u19-w26",
+        "u19-w27",
+        "u19-w28",
+        "u19-w29",
+        "u19-w30"
+      ],
+      "phraseIds": ["u19-p13", "u19-p14", "u19-p15", "u19-p16", "u19-p17", "u19-p18"],
+      "noteIds": ["u19-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u19-l4",
+      "kind": "content",
+      "wordIds": [
+        "u19-w31",
+        "u19-w32",
+        "u19-w33",
+        "u19-w34",
+        "u19-w35",
+        "u19-w36",
+        "u19-w37",
+        "u19-w38",
+        "u19-w39",
+        "u19-w40"
+      ],
+      "phraseIds": ["u19-p19", "u19-p20", "u19-p21", "u19-p22", "u19-p23", "u19-p24", "u19-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u19-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ]
+}

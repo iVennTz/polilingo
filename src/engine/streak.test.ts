@@ -149,3 +149,54 @@ test('un día anotado más adelante suma, pero no cobra como perdidos los días 
   });
   expect(streakFromDays([...days, '2026-12-26'], '2026-12-26')).toMatchObject({ current: 106, best: 106 });
 });
+
+// Los comodines de la ruleta: cada uno es el día en que se recibió. El 2026-12-21 es lunes.
+const withJokers = (days: string[], jokerDays: string[], today = days.at(-1)!) =>
+  streakFromDays(days, today, jokerDays);
+
+test('sin comodines de ruleta, tres días perdidos en la semana rompen la racha como siempre', () => {
+  expect(withJokers(['2026-12-21', '2026-12-25'], [])).toMatchObject({ current: 1, bonusUsed: 0 });
+});
+test('primero se gastan los dos de la semana', () => {
+  expect(withJokers(['2026-12-21', '2026-12-24'], ['2026-12-21'])).toMatchObject({
+    current: 2,
+    jokersUsed: 2,
+    bonusUsed: 0,
+  });
+  expect(withJokers(['2026-12-21', '2026-12-25'], ['2026-12-21'])).toMatchObject({
+    current: 2,
+    jokersUsed: 2,
+    bonusUsed: 1,
+  });
+});
+test('dos comodines recibidos el mismo día son dos', () => {
+  expect(withJokers(['2026-12-21', '2026-12-26'], ['2026-12-21', '2026-12-21'])).toMatchObject({
+    current: 2,
+    bonusUsed: 2,
+  });
+});
+test.each(['2026-12-24', '2026-12-25'])('uno recibido el %s no cubre el día 24, perdido', (jokerDay) => {
+  expect(withJokers(['2026-12-21', '2026-12-25'], [jokerDay])).toMatchObject({ current: 1, bonusUsed: 0 });
+});
+test('cubre también el hueco que sigue abierto hasta hoy', () => {
+  expect(withJokers(['2026-12-21'], ['2026-12-21'], '2026-12-25')).toMatchObject({ current: 1, bonusUsed: 1 });
+});
+test('recalcular da lo mismo, en cualquier orden, sin tocar la lista', () => {
+  const days = ['2026-12-21', '2026-12-26'];
+  const jokers = ['2026-12-22', '2026-12-21'];
+  const first = withJokers(days, jokers);
+  expect(withJokers(days, jokers)).toEqual(first);
+  expect(withJokers(days, ['2026-12-21', '2026-12-22'])).toEqual(first);
+  expect(jokers).toEqual(['2026-12-22', '2026-12-21']);
+});
+test('uno de un reloj adelantado se ignora y los demás siguen sirviendo', () => {
+  const jokers = ['2027-03-01', '2026-12-21'];
+  expect(withJokers(['2026-12-21', '2026-12-25'], jokers)).toMatchObject({ current: 2, bonusUsed: 1 });
+  expect(jokers).toHaveLength(2);
+});
+test('un hueco que igual rompe la racha no se lleva los de la ruleta: sirven después', () => {
+  // Del 22 al 27 no alcanza. La semana siguiente faltan el 29, el 30 y el 31: dos de la semana y el de la ruleta.
+  const days = ['2026-12-21', '2026-12-28', '2027-01-01'];
+  expect(withJokers(days.slice(0, 2), ['2026-12-21'])).toMatchObject({ current: 1, bonusUsed: 0 });
+  expect(withJokers(days, ['2026-12-21'])).toMatchObject({ current: 2, bonusUsed: 1 });
+});

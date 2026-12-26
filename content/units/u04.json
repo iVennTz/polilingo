@@ -1,0 +1,1072 @@
+{
+  "id": "u04",
+  "stage": 1,
+  "order": 4,
+  "titleEs": "En el bar",
+  "titleIt": "Al bar",
+  "situationEs": "Pides en la barra y pagas.",
+  "words": [
+    {
+      "id": "u04-w01",
+      "it": "bar",
+      "es": "bar",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w02",
+      "it": "caffè",
+      "es": "café",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w03",
+      "it": "cappuccino",
+      "es": "capuchino",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w04",
+      "it": "latte",
+      "es": "leche",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w05",
+      "it": "tè",
+      "es": "té",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w06",
+      "it": "acqua",
+      "es": "agua",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u04-w07",
+      "it": "aranciata",
+      "es": "bebida de naranja",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u04-w08",
+      "it": "bicchiere",
+      "es": "vaso",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["bicchieri"]
+    },
+    {
+      "id": "u04-w09",
+      "it": "brioche",
+      "es": "medialuna, croissant",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u04-w10",
+      "it": "scontrino",
+      "es": "boleta",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w11",
+      "it": "colazione",
+      "es": "desayuno",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u04-w12",
+      "it": "no",
+      "es": "no (para responder)",
+      "pos": "adv"
+    },
+    {
+      "id": "u04-w13",
+      "it": "zucchero",
+      "es": "azúcar",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w14",
+      "it": "senza",
+      "es": "sin",
+      "pos": "other"
+    },
+    {
+      "id": "u04-w15",
+      "it": "panino",
+      "es": "sándwich",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["panini"]
+    },
+    {
+      "id": "u04-w16",
+      "it": "biscotto",
+      "es": "galleta",
+      "pos": "noun",
+      "gender": "m",
+      "forms": ["biscotti"]
+    },
+    {
+      "id": "u04-w17",
+      "it": "marmellata",
+      "es": "mermelada",
+      "pos": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "u04-w18",
+      "it": "succo",
+      "es": "jugo",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w19",
+      "it": "caldo",
+      "es": "caliente",
+      "pos": "adj"
+    },
+    {
+      "id": "u04-w20",
+      "it": "freddo",
+      "es": "frío",
+      "pos": "adj"
+    },
+    {
+      "id": "u04-w21",
+      "it": "ordinare",
+      "es": "pedir (en un bar o restaurante)",
+      "pos": "verb",
+      "noteId": "u04-n2",
+      "forms": ["ordiniamo"]
+    },
+    {
+      "id": "u04-w22",
+      "it": "pagare",
+      "es": "pagar",
+      "pos": "verb",
+      "noteId": "u04-n2",
+      "forms": ["pago"]
+    },
+    {
+      "id": "u04-w23",
+      "it": "mangiare",
+      "es": "comer",
+      "pos": "verb",
+      "noteId": "u04-n2",
+      "forms": ["mangia"]
+    },
+    {
+      "id": "u04-w24",
+      "it": "prendere",
+      "es": "tomar",
+      "pos": "verb",
+      "forms": ["prendo", "prende"]
+    },
+    {
+      "id": "u04-w25",
+      "it": "portare",
+      "es": "llevar, traer",
+      "pos": "verb",
+      "noteId": "u04-n2",
+      "forms": ["porto"]
+    },
+    {
+      "id": "u04-w26",
+      "it": "cosa desidera?",
+      "es": "¿qué desea?",
+      "pos": "expr"
+    },
+    {
+      "id": "u04-w27",
+      "it": "cameriere",
+      "es": "garzón, mesero",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w28",
+      "it": "tavolo",
+      "es": "mesa",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w29",
+      "it": "al banco",
+      "es": "en la barra",
+      "pos": "expr"
+    },
+    {
+      "id": "u04-w30",
+      "it": "adesso",
+      "es": "ahora",
+      "pos": "adv"
+    },
+    {
+      "id": "u04-w31",
+      "it": "conto",
+      "es": "cuenta",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w32",
+      "it": "quanto",
+      "es": "cuánto",
+      "pos": "other"
+    },
+    {
+      "id": "u04-w33",
+      "it": "euro",
+      "es": "euro",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w34",
+      "it": "resto",
+      "es": "vuelto",
+      "pos": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "u04-w35",
+      "it": "certo",
+      "es": "claro, por supuesto",
+      "pos": "adv"
+    },
+    {
+      "id": "u04-w36",
+      "it": "va bene",
+      "es": "está bien",
+      "pos": "expr"
+    },
+    {
+      "id": "u04-w37",
+      "it": "altro",
+      "es": "otro, algo más",
+      "pos": "other"
+    },
+    {
+      "id": "u04-w38",
+      "it": "basta così",
+      "es": "eso es todo",
+      "pos": "expr"
+    },
+    {
+      "id": "u04-w39",
+      "it": "buono",
+      "es": "bueno, rico",
+      "pos": "adj",
+      "forms": ["buona"]
+    },
+    {
+      "id": "u04-w40",
+      "it": "solo",
+      "es": "solo, solamente",
+      "pos": "adv"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "u04-p01",
+      "it": "Un caffè, per favore!",
+      "es": "¡Un café, por favor!",
+      "acceptsIt": ["Per favore, un caffè!"],
+      "acceptsEs": ["¡Por favor, un café!"],
+      "wordIds": ["u01-w21", "u04-w02"],
+      "register": "lei",
+      "noteId": "u04-n1",
+      "traps": [
+        {
+          "it": "Un cafè, per favore!",
+          "noteEs": "Caffè lleva dos f."
+        }
+      ]
+    },
+    {
+      "id": "u04-p02",
+      "it": "Un cappuccino e una brioche.",
+      "es": "Un capuchino y una medialuna.",
+      "acceptsIt": ["Un cappuccino e un cornetto.", "Una brioche e un cappuccino.", "Un cornetto e un cappuccino."],
+      "acceptsEs": [
+        "Un capuchino y un croissant.",
+        "Un cappuccino y una medialuna.",
+        "Un cappuccino y un croissant.",
+        "Una medialuna y un capuchino.",
+        "Una medialuna y un cappuccino.",
+        "Un croissant y un capuchino.",
+        "Un croissant y un cappuccino."
+      ],
+      "wordIds": ["u04-w03", "u04-w09"],
+      "register": "neutral",
+      "noteId": "u04-n1",
+      "traps": [
+        {
+          "it": "Un capuccino e una brioche.",
+          "noteEs": "Cappuccino se escribe con p doble: cappu-."
+        }
+      ]
+    },
+    {
+      "id": "u04-p03",
+      "it": "Un tè con latte, grazie.",
+      "es": "Un té con leche, gracias.",
+      "acceptsIt": ["Un tè al latte, grazie.", "Un tè con il latte, grazie.", "Un tè col latte, grazie."],
+      "acceptsEs": [],
+      "wordIds": ["u01-w06", "u04-w04", "u04-w05"],
+      "register": "neutral",
+      "noteId": "u04-n1",
+      "traps": [
+        {
+          "it": "Un tè con late, grazie.",
+          "noteEs": "Latte lleva dos t."
+        }
+      ]
+    },
+    {
+      "id": "u04-p04",
+      "it": "Un bicchiere d'acqua, per favore.",
+      "es": "Un vaso de agua, por favor.",
+      "acceptsIt": [
+        "Un bicchiere di acqua, per favore.",
+        "Per favore, un bicchiere d'acqua.",
+        "Per favore, un bicchiere di acqua."
+      ],
+      "acceptsEs": ["Un vaso con agua, por favor.", "Por favor, un vaso de agua.", "Por favor, un vaso con agua."],
+      "wordIds": ["u01-w21", "u04-w06", "u04-w08"],
+      "register": "lei",
+      "noteId": "u04-n1",
+      "traps": [
+        {
+          "it": "Un bichiere d'acqua, per favore.",
+          "noteEs": "Bicchiere lleva dos c antes de la h."
+        }
+      ]
+    },
+    {
+      "id": "u04-p05",
+      "it": "Un'aranciata per il bambino.",
+      "es": "Una bebida de naranja para el niño.",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "Una bebida de naranja para el niñito.",
+        "Una naranjada para el niño.",
+        "Una naranjada para el niñito."
+      ],
+      "wordIds": ["u02-w27", "u04-w07"],
+      "register": "neutral",
+      "noteId": "u04-n1",
+      "traps": [
+        {
+          "it": "Un aranciata per il bambino.",
+          "noteEs": "Aranciata es femenino: ante vocal, una se acorta a un', con apóstrofo."
+        }
+      ]
+    },
+    {
+      "id": "u04-p06",
+      "it": "Ecco lo scontrino!",
+      "es": "¡Aquí tiene la boleta!",
+      "acceptsIt": [],
+      "acceptsEs": [
+        "¡Aquí está la boleta!",
+        "¡Aquí tienes la boleta!",
+        "¡Aquí tiene usted la boleta!",
+        "¡Acá tiene la boleta!",
+        "¡Acá está la boleta!",
+        "¡Acá tienes la boleta!",
+        "¡Aquí tiene Ud. la boleta!",
+        "¡Acá tiene usted la boleta!",
+        "¡Acá tiene Ud. la boleta!"
+      ],
+      "wordIds": ["u02-w17", "u04-w10"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Ecco il scontrino!",
+          "noteEs": "Ante un masculino con s más otra consonante, el artículo es lo: lo scontrino."
+        }
+      ]
+    },
+    {
+      "id": "u04-p07",
+      "it": "Un succo freddo, per favore.",
+      "es": "Un jugo frío, por favor.",
+      "acceptsIt": ["Per favore, un succo freddo."],
+      "acceptsEs": ["Un jugo helado, por favor.", "Por favor, un jugo frío.", "Por favor, un jugo helado."],
+      "wordIds": ["u01-w21", "u04-w18", "u04-w20"],
+      "register": "lei",
+      "noteId": "u04-n1",
+      "traps": [
+        {
+          "it": "Un suco freddo, per favore.",
+          "noteEs": "Succo lleva dos c."
+        }
+      ]
+    },
+    {
+      "id": "u04-p08",
+      "it": "Il latte è caldo o freddo?",
+      "es": "¿La leche está caliente o fría?",
+      "acceptsIt": ["È caldo o freddo il latte?"],
+      "acceptsEs": [
+        "¿La leche está caliente o helada?",
+        "¿Está caliente o fría la leche?",
+        "¿Está caliente o helada la leche?",
+        "¿La leche es caliente o fría?"
+      ],
+      "wordIds": ["u01-w29", "u04-w04", "u04-w19", "u04-w20"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il latte sta caldo o freddo?",
+          "noteEs": "Para decir cómo está una cosa se usa essere: è caldo."
+        }
+      ]
+    },
+    {
+      "id": "u04-p09",
+      "it": "No, grazie, senza marmellata.",
+      "es": "No, gracias, sin mermelada.",
+      "acceptsIt": ["No, senza marmellata, grazie."],
+      "acceptsEs": ["No, sin mermelada, gracias."],
+      "wordIds": ["u01-w06", "u04-w12", "u04-w14", "u04-w17"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "No, grazie, senza marmelata.",
+          "noteEs": "Marmellata lleva dos l."
+        }
+      ]
+    },
+    {
+      "id": "u04-p10",
+      "it": "Due biscotti e un tè, per favore.",
+      "es": "Dos galletas y un té, por favor.",
+      "acceptsIt": [
+        "2 biscotti e un tè, per favore.",
+        "Per favore, due biscotti e un tè.",
+        "Per favore, 2 biscotti e un tè.",
+        "Un tè e due biscotti, per favore.",
+        "Un tè e 2 biscotti, per favore."
+      ],
+      "acceptsEs": [
+        "2 galletas y un té, por favor.",
+        "Por favor, dos galletas y un té.",
+        "Por favor, 2 galletas y un té.",
+        "Un té y dos galletas, por favor.",
+        "Un té y 2 galletas, por favor."
+      ],
+      "wordIds": ["u01-w21", "u03-w03", "u04-w05", "u04-w16"],
+      "register": "lei",
+      "noteId": "u04-n1"
+    },
+    {
+      "id": "u04-p11",
+      "it": "Un panino per colazione?",
+      "es": "¿Un sándwich al desayuno?",
+      "acceptsIt": ["Un panino a colazione?"],
+      "acceptsEs": ["¿Un sándwich para el desayuno?", "¿Un sándwich de desayuno?"],
+      "wordIds": ["u04-w11", "u04-w15"],
+      "register": "neutral",
+      "noteId": "u04-n1",
+      "traps": [
+        {
+          "it": "Uno panino per colazione?",
+          "noteEs": "Uno va solo ante masculinos con z, s más consonante y pocos casos más: un panino."
+        }
+      ]
+    },
+    {
+      "id": "u04-p12",
+      "it": "Con zucchero o senza?",
+      "es": "¿Con azúcar o sin azúcar?",
+      "acceptsIt": ["Con lo zucchero o senza?", "Con o senza zucchero?", "Con zucchero o senza zucchero?"],
+      "acceptsEs": ["¿Con o sin azúcar?", "¿Con azúcar o sin?"],
+      "wordIds": ["u04-w13", "u04-w14"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Con zuchero o senza?",
+          "noteEs": "Zucchero lleva dos c antes de la h."
+        }
+      ]
+    },
+    {
+      "id": "u04-p13",
+      "it": "Buongiorno, cosa desidera?",
+      "es": "Buenos días, ¿qué desea?",
+      "acceptsIt": [
+        "Buongiorno, che cosa desidera?",
+        "Buongiorno, Lei cosa desidera?",
+        "Buongiorno, Lei che cosa desidera?",
+        "Buon giorno, cosa desidera?",
+        "Buon giorno, che cosa desidera?",
+        "Buon giorno, Lei cosa desidera?",
+        "Buon giorno, Lei che cosa desidera?",
+        "Buongiorno, cosa desidera Lei?",
+        "Buongiorno, che cosa desidera Lei?",
+        "Buon giorno, cosa desidera Lei?",
+        "Buon giorno, che cosa desidera Lei?"
+      ],
+      "acceptsEs": [
+        "Buenos días, ¿usted qué desea?",
+        "Buen día, ¿qué desea?",
+        "Buen día, ¿usted qué desea?",
+        "Buenos días, ¿qué desea usted?",
+        "Buen día, ¿qué desea usted?",
+        "Buenos días, ¿Ud. qué desea?",
+        "Buen día, ¿Ud. qué desea?",
+        "Buenos días, ¿qué desea Ud.?",
+        "Buen día, ¿qué desea Ud.?"
+      ],
+      "wordIds": ["u01-w02", "u04-w26"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "Buongiorno, cosa desea?",
+          "noteEs": "El verbo es desiderare: cosa desidera?"
+        }
+      ]
+    },
+    {
+      "id": "u04-p14",
+      "it": "Prendo un tè al banco.",
+      "es": "Tomo un té en la barra.",
+      "acceptsIt": ["Io prendo un tè al banco."],
+      "acceptsEs": [
+        "Voy a tomar un té en la barra.",
+        "Me tomo un té en la barra.",
+        "Me voy a tomar un té en la barra.",
+        "Yo tomo un té en la barra.",
+        "Yo voy a tomar un té en la barra.",
+        "Yo me tomo un té en la barra.",
+        "Yo me voy a tomar un té en la barra."
+      ],
+      "wordIds": ["u04-w05", "u04-w24", "u04-w29"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Prendo un tè nel banco.",
+          "noteEs": "«En la barra» se dice con a: al banco."
+        }
+      ]
+    },
+    {
+      "id": "u04-p15",
+      "it": "Ordiniamo al tavolo o al banco?",
+      "es": "¿Pedimos en la mesa o en la barra?",
+      "acceptsIt": ["Noi ordiniamo al tavolo o al banco?"],
+      "acceptsEs": ["¿Nosotros pedimos en la mesa o en la barra?", "¿Nosotras pedimos en la mesa o en la barra?"],
+      "wordIds": ["u04-w21", "u04-w28", "u04-w29"],
+      "register": "neutral",
+      "noteId": "u04-n2"
+    },
+    {
+      "id": "u04-p16",
+      "it": "Adesso pago io!",
+      "es": "¡Ahora pago yo!",
+      "acceptsIt": [
+        "Adesso pago!",
+        "Ora pago io!",
+        "Ora pago!",
+        "Adesso io pago!",
+        "Ora io pago!",
+        "Io adesso pago!",
+        "Io ora pago!",
+        "Pago adesso!",
+        "Pago ora!",
+        "Io pago adesso!",
+        "Io pago ora!",
+        "Pago io adesso!",
+        "Pago io ora!"
+      ],
+      "acceptsEs": [
+        "¡Ahora pago!",
+        "¡Ahora yo pago!",
+        "¡Yo ahora pago!",
+        "¡Pago ahora!",
+        "¡Yo pago ahora!",
+        "¡Pago yo ahora!"
+      ],
+      "wordIds": ["u04-w22", "u04-w30"],
+      "register": "neutral",
+      "noteId": "u04-n2"
+    },
+    {
+      "id": "u04-p17",
+      "it": "Il cameriere è al tavolo.",
+      "es": "El garzón está en la mesa.",
+      "acceptsIt": [],
+      "acceptsEs": ["El mesero está en la mesa.", "El camarero está en la mesa.", "El mozo está en la mesa."],
+      "wordIds": ["u01-w29", "u04-w27", "u04-w28"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il cameriere è nel tavolo.",
+          "noteEs": "«En la mesa» se dice con a: al tavolo."
+        }
+      ]
+    },
+    {
+      "id": "u04-p18",
+      "it": "Mangiare al bar è bello!",
+      "es": "¡Comer en el bar es lindo!",
+      "acceptsIt": ["È bello mangiare al bar!"],
+      "acceptsEs": [
+        "¡Comer en un bar es lindo!",
+        "¡Es lindo comer en el bar!",
+        "¡Es lindo comer en un bar!",
+        "¡Comer en el bar es bonito!",
+        "¡Comer en el bar es rico!",
+        "¡Es bonito comer en el bar!",
+        "¡Es rico comer en el bar!",
+        "¡Qué rico comer en el bar!"
+      ],
+      "wordIds": ["u01-w29", "u02-w07", "u04-w01", "u04-w23"],
+      "register": "neutral",
+      "noteId": "u04-n2"
+    },
+    {
+      "id": "u04-p19",
+      "it": "Sono solo tre euro.",
+      "es": "Son solo tres euros.",
+      "acceptsIt": [
+        "Sono solo 3 euro.",
+        "Sono soltanto tre euro.",
+        "Sono soltanto 3 euro.",
+        "Sono solamente tre euro.",
+        "Sono solamente 3 euro."
+      ],
+      "acceptsEs": [
+        "Son solo 3 euros.",
+        "Son solamente tres euros.",
+        "Son solamente 3 euros.",
+        "Son tres euros solamente.",
+        "Son tres euros no más.",
+        "Son 3 euros solamente.",
+        "Son 3 euros no más.",
+        "Solo son tres euros.",
+        "Solo son 3 euros."
+      ],
+      "wordIds": ["u01-w27", "u03-w04", "u04-w33", "u04-w40"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Sono solo tre euros.",
+          "noteEs": "Euro no cambia en plural: tre euro."
+        }
+      ]
+    },
+    {
+      "id": "u04-p20",
+      "it": "Scusi, quanto pago?",
+      "es": "Disculpe, ¿cuánto pago?",
+      "acceptsIt": [
+        "Scusi, io quanto pago?",
+        "Mi scusi, quanto pago?",
+        "Mi scusi, io quanto pago?",
+        "Scusi, quanto pago io?",
+        "Mi scusi, quanto pago io?",
+        "Quanto pago, scusi?",
+        "Quanto pago, mi scusi?"
+      ],
+      "acceptsEs": [
+        "Disculpe, ¿yo cuánto pago?",
+        "Perdone, ¿cuánto pago?",
+        "Perdone, ¿yo cuánto pago?",
+        "Perdón, ¿cuánto pago?",
+        "Perdón, ¿yo cuánto pago?",
+        "Discúlpeme, ¿cuánto pago?",
+        "Discúlpeme, ¿yo cuánto pago?",
+        "Perdóneme, ¿cuánto pago?",
+        "Perdóneme, ¿yo cuánto pago?",
+        "Disculpe, ¿cuánto pago yo?",
+        "Perdone, ¿cuánto pago yo?",
+        "Perdón, ¿cuánto pago yo?",
+        "Discúlpeme, ¿cuánto pago yo?",
+        "Perdóneme, ¿cuánto pago yo?",
+        "¿Cuánto pago, disculpe?",
+        "Disculpe, ¿cuánto le debo?",
+        "Disculpe, ¿yo cuánto le debo?",
+        "Perdone, ¿cuánto le debo?",
+        "Perdone, ¿yo cuánto le debo?",
+        "Perdón, ¿cuánto le debo?",
+        "Perdón, ¿yo cuánto le debo?",
+        "Disculpe, ¿cuánto le debo yo?",
+        "Perdone, ¿cuánto le debo yo?",
+        "Perdón, ¿cuánto le debo yo?"
+      ],
+      "wordIds": ["u01-w22", "u04-w22", "u04-w32"],
+      "register": "lei",
+      "noteId": "u04-n2",
+      "traps": [
+        {
+          "it": "Scusi, cuanto pago?",
+          "noteEs": "En italiano, quanto se escribe con q."
+        }
+      ]
+    },
+    {
+      "id": "u04-p21",
+      "it": "Il conto, per favore!",
+      "es": "¡La cuenta, por favor!",
+      "acceptsIt": ["Per favore, il conto!"],
+      "acceptsEs": ["¡Por favor, la cuenta!"],
+      "wordIds": ["u01-w21", "u04-w31"],
+      "register": "lei",
+      "traps": [
+        {
+          "it": "La conto, per favore!",
+          "noteEs": "Conto es masculino: il conto."
+        }
+      ]
+    },
+    {
+      "id": "u04-p22",
+      "it": "Altro? No, basta così.",
+      "es": "¿Algo más? No, eso es todo.",
+      "acceptsIt": ["Altro? No, va bene così.", "Qualcos'altro? No, basta così.", "Qualcos'altro? No, va bene così."],
+      "acceptsEs": [
+        "¿Algo más? No, nada más.",
+        "¿Algo más? No, así está bien.",
+        "¿Otra cosa? No, eso es todo.",
+        "¿Otra cosa? No, nada más.",
+        "¿Otra cosa? No, así está bien."
+      ],
+      "wordIds": ["u04-w12", "u04-w37", "u04-w38"],
+      "register": "neutral"
+    },
+    {
+      "id": "u04-p23",
+      "it": "Ecco il resto, signora.",
+      "es": "Aquí tiene el vuelto, señora.",
+      "acceptsIt": ["Signora, ecco il resto."],
+      "acceptsEs": [
+        "Aquí tiene su vuelto, señora.",
+        "Aquí está el vuelto, señora.",
+        "Aquí está su vuelto, señora.",
+        "Señora, aquí tiene el vuelto.",
+        "Señora, aquí tiene su vuelto.",
+        "Señora, aquí está el vuelto.",
+        "Señora, aquí está su vuelto.",
+        "Aquí tiene usted el vuelto, señora.",
+        "Aquí tiene usted su vuelto, señora.",
+        "Señora, aquí tiene usted el vuelto.",
+        "Señora, aquí tiene usted su vuelto.",
+        "Acá tiene el vuelto, señora.",
+        "Acá tiene su vuelto, señora.",
+        "Acá está el vuelto, señora.",
+        "Acá está su vuelto, señora.",
+        "Señora, acá tiene el vuelto.",
+        "Señora, acá tiene su vuelto.",
+        "Señora, acá está el vuelto.",
+        "Señora, acá está su vuelto.",
+        "Aquí tiene Ud. el vuelto, señora.",
+        "Acá tiene usted el vuelto, señora.",
+        "Aquí tiene Ud. su vuelto, señora.",
+        "Acá tiene usted su vuelto, señora.",
+        "Señora, aquí tiene Ud. el vuelto.",
+        "Señora, acá tiene usted el vuelto.",
+        "Señora, aquí tiene Ud. su vuelto.",
+        "Señora, acá tiene usted su vuelto.",
+        "Acá tiene Ud. el vuelto, señora.",
+        "Acá tiene Ud. su vuelto, señora.",
+        "Señora, acá tiene Ud. el vuelto.",
+        "Señora, acá tiene Ud. su vuelto."
+      ],
+      "wordIds": ["u01-w03", "u02-w17", "u04-w34"],
+      "register": "lei"
+    },
+    {
+      "id": "u04-p24",
+      "it": "Il panino è molto buono!",
+      "es": "¡El sándwich está muy rico!",
+      "acceptsIt": ["È molto buono il panino!"],
+      "acceptsEs": [
+        "¡El sándwich está muy bueno!",
+        "¡El sándwich es muy rico!",
+        "¡El sándwich es muy bueno!",
+        "¡Está muy rico el sándwich!",
+        "¡Está muy bueno el sándwich!",
+        "¡Es muy rico el sándwich!",
+        "¡Es muy bueno el sándwich!"
+      ],
+      "wordIds": ["u01-w14", "u01-w29", "u04-w15", "u04-w39"],
+      "register": "neutral",
+      "traps": [
+        {
+          "it": "Il panino sta molto buono!",
+          "noteEs": "Para decir cómo está una comida se usa essere: è buono."
+        }
+      ]
+    },
+    {
+      "id": "u04-p25",
+      "it": "Certo, adesso porto il conto.",
+      "es": "Claro, ahora traigo la cuenta.",
+      "acceptsIt": [
+        "Certo, ora porto il conto.",
+        "Certo, adesso porto io il conto.",
+        "Certo, ora porto io il conto.",
+        "Certo, adesso io porto il conto.",
+        "Certo, ora io porto il conto.",
+        "Certo, io adesso porto il conto.",
+        "Certo, io ora porto il conto.",
+        "Certo, porto adesso il conto.",
+        "Certo, porto ora il conto.",
+        "Certo, io porto adesso il conto.",
+        "Certo, io porto ora il conto.",
+        "Certo, adesso Le porto il conto.",
+        "Certo, adesso io Le porto il conto.",
+        "Certo, ora Le porto il conto.",
+        "Certo, ora io Le porto il conto.",
+        "Certo, io adesso Le porto il conto.",
+        "Certo, io ora Le porto il conto.",
+        "Certo, adesso Le porto io il conto.",
+        "Certo, ora Le porto io il conto."
+      ],
+      "acceptsEs": [
+        "Claro, ahora llevo la cuenta.",
+        "Claro, ahora le traigo la cuenta.",
+        "Claro, ahora yo traigo la cuenta.",
+        "Claro, ahora yo llevo la cuenta.",
+        "Claro, ahora yo le traigo la cuenta.",
+        "Por supuesto, ahora traigo la cuenta.",
+        "Por supuesto, ahora llevo la cuenta.",
+        "Por supuesto, ahora le traigo la cuenta.",
+        "Por supuesto, ahora yo traigo la cuenta.",
+        "Por supuesto, ahora yo llevo la cuenta.",
+        "Por supuesto, ahora yo le traigo la cuenta.",
+        "Claro, yo ahora traigo la cuenta.",
+        "Claro, yo ahora llevo la cuenta.",
+        "Claro, yo ahora le traigo la cuenta.",
+        "Por supuesto, yo ahora traigo la cuenta.",
+        "Por supuesto, yo ahora llevo la cuenta.",
+        "Por supuesto, yo ahora le traigo la cuenta.",
+        "Claro, traigo la cuenta ahora.",
+        "Claro, yo traigo la cuenta ahora."
+      ],
+      "wordIds": ["u04-w25", "u04-w30", "u04-w31", "u04-w35"],
+      "register": "neutral",
+      "noteId": "u04-n2"
+    }
+  ],
+  "dialogue": {
+    "id": "u04-d",
+    "titleEs": "Un café en la barra",
+    "lines": [
+      {
+        "speaker": "barista",
+        "it": "Buongiorno, signora! Cosa desidera?",
+        "es": "¡Buenos días, señora! ¿Qué desea?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Buongiorno! Prendo un caffè e una brioche, per favore.",
+        "es": "¡Buenos días! Quiero un café y una medialuna, por favor."
+      },
+      {
+        "speaker": "barista",
+        "it": "Certo! Con la marmellata o senza?",
+        "es": "¡Claro! ¿Con mermelada o sin mermelada?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Con la marmellata, grazie.",
+        "es": "Con mermelada, gracias."
+      },
+      {
+        "speaker": "barista",
+        "it": "Al tavolo o al banco?",
+        "es": "¿En la mesa o en la barra?"
+      },
+      {
+        "speaker": "Elena",
+        "it": "Al banco. Quanto pago?",
+        "es": "En la barra. ¿Cuánto pago?"
+      },
+      {
+        "speaker": "barista",
+        "it": "Sono tre euro, signora.",
+        "es": "Son tres euros, señora."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Ecco cinque euro.",
+        "es": "Aquí tiene cinco euros."
+      },
+      {
+        "speaker": "barista",
+        "it": "Grazie! Ecco il resto e lo scontrino.",
+        "es": "¡Gracias! Aquí tiene el vuelto y la boleta."
+      },
+      {
+        "speaker": "Elena",
+        "it": "Grazie! La brioche è molto buona!",
+        "es": "¡Gracias! ¡La medialuna está muy rica!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "u04-q1",
+        "promptEs": "¿Cómo pide Elena la medialuna?",
+        "options": ["Sin mermelada", "Caliente", "Con mermelada"],
+        "answer": 2
+      },
+      {
+        "id": "u04-q2",
+        "promptEs": "¿Dónde se toma el café?",
+        "options": ["En la barra", "En una mesa", "En su casa"],
+        "answer": 0
+      },
+      {
+        "id": "u04-q3",
+        "promptEs": "¿Cuánto cuesta todo?",
+        "options": ["Dos euros", "Tres euros", "Cinco euros"],
+        "answer": 1
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "u04-n1",
+      "titleEs": "un, uno, una, un' y el plural en -i y -e",
+      "bodyEs": "Ante un masculino va un: un caffè. Cambia a uno ante z, ante s más consonante y en unos pocos casos más: uno scontrino. Ante un femenino va una, que ante vocal se acorta a un': una brioche, un'aranciata. En plural, normalmente -o y -e pasan a -i, y -a pasa a -e: panino, panini; bicchiere, bicchieri; aranciata, aranciate. No cambian las palabras con tilde al final ni muchas extranjeras: due caffè, due bar, due brioche. Euro tampoco.",
+      "examples": [
+        {
+          "it": "Ecco uno scontrino.",
+          "es": "Aquí hay una boleta."
+        },
+        {
+          "it": "Un'aranciata e due panini.",
+          "es": "Una bebida de naranja y dos sándwiches."
+        },
+        {
+          "it": "Due caffè, per favore.",
+          "es": "Dos cafés, por favor."
+        }
+      ]
+    },
+    {
+      "id": "u04-n2",
+      "titleEs": "Verbos en -are en presente",
+      "bodyEs": "Para conjugar un verbo en -are, normalmente se quita -are y se agrega la terminación: porto, porti, porta, portiamo, portate, portano. Con Lei va la forma de «él»: Lei porta. Ante i, pagare lleva una h para sonar igual: paghi, paghiamo. Mangiare no repite la i: mangi, mangiamo. Prendere es de otro grupo, que se ve más adelante. Por ahora bastan prendo, «tomo», y prende, «toma».",
+      "examples": [
+        {
+          "it": "Porto due bicchieri d'acqua.",
+          "es": "Llevo dos vasos de agua."
+        },
+        {
+          "it": "Marta mangia un panino.",
+          "es": "Marta come un sándwich."
+        },
+        {
+          "it": "Marco prende un caffè.",
+          "es": "Marco toma un café."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u04-l1",
+      "kind": "content",
+      "wordIds": [
+        "u04-w01",
+        "u04-w02",
+        "u04-w03",
+        "u04-w04",
+        "u04-w05",
+        "u04-w06",
+        "u04-w07",
+        "u04-w08",
+        "u04-w09",
+        "u04-w10"
+      ],
+      "phraseIds": ["u04-p01", "u04-p02", "u04-p03", "u04-p04", "u04-p05", "u04-p06"],
+      "noteIds": ["u04-n1"],
+      "withDialogue": false
+    },
+    {
+      "id": "u04-l2",
+      "kind": "content",
+      "wordIds": [
+        "u04-w11",
+        "u04-w12",
+        "u04-w13",
+        "u04-w14",
+        "u04-w15",
+        "u04-w16",
+        "u04-w17",
+        "u04-w18",
+        "u04-w19",
+        "u04-w20"
+      ],
+      "phraseIds": ["u04-p07", "u04-p08", "u04-p09", "u04-p10", "u04-p11", "u04-p12"],
+      "noteIds": [],
+      "withDialogue": false
+    },
+    {
+      "id": "u04-l3",
+      "kind": "content",
+      "wordIds": [
+        "u04-w21",
+        "u04-w22",
+        "u04-w23",
+        "u04-w24",
+        "u04-w25",
+        "u04-w26",
+        "u04-w27",
+        "u04-w28",
+        "u04-w29",
+        "u04-w30"
+      ],
+      "phraseIds": ["u04-p13", "u04-p14", "u04-p15", "u04-p16", "u04-p17", "u04-p18"],
+      "noteIds": ["u04-n2"],
+      "withDialogue": false
+    },
+    {
+      "id": "u04-l4",
+      "kind": "content",
+      "wordIds": [
+        "u04-w31",
+        "u04-w32",
+        "u04-w33",
+        "u04-w34",
+        "u04-w35",
+        "u04-w36",
+        "u04-w37",
+        "u04-w38",
+        "u04-w39",
+        "u04-w40"
+      ],
+      "phraseIds": ["u04-p19", "u04-p20", "u04-p21", "u04-p22", "u04-p23", "u04-p24", "u04-p25"],
+      "noteIds": [],
+      "withDialogue": true
+    },
+    {
+      "id": "u04-l5",
+      "kind": "review",
+      "wordIds": [],
+      "phraseIds": [],
+      "noteIds": [],
+      "withDialogue": false
+    }
+  ]
+}

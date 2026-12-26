@@ -12,6 +12,13 @@ export interface SessionState {
   phase: 'main' | 'retry' | 'done';
   startedAt: number;
   startedAtPhone?: number; // la hora del teléfono sin corregir; falta en las sesiones guardadas antes
+  mode?: 'lesson' | 'stageTest' | 'placement'; // sin él es una lección o un repaso
+  stage?: number; // la etapa que se está probando
+}
+/** La prueba de una etapa, pedida sola ('stageTest') o como parte de la de nivel ('placement'). */
+export interface TestSession extends SessionState {
+  mode: 'stageTest' | 'placement';
+  stage: number;
 }
 export interface Summary {
   total: number;
@@ -20,11 +27,21 @@ export interface Summary {
   items: { itemId: string; correct: boolean }[];
 }
 
-export function startSession(lessonId: string, seed: number, exercises: Exercise[], now: number): SessionState {
+export function isTest(s: SessionState | null): s is TestSession {
+  return s?.mode === 'stageTest' || s?.mode === 'placement';
+}
+
+export function startSession(
+  lessonId: string,
+  seed: number,
+  exercises: Exercise[],
+  now: number,
+  test?: Pick<TestSession, 'mode' | 'stage'>,
+): SessionState {
   // Ida y vuelta por JSON: quita claves como `noteId: undefined`, que se perderían al guardar.
   const queue: Exercise[] = JSON.parse(JSON.stringify(exercises));
   const phase = phaseAt(queue.length, 0, 0);
-  return { lessonId, seed, queue, cursor: 0, retry: [], firstTry: {}, phase, startedAt: now };
+  return { lessonId, seed, queue, cursor: 0, retry: [], firstTry: {}, phase, startedAt: now, ...test };
 }
 
 export function current(s: SessionState): Exercise | null {
@@ -39,7 +56,8 @@ export function submit(s: SessionState, exerciseId: string, outcome: Outcome): S
   const inMain = s.phase === 'main';
   const cursor = inMain ? s.cursor + 1 : s.cursor;
   const waiting = inMain ? s.retry : s.retry.slice(1);
-  const retry = outcome === 'wrong' ? [...waiting, exercise] : waiting;
+  // En una prueba lo fallado no se repite.
+  const retry = outcome === 'wrong' && !isTest(s) ? [...waiting, exercise] : waiting;
   // En 'main' cada ejercicio sale una sola vez, así que ahí están todos los primeros intentos.
   const firstTry = inMain ? { ...s.firstTry, [exerciseId]: outcome } : s.firstTry;
   return { ...s, cursor, retry, firstTry, phase: phaseAt(s.queue.length, cursor, retry.length) };

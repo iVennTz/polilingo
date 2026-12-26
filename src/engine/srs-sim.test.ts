@@ -13,7 +13,7 @@ test('la simulación entrega un punto por día y con la misma semilla da el mism
   for (const p of sim.days) expect(p.backlog).toBeLessThanOrEqual(p.due);
   expect(simulate(opts)).toEqual(sim);
 });
-test('escenario base: con un repaso al día, el recuerdo medio de lo visto es 0,70 o más', () => {
+test('escenario base: con un repaso al día, el recuerdo medio de lo visto es 0,70 o más', { timeout: 30_000 }, () => {
   const sim = simulate(BASE);
   expect(sim.days.at(-1)!.day).toBe(200);
   expect(sim.meanRecall).toBeGreaterThanOrEqual(0.7); // medido: 0,747 a 0,755

@@ -106,8 +106,8 @@ test('cada respuesta se compara con las palabras de su idioma', async () => {
   const { screen } = await renderApp({ content, state: withQueue([toItalian, toSpanish]), route: LESSON_2 });
   // con los léxicos cruzados o vacíos, las dos saldrían como error de tipeo
   for (const [answer, feedback] of [
-    ['porta', 'La respuesta es: posta'],
-    ['besos', 'La respuesta es: pesos'],
+    ['porta', 'La respuesta es: postaEscribiste: porta'],
+    ['besos', 'La respuesta es: pesosEscribiste: besos'],
   ]) {
     await screen.getByRole('textbox').fill(answer);
     await screen.getByRole('button', { name: 'Comprobar' }).click();
@@ -120,7 +120,7 @@ test('fallar un ejercicio con nota ofrece "Ver la nota" y la despliega', async (
   const { screen } = await renderApp({ state: withQueue([write(1, note.id), choose(2)]), route: LESSON_2 });
   await screen.getByRole('textbox').fill('Buonasera');
   await screen.getByRole('button', { name: 'Comprobar' }).click();
-  await expect.element(screen.getByText('La respuesta es: Buongiorno')).toBeVisible();
+  await expect.element(screen.getByText('La respuesta es: BuongiornoEscribiste: Buonasera')).toBeVisible();
   await expect.element(screen.getByText(note.titleEs)).not.toBeInTheDocument();
   await screen.getByRole('button', { name: 'Ver la nota' }).click();
   await expect.element(screen.getByText(note.titleEs)).toBeVisible();
@@ -129,7 +129,7 @@ test('fallar un ejercicio sin nota no ofrece "Ver la nota"', async () => {
   const { screen } = await renderApp({ state: withQueue([write(1), choose(2)]), route: LESSON_2 });
   await screen.getByRole('textbox').fill('Buonasera');
   await screen.getByRole('button', { name: 'Comprobar' }).click();
-  await expect.element(screen.getByText('La respuesta es: Buongiorno')).toBeVisible();
+  await expect.element(screen.getByText('La respuesta es: BuongiornoEscribiste: Buonasera')).toBeVisible();
   await expect.element(screen.getByRole('button', { name: 'Ver la nota' })).not.toBeInTheDocument();
 });
 test('al retomar una lección ya empezada no se vuelve a mostrar la nota', async () => {
@@ -254,7 +254,7 @@ test('una lección que no existe o está bloqueada lleva a Aprender sin empezar 
 
 // Entradas de relleno: así los "atrás" de la prueba no se salen de su propio historial.
 const padHistory = () => {
-  for (let i = 0; i < 3; i++) history.pushState(null, '', '#/');
+  for (let i = 0; i < 3; i++) history.pushState(null, '', '#/aprender');
 };
 /** El gesto "atrás", y el rato que tarda en montarse lo que haya detrás. */
 const back = async () => {

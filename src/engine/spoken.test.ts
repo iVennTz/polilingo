@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { spokenMatches } from './spoken';
+import { speakMode, spokenMatches } from './spoken';
 
 test('igual', () => {
   expect(spokenMatches(['buongiorno signora'], 'Buongiorno, signora!')).toBe(true);
@@ -39,4 +39,12 @@ test('una terminación distinta en una frase corta no vale, y una negación de m
   expect(spokenMatches(['ho un figlio'], 'Ho una figlia')).toBe(false); // por palabras, 1 − 2/3
   expect(spokenMatches(['parla italiano'], 'Parlo italiano')).toBe(false); // por palabras, 1 − 1/2
   expect(spokenMatches(['non mi piace il caffè'], 'Mi piace il caffè')).toBe(false); // por palabras da 0,75: la descarta el `non`
+});
+
+test('se reconoce la voz solo con reconocimiento, conexión y micrófono; si no, se repite', () => {
+  expect(speakMode(true, true, false, true)).toBe('recognize');
+  expect(speakMode(false, true, false, true)).toBe('repeat');
+  expect(speakMode(true, false, false, true)).toBe('repeat');
+  expect(speakMode(true, true, true, true)).toBe('repeat');
+  expect(speakMode(true, true, false, false)).toBe('repeat');
 });
